@@ -155,14 +155,14 @@ public sealed class ExtractZipTests
         await new ExtractZipAction().ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
 
         IReadOnlyList<ClipboardSnapshot> writes = harness.Backend.Writes;
-        Assert.Equal(1, writes.Count);
-        IReadOnlyList<string> files = writes[0].Files;
-        Assert.Equal(1, files.Count);
-        var parts = PartsUnder(harness.Paths.TempDirectory, files[0]);
+        var write = Assert.Single(writes);
+        IReadOnlyList<string> files = write.Files;
+        var file = Assert.Single(files);
+        var parts = PartsUnder(harness.Paths.TempDirectory, file);
         Assert.Equal(3, parts.Length);
         Assert.Matches(HexPattern, parts[0]);
         Assert.Equal(["trip", "a.jpg"], parts[1..]);
-        Assert.True(File.Exists(files[0]));
+        Assert.True(File.Exists(file));
         Assert.Equal(1, harness.Paste.Calls);
 
         IReadOnlyList<ClipboardItem> after = harness.History.Items;
