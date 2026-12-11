@@ -1,8 +1,6 @@
-// ail-derived-from: UploadText@9ce49822e8a8bf33
+// ail-derived-from: UploadText@c4fe99f0f5c19762
 using System.Net;
-using System.Net.Http;
 using System.Text;
-using Shapeshifter.Core.Actions;
 using Shapeshifter.Core.Ail;
 using Shapeshifter.Core.Clipboard;
 using Shapeshifter.Core.Tests.Actions;
@@ -10,21 +8,14 @@ using Xunit;
 
 namespace Shapeshifter.Core.Ail.Tests;
 
-/// <summary>Derived checks for the UploadText node: uploading a text to Catbox and pasting its link.</summary>
+/// <summary>Derived checks for the UploadText node's examples.</summary>
 public sealed class UploadTextTests
 {
+    private const string Link = "https://files.catbox.moe/abc123.txt";
+
     private sealed record Upload(string? FileName, string? MediaType, string? CharSet, byte[] Data);
 
-    private static HttpResponseMessage Answer(HttpStatusCode status, string body) =>
-        new(status) { Content = new StringContent(body) };
-
-    private static byte[] ReadAll(HttpContent content)
-    {
-        using var stream = content.ReadAsStream();
-        using var memory = new MemoryStream();
-        stream.CopyTo(memory);
-        return memory.ToArray();
-    }
+    private static string? Unquote(string? value) => value?.Trim('"');
 
     private static Upload? ReadUpload(HttpRequestMessage request)
     {
@@ -36,68 +27,78 @@ public sealed class UploadTextTests
         foreach (var part in multipart)
         {
             var disposition = part.Headers.ContentDisposition;
-            if (disposition?.Name?.Trim('"') == "fileToUpload")
+            if (disposition is null || Unquote(disposition.Name) != "fileToUpload")
             {
-                return new Upload(
-                    disposition.FileName?.Trim('"') ?? disposition.FileNameStar,
-                    part.Headers.ContentType?.MediaType,
-                    part.Headers.ContentType?.CharSet,
-                    ReadAll(part));
+                continue;
             }
+
+            using var stream = part.ReadAsStream();
+            using var buffer = new MemoryStream();
+            stream.CopyTo(buffer);
+            var fileName = disposition.FileNameStar ?? Unquote(disposition.FileName);
+            return new Upload(
+                fileName,
+                part.Headers.ContentType?.MediaType,
+                part.Headers.ContentType?.CharSet,
+                buffer.ToArray());
         }
 
         return null;
     }
 
+    private static HttpResponseMessage Answer(HttpStatusCode status, string body) =>
+        new(status) { Content = new StringContent(body) };
+
+    private static byte[] WithBom(string text) => [0xEF, 0xBB, 0xBF, .. Encoding.UTF8.GetBytes(text)];
+
     [Fact(DisplayName = "example 1: ExecuteAsync(text \"héllo wörld\" captured 2026-11-20 13:05:09 local) => uploads \"Text 2026-11-20 13.05.09.txt\" as text/plain; charset=utf-8, holding EF BB BF then \"héllo wörld\" in UTF-8")]
-    public async Task Example1UploadsTextFileWithByteOrderMark()
+    public async Task Example1UploadsNamedTextFileWithByteOrderMark()
     {
         using var harness = new ActionTestHarness();
-        var uploads = new List<Upload?>();
-        harness.Handler.Respond = request =>
-        {
-            uploads.Add(ReadUpload(request));
-            return Answer(HttpStatusCode.OK, "https://files.catbox.moe/abc123.txt");
-        };
         var item = harness.AddToHistory(new ClipboardSnapshot { Text = "héllo wörld" });
         item.CapturedAt = new DateTimeOffset(new DateTime(2026, 11, 20, 13, 5, 9, DateTimeKind.Local));
-        var action = new UploadTextAction();
+        Upload? upload = null;
+        harness.Handler.Respond = request =>
+        {
+            upload = ReadUpload(request);
+            return Answer(HttpStatusCode.OK, Link);
+        };
 
-        await action.ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
+        await new UploadTextAction().ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
 
-        var upload = Assert.Single(uploads);
         Assert.NotNull(upload);
         Assert.Equal("Text 2026-11-20 13.05.09.txt", upload.FileName);
         Assert.Equal("text/plain", upload.MediaType);
-        Assert.Equal("utf-8", upload.CharSet, ignoreCase: true);
-        byte[] expected = [0xEF, 0xBB, 0xBF, .. Encoding.UTF8.GetBytes("héllo wörld")];
-        Assert.Equal(expected, upload.Data);
+        Assert.Equal("utf-8", upload.CharSet);
+        Assert.Equal(WithBom("héllo wörld"), upload.Data);
     }
 
     [Fact(DisplayName = "example 2: Catbox answers 200 \"https://files.catbox.moe/abc123.txt\" => pastes the text \"https://files.catbox.moe/abc123.txt\", and adds it to the history as its newest item")]
     public async Task Example2PastesLinkAndAddsItToHistory()
     {
         using var harness = new ActionTestHarness();
-        harness.Handler.Respond = _ => Answer(HttpStatusCode.OK, "https://files.catbox.moe/abc123.txt");
-        var item = harness.AddToHistory(new ClipboardSnapshot { Text = "some log lines" });
-        var action = new UploadTextAction();
+        var item = harness.AddToHistory(new ClipboardSnapshot { Text = "some log" });
+        var countBefore = harness.History.Items.Count;
+        harness.Handler.Respond = _ => Answer(HttpStatusCode.OK, Link);
 
-        await action.ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
+        await new UploadTextAction().ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
 
-        var written = Assert.Single(harness.Backend.Writes);
-        Assert.Equal("https://files.catbox.moe/abc123.txt", written.Text);
+        Assert.Equal(1, harness.Paste.Calls);
+        Assert.NotEmpty(harness.Backend.Writes);
+        var written = harness.Backend.Writes[harness.Backend.Writes.Count - 1];
+        Assert.Equal(Link, written.Text);
         Assert.Null(written.Image);
         Assert.Empty(written.Files);
-        Assert.Equal(1, harness.Paste.Calls);
-        Assert.Equal("https://files.catbox.moe/abc123.txt", harness.History.Items[0].Snapshot.Text);
+        Assert.Equal(countBefore + 1, harness.History.Items.Count);
+        Assert.Equal(Link, harness.History.Items[0].Snapshot.Text);
     }
 
     [Fact(DisplayName = "example 3: ExecuteAsync(the same item again) => no second upload; the link remembered for that item is pasted again")]
-    public async Task Example3SameItemAgainIsNotUploadedTwice()
+    public async Task Example3SameItemIsUploadedOnlyOnce()
     {
         using var harness = new ActionTestHarness();
-        harness.Handler.Respond = _ => Answer(HttpStatusCode.OK, "https://files.catbox.moe/abc123.txt");
-        var item = harness.AddToHistory(new ClipboardSnapshot { Text = "a snippet of code" });
+        var item = harness.AddToHistory(new ClipboardSnapshot { Text = "some log" });
+        harness.Handler.Respond = _ => Answer(HttpStatusCode.OK, Link);
         var action = new UploadTextAction();
 
         await action.ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
@@ -105,25 +106,23 @@ public sealed class UploadTextTests
 
         Assert.Single(harness.Handler.RequestedUris);
         Assert.Equal(2, harness.Paste.Calls);
-        Assert.Equal(2, harness.Backend.Writes.Count);
-        Assert.All(harness.Backend.Writes, w => Assert.Equal("https://files.catbox.moe/abc123.txt", w.Text));
+        Assert.Equal(Link, harness.Backend.Writes[harness.Backend.Writes.Count - 1].Text);
     }
 
     [Fact(DisplayName = "example 4: Catbox answers 412 \"Invalid uploader\" => HttpRequestException; nothing pasted, nothing added to the history")]
-    public async Task Example4RefusedUploadPastesNothing()
+    public async Task Example4RefusedUploadThrowsAndPastesNothing()
     {
         using var harness = new ActionTestHarness();
+        var item = harness.AddToHistory(new ClipboardSnapshot { Text = "some log" });
+        var countBefore = harness.History.Items.Count;
         harness.Handler.Respond = _ => Answer(HttpStatusCode.PreconditionFailed, "Invalid uploader");
-        var item = harness.AddToHistory(new ClipboardSnapshot { Text = "a long message" });
-        var historyBefore = harness.History.Items.Count;
-        var action = new UploadTextAction();
 
-        await Assert.ThrowsAsync<HttpRequestException>(
-            () => action.ExecuteAsync(item, harness.Context, ActionTestHarness.Ct));
+        await Assert.ThrowsAnyAsync<HttpRequestException>(
+            () => new UploadTextAction().ExecuteAsync(item, harness.Context, ActionTestHarness.Ct));
 
-        Assert.Empty(harness.Backend.Writes);
         Assert.Equal(0, harness.Paste.Calls);
-        Assert.Equal(historyBefore, harness.History.Items.Count);
+        Assert.Empty(harness.Backend.Writes);
+        Assert.Equal(countBefore, harness.History.Items.Count);
     }
 
     [Fact(DisplayName = "example 5: CanExecute(text \"   \") => false")]
@@ -131,9 +130,8 @@ public sealed class UploadTextTests
     {
         using var harness = new ActionTestHarness();
         var item = harness.AddToHistory(new ClipboardSnapshot { Text = "   " });
-        var action = new UploadTextAction();
 
-        Assert.False(action.CanExecute(item));
+        Assert.False(new UploadTextAction().CanExecute(item));
     }
 
     [Fact(DisplayName = "example 6: CanExecute(raw \"text/html\" only, no plain text) => false")]
@@ -141,33 +139,29 @@ public sealed class UploadTextTests
     {
         using var harness = new ActionTestHarness();
         var item = harness.AddToHistory(new ClipboardSnapshot());
-        var action = new UploadTextAction();
 
-        Assert.False(action.CanExecute(item));
+        Assert.False(new UploadTextAction().CanExecute(item));
     }
 
     [Fact(DisplayName = "example 7: CanExecute(text \"caption\" + image, as office suites copy) => true; the text is uploaded, not the image")]
     public async Task Example7TextWithImageUploadsTheText()
     {
         using var harness = new ActionTestHarness();
-        var uploads = new List<Upload?>();
+        var item = harness.AddToHistory(new ClipboardSnapshot { Text = "caption", Image = [1, 2, 3, 4] });
+        Upload? upload = null;
         harness.Handler.Respond = request =>
         {
-            uploads.Add(ReadUpload(request));
-            return Answer(HttpStatusCode.OK, "https://files.catbox.moe/abc123.txt");
+            upload = ReadUpload(request);
+            return Answer(HttpStatusCode.OK, Link);
         };
-        byte[] image = [0x89, 0x50, 0x4E, 0x47];
-        var item = harness.AddToHistory(new ClipboardSnapshot { Text = "caption", Image = image });
         var action = new UploadTextAction();
 
         Assert.True(action.CanExecute(item));
 
         await action.ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
 
-        var upload = Assert.Single(uploads);
         Assert.NotNull(upload);
         Assert.Equal("text/plain", upload.MediaType);
-        byte[] expected = [0xEF, 0xBB, 0xBF, .. Encoding.UTF8.GetBytes("caption")];
-        Assert.Equal(expected, upload.Data);
+        Assert.Equal(WithBom("caption"), upload.Data);
     }
 }

@@ -5,81 +5,78 @@ using Shapeshifter.Core.Localization;
 namespace Shapeshifter.Core.Ail;
 
 /// <summary>
-/// An action that pastes the full paths of copied files as text, one per line, without adding them to the history.
+/// An action that pastes the full paths of copied files as text, one per line, without quotes.
 /// </summary>
 public sealed class PastePathsAction : IClipboardAction
 {
     /// <summary>
-    /// The action's stable identifier.
+    /// The unique id of this action.
     /// </summary>
     public string Id => "paste-paths";
 
     /// <summary>
-    /// Where the action appears among the actions.
+    /// Where this action is placed among the other actions.
     /// </summary>
     public int Order => 70;
 
     /// <summary>
-    /// Returns the title: "Paste path" for one file, otherwise "Paste paths".
+    /// Gets the title shown for this action: singular for one file, plural for several.
     /// </summary>
-    /// <param name="item">The item the action would act on.</param>
+    /// <param name="item">The item the action would be used on.</param>
     /// <returns>The localized title.</returns>
     public string GetTitle(ClipboardItem item)
     {
-        System.ArgumentNullException.ThrowIfNull(item);
+        ArgumentNullException.ThrowIfNull(item);
         return item.Kind == ClipboardContentKind.File ? Strings.ActionPastePath : Strings.ActionPastePaths;
     }
 
     /// <summary>
-    /// Returns the description, worded for one file or for several.
+    /// Gets the description shown for this action: singular for one file, plural for several.
     /// </summary>
-    /// <param name="item">The item the action would act on.</param>
+    /// <param name="item">The item the action would be used on.</param>
     /// <returns>The localized description.</returns>
     public string GetDescription(ClipboardItem item)
     {
-        System.ArgumentNullException.ThrowIfNull(item);
+        ArgumentNullException.ThrowIfNull(item);
         return item.Kind == ClipboardContentKind.File
             ? Strings.ActionPastePathDescription
             : Strings.ActionPastePathsDescription;
     }
 
     /// <summary>
-    /// Returns whether the item holds one or several files.
+    /// Tells whether this action applies to the item: it does for one or several files.
     /// </summary>
     /// <param name="item">The item to check.</param>
-    /// <returns>True when the item is a file or a file collection.</returns>
+    /// <returns>True when the item holds one or several files.</returns>
     public bool CanExecute(ClipboardItem item)
     {
-        System.ArgumentNullException.ThrowIfNull(item);
-        return item.Kind == ClipboardContentKind.File || item.Kind == ClipboardContentKind.FileCollection;
+        ArgumentNullException.ThrowIfNull(item);
+        return item.Kind is ClipboardContentKind.File or ClipboardContentKind.FileCollection;
     }
 
     /// <summary>
-    /// Pastes the item's file paths as text, one per line; nothing is added to the history.
+    /// Pastes the item's file paths as text; nothing is added to the history.
     /// </summary>
     /// <param name="item">The item whose file paths are pasted.</param>
-    /// <param name="context">The context used to write the clipboard and paste.</param>
+    /// <param name="context">The context the action runs in.</param>
     /// <param name="cancellationToken">Cancels the paste.</param>
     /// <returns>A task that completes when the paths have been pasted.</returns>
-    public System.Threading.Tasks.Task ExecuteAsync(
-        ClipboardItem item,
-        ActionContext context,
-        System.Threading.CancellationToken cancellationToken = default)
+    public async Task ExecuteAsync(ClipboardItem item, ActionContext context, CancellationToken cancellationToken = default)
     {
-        System.ArgumentNullException.ThrowIfNull(item);
-        System.ArgumentNullException.ThrowIfNull(context);
+        ArgumentNullException.ThrowIfNull(item);
+        ArgumentNullException.ThrowIfNull(context);
         var snapshot = new ClipboardSnapshot { Text = Join(item.Snapshot.Files) };
-        return context.WriteAndPasteAsync(snapshot, cancellationToken);
+        await context.WriteAndPasteAsync(snapshot, cancellationToken).ConfigureAwait(false);
     }
 
     /// <summary>
-    /// Joins the paths, as copied and in their order, with the system's line ending and none after the last.
+    /// Joins the paths as they were copied, in their order, by the system's line ending, with none after the last.
     /// </summary>
-    /// <param name="paths">The file paths to join.</param>
+    /// <param name="paths">The paths to join.</param>
     /// <returns>The paths, one per line.</returns>
-    public static string Join(System.Collections.Generic.IReadOnlyList<string> paths)
+    public static string Join(IReadOnlyList<string> paths)
     {
-        System.ArgumentNullException.ThrowIfNull(paths);
-        return string.Join(System.Environment.NewLine, paths);
+        ArgumentNullException.ThrowIfNull(paths);
+        return string.Join(Environment.NewLine, paths);
     }
 }
