@@ -31,11 +31,13 @@
       "spec": "326592f09df00a08e05eb733b10580d536e0f349a7ed31a3471a33db983bd0e9"
     },
     "Catbox": {
-      "hash": "641ba3ea52c75f6df7e4d1a29786e1c9c8bc8b8e00fdcec610afe51e1462a813",
+      "hash": "0ef1f0fbbda2fd4d7dc2633bda17aa30468de768a5941d8a865c003f27d7af09",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/catbox/Catbox.cs": "403f2ef6dfb6fbfd352abad8e7a8f76a1a95d15f27b0e3b436ea2af505bb8228"
+        "src/Shapeshifter.Core/Ail/actions/catbox/Catbox.cs": "115c3fbb1beb93339c7d34a492179037f2a94af770c978ab3be044dce68f22da"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "64eb9a90217555ecefb3a4e025fb83307f108245ca5368e3c3e7ee2c11ff751d",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "ChangeSources": {
       "hash": "d8744e135773be96d15674fb3ad1fb93744b7cf3af9a25c6f072e503d8efc767",
@@ -255,11 +257,13 @@
       "spec": "36c27dad4484195438bce2746ae353a0f0ba2d9e094de7b6b913ee090d6dfa5e"
     },
     "ReformatJson": {
-      "hash": "f6c8f4b373c1aa1611bde05a7cbb435ad2cf1cb9d1c0ca630074bb7f5fb34878",
+      "hash": "565c648776d502067056dcfcae3d248a21a0dfdf72f8cf00e3a1aff8643cdd11",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/reformat-json/ReformatJson.cs": "3a42b9fd87f7c3c2ffa1aa6a3eed09b24a79a6fb3c0360e579386fcfc8b9c01c"
+        "src/Shapeshifter.Core/Ail/actions/reformat-json/ReformatJson.cs": "9a507835113ff83dcb0059be1b614698ceb6bc20653ebe04f8481101cd94145e"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "51f59db43bb20e06f2728f86f467846787b7b9730e283b69f183ac6471005ce2",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "RelativeTime": {
       "hash": "f74a7a5c8a9d4a2f3dd0477483219090b6f4c95ca33c0fa2572bba2f39259250",

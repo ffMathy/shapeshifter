@@ -13,7 +13,7 @@ node Catbox : fn   level: 3-system
     Catbox.MaxBytes: integer = 200 × 1024 × 1024   — 200 MB
     Catbox.Endpoint: text = "https://catbox.moe/user/api.php"
     Catbox.Timeout: duration = 2 minutes   — how long an upload may take; a check may set it shorter, and sets it back after
-    Catbox.UploadAsync(http: HttpClient, data: bytes, fileName: text, mediaType: text, cancellation) -> later text   — the public link, an absolute https address
+    Catbox.UploadAsync(http: HttpClient, data: bytes, fileName: text, mediaType: text, cancellationToken) -> later text   — the public link, an absolute https address
     An upload is one POST to Endpoint, multipart/form-data: reqtype = "fileupload"; fileToUpload = data, named fileName, with mediaType as its content type
       mediaType may carry parameters, such as "text/plain; charset=utf-8", and is sent exactly as given
       the shared HttpClient sends User-Agent "Shapeshifter/<major.minor.patch>"; no account, no key
