@@ -7,7 +7,147 @@
       "file": "01-the-linux-picker/final.png",
       "doc": "01-the-linux-picker/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "Holding Ctrl+V opened the picker. The header shows the clipboard icon with \"Shapeshifter\" centred. \"History\" sits above the history card with \"7 items\" at its right end. The chosen row \"dotnet run --project src/App\" has a pale blue tint and a blue ring, and its tile is white with a blue document icon. \"Actions\" and \"→ to choose\" head the actions card, and \"Paste\" is in blue with a blue check mark at its right end.",
+      "data": [
+        "typed “Meeting notes for Thursday” into “Text”",
+        "typed “Groceries: milk, eggs, bread” into “Text”",
+        "typed “Call the dentist at 3pm” into “Text”",
+        "typed “Pick up the parcel from the post office” into “Text”",
+        "typed “Renew the library books” into “Text”",
+        "typed “Water the plants on the balcony” into “Text”",
+        "typed “dotnet run --project src/App” into “Text”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "seven text items copied in this order: \"Meeting notes for Thursday\", \"Groceries: milk, eggs, bread\", \"Call the dentist at 3pm\", \"Pick up the parcel from the post office\", \"Renew the library books\", \"Water the plants on the balcony\", then \"dotnet run --project src/App\""
+      ],
+      "steps": [
+        {
+          "action": "type “Meeting notes for Thursday” into “Text”",
+          "file": "01-the-linux-picker/step-01.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-linux-picker/step-02.png"
+        },
+        {
+          "action": "type “Groceries: milk, eggs, bread” into “Text”",
+          "file": "01-the-linux-picker/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-linux-picker/step-04.png"
+        },
+        {
+          "action": "type “Call the dentist at 3pm” into “Text”",
+          "file": "01-the-linux-picker/step-05.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-linux-picker/step-06.png"
+        },
+        {
+          "action": "type “Pick up the parcel from the post office” into “Text”",
+          "file": "01-the-linux-picker/step-07.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-linux-picker/step-08.png"
+        },
+        {
+          "action": "type “Renew the library books” into “Text”",
+          "file": "01-the-linux-picker/step-09.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-linux-picker/step-10.png"
+        },
+        {
+          "action": "type “Water the plants on the balcony” into “Text”",
+          "file": "01-the-linux-picker/step-11.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-linux-picker/step-12.png"
+        },
+        {
+          "action": "type “dotnet run --project src/App” into “Text”",
+          "file": "01-the-linux-picker/step-13.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-linux-picker/step-14.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "01-the-linux-picker/step-15.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "01-the-linux-picker/step-16.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "01-the-linux-picker/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "01-the-linux-picker/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "01-the-linux-picker/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Hold down”",
+          "file": "01-the-linux-picker/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Hold down”",
+          "file": "01-the-linux-picker/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "click “Let go”",
+          "file": "01-the-linux-picker/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "01-the-linux-picker/step-23.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "01-the-linux-picker/step-24.png"
+        },
+        {
+          "action": "0.9 s after click “Hold down”",
+          "file": "01-the-linux-picker/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "1.7 s after click “Hold down”",
+          "file": "01-the-linux-picker/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Hold down”",
+          "file": "01-the-linux-picker/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "3.3 s after click “Hold down”",
+          "file": "01-the-linux-picker/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click “Hold down”",
+          "file": "01-the-linux-picker/step-29.png",
+          "watched": true
+        }
+      ]
     },
     {
       "test": "without a compositor",
@@ -15,7 +155,45 @@
       "file": "02-without-a-compositor/final.png",
       "doc": "02-without-a-compositor/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "Holding Ctrl+V on the bare X server opened the picker. The sheet fills its window to the edges. All four corners are square, not rounded by 12. A thin light grey hairline border (consistent with #C0BFBC; its exact value can't be measured from the screenshot) frames it against the black desktop. No soft shadow or blurred halo appears around it.",
+      "data": [
+        "typed “dotnet run --project src/App” into “Text”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "copied \"dotnet run --project src/App\" from the Shapeshifter E2E Target window"
+      ],
+      "steps": [
+        {
+          "action": "type “dotnet run --project src/App” into “Text”",
+          "file": "02-without-a-compositor/step-01.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-without-a-compositor/step-02.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "02-without-a-compositor/step-03.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "02-without-a-compositor/step-04.png"
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "02-without-a-compositor/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Hold down”",
+          "file": "02-without-a-compositor/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click “Hold down”",
+          "file": "02-without-a-compositor/step-07.png",
+          "watched": true
+        }
+      ]
     }
   ]
 }

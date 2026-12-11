@@ -28,3 +28,6 @@ done
 if grep -qwE "UTF8_STRING|text/plain|STRING" <<<"$targets"; then
   echo "Text: $(xclip -selection clipboard -o 2>/dev/null | head -c 400)"
 fi
+if grep -qw "text/html" <<<"$targets"; then
+  echo "HTML: $(xclip -selection clipboard -o -t text/html 2>/dev/null | head -c 600)"
+fi

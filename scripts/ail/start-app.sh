@@ -12,5 +12,8 @@ rm -f "$state/target.in" && mkfifo "$state/target.in"
 # Opened read and write, the pipe never reaches its end between two commands.
 dotnet tests/Shapeshifter.EndToEnd.TargetApp/bin/Release/net11.0/Shapeshifter.EndToEnd.TargetApp.dll \
   <>"$state/target.in" >"$state/target.out" 2>"$state/target.log" &
-SHAPESHIFTER_HOME="$state/home" SHAPESHIFTER_NO_UPDATE=1 SHAPESHIFTER_NO_INSTALL=1 SHAPESHIFTER_LOOK=linux \
+# The desktop tool "Start Shapeshifter again" writes the look, theme, language and store setting of the next start here.
+export SHAPESHIFTER_LOOK=linux
+[[ -f "$state/app.env" ]] && set -a && . "$state/app.env" && set +a
+SHAPESHIFTER_HOME="$state/home" SHAPESHIFTER_NO_UPDATE=1 SHAPESHIFTER_NO_INSTALL=1 \
   exec dotnet src/Shapeshifter.Desktop/bin/Release/net11.0/Shapeshifter.dll --no-install >"$state/shapeshifter.log" 2>&1

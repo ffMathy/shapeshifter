@@ -2,8 +2,13 @@
   "port": 4790,
   "slots": 6,
   "firstDisplay": 110,
-  "screen": { "width": 1024, "height": 704 },
-  "ocrWindows": ["wrapper-2.0"],
+  "screen": {
+    "width": 1280,
+    "height": 800
+  },
+  "ocrWindows": [
+    "wrapper-2.0"
+  ],
   "build": "export PATH=\"$HOME/.dotnet:$PATH\"; dotnet build src/Shapeshifter.Desktop -c Release -v quiet -nologo && dotnet build tests/Shapeshifter.EndToEnd.TargetApp -c Release -v quiet -nologo",
   "app": {
     "start": "scripts/ail/start-app.sh",
@@ -11,17 +16,121 @@
     "timeout": 120
   },
   "tools": [
-    { "name": "Copy text", "inputs": ["Text"], "run": "scripts/ail/target.sh copy-text \"$INPUT1\"", "help": "The text editor copies the text, as any app does" },
-    { "name": "Copy text and HTML", "inputs": ["Text", "HTML"], "run": "scripts/ail/target.sh copy-html \"$INPUT1\" \"$INPUT2\"", "help": "The text editor copies text with an HTML version, as a browser does" },
-    { "name": "Copy a password", "inputs": ["Password"], "run": "scripts/ail/target.sh copy-secret \"$INPUT1\"", "help": "The text editor copies text marked as a password manager's secret" },
-    { "name": "Copy a picture", "inputs": [], "run": "scripts/ail/target.sh copy-bitmap", "help": "The text editor copies a small picture" },
-    { "name": "Copy as a format", "inputs": ["Format, such as text/html", "Contents"], "run": "f=$(mktemp) && printf '%s' \"$INPUT2\" >\"$f\" && exec xclip -selection clipboard -t \"$INPUT1\" -i \"$f\" </dev/null >/dev/null 2>&1", "help": "Another app owns the clipboard with these contents in one format" },
-    { "name": "Save a file", "inputs": ["File name", "Contents"], "run": "mkdir -p \"$AIL_STATE/files\" && printf '%s' \"$INPUT2\" >\"$AIL_STATE/files/$INPUT1\" && echo \"saved $AIL_STATE/files/$INPUT1\"", "help": "Saves a text file in the files folder" },
-    { "name": "Save a picture file", "inputs": ["File name, such as red.png", "Colour, such as red"], "run": "mkdir -p \"$AIL_STATE/files\" && convert -size 320x200 \"xc:${INPUT2:-red}\" \"$AIL_STATE/files/$INPUT1\" && echo \"saved $AIL_STATE/files/$INPUT1\"", "help": "Saves a picture of one colour in the files folder, in the format its extension names" },
-    { "name": "Zip files", "inputs": ["Zip file name", "File names, separated by spaces"], "run": "cd \"$AIL_STATE/files\" && zip -q \"$INPUT1\" $INPUT2 && echo \"saved $AIL_STATE/files/$INPUT1\"", "help": "Zips files of the files folder into a zip file there" },
-    { "name": "Copy files", "inputs": ["File names, separated by spaces"], "run": "cd \"$AIL_STATE/files\" && l=$(for f in $INPUT1; do printf 'file://%s/%s\\r\\n' \"$PWD\" \"$f\"; done) && t=$(mktemp) && printf '%s' \"$l\" >\"$t\" && exec xclip -selection clipboard -t text/uri-list -i \"$t\" </dev/null >/dev/null 2>&1", "help": "The file manager copies files of the files folder" },
-    { "name": "Show the text editor", "inputs": [], "run": "scripts/ail/target.sh focus", "help": "Brings the text editor to the front, its text box focused" },
-    { "name": "Empty the text editor", "inputs": [], "run": "scripts/ail/target.sh clear", "help": "Empties the text editor's text box" },
-    { "name": "Read the clipboard", "inputs": [], "run": "scripts/ail/read-clipboard.sh", "help": "Shows the clipboard's formats, its text, a picture's size, and each copied file's path, size and contents" }
+    {
+      "name": "Copy text",
+      "inputs": [
+        "Text"
+      ],
+      "run": "scripts/ail/target.sh copy-text \"$INPUT1\"",
+      "help": "The text editor copies the text, as any app does"
+    },
+    {
+      "name": "Copy text and HTML",
+      "inputs": [
+        "Text",
+        "HTML"
+      ],
+      "run": "scripts/ail/target.sh copy-html \"$INPUT1\" \"$INPUT2\"",
+      "help": "The text editor copies text with an HTML version, as a browser does"
+    },
+    {
+      "name": "Copy a password",
+      "inputs": [
+        "Password"
+      ],
+      "run": "scripts/ail/target.sh copy-secret \"$INPUT1\"",
+      "help": "The text editor copies text marked as a password manager's secret"
+    },
+    {
+      "name": "Copy a picture",
+      "inputs": [
+        "Width in pixels (empty: 4)",
+        "Height in pixels (empty: 3)"
+      ],
+      "run": "if [ -z \"$INPUT1$INPUT2\" ]; then exec scripts/ail/target.sh copy-bitmap; fi; f=$(mktemp --suffix=.png) && convert -size \"${INPUT1:-4}x${INPUT2:-3}\" gradient:red-blue \"$f\" && echo \"copied a ${INPUT1:-4} x ${INPUT2:-3} picture\" && exec xclip -selection clipboard -t image/png -i \"$f\" </dev/null >/dev/null 2>&1",
+      "help": "Copies a picture of the size given, as an image editor does; with no size, the text editor copies a 4 x 3 picture"
+    },
+    {
+      "name": "Copy as a format",
+      "inputs": [
+        "Format, such as text/html",
+        "Contents"
+      ],
+      "run": "f=$(mktemp) && printf '%s' \"$INPUT2\" >\"$f\" && exec xclip -selection clipboard -t \"$INPUT1\" -i \"$f\" </dev/null >/dev/null 2>&1",
+      "help": "Another app owns the clipboard with these contents in one format"
+    },
+    {
+      "name": "Save a file",
+      "inputs": [
+        "File name",
+        "Contents"
+      ],
+      "run": "mkdir -p \"$AIL_STATE/files\" && printf '%s' \"$INPUT2\" >\"$AIL_STATE/files/$INPUT1\" && echo \"saved $AIL_STATE/files/$INPUT1\"",
+      "help": "Saves a text file in the files folder"
+    },
+    {
+      "name": "Save a picture file",
+      "inputs": [
+        "File name, such as red.png",
+        "Colour, such as red"
+      ],
+      "run": "mkdir -p \"$AIL_STATE/files\" && convert -size 320x200 \"xc:${INPUT2:-red}\" \"$AIL_STATE/files/$INPUT1\" && echo \"saved $AIL_STATE/files/$INPUT1\"",
+      "help": "Saves a picture of one colour in the files folder, in the format its extension names"
+    },
+    {
+      "name": "Zip files",
+      "inputs": [
+        "Zip file name",
+        "File names, separated by spaces"
+      ],
+      "run": "cd \"$AIL_STATE/files\" && zip -q \"$INPUT1\" $INPUT2 && echo \"saved $AIL_STATE/files/$INPUT1\"",
+      "help": "Zips files of the files folder into a zip file there"
+    },
+    {
+      "name": "Copy files",
+      "inputs": [
+        "File names, separated by spaces"
+      ],
+      "run": "cd \"$AIL_STATE/files\" && l=$(for f in $INPUT1; do printf 'file://%s/%s\\r\\n' \"$PWD\" \"$f\"; done) && t=$(mktemp) && printf '%s' \"$l\" >\"$t\" && exec xclip -selection clipboard -t text/uri-list -i \"$t\" </dev/null >/dev/null 2>&1",
+      "help": "The file manager copies files of the files folder"
+    },
+    {
+      "name": "Title the text editor's window",
+      "inputs": [
+        "Title, such as album"
+      ],
+      "run": "w=$(xdotool search --name 'Shapeshifter E2E Target' | head -1) && [ -n \"$w\" ] && xdotool set_window --name \"$INPUT1\" \"$w\" && echo \"the text editor's window is titled $INPUT1\"",
+      "help": "Gives the text editor's window another title, so what is copied from it seems copied in an app of that name"
+    },
+    {
+      "name": "Show the text editor",
+      "inputs": [],
+      "run": "scripts/ail/target.sh focus",
+      "help": "Brings the text editor to the front, its text box focused"
+    },
+    {
+      "name": "Empty the text editor",
+      "inputs": [],
+      "run": "scripts/ail/target.sh clear",
+      "help": "Empties the text editor's text box"
+    },
+    {
+      "name": "Read the clipboard",
+      "inputs": [],
+      "run": "scripts/ail/read-clipboard.sh",
+      "help": "Shows the clipboard's formats, its text, a picture's size, and each copied file's path, size and contents"
+    },
+    {
+      "name": "Start Shapeshifter again",
+      "inputs": [
+        "Look: linux, windows or macos (empty: linux)",
+        "Theme of the Windows look: light or dark (empty: follows the system)",
+        "Display language, such as de (empty: the system's)",
+        "Installed from an app store: yes or no (empty: no)"
+      ],
+      "restart": true,
+      "run": "{ echo \"SHAPESHIFTER_LOOK=${INPUT1:-linux}\"; [ -n \"$INPUT2\" ] && echo \"SHAPESHIFTER_THEME=$INPUT2\"; [ -n \"$INPUT3\" ] && echo \"SHAPESHIFTER_LANGUAGE=$INPUT3\"; [ \"$INPUT4\" = yes ] && echo SHAPESHIFTER_STORE_COPY=1; true; } >\"$AIL_STATE/app.env\" && echo \"starting Shapeshifter again with $(tr '\\n' ' ' <\"$AIL_STATE/app.env\")\"",
+      "help": "Quits Shapeshifter if it runs, then starts it again with its history and settings kept, wearing the look, theme and language given, as a copy from an app store or not. Also starts it after it was quit from its tray menu"
+    }
   ]
 }

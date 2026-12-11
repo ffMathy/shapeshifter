@@ -406,16 +406,32 @@
       "key": "4444d5b8b92065a106b082b562023f28f07e581c739b881a22e75156047dfae2"
     },
     "ActionCatalog": {
-      "key": "6c12ad2b2bcc8bbb1ec060c265d73b4813267a81f8e01cbb5e6f60ffbddca372"
+      "key": "075bb00bd36bb973ee87e9eed122ed07a8f00f2f81ccc48956c618500c8bd5fd"
     },
     "ActionContext": {
       "key": "110b3378c8d76782c6fa92f94a9706d2c7a124b9d17c221e3007fe9cd557e2fc"
+    },
+    "Actions": {
+      "key": "8940eeccc0039ad0915df74a89482db67cd391da8bd05819fa6b5e349698f48f",
+      "tests": [
+        "Right opens the actions, and letting go of Ctrl runs the chosen one",
+        "Left goes back to the history",
+        "choosing another item starts again at Paste",
+        "Escape in the actions cancels without running anything"
+      ]
     },
     "App": {
       "key": "de9f74d39f98a2bb8d82130c112ab1f25b38a3ab9e2fad30fa392e4f658f3d68"
     },
     "AutoUpdate": {
       "key": "abb84d562a9ddea2aa67c0cc5d9a27abc4f6397d90ba4fe08cf6f3eb4bcf24be"
+    },
+    "BoxedSheet": {
+      "key": "7cbd49c8de1088653349370cf28b1888540f061a3e4d13ec241d861eefedf6d8",
+      "tests": [
+        "the Linux picker",
+        "without a compositor"
+      ]
     },
     "CaptureRules": {
       "key": "b9dd29ee9c28e4a76f9df1e89739d3fcaa63e3110bc7d7e163f6b959aafdb963"
@@ -456,6 +472,13 @@
     "DecodeBase64": {
       "key": "ab6624fb9bc429231bc98d7aea4a642795f72611d14f7d0def014559e809aa4f"
     },
+    "DeleteItems": {
+      "key": "d78da0231d98f6832e0eddab2824d716ae4b559ec0546e407853a6a3c969cfb3",
+      "tests": [
+        "Delete removes the chosen item",
+        "after Delete the next item is chosen, and letting go of Ctrl pastes it"
+      ]
+    },
     "ExtractZip": {
       "key": "ee6c747e4e85efa43b36f7b7ca96be1baf793b5badcd64cb96a9b8d7d5725e5e"
     },
@@ -469,7 +492,7 @@
       "key": "b101b44cd56c16a9d025175aa67ab9052055feff6b4c811ba9e002ebad42083f"
     },
     "GeneralActions": {
-      "key": "762e3a63dab2b0c175d9b89b64184d04afcfb60b2f40a4030de3b917eb604ffc"
+      "key": "91f6b880a9784b3cf8c3cc0c765e6961b4d8bbfaed5cb5e261f7bf46a4afc2b8"
     },
     "GestureRules": {
       "key": "c3ed692ef44a0b5c9ff18434a9b764d53c4c843c28ba899bbf196233973b3491"
@@ -495,8 +518,25 @@
     "NewContent": {
       "key": "a4742c55114443d36ce309a269e25cdc01ac6fadd755f1e2b0887a22ad4b4af6"
     },
+    "OfferedActions": {
+      "key": "db987675d3438c56f239f1b3a75a8cf1fe5d6bcce5a5414a73a01302c72ee236",
+      "tests": [
+        "plain text offers Paste, Paste as file, Upload and paste link, Search the web, and Pin",
+        "an image offers Paste, Paste as file, Upload and paste link, and Pin",
+        "other data offers only Paste and Pin"
+      ]
+    },
     "OpenQrLink": {
       "key": "a42e377c9689be2a3cf0f5d6510eea73332bc1b1d3e64a2f9bdb090f47bb564e"
+    },
+    "PasteActions": {
+      "key": "bc3e15d8d621bbf7bc187c4a2e5527cf73857cff4551815793abd120684dbd4b",
+      "tests": [
+        "Paste puts back every format",
+        "Paste as plain text leaves the formatting out",
+        "Paste as file turns text into a .txt file",
+        "Paste as file turns an image into an image file"
+      ]
     },
     "PasteAsMarkdown": {
       "key": "a878f01d21b1606d67694f0bf6bfea31a40a716b93f381392d2333b30aa3ee4a"
@@ -506,6 +546,17 @@
     },
     "PasteFileContents": {
       "key": "4db10a6fddc5eecbb534a215849f16c273eb450203676a6a77cf8c6381eb5a0a"
+    },
+    "PasteGesture": {
+      "key": "22ea39ec64b62289f8c12d9da33b7583b4cf326dc9a65421e4f846dcdb9e8a67",
+      "tests": [
+        "a quick Ctrl+V pastes what was copied last",
+        "keeping Ctrl held, each tap of V pastes again",
+        "letting go of Ctrl a moment before V still pastes",
+        "typing V without Ctrl types a v",
+        "Ctrl+Shift+V is left to the app",
+        "holding Ctrl+V shows the history"
+      ]
     },
     "PastePaths": {
       "key": "1019210ddb21cf8e05393bd655cb85c52036e1b04dae03ec2ca99e0956ba5a74"
@@ -548,6 +599,14 @@
     },
     "SavedItems": {
       "key": "4ddb288d700223b3a1668c432843638a79dd7b875a1a6a4679033fd27b6c97ef"
+    },
+    "SearchBar": {
+      "key": "b63272a6a29b3d2c39be7b0bbe9834b1b7778bbf636a2274a40eadc54010cfa6",
+      "tests": [
+        "the search begins",
+        "the results",
+        "nothing matches"
+      ]
     },
     "SearchFocus": {
       "key": "7adf63cbb073275fc68bafb474d385cb97b135b7888d07c82a034d56bca574d0"

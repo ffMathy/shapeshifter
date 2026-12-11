@@ -7,7 +7,56 @@
       "file": "01-the-search-begins/final.png",
       "doc": "01-the-search-begins/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "I held ctrl+v to open the picker and tapped S during the gesture. A full-width rounded search box then shows under the \"Shapeshifter\" title, with a magnifier glyph and the placeholder \"Search everything you copied\". The footer reads \"Enter Paste · ↑↓ Move · ←→ Actions · Esc Cancel\".",
+      "data": [
+        "typed “Hello from the clipboard” into “Text”",
+        "typed “ctrl+shift+v” into “Keys to hold, such as ctrl+v”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “s” into “Keys to hold, such as ctrl+v”",
+        "the text \"Hello from the clipboard\" copied with the Copy text tool, so the history holds one item"
+      ],
+      "steps": [
+        {
+          "action": "type “Hello from the clipboard” into “Text”",
+          "file": "01-the-search-begins/step-01.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-search-begins/step-02.png"
+        },
+        {
+          "action": "type “ctrl+shift+v” into “Keys to hold, such as ctrl+v”",
+          "file": "01-the-search-begins/step-03.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "01-the-search-begins/step-04.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "01-the-search-begins/step-05.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "01-the-search-begins/step-06.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "01-the-search-begins/step-07.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "01-the-search-begins/step-08.png"
+        },
+        {
+          "action": "type “s” into “Keys to hold, such as ctrl+v”",
+          "file": "01-the-search-begins/step-09.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-the-search-begins/step-10.png"
+        }
+      ]
     },
     {
       "test": "the results",
@@ -15,7 +64,138 @@
       "file": "02-the-results/final.png",
       "doc": "02-the-results/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "After typing \"zebra\" in the search box, the history pane lists only \"zebra unique phrase\", highlighted as the chosen row, and its count reads \"1 item\". The preview beside it shows \"zebra unique phrase\" with \"19 characters\". The Actions list (Paste, Paste as file, Upload and paste link, Search the web, Pin to clipboard) is the one for that text item.",
+      "data": [
+        "typed “zebra unique phrase” into “Text”",
+        "typed “apple pie recipe” into “Text”",
+        "typed “banana split dessert” into “Text”",
+        "typed “ctrl” into “Keys to hold, such as ctrl+v”",
+        "typed “v” into “Keys to hold, such as ctrl+v”",
+        "typed “s” into “Keys to hold, such as ctrl+v”",
+        "typed “zebra” into “Text field of Shapeshifter”",
+        "clipboard history of three copied texts: \"zebra unique phrase\", \"apple pie recipe\", \"banana split dessert\"",
+        "picker opened by holding Ctrl+V; search started with S; query \"zebra\""
+      ],
+      "steps": [
+        {
+          "action": "type “zebra unique phrase” into “Text”",
+          "file": "02-the-results/step-01.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-the-results/step-02.png"
+        },
+        {
+          "action": "type “apple pie recipe” into “Text”",
+          "file": "02-the-results/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-the-results/step-04.png"
+        },
+        {
+          "action": "type “banana split dessert” into “Text”",
+          "file": "02-the-results/step-05.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-the-results/step-06.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "02-the-results/step-07.png"
+        },
+        {
+          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
+          "file": "02-the-results/step-08.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "02-the-results/step-09.png"
+        },
+        {
+          "action": "type “v” into “Keys to hold, such as ctrl+v”",
+          "file": "02-the-results/step-10.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-the-results/step-11.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-the-results/step-12.png"
+        },
+        {
+          "action": "0.6 s after click “Tap”",
+          "file": "02-the-results/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Tap”",
+          "file": "02-the-results/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Tap”",
+          "file": "02-the-results/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "click “Let go”",
+          "file": "02-the-results/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "02-the-results/step-17.png"
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "02-the-results/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "2.2 s after click “Hold down”",
+          "file": "02-the-results/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "click “Let go”",
+          "file": "02-the-results/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "0.5 s after click “Let go”",
+          "file": "02-the-results/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Let go”",
+          "file": "02-the-results/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Let go”",
+          "file": "02-the-results/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "type “s” into “Keys to hold, such as ctrl+v”",
+          "file": "02-the-results/step-24.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-the-results/step-25.png"
+        },
+        {
+          "action": "type “zebra” into “Text field of Shapeshifter”",
+          "file": "02-the-results/step-26.png"
+        },
+        {
+          "action": "wait 0.8 s",
+          "file": "02-the-results/step-27.png"
+        }
+      ]
     },
     {
       "test": "nothing matches",
@@ -23,7 +203,102 @@
       "file": "03-nothing-matches/final.png",
       "doc": "03-nothing-matches/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "With the query \"z\", the history pane shows \"No matches\" (bold) and \"Nothing you copied contains “z”.\" with no list, no \"History\" heading and no count. The actions pane stays on the right with \"Actions\" and \"→ to choose\", so the picker keeps its width. Above \"Actions\" the preview is an empty card with grey shading at its bottom and a small text icon.",
+      "data": [
+        "typed “apple banana” into “Text”",
+        "typed “ctrl+shift+v” into “Keys to hold, such as ctrl+v”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “s” into “Keys to hold, such as ctrl+v”",
+        "typed “zqxjkw” into “Text field of Shapeshifter”",
+        "typed “z” into “Keys to hold, such as ctrl+v”",
+        "one copied item, \"apple banana\", copied with the desktop tool"
+      ],
+      "steps": [
+        {
+          "action": "type “apple banana” into “Text”",
+          "file": "03-nothing-matches/step-01.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-nothing-matches/step-02.png"
+        },
+        {
+          "action": "type “ctrl+shift+v” into “Keys to hold, such as ctrl+v”",
+          "file": "03-nothing-matches/step-03.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "03-nothing-matches/step-04.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "03-nothing-matches/step-05.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "03-nothing-matches/step-06.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "03-nothing-matches/step-07.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "03-nothing-matches/step-08.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "03-nothing-matches/step-09.png"
+        },
+        {
+          "action": "type “s” into “Keys to hold, such as ctrl+v”",
+          "file": "03-nothing-matches/step-10.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "03-nothing-matches/step-11.png"
+        },
+        {
+          "action": "type “zqxjkw” into “Text field of Shapeshifter”",
+          "file": "03-nothing-matches/step-12.png"
+        },
+        {
+          "action": "type “z” into “Keys to hold, such as ctrl+v”",
+          "file": "03-nothing-matches/step-13.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "03-nothing-matches/step-14.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "03-nothing-matches/step-15.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "03-nothing-matches/step-16.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "03-nothing-matches/step-17.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "03-nothing-matches/step-18.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "03-nothing-matches/step-19.png"
+        },
+        {
+          "action": "type “z” into “Keys to hold, such as ctrl+v”",
+          "file": "03-nothing-matches/step-20.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "03-nothing-matches/step-21.png"
+        }
+      ]
     }
   ]
 }
