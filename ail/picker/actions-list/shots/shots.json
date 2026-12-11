@@ -3,15 +3,27 @@
   "shots": [
     {
       "test": "the actions of a text",
-      "file": "01-the-actions-of-a-text.png"
+      "dir": "01-the-actions-of-a-text",
+      "file": "01-the-actions-of-a-text/final.png",
+      "doc": "01-the-actions-of-a-text/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "moving into the actions",
-      "file": "02-moving-into-the-actions.png"
+      "dir": "02-moving-into-the-actions",
+      "file": "02-moving-into-the-actions/final.png",
+      "doc": "02-moving-into-the-actions/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the heading in the Windows look",
-      "file": "03-the-heading-in-the-windows-look.png"
+      "dir": "03-the-heading-in-the-windows-look",
+      "file": "03-the-heading-in-the-windows-look/final.png",
+      "doc": "03-the-heading-in-the-windows-look/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

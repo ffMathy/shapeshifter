@@ -3,11 +3,19 @@
   "shots": [
     {
       "test": "the settings window shows every setting with its current value",
-      "file": "01-the-settings-window-shows-every-setting-with-its-current-val.png"
+      "dir": "01-the-settings-window-shows-every-setting-with-its-current-val",
+      "file": "01-the-settings-window-shows-every-setting-with-its-current-val/final.png",
+      "doc": "01-the-settings-window-shows-every-setting-with-its-current-val/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a copy from an app store leaves out updating",
-      "file": "02-a-copy-from-an-app-store-leaves-out-updating.png"
+      "dir": "02-a-copy-from-an-app-store-leaves-out-updating",
+      "file": "02-a-copy-from-an-app-store-leaves-out-updating/final.png",
+      "doc": "02-a-copy-from-an-app-store-leaves-out-updating/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

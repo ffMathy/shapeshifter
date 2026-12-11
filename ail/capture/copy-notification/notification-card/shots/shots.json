@@ -3,11 +3,19 @@
   "shots": [
     {
       "test": "a copy on Linux",
-      "file": "01-a-copy-on-linux.png"
+      "dir": "01-a-copy-on-linux",
+      "file": "01-a-copy-on-linux/final.png",
+      "doc": "01-a-copy-on-linux/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a tip on Linux",
-      "file": "02-a-tip-on-linux.png"
+      "dir": "02-a-tip-on-linux",
+      "file": "02-a-tip-on-linux/final.png",
+      "doc": "02-a-tip-on-linux/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

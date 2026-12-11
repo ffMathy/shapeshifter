@@ -3,35 +3,67 @@
   "shots": [
     {
       "test": "code",
-      "file": "01-code.png"
+      "dir": "01-code",
+      "file": "01-code/final.png",
+      "doc": "01-code/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "text of several lines",
-      "file": "02-text-of-several-lines.png"
+      "dir": "02-text-of-several-lines",
+      "file": "02-text-of-several-lines/final.png",
+      "doc": "02-text-of-several-lines/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a colour",
-      "file": "03-a-colour.png"
+      "dir": "03-a-colour",
+      "file": "03-a-colour/final.png",
+      "doc": "03-a-colour/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "an image",
-      "file": "04-an-image.png"
+      "dir": "04-an-image",
+      "file": "04-an-image/final.png",
+      "doc": "04-an-image/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "files",
-      "file": "05-files.png"
+      "dir": "05-files",
+      "file": "05-files/final.png",
+      "doc": "05-files/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "one file, on Linux",
-      "file": "06-one-file-on-linux.png"
+      "dir": "06-one-file-on-linux",
+      "file": "06-one-file-on-linux/final.png",
+      "doc": "06-one-file-on-linux/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the path of an image, on Linux",
-      "file": "07-the-path-of-an-image-on-linux.png"
+      "dir": "07-the-path-of-an-image-on-linux",
+      "file": "07-the-path-of-an-image-on-linux/final.png",
+      "doc": "07-the-path-of-an-image-on-linux/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a search that finds nothing",
-      "file": "08-a-search-that-finds-nothing.png"
+      "dir": "08-a-search-that-finds-nothing",
+      "file": "08-a-search-that-finds-nothing/final.png",
+      "doc": "08-a-search-that-finds-nothing/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

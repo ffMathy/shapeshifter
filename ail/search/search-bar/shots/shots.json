@@ -3,15 +3,27 @@
   "shots": [
     {
       "test": "the search begins",
-      "file": "01-the-search-begins.png"
+      "dir": "01-the-search-begins",
+      "file": "01-the-search-begins/final.png",
+      "doc": "01-the-search-begins/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the results",
-      "file": "02-the-results.png"
+      "dir": "02-the-results",
+      "file": "02-the-results/final.png",
+      "doc": "02-the-results/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "nothing matches",
-      "file": "03-nothing-matches.png"
+      "dir": "03-nothing-matches",
+      "file": "03-nothing-matches/final.png",
+      "doc": "03-nothing-matches/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

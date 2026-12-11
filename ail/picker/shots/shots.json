@@ -3,15 +3,27 @@
   "shots": [
     {
       "test": "the parts of the picker",
-      "file": "01-the-parts-of-the-picker.png"
+      "dir": "01-the-parts-of-the-picker",
+      "file": "01-the-parts-of-the-picker/final.png",
+      "doc": "01-the-parts-of-the-picker/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "one item is counted as such",
-      "file": "02-one-item-is-counted-as-such.png"
+      "dir": "02-one-item-is-counted-as-such",
+      "file": "02-one-item-is-counted-as-such/final.png",
+      "doc": "02-one-item-is-counted-as-such/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a long history scrolls",
-      "file": "03-a-long-history-scrolls.png"
+      "dir": "03-a-long-history-scrolls",
+      "file": "03-a-long-history-scrolls/final.png",
+      "doc": "03-a-long-history-scrolls/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

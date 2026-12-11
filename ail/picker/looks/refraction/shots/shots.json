@@ -3,15 +3,27 @@
   "shots": [
     {
       "test": "the Mac picker",
-      "file": "01-the-mac-picker.png"
+      "dir": "01-the-mac-picker",
+      "file": "01-the-mac-picker/final.png",
+      "doc": "01-the-mac-picker/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "kept open",
-      "file": "02-kept-open.png"
+      "dir": "02-kept-open",
+      "file": "02-kept-open/final.png",
+      "doc": "02-kept-open/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "without the system's material",
-      "file": "03-without-the-system-s-material.png"
+      "dir": "03-without-the-system-s-material",
+      "file": "03-without-the-system-s-material/final.png",
+      "doc": "03-without-the-system-s-material/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

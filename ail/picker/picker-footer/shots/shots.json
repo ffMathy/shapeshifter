@@ -3,19 +3,35 @@
   "shots": [
     {
       "test": "while Ctrl is held",
-      "file": "01-while-ctrl-is-held.png"
+      "dir": "01-while-ctrl-is-held",
+      "file": "01-while-ctrl-is-held/final.png",
+      "doc": "01-while-ctrl-is-held/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "while it is kept open",
-      "file": "02-while-it-is-kept-open.png"
+      "dir": "02-while-it-is-kept-open",
+      "file": "02-while-it-is-kept-open/final.png",
+      "doc": "02-while-it-is-kept-open/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "while searching",
-      "file": "03-while-searching.png"
+      "dir": "03-while-searching",
+      "file": "03-while-searching/final.png",
+      "doc": "03-while-searching/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the Mac look",
-      "file": "04-the-mac-look.png"
+      "dir": "04-the-mac-look",
+      "file": "04-the-mac-look/final.png",
+      "doc": "04-the-mac-look/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

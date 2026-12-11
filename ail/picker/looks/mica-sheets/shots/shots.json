@@ -3,11 +3,19 @@
   "shots": [
     {
       "test": "light",
-      "file": "01-light.png"
+      "dir": "01-light",
+      "file": "01-light/final.png",
+      "doc": "01-light/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "dark",
-      "file": "02-dark.png"
+      "dir": "02-dark",
+      "file": "02-dark/final.png",
+      "doc": "02-dark/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

@@ -3,31 +3,59 @@
   "shots": [
     {
       "test": "a text copied in another app",
-      "file": "01-a-text-copied-in-another-app.png"
+      "dir": "01-a-text-copied-in-another-app",
+      "file": "01-a-text-copied-in-another-app/final.png",
+      "doc": "01-a-text-copied-in-another-app/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a text from an unknown window describes itself",
-      "file": "02-a-text-from-an-unknown-window-describes-itself.png"
+      "dir": "02-a-text-from-an-unknown-window-describes-itself",
+      "file": "02-a-text-from-an-unknown-window-describes-itself/final.png",
+      "doc": "02-a-text-from-an-unknown-window-describes-itself/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "an image",
-      "file": "03-an-image.png"
+      "dir": "03-an-image",
+      "file": "03-an-image/final.png",
+      "doc": "03-an-image/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "files",
-      "file": "04-files.png"
+      "dir": "04-files",
+      "file": "04-files/final.png",
+      "doc": "04-files/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a colour code",
-      "file": "05-a-colour-code.png"
+      "dir": "05-a-colour-code",
+      "file": "05-a-colour-code/final.png",
+      "doc": "05-a-colour-code/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a pinned item",
-      "file": "06-a-pinned-item.png"
+      "dir": "06-a-pinned-item",
+      "file": "06-a-pinned-item/final.png",
+      "doc": "06-a-pinned-item/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the chosen row",
-      "file": "07-the-chosen-row.png"
+      "dir": "07-the-chosen-row",
+      "file": "07-the-chosen-row/final.png",
+      "doc": "07-the-chosen-row/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

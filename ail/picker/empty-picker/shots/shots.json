@@ -3,11 +3,19 @@
   "shots": [
     {
       "test": "nothing copied yet",
-      "file": "01-nothing-copied-yet.png"
+      "dir": "01-nothing-copied-yet",
+      "file": "01-nothing-copied-yet/final.png",
+      "doc": "01-nothing-copied-yet/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "in German",
-      "file": "02-in-german.png"
+      "dir": "02-in-german",
+      "file": "02-in-german/final.png",
+      "doc": "02-in-german/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

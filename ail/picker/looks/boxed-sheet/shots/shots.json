@@ -3,11 +3,19 @@
   "shots": [
     {
       "test": "the Linux picker",
-      "file": "01-the-linux-picker.png"
+      "dir": "01-the-linux-picker",
+      "file": "01-the-linux-picker/final.png",
+      "doc": "01-the-linux-picker/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "without a compositor",
-      "file": "02-without-a-compositor.png"
+      "dir": "02-without-a-compositor",
+      "file": "02-without-a-compositor/final.png",
+      "doc": "02-without-a-compositor/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }
