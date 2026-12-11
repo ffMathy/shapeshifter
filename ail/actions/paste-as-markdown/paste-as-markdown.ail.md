@@ -5,7 +5,7 @@ an e-mail into Markdown: headings, bold, italics, lists, links, code and
 tables keep their meaning as plain characters.
 
 ```ail
-node PasteAsMarkdown : fn   level: system
+node PasteAsMarkdown : fn   level: 3-system
   why   Notes apps, chats, issue trackers, wikis and README files take Markdown;
         pasting formatted text there either loses the formatting or brings
         foreign styles along, and rewriting it by hand is slow.   <- Actions

@@ -6,7 +6,7 @@ operating system (the hook, the picker window, the paste keystroke) runs the
 effects; nothing here does.
 
 ```ail
-node GestureRules : fn   level: system
+node GestureRules : fn   level: 3-system
   why   The timing and key rules decide whether a paste lands once, twice or
         not at all, so they must be exact and testable without a desktop.   <- PasteGesture
   what

@@ -4,7 +4,7 @@
 user's e-mail app.
 
 ```ail
-node WriteEmail : fn   level: system
+node WriteEmail : fn   level: 3-system
   why   An address copied from a web page, a signature or a document is
         usually copied to write to it; opening the mail app, starting a message
         and pasting it takes three steps.   <- Actions

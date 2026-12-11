@@ -4,7 +4,7 @@ The app and window in front when a copy is noticed. The picker shows it on
 each row, and the tips compare apps by its name.
 
 ```ail
-node CopySource : fn   level: system
+node CopySource : fn   level: 3-system
   why   "Copied from the browser" helps the user find an item, and the
         back-and-forth tip needs to know which app is which.   <- CaptureRules
   what

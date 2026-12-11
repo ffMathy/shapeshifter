@@ -4,7 +4,7 @@ Everything Shapeshifter keeps stays in the user's own folders, in each
 platform's usual places, and is private to the user.
 
 ```ail
-node DataLocations : data   level: system
+node DataLocations : data   level: 3-system
   why   People must be able to find, back up or delete what a clipboard manager keeps,
         and other users of the computer must not read it.   <- App
   what

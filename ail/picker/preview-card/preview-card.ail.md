@@ -4,7 +4,7 @@ The chosen item, larger, at the top of the column beside the history, above
 its actions.
 
 ```ail
-node PreviewCard : view   level: experience
+node PreviewCard : view   level: 2-experience
   why   One or two lines of a row are often not enough to tell what will be
         pasted; the chosen item should be seen in full first (#54, #341), and a
         link or path to an image should show the image (#21).   <- Picker

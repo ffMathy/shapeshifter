@@ -6,7 +6,7 @@ it sees the raw text, with nothing around it. Like UploadImage it sends what
 was copied off the computer, so no check runs it.
 
 ```ail
-node UploadText : fn   level: system
+node UploadText : fn   level: 3-system
   why   Sharing a log, a snippet of code or a long message in a chat, a ticket
         or a form that cuts long text needs a link to the text itself, and
         getting one meant opening a pastebin and pasting it there first

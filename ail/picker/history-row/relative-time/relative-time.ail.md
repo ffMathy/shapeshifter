@@ -1,7 +1,7 @@
 # When it was copied, in words
 
 ```ail
-node RelativeTime : fn   level: system
+node RelativeTime : fn   level: 3-system
   why   A time of day means little in a list; "5 min ago" tells at once which of
         two similar copies is the recent one (#444, PR #623).   <- HistoryRow
   what

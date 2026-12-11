@@ -4,7 +4,7 @@ The search as pure code: matching (HistorySearch) and the state machine that
 the focused picker drives (PickerSearch). Neither touches the operating system.
 
 ```ail
-node SearchRules : fn   level: system
+node SearchRules : fn   level: 3-system
   why   What a query finds and what each key does must be exact and testable
         without a desktop, like the gesture's own rules.   <- SearchHistory
   what

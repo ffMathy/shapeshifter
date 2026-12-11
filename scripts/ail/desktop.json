@@ -1,0 +1,27 @@
+{
+  "port": 4790,
+  "slots": 6,
+  "firstDisplay": 110,
+  "screen": { "width": 1024, "height": 704 },
+  "ocrWindows": ["wrapper-2.0"],
+  "build": "export PATH=\"$HOME/.dotnet:$PATH\"; dotnet build src/Shapeshifter.Desktop -c Release -v quiet -nologo && dotnet build tests/Shapeshifter.EndToEnd.TargetApp -c Release -v quiet -nologo",
+  "app": {
+    "start": "scripts/ail/start-app.sh",
+    "ready": "grep -q SHAPESHIFTER_READY \"$AIL_STATE/shapeshifter.log\" && grep -q TARGET_READY \"$AIL_STATE/target.out\"",
+    "timeout": 120
+  },
+  "tools": [
+    { "name": "Copy text", "inputs": ["Text"], "run": "scripts/ail/target.sh copy-text \"$INPUT1\"", "help": "The text editor copies the text, as any app does" },
+    { "name": "Copy text and HTML", "inputs": ["Text", "HTML"], "run": "scripts/ail/target.sh copy-html \"$INPUT1\" \"$INPUT2\"", "help": "The text editor copies text with an HTML version, as a browser does" },
+    { "name": "Copy a password", "inputs": ["Password"], "run": "scripts/ail/target.sh copy-secret \"$INPUT1\"", "help": "The text editor copies text marked as a password manager's secret" },
+    { "name": "Copy a picture", "inputs": [], "run": "scripts/ail/target.sh copy-bitmap", "help": "The text editor copies a small picture" },
+    { "name": "Copy as a format", "inputs": ["Format, such as text/html", "Contents"], "run": "f=$(mktemp) && printf '%s' \"$INPUT2\" >\"$f\" && exec xclip -selection clipboard -t \"$INPUT1\" -i \"$f\" </dev/null >/dev/null 2>&1", "help": "Another app owns the clipboard with these contents in one format" },
+    { "name": "Save a file", "inputs": ["File name", "Contents"], "run": "mkdir -p \"$AIL_STATE/files\" && printf '%s' \"$INPUT2\" >\"$AIL_STATE/files/$INPUT1\" && echo \"saved $AIL_STATE/files/$INPUT1\"", "help": "Saves a text file in the files folder" },
+    { "name": "Save a picture file", "inputs": ["File name, such as red.png", "Colour, such as red"], "run": "mkdir -p \"$AIL_STATE/files\" && convert -size 320x200 \"xc:${INPUT2:-red}\" \"$AIL_STATE/files/$INPUT1\" && echo \"saved $AIL_STATE/files/$INPUT1\"", "help": "Saves a picture of one colour in the files folder, in the format its extension names" },
+    { "name": "Zip files", "inputs": ["Zip file name", "File names, separated by spaces"], "run": "cd \"$AIL_STATE/files\" && zip -q \"$INPUT1\" $INPUT2 && echo \"saved $AIL_STATE/files/$INPUT1\"", "help": "Zips files of the files folder into a zip file there" },
+    { "name": "Copy files", "inputs": ["File names, separated by spaces"], "run": "cd \"$AIL_STATE/files\" && l=$(for f in $INPUT1; do printf 'file://%s/%s\\r\\n' \"$PWD\" \"$f\"; done) && t=$(mktemp) && printf '%s' \"$l\" >\"$t\" && exec xclip -selection clipboard -t text/uri-list -i \"$t\" </dev/null >/dev/null 2>&1", "help": "The file manager copies files of the files folder" },
+    { "name": "Show the text editor", "inputs": [], "run": "scripts/ail/target.sh focus", "help": "Brings the text editor to the front, its text box focused" },
+    { "name": "Empty the text editor", "inputs": [], "run": "scripts/ail/target.sh clear", "help": "Empties the text editor's text box" },
+    { "name": "Read the clipboard", "inputs": [], "run": "xclip -selection clipboard -o -t TARGETS 2>/dev/null | tr '\\n' ' '; echo; xclip -selection clipboard -o 2>/dev/null | head -c 120", "help": "Shows the clipboard's formats and its text" }
+  ]
+}

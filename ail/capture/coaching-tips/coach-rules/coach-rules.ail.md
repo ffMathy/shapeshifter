@@ -4,7 +4,7 @@ The coach as plain code: copies, quick pastes and uses of the picker in; at
 most one tip out per copy.
 
 ```ail
-node CoachRules : fn   level: system
+node CoachRules : fn   level: 3-system
   why   Whether a tip shows depends on timing, app names and what came
         before, so the rules must be exact and testable with a fake clock.   <- CoachingTips
   what

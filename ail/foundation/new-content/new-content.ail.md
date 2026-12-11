@@ -1,7 +1,7 @@
 # New Content
 
 ```ail
-node NewContent : data   level: system   @existing
+node NewContent : data   level: 3-system   @existing
   why   Actions that make something new put it on the clipboard and in the
         history, so a plain paste afterwards inserts it.   <- Foundation
   what

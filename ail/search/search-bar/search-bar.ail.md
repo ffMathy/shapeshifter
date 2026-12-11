@@ -4,7 +4,7 @@ What the picker looks like once S has started a search: a search box under
 the title, the results in the history pane, and a footer for searching.
 
 ```ail
-node SearchBar : view   level: experience
+node SearchBar : view   level: 2-experience   @existing
   why   The user must see at once that typing now goes to the picker, what the
         query found, and which keys still work.   <- SearchHistory
   what

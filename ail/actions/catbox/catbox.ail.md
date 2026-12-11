@@ -4,7 +4,7 @@ Anonymous uploads to Catbox (catbox.moe), the free file host both upload
 actions use. It returns the public link of what it uploaded.
 
 ```ail
-node Catbox : fn   level: system
+node Catbox : fn   level: 3-system
   why   An image or a text is shared by pasting a public link to it, and
         getting one should not need an account or a separate tool
         (#23, #56).   <- Actions

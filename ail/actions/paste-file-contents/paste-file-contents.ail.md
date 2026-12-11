@@ -4,7 +4,7 @@
 the file.
 
 ```ail
-node PasteFileContents : fn   level: system
+node PasteFileContents : fn   level: 3-system
   why   A log, a configuration file or a snippet copied in a file manager
         often needs to go into a chat, a ticket or another file as text;
         getting it meant opening the file in an editor, selecting everything

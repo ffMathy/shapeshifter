@@ -1,0 +1,5 @@
+#!/bin/sh
+# Stands in for the browser and the file manager while an AIL agent performs scenarios (scripts/ail/desktop-bridge.ts):
+# instead of opening a link or a folder, it writes it on a line of $AIL_OPENED, which the bridge shows as "Opened by
+# the app". The bridge puts this folder first on the app's PATH, so nothing really opens.
+printf '%s\n' "$@" >>"${AIL_OPENED:-/dev/null}"

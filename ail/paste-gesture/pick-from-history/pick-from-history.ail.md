@@ -4,7 +4,7 @@ With the picker up and Ctrl still held, the user chooses an item with keys
 next to the ones they already hold, then lets go of Ctrl to paste it.
 
 ```ail
-node PickFromHistory : flow   level: experience
+node PickFromHistory : flow   level: 2-experience   @existing
   why   Choosing must not need the mouse or a second hand, and a look at the
         history must never cost the user their work.   <- PasteGesture
   what

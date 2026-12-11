@@ -4,7 +4,7 @@
 folders, unpacked, instead of the archive.
 
 ```ail
-node ExtractZip : fn   level: system
+node ExtractZip : fn   level: 3-system
   why   Archives arrive by e-mail and download and are usually only wanted
         unpacked; unpacking means opening the archive in an app and choosing
         where its contents go. Paste as compressed file is the way in; this is

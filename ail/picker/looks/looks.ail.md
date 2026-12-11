@@ -5,7 +5,7 @@ layout is the same everywhere; a look gives it material, sizes, colours, type
 and icons.
 
 ```ail
-node Looks : view   level: experience
+node Looks : view   level: 2-experience
   why   A clipboard manager is part of the desktop; it should look like the
         system's own flyouts on each platform rather than like a foreign app
         (commit "Prepare a look per operating system"; the system's accent: #164).   <- Picker

@@ -4,7 +4,7 @@ One window with every setting, how to use the gesture, the version, and links
 to report a problem.
 
 ```ail
-node SettingsWindow : view   level: experience
+node SettingsWindow : view   level: 2-experience
   why   People need one place that explains the gesture and holds every choice,
         and that names the version when something goes wrong.   <- App
   what

@@ -5,7 +5,7 @@ each action does, and which actions an item gets, belong to the actions area;
 this node is only their appearance.
 
 ```ail
-node ActionsList : view   level: experience
+node ActionsList : view   level: 2-experience   @existing
   why   The user must see what letting go of Ctrl will do, and what else could
         be done, before choosing (PR #618: titles and descriptions as in the
         original Shapeshifter).   <- Picker

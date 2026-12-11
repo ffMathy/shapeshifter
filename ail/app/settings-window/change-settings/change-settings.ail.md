@@ -3,7 +3,7 @@
 What each control in the settings window does, the moment it is changed.
 
 ```ail
-node ChangeSettings : flow   level: experience
+node ChangeSettings : flow   level: 2-experience   @existing
   why   A setting is only worth having if changing it is felt straight away, without
         a restart or a Save button.   <- SettingsWindow
   what

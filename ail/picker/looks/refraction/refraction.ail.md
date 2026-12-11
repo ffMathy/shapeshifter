@@ -1,7 +1,7 @@
 # Refraction, the Mac look
 
 ```ail
-node Refraction : view   level: experience
+node Refraction : view   level: 2-experience   @existing
   why   On the Mac (version 26, Tahoe) the picker should read as a sheet of the
         system's Liquid Glass, with the system's type and accent (commit 12365ce;
         the "Refraction" design board).   <- Looks

@@ -4,7 +4,7 @@ The title, tile and second line of a history row, worked out from the copied
 item alone, so they are the same in every look and testable without a window.
 
 ```ail
-node RowContent : fn   level: system
+node RowContent : fn   level: 3-system
   why   The rows must describe every kind of copied thing the same way on every
         platform, in every language.   <- HistoryRow
   what

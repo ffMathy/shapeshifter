@@ -4,7 +4,7 @@ The small window that shows the "Copied" notification and the tips, styled as
 each system's own notifications.
 
 ```ail
-node NotificationCard : view   level: experience
+node NotificationCard : view   level: 2-experience   @existing
   why   It should look like the system's own notifications, so it reads as
         part of the desktop rather than an interruption.   <- CopyNotification
   what

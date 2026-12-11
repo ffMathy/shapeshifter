@@ -4,7 +4,7 @@ S, pressed during the gesture, turns the picker into a search: the user types
 a few words, and Enter pastes the item found into the app they came from.
 
 ```ail
-node SearchHistory : flow   level: experience
+node SearchHistory : flow   level: 2-experience
   why   An older copy is hard to find by moving through a long history one item
         at a time; people asked to search it, as other clipboard managers do (#458).   <- Shapeshifter
   what

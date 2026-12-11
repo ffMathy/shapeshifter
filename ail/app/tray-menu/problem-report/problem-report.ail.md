@@ -3,7 +3,7 @@
 The text that "Report a problem" and "Copy version" are made of.
 
 ```ail
-node ProblemReport : fn   level: system
+node ProblemReport : fn   level: 3-system
   why   A bug report is only useful with the exact version and system, which users
         could not find by themselves.   <- TrayMenu
   what

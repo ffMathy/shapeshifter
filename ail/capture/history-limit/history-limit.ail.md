@@ -4,7 +4,7 @@ The history keeps the newest copies up to a number the user sets, "Items to
 remember" (50 unless changed). Pinned items are kept on top, in addition.
 
 ```ail
-node HistoryLimit : flow   level: experience
+node HistoryLimit : flow   level: 2-experience   @existing
   why   A history that grows forever gets slow and long to look through, but
         a limit must never cost the user what they chose to keep.   <- Capture
   what

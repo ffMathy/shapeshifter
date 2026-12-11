@@ -1,7 +1,7 @@
 # Image format
 
 ```ail
-node ImageFormat : fn   level: system   @existing
+node ImageFormat : fn   level: 3-system   @existing
   why   An uploaded or saved image keeps its own type.   <- Foundation
   what
     ImageFormat.GetExtension(image: bytes) -> text   — "png", "jpg", "gif", "bmp", "webp" or "tiff"; "png" when unknown

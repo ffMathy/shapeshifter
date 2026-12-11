@@ -1,7 +1,7 @@
 # The empty picker
 
 ```ail
-node EmptyPicker : view   level: experience
+node EmptyPicker : view   level: 2-experience   @existing
   why   Holding Ctrl+V with nothing copied used to show nothing at all; a first
         try should explain how Shapeshifter works instead (#144, PR #623).   <- Picker
   what

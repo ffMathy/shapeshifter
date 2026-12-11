@@ -4,7 +4,7 @@ Everything copied in any app joins the history, with nothing to press: the
 newest on top, the same thing never twice, and secrets left out.
 
 ```ail
-node Capture : flow   level: experience
+node Capture : flow   level: 2-experience
   why   The history is only worth holding Ctrl+V for if everything the user
         copied is in it, with nothing to do at copy time.   <- Shapeshifter
   what
