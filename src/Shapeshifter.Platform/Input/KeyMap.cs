@@ -25,7 +25,17 @@ internal sealed class KeyMap
     /// <summary>The gesture is Win+V: Windows opens the Start menu when the Windows key is released on its own.</summary>
     public bool UsesWindowsKey => GestureUsesMetaKey && !PastesWithCommandKey;
 
-    public string ModifierName => ModifierNameOf(PastesWithCommandKey, GestureUsesMetaKey);
+    /// <summary>
+    /// Set to <c>cmd</c>, names the gesture's modifier Cmd on any system, so the picker shows the Mac key caps where no
+    /// Command key exists: the end-to-end checks use it to see the Mac look on a Linux desktop. The keys pressed stay the
+    /// platform's own.
+    /// </summary>
+    public const string ModifierNameVariable = "SHAPESHIFTER_PASTE_MODIFIER";
+
+    public string ModifierName =>
+        string.Equals(Environment.GetEnvironmentVariable(ModifierNameVariable), "cmd", StringComparison.OrdinalIgnoreCase)
+            ? "Cmd"
+            : ModifierNameOf(PastesWithCommandKey, GestureUsesMetaKey);
 
     /// <summary>The modifier of the keystroke that pastes, which is not the gesture's modifier with the alternative shortcut.</summary>
     public KeyCode PasteModifier => PastesWithCommandKey ? KeyCode.VcLeftMeta : KeyCode.VcLeftControl;

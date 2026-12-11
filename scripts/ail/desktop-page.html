@@ -287,6 +287,8 @@ async function ask() {
     const state = fetch("/api/state", { cache: "no-store" }).then((r) => r.json());
     await new Promise((res) => { screenImg.onload = screenImg.onerror = res; screenImg.src = "/api/screen.png?v=" + Date.now(); });
     const s = await state;
+    // A screen tool started the desktop again at another size: the page is laid out for that size, so load it again.
+    if (s.size && s.size !== "__WIDTH__x__HEIGHT__") { location.reload(); return; }
     document.getElementById("wait").style.display = s.state === "ready" ? "none" : "grid";
     document.getElementById("wait").textContent = s.state === "failed" ? `The app failed to start: ${s.detail}` : "Starting the app…";
     // The screen again if the read took long: it shows what the tree now says.

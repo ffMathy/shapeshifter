@@ -23,8 +23,9 @@ import { existsSync, mkdirSync, readFileSync, rmSync } from "node:fs";
 import { join, resolve } from "node:path";
 
 /** A tool with restart: true starts the app again once it has run, keeping the desktop's files (its run may have
- *  written settings for the app's next start into $AIL_STATE). */
-interface Tool { name: string; inputs?: string[]; run: string; help?: string; restart?: boolean }
+ *  written settings for the app's next start into $AIL_STATE). A tool with screen: true takes a width and a height,
+ *  and starts the desktop again at that size, then the app, its files kept; the page follows the new size. */
+interface Tool { name: string; inputs?: string[]; run: string; help?: string; restart?: boolean; screen?: boolean }
 interface Config {
   port: number;
   slots?: number;
@@ -45,7 +46,7 @@ const root = resolve(import.meta.dir, "../..");
 const config: Config = JSON.parse(readFileSync(join(import.meta.dir, "desktop.json"), "utf8"));
 const W = config.screen?.width ?? 1024, H = config.screen?.height ?? 704;
 /** The page is 1024 wide, and 768 tall with the tools: a larger desktop is shown scaled down to fit. */
-const SCALE = Math.min(1, 1024 / W, 704 / H);
+const scaleOf = (w: number, h: number) => Math.min(1, 1024 / w, 704 / h);
 const SLOTS = Number(process.env.AIL_DESKTOPS ?? config.slots ?? 4);
 const PORT = Number(process.env.AIL_BRIDGE_PORT ?? config.port);
 // A second bridge on another port (a repro beside a running build) gets its own folders and X displays: sharing the
@@ -58,7 +59,7 @@ const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 /** One virtual desktop: its X display, its session bus (with the tray and the accessibility bus), and the app on it. */
 interface Slot {
-  id: number; display: string; dir: string; env: Record<string, string>;
+  id: number; display: string; dir: string; env: Record<string, string>; w: number; h: number;
   procs: ChildProcess[]; app: ChildProcess | null; atspi: ChildProcess | null;
   atspiQueue: ((line: string) => void)[]; atspiBuffer: string;
   session: string | null; seen: number; state: "starting" | "ready" | "busy" | "failed"; detail: string;
@@ -97,12 +98,12 @@ function bg(cmd: string, args: string[], env: Record<string, string>, logFile?: 
 
 const kill = (c: ChildProcess | null) => { if (c?.pid) try { process.kill(-c.pid, "SIGKILL"); } catch { /* gone */ } };
 
-async function startDesktop(slot: Slot) {
-  rmSync(slot.dir, { recursive: true, force: true });
+async function startDesktop(slot: Slot, keep = false) {
+  if (!keep) rmSync(slot.dir, { recursive: true, force: true });
   mkdirSync(slot.dir, { recursive: true });
   const env = { DISPLAY: slot.display };
   sh(`rm -f /tmp/.X${slot.display.slice(1)}-lock /tmp/.X11-unix/X${slot.display.slice(1)}`, {});
-  slot.procs.push(bg("Xvfb", [slot.display, "-screen", "0", `${W}x${H}x24`, "-nolisten", "tcp"], {}, join(slot.dir, "xvfb.log")));
+  slot.procs.push(bg("Xvfb", [slot.display, "-screen", "0", `${slot.w}x${slot.h}x24`, "-nolisten", "tcp"], {}, join(slot.dir, "xvfb.log")));
   for (let i = 0; i < 100 && !sh("xdpyinfo >/dev/null 2>&1", env).ok; i++) await sleep(100);
   slot.procs.push(bg("openbox", [], env, join(slot.dir, "openbox.log")));
   await sleep(500);
@@ -154,7 +155,7 @@ function ocrElements(slot: Slot): unknown[] {
       const g = sh(`xwininfo -id ${id}`, { DISPLAY: slot.display }, 5000).out;
       const v = (k: string) => Number(new RegExp(`${k}:\\s*(-?\\d+)`).exec(g)?.[1] ?? NaN);
       const [x, y, w, h] = [v("Absolute upper-left X"), v("Absolute upper-left Y"), v("Width"), v("Height")];
-      if (!(w > 40 && h > 20) || x < 0 || y < 0 || x + w > W || y + h > H) continue;
+      if (!(w > 40 && h > 20) || x < 0 || y < 0 || x + w > slot.w || y + h > slot.h) continue;
       const png = Bun.spawnSync(["import", "-display", slot.display, "-window", "root", "-crop", `${w}x${h}+${x}+${y}`, "png:-"], { stdout: "pipe" }).stdout;
       const key = `${x},${y},${w},${h}:${Bun.hash(png)}`;
       let lines = ocrCache.get(key);
@@ -222,6 +223,30 @@ async function currentTree(slot: Slot): Promise<unknown[]> {
 }
 
 /** Stop the app, empty its state (unless keep), start it again and wait until it is ready. */
+/** The size a screen tool asks for, kept for the desktop's next start; the run is the message the tool shows. */
+function resize(slot: Slot, inputs: string[]): { ok: boolean; out: string } {
+  const [w, h] = inputs.map((v) => Math.round(Number(v)));
+  if (!(w >= 640 && w <= 2560 && h >= 480 && h <= 1600)) return { ok: false, out: "give a width from 640 to 2560 and a height from 480 to 1600" };
+  slot.w = w; slot.h = h;
+  return { ok: true, out: `the screen is ${w} x ${h} pixels` };
+}
+
+/** Starts the desktop again (at the slot's size, which a screen tool may have changed), then the app, its files kept
+ *  unless keep is false. */
+async function restartDesktop(slot: Slot, keep = true) {
+  slot.state = "starting";
+  slot.detail = "starting the desktop again";
+  kill(slot.app); slot.app = null;
+  kill(slot.atspi); slot.atspi = null;
+  sh(`kill $(cat ${JSON.stringify(join(slot.dir, "tray", "panel.pid"))} ${JSON.stringify(join(slot.dir, "tray", "dbus.pid"))} 2>/dev/null) 2>/dev/null; true`, {});
+  for (const p of slot.procs) kill(p);
+  slot.procs = [];
+  slot.tree = undefined;
+  await sleep(500);
+  await startDesktop(slot, true);
+  await resetApp(slot, keep);
+}
+
 async function resetApp(slot: Slot, keep = false) {
   slot.state = "starting";
   slot.detail = "starting the app";
@@ -262,7 +287,10 @@ async function resetApp(slot: Slot, keep = false) {
 }
 
 function reset(slot: Slot) {
-  slot.resetting = resetApp(slot).finally(() => { slot.resetting = null; });
+  // A desktop a screen tool resized goes back to the configured size for the next session.
+  const resized = slot.w !== W || slot.h !== H;
+  if (resized) { slot.w = W; slot.h = H; }
+  slot.resetting = (resized ? restartDesktop(slot, false) : resetApp(slot)).finally(() => { slot.resetting = null; });
   return slot.resetting;
 }
 
@@ -344,8 +372,9 @@ function opened(slot: Slot): string[] {
   return existsSync(f) ? readFileSync(f, "utf8").split("\n").filter(Boolean).slice(-3) : [];
 }
 
+const pageOf = (slot: Slot) => page
+  .replaceAll("__WIDTH__", String(slot.w)).replaceAll("__HEIGHT__", String(slot.h)).replaceAll("__SCALE__", String(scaleOf(slot.w, slot.h)));
 const page = readFileSync(join(import.meta.dir, "desktop-page.html"), "utf8")
-  .replaceAll("__WIDTH__", String(W)).replaceAll("__HEIGHT__", String(H)).replaceAll("__SCALE__", String(SCALE))
   .replace("__TOOLS__", JSON.stringify((config.tools ?? []).map((t) => ({ name: t.name, inputs: t.inputs ?? [], help: t.help ?? "" }))));
 
 function slotOf(req: Request): Slot | null {
@@ -373,14 +402,14 @@ async function serve(req: Request): Promise<Response> {
       cookie = `ail-desktop=${slot.session}; Path=/; SameSite=Lax`;
       log(`desktop ${slot.id}: new session`);
     }
-    return new Response(page, { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store", ...(cookie ? { "set-cookie": cookie } : {}) } });
+    return new Response(pageOf(slot), { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store", ...(cookie ? { "set-cookie": cookie } : {}) } });
   }
   if (!slot) return json({ error: "no desktop for this session: open / first" }, 409);
   const body = req.method === "POST" ? await req.json().catch(() => ({})) as Record<string, any> : {};
   switch (url.pathname) {
     case "/api/state": {
       const elements = slot.state === "ready" ? [...await currentTree(slot), ...ocrElements(slot)] : [];
-      return json({ version: slot.version, state: slot.state, detail: slot.detail, elements, held: [...slot.held], opened: opened(slot), status: slot.status });
+      return json({ version: slot.version, size: `${slot.w}x${slot.h}`, state: slot.state, detail: slot.detail, elements, held: [...slot.held], opened: opened(slot), status: slot.status });
     }
     case "/api/screen.png": return new Response(await screen(slot), { headers: { "content-type": "image/png", "cache-control": "no-store" } });
     case "/api/mouse": {
@@ -458,8 +487,12 @@ async function serve(req: Request): Promise<Response> {
       const inputs: string[] = Array.isArray(body.inputs) ? body.inputs.map(String) : [];
       const env: Record<string, string> = { ...slot.env, AIL_STATE: join(slot.dir, "state"), AIL_ROOT: root };
       inputs.forEach((v, i) => { env[`INPUT${i + 1}`] = v; });
-      const r = sh(tool.run, env, 60000);
-      if (r.ok && tool.restart) {
+      const r = tool.screen ? resize(slot, inputs) : sh(tool.run, env, 60000);
+      if (tool.screen && r.ok) {
+        slot.resetting = restartDesktop(slot).finally(() => { slot.resetting = null; });
+        await slot.resetting;
+      }
+      else if (r.ok && tool.restart) {
         slot.resetting = resetApp(slot, true).finally(() => { slot.resetting = null; });
         await slot.resetting;
       }
@@ -485,7 +518,7 @@ async function main() {
   mkdirSync(base, { recursive: true });
   for (let i = 0; i < SLOTS; i++) {
     const n = (config.firstDisplay ?? 110) + (ISOLATED ? 100 + (PORT % 100) : 0) + i;
-    slots.push({ id: i, display: `:${n}`, dir: join(base, String(i)), env: {}, procs: [], app: null, atspi: null, atspiQueue: [], atspiBuffer: "", session: null, seen: 0, state: "starting", detail: "", held: new Set(), version: 0, shot: null, status: "", resetting: null });
+    slots.push({ id: i, display: `:${n}`, dir: join(base, String(i)), env: {}, w: W, h: H, procs: [], app: null, atspi: null, atspiQueue: [], atspiBuffer: "", session: null, seen: 0, state: "starting", detail: "", held: new Set(), version: 0, shot: null, status: "", resetting: null });
   }
   const stopAll = () => { for (const s of slots) { kill(s.app); kill(s.atspi); for (const p of s.procs) kill(p); sh(`kill $(cat ${JSON.stringify(join(s.dir, "tray", "panel.pid"))} ${JSON.stringify(join(s.dir, "tray", "dbus.pid"))} 2>/dev/null) 2>/dev/null; true`, {}); } process.exit(0); };
   process.on("SIGTERM", stopAll);

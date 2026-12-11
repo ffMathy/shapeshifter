@@ -126,6 +126,18 @@
       "help": "Brings the text editor to the front, its text box focused"
     },
     {
+      "name": "Click the text editor's text box",
+      "inputs": [],
+      "run": "w=$(xdotool search --name 'Shapeshifter E2E Target' | head -1) && [ -n \"$w\" ] && eval $(xdotool getwindowgeometry --shell \"$w\") && xdotool mousemove --sync $((X + 15)) $((Y + HEIGHT / 2)) sleep 0.3 click 1 && echo \"clicked the text editor's text box at its left edge\"",
+      "help": "Clicks the text editor's text box near its left edge, which stays clear when Shapeshifter's picker covers the middle of it"
+    },
+    {
+      "name": "Open a terminal",
+      "inputs": [],
+      "run": "(xterm -title Terminal -geometry 60x12+700+40 </dev/null >/dev/null 2>&1 &) && sleep 1 && w=$(xdotool search --sync --name '^Terminal$' | head -1) && xdotool windowactivate --sync \"$w\" && echo \"a terminal (another app, XTerm) is open and focused\"",
+      "help": "Opens a terminal, a second app to copy in or paste into, and brings it to the front focused"
+    },
+    {
       "name": "Empty the text editor",
       "inputs": [],
       "run": "scripts/ail/target.sh clear",
@@ -138,16 +150,30 @@
       "help": "Shows the clipboard's formats, its text, a picture's size, and each copied file's path, size and contents"
     },
     {
+      "name": "Set the screen size",
+      "inputs": [
+        "Width in pixels, such as 1000",
+        "Height in pixels, such as 1000"
+      ],
+      "screen": true,
+      "run": "",
+      "help": "Starts this desktop again with a screen of that size, then Shapeshifter and the text editor, the history and settings kept (1280 x 800 unless set)"
+    },
+    {
       "name": "Start Shapeshifter again with a look, theme, display language or as a store copy",
       "inputs": [
         "Look: linux, windows or macos (empty: linux)",
         "Theme of the Windows look: light or dark (empty: follows the system)",
         "Display language, such as de (empty: the system's)",
-        "Installed from an app store: yes or no (empty: no)"
+        "Installed from an app store: yes or no (empty: no)",
+        "Paste shortcut shown as: ctrl or cmd (empty: ctrl)"
       ],
       "restart": true,
-      "run": "{ echo \"SHAPESHIFTER_LOOK=${INPUT1:-linux}\"; [ -n \"$INPUT2\" ] && echo \"SHAPESHIFTER_THEME=$INPUT2\"; [ -n \"$INPUT3\" ] && echo \"SHAPESHIFTER_LANGUAGE=$INPUT3\"; [ \"$INPUT4\" = yes ] && echo SHAPESHIFTER_STORE_COPY=1; true; } >\"$AIL_STATE/app.env\" && echo \"starting Shapeshifter again with $(tr '\\n' ' ' <\"$AIL_STATE/app.env\")\"",
-      "help": "Quits Shapeshifter if it runs and starts it again, its history and settings kept: in the Windows, Mac (macos) or Linux look, a light or dark theme, a display language such as de or ar, or acting as a copy an app store installed. The way to set up a Given that names a look, a language or a store install; also starts it after it was quit from its tray menu"
+      "run": "{ echo \"SHAPESHIFTER_LOOK=${INPUT1:-linux}\"; [ -n \"$INPUT2\" ] && echo \"SHAPESHIFTER_THEME=$INPUT2\"; [ -n \"$INPUT3\" ] && echo \"SHAPESHIFTER_LANGUAGE=$INPUT3\"; [ \"$INPUT4\" = yes ] && echo SHAPESHIFTER_STORE_COPY=1; [ \"$INPUT5\" = cmd ] && echo SHAPESHIFTER_PASTE_MODIFIER=cmd; true; } >\"$AIL_STATE/app.env\" && echo \"starting Shapeshifter again with $(tr '\\n' ' ' <\"$AIL_STATE/app.env\")\"",
+      "help": "Quits Shapeshifter if it runs and starts it again, its history and settings kept: in the Windows, Mac (macos) or Linux look, a light or dark theme, a display language such as de or ar, or acting as a copy an app store installed. The way to set up a Given that names a look, a language or a store install; also starts it after it was quit from its tray menu. With the paste shortcut shown as cmd, Shapeshifter names its modifier Cmd and shows the Mac key caps (⌘), as it does on a Mac with the shortcut on Cmd; this desktop has no Command key, so the gesture is still held with ctrl+v"
     }
+  ],
+  "ocrOtherWindows": [
+    "XTerm"
   ]
 }
