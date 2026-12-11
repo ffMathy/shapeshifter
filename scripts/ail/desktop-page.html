@@ -150,7 +150,10 @@ function render(elements) {
       el = document.createElement(e.states.includes("multiline") ? "textarea" : "input");
       if (e.role === "password text") el.type = "password";
       el.value = e.text ?? "";
-      if (e.name) el.setAttribute("aria-label", e.name);
+      // A field named by punctuation alone (GTK's folder chooser names its location field ".") would match, by part
+      // of its name, the first field whose name holds that punctuation, such as a desktop tool's.
+      if (e.name && /[\p{L}\p{N}]/u.test(e.name)) el.setAttribute("aria-label", e.name);
+      else el.setAttribute("aria-label", `Text field of ${e.app || "the window"}`);
       el.addEventListener("input", () => send("/api/fill", { x: e.x + Math.min(e.w / 2, 40), y: e.y + e.h / 2, value: el.value }));
     } else if (e.role === "slider" && e.value) {
       el = document.createElement("input");
@@ -180,6 +183,11 @@ function render(elements) {
       el.setAttribute("role", ROLES[e.role] ?? "group");
       // The panel's notification area names no icon: on these desktops the only one is the app's.
       if (!e.name && e.app === "xfce4-panel" && ROLES[e.role] === "button") e.name = "Tray icon";
+      // Only what is on the screen is listed: a scroll bar says what its window has out of view, to scroll to.
+      if (!e.name && e.role === "scroll bar" && e.value && e.value.max > e.value.min) {
+        const more = [e.value.now > e.value.min && "more above", e.value.now < e.value.max && "more below"].filter(Boolean);
+        if (more.length) e.name = `Scroll bar: ${more.join(" and ")} (scroll with the wheel over the window to see it)`;
+      }
       if (e.name) el.setAttribute("aria-label", e.name);
       if (e.value && e.role === "progress bar") el.setAttribute("aria-valuenow", e.value.now);
     }
@@ -252,9 +260,11 @@ let lastMove = 0;
 desktop.addEventListener("mousemove", (ev) => { const now = Date.now(); if (now - lastMove < 60) return; lastMove = now; send("/api/mouse", { action: "move", ...at(ev) }); });
 desktop.addEventListener("mousedown", (ev) => { if (ev.target instanceof HTMLInputElement || ev.target instanceof HTMLTextAreaElement) return; ev.preventDefault(); });
 // Keys typed into the tools' own boxes stay there; every other key goes to the desktop, as to the window in front.
-const local = (t) => t instanceof Element && !!t.closest("#tools") && /^(INPUT|SELECT|TEXTAREA)$/.test(t.tagName) && t.type !== "checkbox";
+// Enter or Space on one of the tools' own buttons presses it (any other key still goes to the desktop): sent on, it
+// reached the app instead, and the tool did not run again while its status still told of the last run.
+const local = (t, key) => t instanceof Element && !!t.closest("#tools") && (/^(INPUT|SELECT|TEXTAREA)$/.test(t.tagName) && t.type !== "checkbox" || (t.tagName === "BUTTON" || t.type === "checkbox") && (key === "Enter" || key === " "));
 for (const type of ["keydown", "keyup"]) document.addEventListener(type, (ev) => {
-  if (local(ev.target)) return;
+  if (local(ev.target, ev.key)) return;
   ev.preventDefault();
   if (type === "keydown" && ev.repeat) return;
   // A key on a slider goes to it: a click on its thumb gives it the keyboard first, unless it has the keyboard
@@ -272,10 +282,15 @@ function poll() { return inFlight ??= ask().finally(() => { inFlight = null; });
 async function ask() {
   polling = true;
   try {
-    const s = await fetch("/api/state", { cache: "no-store" }).then((r) => r.json());
+    // The screen is shown as soon as it comes, not after the tree: a tree read can take the app seconds, and a screen
+    // held back that long showed a menu already gone, or a click not yet taken, to the one looking at it.
+    const state = fetch("/api/state", { cache: "no-store" }).then((r) => r.json());
+    await new Promise((res) => { screenImg.onload = screenImg.onerror = res; screenImg.src = "/api/screen.png?v=" + Date.now(); });
+    const s = await state;
     document.getElementById("wait").style.display = s.state === "ready" ? "none" : "grid";
     document.getElementById("wait").textContent = s.state === "failed" ? `The app failed to start: ${s.detail}` : "Starting the app…";
-    await new Promise((res) => { screenImg.onload = screenImg.onerror = res; screenImg.src = "/api/screen.png?v=" + Date.now(); });
+    // The screen again if the read took long: it shows what the tree now says.
+    if (s.state === "ready") await new Promise((res) => { screenImg.onload = screenImg.onerror = res; screenImg.src = "/api/screen.png?v=" + Date.now(); });
     if (s.state === "ready") render(s.elements); else render([]);
     document.getElementById("status").textContent = s.status || "";
     document.getElementById("held").textContent = s.held.length ? `Held: ${s.held.join("+")}` : "No keys held";
@@ -303,6 +318,16 @@ async function soon() {
 }
 poll();
 setInterval(poll, 1000);
+// The screen also on its own, every 300 ms, while a tree read keeps the next answer waiting.
+let loading = false;
+setInterval(() => {
+  if (loading) return;
+  loading = true;
+  const img = new Image(), src = "/api/screen.png?v=" + Date.now();
+  img.onload = () => { if (src > screenImg.src.slice(screenImg.src.indexOf("/api/"))) screenImg.src = src; loading = false; };
+  img.onerror = () => { loading = false; };
+  img.src = src;
+}, 300);
 </script>
 </body>
 </html>
