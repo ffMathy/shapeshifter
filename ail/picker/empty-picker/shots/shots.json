@@ -7,7 +7,63 @@
       "file": "01-nothing-copied-yet/final.png",
       "doc": "01-nothing-copied-yet/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "While Ctrl+V was held after a fresh restart, the picker appeared. It shows the title \"Nothing copied yet\", then \"Copy as usual, and Shapeshifter keeps everything you copy.\", then \"To paste something you copied earlier, hold Ctrl+V until the history appears. Keep holding Ctrl, press V or the arrow keys to choose, and release Ctrl to paste. Press Space to keep the history open without holding the key, then Enter to paste.\" There is no list, preview or actions. The footer shows the same hints as a picker with items: Ctrl Release to paste, Space Keep open, V ↑↓ Move, 1–9 Jump, ←→ Actions, S Search, Del Remove, Esc Cancel.",
+      "data": [
+        "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”"
+      ],
+      "steps": [
+        {
+          "action": "choose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+          "file": "01-nothing-copied-yet/step-01.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-nothing-copied-yet/step-02.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "01-nothing-copied-yet/step-03.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "01-nothing-copied-yet/step-04.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "01-nothing-copied-yet/step-05.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "01-nothing-copied-yet/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "01-nothing-copied-yet/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "01-nothing-copied-yet/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Hold down”",
+          "file": "01-nothing-copied-yet/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Hold down”",
+          "file": "01-nothing-copied-yet/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click “Hold down”",
+          "file": "01-nothing-copied-yet/step-11.png",
+          "watched": true
+        }
+      ]
     },
     {
       "test": "in German",
@@ -15,7 +71,53 @@
       "file": "02-in-german/final.png",
       "doc": "02-in-german/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "After Shapeshifter was restarted with display language \"de\" and Ctrl+V was held, the picker shows the title \"Noch nichts kopiert\". Its explanation names the modifier as \"Strg\": \"…Strg+V gedrückt halten, bis der Verlauf erscheint. Strg weiter gedrückt halten, … Strg loslassen, um einzufügen.\"",
+      "data": [
+        "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+        "typed “de” into “Display language, such as de (empty: th…”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”"
+      ],
+      "steps": [
+        {
+          "action": "choose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+          "file": "02-in-german/step-01.png"
+        },
+        {
+          "action": "type “de” into “Display language, such as de (empty: th…”",
+          "file": "02-in-german/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-in-german/step-03.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "02-in-german/step-04.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "02-in-german/step-05.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "02-in-german/step-06.png"
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "02-in-german/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Hold down”",
+          "file": "02-in-german/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click “Hold down”",
+          "file": "02-in-german/step-09.png",
+          "watched": true
+        }
+      ]
     }
   ]
 }

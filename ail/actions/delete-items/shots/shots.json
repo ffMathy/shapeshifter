@@ -7,7 +7,7 @@
       "file": "01-delete-removes-the-chosen-item/final.png",
       "doc": "01-delete-removes-the-chosen-item/README.md",
       "ok": true,
-      "why": "After Down then Delete in the picker, \"drop\" was gone from the list and the count went from 3 to 2 items (top, keep). After Escape and letting go of Ctrl, I held Ctrl+V again, tapped Down (\"keep\" chosen) and let go of Ctrl. The picker closed and the target's text field shows \"keep\".",
+      "why": "After Down and Delete, \"drop\" was gone from the history and the count went from 3 items to \"2 items\" (top, keep). After Escape, letting go, holding Ctrl+V again and tapping Down, \"keep\" was chosen. On letting go of Ctrl the picker closed and the empty editor now shows \"keep\".",
       "data": [
         "typed “keep” into “Text”",
         "typed “drop” into “Text”",
@@ -16,7 +16,7 @@
         "typed “down” into “Keys to hold, such as ctrl+v”",
         "typed “delete” into “Keys to hold, such as ctrl+v”",
         "typed “escape” into “Keys to hold, such as ctrl+v”",
-        "three copied texts in order: \"keep\", \"drop\", \"top\""
+        "copied \"keep\", then \"drop\", then \"top\" with the Copy text tool"
       ],
       "steps": [
         {
@@ -44,189 +44,127 @@
           "file": "01-delete-removes-the-chosen-item/step-06.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Text field of Avalonia Application”",
           "file": "01-delete-removes-the-chosen-item/step-07.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "01-delete-removes-the-chosen-item/step-08.png"
         },
         {
-          "action": "0.5 s after click “Hold down”",
-          "file": "01-delete-removes-the-chosen-item/step-09.png",
-          "watched": true
+          "action": "click “Hold down”",
+          "file": "01-delete-removes-the-chosen-item/step-09.png"
         },
         {
-          "action": "1 s after click “Hold down”",
+          "action": "0.5 s after click “Hold down”",
           "file": "01-delete-removes-the-chosen-item/step-10.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Hold down”",
+          "action": "1.1 s after click “Hold down”",
           "file": "01-delete-removes-the-chosen-item/step-11.png",
           "watched": true
         },
         {
-          "action": "click “Let go”",
+          "action": "1.6 s after click “Hold down”",
           "file": "01-delete-removes-the-chosen-item/step-12.png",
           "watched": true
         },
         {
-          "action": "click “Text field of Avalonia Application”",
-          "file": "01-delete-removes-the-chosen-item/step-13.png"
+          "action": "2 s after click “Hold down”",
+          "file": "01-delete-removes-the-chosen-item/step-13.png",
+          "watched": true
         },
         {
-          "action": "click “Hold down”",
+          "action": "type “down” into “Keys to hold, such as ctrl+v”",
           "file": "01-delete-removes-the-chosen-item/step-14.png"
         },
         {
+          "action": "click “Tap”",
+          "file": "01-delete-removes-the-chosen-item/step-15.png"
+        },
+        {
+          "action": "type “delete” into “Keys to hold, such as ctrl+v”",
+          "file": "01-delete-removes-the-chosen-item/step-16.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-delete-removes-the-chosen-item/step-17.png"
+        },
+        {
+          "action": "type “escape” into “Keys to hold, such as ctrl+v”",
+          "file": "01-delete-removes-the-chosen-item/step-18.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-delete-removes-the-chosen-item/step-19.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "01-delete-removes-the-chosen-item/step-20.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "01-delete-removes-the-chosen-item/step-21.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "01-delete-removes-the-chosen-item/step-22.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "01-delete-removes-the-chosen-item/step-23.png"
+        },
+        {
           "action": "0.5 s after click “Hold down”",
-          "file": "01-delete-removes-the-chosen-item/step-15.png",
+          "file": "01-delete-removes-the-chosen-item/step-24.png",
           "watched": true
         },
         {
           "action": "1 s after click “Hold down”",
-          "file": "01-delete-removes-the-chosen-item/step-16.png",
+          "file": "01-delete-removes-the-chosen-item/step-25.png",
           "watched": true
         },
         {
           "action": "1.5 s after click “Hold down”",
-          "file": "01-delete-removes-the-chosen-item/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Hold down”",
-          "file": "01-delete-removes-the-chosen-item/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after click “Hold down”",
-          "file": "01-delete-removes-the-chosen-item/step-19.png",
+          "file": "01-delete-removes-the-chosen-item/step-26.png",
           "watched": true
         },
         {
           "action": "type “down” into “Keys to hold, such as ctrl+v”",
-          "file": "01-delete-removes-the-chosen-item/step-20.png",
+          "file": "01-delete-removes-the-chosen-item/step-27.png",
           "watched": true
         },
         {
-          "action": "tap",
-          "file": "01-delete-removes-the-chosen-item/step-21.png"
-        },
-        {
           "action": "click “Tap”",
-          "file": "01-delete-removes-the-chosen-item/step-22.png"
-        },
-        {
-          "action": "type “delete” into “Keys to hold, such as ctrl+v”",
-          "file": "01-delete-removes-the-chosen-item/step-23.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "01-delete-removes-the-chosen-item/step-24.png"
-        },
-        {
-          "action": "type “escape” into “Keys to hold, such as ctrl+v”",
-          "file": "01-delete-removes-the-chosen-item/step-25.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "01-delete-removes-the-chosen-item/step-26.png"
-        },
-        {
-          "action": "click “Let go”",
-          "file": "01-delete-removes-the-chosen-item/step-27.png"
-        },
-        {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "01-delete-removes-the-chosen-item/step-28.png"
         },
         {
-          "action": "click “Let go”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "01-delete-removes-the-chosen-item/step-29.png"
         },
         {
-          "action": "click “Text field of Avalonia Application”",
+          "action": "click “Let go”",
           "file": "01-delete-removes-the-chosen-item/step-30.png"
         },
         {
-          "action": "click “Hold down”",
-          "file": "01-delete-removes-the-chosen-item/step-31.png"
+          "action": "0.5 s after click “Let go”",
+          "file": "01-delete-removes-the-chosen-item/step-31.png",
+          "watched": true
         },
         {
-          "action": "0.6 s after click “Hold down”",
+          "action": "1 s after click “Let go”",
           "file": "01-delete-removes-the-chosen-item/step-32.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click “Hold down”",
+          "action": "1.6 s after click “Let go”",
           "file": "01-delete-removes-the-chosen-item/step-33.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click “Hold down”",
+          "action": "2 s after click “Let go”",
           "file": "01-delete-removes-the-chosen-item/step-34.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Hold down”",
-          "file": "01-delete-removes-the-chosen-item/step-35.png",
-          "watched": true
-        },
-        {
-          "action": "2.6 s after click “Hold down”",
-          "file": "01-delete-removes-the-chosen-item/step-36.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click “Hold down”",
-          "file": "01-delete-removes-the-chosen-item/step-37.png",
-          "watched": true
-        },
-        {
-          "action": "type “down” into “Keys to hold, such as ctrl+v”",
-          "file": "01-delete-removes-the-chosen-item/step-38.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "01-delete-removes-the-chosen-item/step-39.png"
-        },
-        {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "01-delete-removes-the-chosen-item/step-40.png"
-        },
-        {
-          "action": "click “Let go”",
-          "file": "01-delete-removes-the-chosen-item/step-41.png"
-        },
-        {
-          "action": "0.6 s after click “Let go”",
-          "file": "01-delete-removes-the-chosen-item/step-42.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Let go”",
-          "file": "01-delete-removes-the-chosen-item/step-43.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Let go”",
-          "file": "01-delete-removes-the-chosen-item/step-44.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Let go”",
-          "file": "01-delete-removes-the-chosen-item/step-45.png",
-          "watched": true
-        },
-        {
-          "action": "2.6 s after click “Let go”",
-          "file": "01-delete-removes-the-chosen-item/step-46.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click “Let go”",
-          "file": "01-delete-removes-the-chosen-item/step-47.png",
           "watched": true
         }
       ]
@@ -237,15 +175,16 @@
       "file": "02-after-delete-the-next-item-is-chosen-and/final.png",
       "doc": "02-after-delete-the-next-item-is-chosen-and/README.md",
       "ok": true,
-      "why": "After Down and Delete, \"second\" was removed and \"first\" was chosen. When Ctrl+V was let go (status \"No keys held\"), the picker closed: no picker window is left on the desktop. The target's text field now reads \"first\", so \"first\" was pasted.",
+      "why": "After Down and Delete the picker showed 2 items (\"third\", \"first\") with \"second\" gone and \"first\" chosen with Paste. On letting go of Ctrl+V the picker closed, and the editor's text box now shows \"first\".",
       "data": [
         "typed “first” into “Text”",
         "typed “second” into “Text”",
         "typed “third” into “Text”",
+        "chose “Click the text editor's text box” in “Tool to run”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “down” into “Keys to hold, such as ctrl+v”",
         "typed “delete” into “Keys to hold, such as ctrl+v”",
-        "copied \"first\", \"second\" and \"third\" in that order with the desktop Copy text tool"
+        "copied \"first\", \"second\" and \"third\" in that order with the Copy text tool"
       ],
       "steps": [
         {
@@ -273,109 +212,132 @@
           "file": "02-after-delete-the-next-item-is-chosen-and/step-06.png"
         },
         {
-          "action": "click “Text field of Avalonia Application”",
+          "action": "choose “Click the text editor's text box” in “Tool to run”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-07.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Run tool”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-08.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-09.png"
         },
         {
-          "action": "0.6 s after click “Hold down”",
-          "file": "02-after-delete-the-next-item-is-chosen-and/step-10.png",
-          "watched": true
+          "action": "click “Hold down”",
+          "file": "02-after-delete-the-next-item-is-chosen-and/step-10.png"
         },
         {
-          "action": "1.1 s after click “Hold down”",
+          "action": "0.5 s after click “Hold down”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-11.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click “Hold down”",
+          "action": "1.1 s after click “Hold down”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-12.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click “Hold down”",
+          "action": "1.6 s after click “Hold down”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-13.png",
           "watched": true
         },
         {
-          "action": "type “down” into “Keys to hold, such as ctrl+v”",
-          "file": "02-after-delete-the-next-item-is-chosen-and/step-14.png"
+          "action": "2.1 s after click “Hold down”",
+          "file": "02-after-delete-the-next-item-is-chosen-and/step-14.png",
+          "watched": true
         },
         {
-          "action": "click “Tap”",
+          "action": "type “down” into “Keys to hold, such as ctrl+v”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-15.png"
         },
         {
-          "action": "type “delete” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Tap”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-16.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "type “delete” into “Keys to hold, such as ctrl+v”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-17.png"
         },
         {
-          "action": "click “Let go”",
+          "action": "click “Tap”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-18.png"
         },
         {
-          "action": "0.6 s after click “Let go”",
+          "action": "0.6 s after click “Tap”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-19.png",
           "watched": true
         },
         {
-          "action": "1 s after click “Let go”",
+          "action": "1.1 s after click “Tap”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-20.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click “Let go”",
+          "action": "1.6 s after click “Tap”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-21.png",
           "watched": true
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "02-after-delete-the-next-item-is-chosen-and/step-22.png",
-          "watched": true
-        },
-        {
           "action": "click “Let go”",
-          "file": "02-after-delete-the-next-item-is-chosen-and/step-23.png"
+          "file": "02-after-delete-the-next-item-is-chosen-and/step-22.png"
         },
         {
           "action": "0.6 s after click “Let go”",
-          "file": "02-after-delete-the-next-item-is-chosen-and/step-24.png",
+          "file": "02-after-delete-the-next-item-is-chosen-and/step-23.png",
           "watched": true
         },
         {
           "action": "1 s after click “Let go”",
-          "file": "02-after-delete-the-next-item-is-chosen-and/step-25.png",
+          "file": "02-after-delete-the-next-item-is-chosen-and/step-24.png",
           "watched": true
         },
         {
           "action": "1.6 s after click “Let go”",
+          "file": "02-after-delete-the-next-item-is-chosen-and/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Let go”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-26.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Let go”",
-          "file": "02-after-delete-the-next-item-is-chosen-and/step-27.png",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "02-after-delete-the-next-item-is-chosen-and/step-27.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "02-after-delete-the-next-item-is-chosen-and/step-28.png"
+        },
+        {
+          "action": "0.6 s after click “Let go”",
+          "file": "02-after-delete-the-next-item-is-chosen-and/step-29.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click “Let go”",
-          "file": "02-after-delete-the-next-item-is-chosen-and/step-28.png",
+          "action": "1.1 s after click “Let go”",
+          "file": "02-after-delete-the-next-item-is-chosen-and/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Let go”",
+          "file": "02-after-delete-the-next-item-is-chosen-and/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Let go”",
+          "file": "02-after-delete-the-next-item-is-chosen-and/step-32.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Let go”",
+          "file": "02-after-delete-the-next-item-is-chosen-and/step-33.png",
           "watched": true
         },
         {
           "action": "3 s after click “Let go”",
-          "file": "02-after-delete-the-next-item-is-chosen-and/step-29.png",
+          "file": "02-after-delete-the-next-item-is-chosen-and/step-34.png",
           "watched": true
         }
       ]

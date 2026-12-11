@@ -1,6 +1,6 @@
 # KeepHistoryOpen · Escape closes a history kept open, without pasting
 
-✅ **Holds.** After tapping Escape the picker window is gone: only the Shapeshifter E2E Target window and the panel are on the desktop. The app's "Text field of Avalonia Application" has no value, so nothing was pasted. The picker had stayed open after letting go of V and then Ctrl.
+✅ **Holds.** After Ctrl+V was held, Space tapped, and V then Ctrl let go, the picker stayed open. After tapping Escape it closed: no picker is on screen. The editor's text box is still empty, so neither "newest" nor "stay" was pasted.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

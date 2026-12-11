@@ -1,6 +1,6 @@
 # PasteGesture · letting go of Ctrl a moment before V still pastes
 
-✅ **Holds.** After pressing Ctrl and V, then letting go of Ctrl before V, the target text box shows "rolling" exactly once and no "v" was typed. The desktop tools report no keys held. Caveat: my hold ran longer than the 300 ms show delay, so the picker showed briefly before Ctrl came up. The paste still landed once with no stray "v".
+✅ **Holds.** After pressing Ctrl and V, then letting go of Ctrl first, the text box shows exactly "rolling": pasted once, no stray "v". The status shows "No keys held". The tool takes a turn per step, so Ctrl+V was held past the show delay and the picker was up when Ctrl was let go. The paste was still single and clean.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,9 +18,9 @@ Then "rolling" is pasted, once, and no stray "v" is typed
 - typed “rolling” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “ctrl” into “Keys to hold, such as ctrl+v”
-- "rolling" copied to the clipboard with the Copy text tool
+- copied "rolling" with the Copy text tool into an empty Avalonia text box
 
-**Steps** (7)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -44,6 +44,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 7. after: type “ctrl” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-07.png" width="512" alt="step 7: after: type “ctrl” into “Keys to hold, such as ctrl+v”">
+
+8. 👁 watched, 0.6 s after click “Let go”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 0.6 s after click “Let go”">
+
+9. 👁 watched, 1 s after click “Let go”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1 s after click “Let go”">
+
+10. 👁 watched, 1.6 s after click “Let go”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.6 s after click “Let go”">
 
 **The screen it ended on**, after: click “Let go”
 

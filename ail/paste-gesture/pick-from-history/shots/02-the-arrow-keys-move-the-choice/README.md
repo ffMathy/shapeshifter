@@ -1,6 +1,6 @@
 # PickFromHistory · the arrow keys move the choice
 
-✅ **Holds.** After holding Ctrl+V the picker listed blue, green, red. Tapping Down, Down, Up left "green" highlighted (seen 0.6 s after letting go). After letting go of Ctrl+V the picker closed and the target field reads "green" exactly once. It stayed that way over the following 3 s.
+✅ **Holds.** With ctrl+v held, the picker opened on "blue". Down, Down, Up left "green" chosen. After letting go, the picker closed and the editor's text box reads just "green" (one paste, no duplicate).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,9 +22,9 @@ Then "green" is pasted, once
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “down” into “Keys to hold, such as ctrl+v”
 - typed “up” into “Keys to hold, such as ctrl+v”
-- copied "red", then "green", then "blue" with the desktop Copy text tool
+- clipboard history: "red", "green", "blue" copied in that order via the Copy text tool
 
-**Steps** (33)
+**Steps** (31)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -97,35 +97,29 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 23. 👁 watched, 2.1 s after click “Let go”<br>
    <img src="step-23.png" width="512" alt="step 23: 👁 watched, 2.1 s after click “Let go”">
 
-24. 👁 watched, 2.6 s after click “Let go”<br>
-   <img src="step-24.png" width="512" alt="step 24: 👁 watched, 2.6 s after click “Let go”">
+24. after: click “Let go”<br>
+   <img src="step-24.png" width="512" alt="step 24: after: click “Let go”">
 
-25. 👁 watched, 3.1 s after click “Let go”<br>
-   <img src="step-25.png" width="512" alt="step 25: 👁 watched, 3.1 s after click “Let go”">
+25. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-25.png" width="512" alt="step 25: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-26. after: click “Let go”<br>
-   <img src="step-26.png" width="512" alt="step 26: after: click “Let go”">
+26. 👁 watched, 0.6 s after click “Let go”<br>
+   <img src="step-26.png" width="512" alt="step 26: 👁 watched, 0.6 s after click “Let go”">
 
-27. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-27.png" width="512" alt="step 27: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+27. 👁 watched, 1.1 s after click “Let go”<br>
+   <img src="step-27.png" width="512" alt="step 27: 👁 watched, 1.1 s after click “Let go”">
 
-28. 👁 watched, 0.6 s after click “Let go”<br>
-   <img src="step-28.png" width="512" alt="step 28: 👁 watched, 0.6 s after click “Let go”">
+28. 👁 watched, 1.6 s after click “Let go”<br>
+   <img src="step-28.png" width="512" alt="step 28: 👁 watched, 1.6 s after click “Let go”">
 
-29. 👁 watched, 1.1 s after click “Let go”<br>
-   <img src="step-29.png" width="512" alt="step 29: 👁 watched, 1.1 s after click “Let go”">
+29. 👁 watched, 2.1 s after click “Let go”<br>
+   <img src="step-29.png" width="512" alt="step 29: 👁 watched, 2.1 s after click “Let go”">
 
-30. 👁 watched, 1.5 s after click “Let go”<br>
-   <img src="step-30.png" width="512" alt="step 30: 👁 watched, 1.5 s after click “Let go”">
+30. 👁 watched, 2.6 s after click “Let go”<br>
+   <img src="step-30.png" width="512" alt="step 30: 👁 watched, 2.6 s after click “Let go”">
 
-31. 👁 watched, 2.1 s after click “Let go”<br>
-   <img src="step-31.png" width="512" alt="step 31: 👁 watched, 2.1 s after click “Let go”">
-
-32. 👁 watched, 2.6 s after click “Let go”<br>
-   <img src="step-32.png" width="512" alt="step 32: 👁 watched, 2.6 s after click “Let go”">
-
-33. 👁 watched, 3.1 s after click “Let go”<br>
-   <img src="step-33.png" width="512" alt="step 33: 👁 watched, 3.1 s after click “Let go”">
+31. 👁 watched, 3.1 s after click “Let go”<br>
+   <img src="step-31.png" width="512" alt="step 31: 👁 watched, 3.1 s after click “Let go”">
 
 **The screen it ended on**, after: click “Let go”
 

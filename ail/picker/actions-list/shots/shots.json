@@ -7,7 +7,30 @@
       "file": "01-the-actions-of-a-text/final.png",
       "doc": "01-the-actions-of-a-text/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "With \"dotnet run --project src/App\" chosen, the actions read in order: \"Paste\" with \"Pastes clipboard contents as-is.\", \"Paste as file\" with \"Saves this text to a .txt file and pastes the file.\", \"Upload and paste link\", \"Search the web\" and \"Pin to clipboard\", each with a description. \"Paste\" has a blue accent check mark at its end, and its title and clipboard icon are in the blue accent.",
+      "data": [
+        "typed “dotnet run --project src/App” into “Text”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "the text \"dotnet run --project src/App\" copied to the clipboard from the E2E target window"
+      ],
+      "steps": [
+        {
+          "action": "type “dotnet run --project src/App” into “Text”",
+          "file": "01-the-actions-of-a-text/step-01.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-actions-of-a-text/step-02.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "01-the-actions-of-a-text/step-03.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "01-the-actions-of-a-text/step-04.png"
+        }
+      ]
     },
     {
       "test": "moving into the actions",
@@ -15,7 +38,101 @@
       "file": "02-moving-into-the-actions/final.png",
       "doc": "02-moving-into-the-actions/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "After tapping Right, \"Paste\" has a 2-pixel ring in the accent blue, with its title and icon in the accent. The \"Image · 4 × 3\" history row keeps only a faint light-blue tint.",
+      "data": [
+        "chose “Copy a picture” in “Tool to run”",
+        "typed “ctrl+shift+v” into “Keys to hold, such as ctrl+v”",
+        "chose “Click the text editor's text box” in “Tool to run”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “right” into “Keys to hold, such as ctrl+v”",
+        "a 4 × 3 picture copied to the clipboard with the \"Copy a picture\" desktop tool, so the picker showed it as the chosen history item (picker opened by holding ctrl+v in the text editor)"
+      ],
+      "steps": [
+        {
+          "action": "choose “Copy a picture” in “Tool to run”",
+          "file": "02-moving-into-the-actions/step-01.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-moving-into-the-actions/step-02.png"
+        },
+        {
+          "action": "type “ctrl+shift+v” into “Keys to hold, such as ctrl+v”",
+          "file": "02-moving-into-the-actions/step-03.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "02-moving-into-the-actions/step-04.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-moving-into-the-actions/step-05.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "02-moving-into-the-actions/step-06.png"
+        },
+        {
+          "action": "choose “Click the text editor's text box” in “Tool to run”",
+          "file": "02-moving-into-the-actions/step-07.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-moving-into-the-actions/step-08.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "02-moving-into-the-actions/step-09.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-moving-into-the-actions/step-10.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "02-moving-into-the-actions/step-11.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "02-moving-into-the-actions/step-12.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "02-moving-into-the-actions/step-13.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "02-moving-into-the-actions/step-14.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "02-moving-into-the-actions/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "02-moving-into-the-actions/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "02-moving-into-the-actions/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "02-moving-into-the-actions/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "type “right” into “Keys to hold, such as ctrl+v”",
+          "file": "02-moving-into-the-actions/step-19.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-moving-into-the-actions/step-20.png"
+        }
+      ]
     },
     {
       "test": "the heading in the Windows look",
@@ -23,7 +140,53 @@
       "file": "03-the-heading-in-the-windows-look/final.png",
       "doc": "03-the-heading-in-the-windows-look/README.md",
       "ok": true,
-      "why": "it held when it was last performed"
+      "why": "In the Windows look (restarted with 'windows'), with the text \"dotnet run --project src/App\" chosen, the actions pane's heading says \"Actions for this text\". \"Default\" is written dim at the right end of the \"Paste\" entry, which is the first action.",
+      "data": [
+        "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+        "typed “windows” into “Look: linux, windows or macos (empty: l…”",
+        "chose “Copy text” in “Tool to run”",
+        "typed “dotnet run --project src/App” into “Text”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "the text \"dotnet run --project src/App\" copied from the Shapeshifter E2E Target window; Shapeshifter restarted in the Windows look"
+      ],
+      "steps": [
+        {
+          "action": "choose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+          "file": "03-the-heading-in-the-windows-look/step-01.png"
+        },
+        {
+          "action": "type “windows” into “Look: linux, windows or macos (empty: l…”",
+          "file": "03-the-heading-in-the-windows-look/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-the-heading-in-the-windows-look/step-03.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "03-the-heading-in-the-windows-look/step-04.png"
+        },
+        {
+          "action": "choose “Copy text” in “Tool to run”",
+          "file": "03-the-heading-in-the-windows-look/step-05.png"
+        },
+        {
+          "action": "type “dotnet run --project src/App” into “Text”",
+          "file": "03-the-heading-in-the-windows-look/step-06.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-the-heading-in-the-windows-look/step-07.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "03-the-heading-in-the-windows-look/step-08.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "03-the-heading-in-the-windows-look/step-09.png"
+        }
+      ]
     }
   ]
 }

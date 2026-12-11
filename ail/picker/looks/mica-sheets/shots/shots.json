@@ -7,30 +7,30 @@
       "file": "01-light/final.png",
       "doc": "01-light/README.md",
       "ok": true,
-      "why": "While Ctrl+V is held the Windows light-look picker is open. Its header reads \"Clipboard history\" with \"3 items\" at its right end. The chosen row \"Second copied item\" has a light grey fill and a short blue accent pill at its left edge. The actions panel is headed \"Actions for this text\", and the \"Paste\" entry shows \"Default\" at its end.",
+      "why": "The Clipboard history picker opened while Ctrl+V was held. Its header reads \"Clipboard history\" with \"3 items\" at the right end. The chosen row \"Third copied item\" has a light grey fill and a short blue accent pill at its left edge; its size looks like 3 × 16 but was not measured. The actions panel is headed \"Actions for this text\" and its first entry \"Paste\" has \"Default\" at its right end.",
       "data": [
+        "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+        "typed “windows” into “Look: linux, windows or macos (empty: l…”",
+        "typed “light” into “Theme of the Windows look: light or dar…”",
+        "chose “Copy text” in “Tool to run”",
         "typed “First copied item” into “Text”",
         "typed “Second copied item” into “Text”",
         "typed “Third copied item” into “Text”",
-        "chose “Start Shapeshifter again” in “Tool to run”",
-        "typed “windows” into “Look: linux, windows or macos (empty: l…”",
-        "typed “light” into “Theme of the Windows look: light or dar…”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "chose “Copy text” in “Tool to run”",
-        "Shapeshifter restarted with look=windows, theme=light",
-        "three texts copied: \"First copied item\", \"Third copied item\", \"Second copied item\""
+        "three texts copied in order: \"First copied item\", \"Second copied item\", \"Third copied item\"",
+        "Shapeshifter restarted with the windows look and light theme"
       ],
       "steps": [
         {
-          "action": "type “First copied item” into “Text”",
+          "action": "choose “Start Shapeshifter again with a look, t…” in “Tool to run”",
           "file": "01-light/step-01.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “windows” into “Look: linux, windows or macos (empty: l…”",
           "file": "01-light/step-02.png"
         },
         {
-          "action": "type “Second copied item” into “Text”",
+          "action": "type “light” into “Theme of the Windows look: light or dar…”",
           "file": "01-light/step-03.png"
         },
         {
@@ -38,23 +38,23 @@
           "file": "01-light/step-04.png"
         },
         {
-          "action": "type “Third copied item” into “Text”",
+          "action": "wait 2 s",
           "file": "01-light/step-05.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "choose “Copy text” in “Tool to run”",
           "file": "01-light/step-06.png"
         },
         {
-          "action": "choose “Start Shapeshifter again” in “Tool to run”",
+          "action": "type “First copied item” into “Text”",
           "file": "01-light/step-07.png"
         },
         {
-          "action": "type “windows” into “Look: linux, windows or macos (empty: l…”",
+          "action": "click “Run tool”",
           "file": "01-light/step-08.png"
         },
         {
-          "action": "type “light” into “Theme of the Windows look: light or dar…”",
+          "action": "type “Second copied item” into “Text”",
           "file": "01-light/step-09.png"
         },
         {
@@ -62,117 +62,49 @@
           "file": "01-light/step-10.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "type “Third copied item” into “Text”",
           "file": "01-light/step-11.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Run tool”",
           "file": "01-light/step-12.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "01-light/step-13.png"
         },
         {
-          "action": "click “Let go”",
+          "action": "click “Hold down”",
           "file": "01-light/step-14.png"
         },
         {
-          "action": "click “Text field of Avalonia Application”",
-          "file": "01-light/step-15.png"
-        },
-        {
-          "action": "click “Hold down”",
-          "file": "01-light/step-16.png"
-        },
-        {
           "action": "0.6 s after click “Hold down”",
-          "file": "01-light/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Hold down”",
-          "file": "01-light/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Hold down”",
-          "file": "01-light/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "click “Let go”",
-          "file": "01-light/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "choose “Copy text” in “Tool to run”",
-          "file": "01-light/step-21.png"
-        },
-        {
-          "action": "type “First copied item” into “Text”",
-          "file": "01-light/step-22.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-light/step-23.png"
-        },
-        {
-          "action": "type “Second copied item” into “Text”",
-          "file": "01-light/step-24.png"
-        },
-        {
-          "action": "type “Third copied item” into “Text”",
-          "file": "01-light/step-25.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-light/step-26.png"
-        },
-        {
-          "action": "type “Second copied item” into “Text”",
-          "file": "01-light/step-27.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-light/step-28.png"
-        },
-        {
-          "action": "click “Text field of Avalonia Application”",
-          "file": "01-light/step-29.png"
-        },
-        {
-          "action": "click “Hold down”",
-          "file": "01-light/step-30.png"
-        },
-        {
-          "action": "0.5 s after click “Hold down”",
-          "file": "01-light/step-31.png",
+          "file": "01-light/step-15.png",
           "watched": true
         },
         {
           "action": "1.1 s after click “Hold down”",
-          "file": "01-light/step-32.png",
+          "file": "01-light/step-16.png",
           "watched": true
         },
         {
           "action": "1.6 s after click “Hold down”",
-          "file": "01-light/step-33.png",
+          "file": "01-light/step-17.png",
           "watched": true
         },
         {
           "action": "2.1 s after click “Hold down”",
-          "file": "01-light/step-34.png",
+          "file": "01-light/step-18.png",
           "watched": true
         },
         {
-          "action": "2.5 s after click “Hold down”",
-          "file": "01-light/step-35.png",
+          "action": "2.6 s after click “Hold down”",
+          "file": "01-light/step-19.png",
           "watched": true
         },
         {
-          "action": "3 s after click “Hold down”",
-          "file": "01-light/step-36.png",
+          "action": "3.1 s after click “Hold down”",
+          "file": "01-light/step-20.png",
           "watched": true
         }
       ]
@@ -183,97 +115,127 @@
       "file": "02-dark/final.png",
       "doc": "02-dark/README.md",
       "ok": true,
-      "why": "Started with Look=windows and Theme=dark, copied 3 items, held Ctrl+V. The picker is a square, shadowless, opaque dark grey (#202020-like) flyout with white text. The chosen row \"Third copied item\" has a faint white fill, with a short light-blue pill (lighter accent shade) at its start edge.",
+      "why": "With the Windows look and theme 'dark', holding Ctrl+V opened the picker as an opaque, square, dark-grey (#202020-like) window with a lighter (#454545-like) border and no shadow, so no compositor is in use. Its header, row and action text is white, with secondary text in light grey. The chosen row 'Second copied line' has a faint white fill, and its pill at the start edge is a light blue, a lighter shade of the accent.",
       "data": [
-        "typed “First copied item” into “Text”",
-        "chose “Start Shapeshifter again” in “Tool to run”",
+        "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
         "typed “windows” into “Look: linux, windows or macos (empty: l…”",
         "typed “dark” into “Theme of the Windows look: light or dar…”",
         "chose “Copy text” in “Tool to run”",
-        "typed “Second copied item” into “Text”",
-        "typed “Third copied item” into “Text”",
+        "typed “First copied line” into “Text”",
+        "typed “Second copied line” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "Shapeshifter restarted with the Windows look and SHAPESHIFTER_THEME dark",
-        "three texts copied: \"First copied item\", \"Second copied item\", \"Third copied item\""
+        "chose “Click the text editor's text box” in “Tool to run”",
+        "Shapeshifter restarted with look=windows and theme=dark",
+        "two texts copied: \"First copied line\" and \"Second copied line\" (plus an image already in the history)"
       ],
       "steps": [
         {
-          "action": "type “First copied item” into “Text”",
+          "action": "choose “Start Shapeshifter again with a look, t…” in “Tool to run”",
           "file": "02-dark/step-01.png"
         },
         {
-          "action": "choose “Start Shapeshifter again” in “Tool to run”",
+          "action": "type “windows” into “Look: linux, windows or macos (empty: l…”",
           "file": "02-dark/step-02.png"
         },
         {
-          "action": "type “windows” into “Look: linux, windows or macos (empty: l…”",
+          "action": "type “dark” into “Theme of the Windows look: light or dar…”",
           "file": "02-dark/step-03.png"
         },
         {
-          "action": "type “dark” into “Theme of the Windows look: light or dar…”",
+          "action": "click “Run tool”",
           "file": "02-dark/step-04.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "wait 2 s",
           "file": "02-dark/step-05.png"
         },
         {
-          "action": "wait 3 s",
+          "action": "choose “Copy text” in “Tool to run”",
           "file": "02-dark/step-06.png"
         },
         {
-          "action": "choose “Copy text” in “Tool to run”",
+          "action": "type “First copied line” into “Text”",
           "file": "02-dark/step-07.png"
         },
         {
-          "action": "type “First copied item” into “Text”",
+          "action": "click “Run tool”",
           "file": "02-dark/step-08.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “Second copied line” into “Text”",
           "file": "02-dark/step-09.png"
         },
         {
-          "action": "type “Second copied item” into “Text”",
+          "action": "click “Run tool”",
           "file": "02-dark/step-10.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "02-dark/step-11.png"
         },
         {
-          "action": "type “Third copied item” into “Text”",
+          "action": "click “Hold down”",
           "file": "02-dark/step-12.png"
         },
         {
-          "action": "click “Run tool”",
-          "file": "02-dark/step-13.png"
-        },
-        {
-          "action": "click “Text field of Avalonia Application”",
-          "file": "02-dark/step-14.png"
-        },
-        {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "02-dark/step-15.png"
-        },
-        {
-          "action": "click “Hold down”",
-          "file": "02-dark/step-16.png"
-        },
-        {
           "action": "1 s after click “Hold down”",
-          "file": "02-dark/step-17.png",
+          "file": "02-dark/step-13.png",
           "watched": true
         },
         {
           "action": "2 s after click “Hold down”",
-          "file": "02-dark/step-18.png",
+          "file": "02-dark/step-14.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click “Hold down”",
-          "file": "02-dark/step-19.png",
+          "action": "wait 2 s",
+          "file": "02-dark/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "click “Let go”",
+          "file": "02-dark/step-16.png"
+        },
+        {
+          "action": "choose “Click the text editor's text box” in “Tool to run”",
+          "file": "02-dark/step-17.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-dark/step-18.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "02-dark/step-19.png"
+        },
+        {
+          "action": "0.6 s after click “Hold down”",
+          "file": "02-dark/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "02-dark/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "02-dark/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Hold down”",
+          "file": "02-dark/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Hold down”",
+          "file": "02-dark/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Hold down”",
+          "file": "02-dark/step-25.png",
           "watched": true
         }
       ]

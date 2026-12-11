@@ -7,11 +7,12 @@
       "file": "01-space-keeps-the-history-open-and-enter-p/final.png",
       "doc": "01-space-keeps-the-history-open-and-enter-p/README.md",
       "ok": true,
-      "why": "After letting go of V and then Ctrl, the picker stayed open. After tapping Down, Down, 2 and Enter without Ctrl, the picker closed. The app's text box holds exactly \"elm\", pasted once, with the cursor still on the first line. No space, digit or new line reached the text box: its accessible value is \"elm\".",
+      "why": "After I held Ctrl+V, tapped Space and let go of V and then Ctrl, the picker stayed open; its footer showed \"Enter Paste\" and \"Esc Close\". Then I tapped Down, Down, 2 and Enter without Ctrl. The picker closed and the text box now reads exactly \"elm\": pasted once, with no space, digit or new line.",
       "data": [
         "typed “oak” into “Text”",
         "typed “elm” into “Text”",
         "typed “ash” into “Text”",
+        "chose “Click the text editor's text box” in “Tool to run”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “space” into “Keys to hold, such as ctrl+v”",
         "typed “v” into “Keys to hold, such as ctrl+v”",
@@ -19,7 +20,7 @@
         "typed “down” into “Keys to hold, such as ctrl+v”",
         "typed “2” into “Keys to hold, such as ctrl+v”",
         "typed “enter” into “Keys to hold, such as ctrl+v”",
-        "three clipboard copies made with the Copy text tool, in order: \"oak\", \"elm\", \"ash\""
+        "copied \"oak\", then \"elm\", then \"ash\" through the Copy text tool"
       ],
       "steps": [
         {
@@ -47,47 +48,47 @@
           "file": "01-space-keeps-the-history-open-and-enter-p/step-06.png"
         },
         {
-          "action": "click “Text field of Avalonia Application”",
+          "action": "choose “Click the text editor's text box” in “Tool to run”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-07.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Run tool”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-08.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-09.png"
         },
         {
-          "action": "type “space” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Hold down”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-10.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "type “space” into “Keys to hold, such as ctrl+v”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-11.png"
         },
         {
-          "action": "type “v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Tap”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-12.png"
         },
         {
-          "action": "click “Let go”",
+          "action": "type “v” into “Keys to hold, such as ctrl+v”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-13.png"
         },
         {
-          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Let go”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-14.png"
         },
         {
-          "action": "click “Let go”",
+          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-15.png"
         },
         {
-          "action": "type “down” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Let go”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-16.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "type “down” into “Keys to hold, such as ctrl+v”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-17.png"
         },
         {
@@ -95,40 +96,24 @@
           "file": "01-space-keeps-the-history-open-and-enter-p/step-18.png"
         },
         {
-          "action": "type “2” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Tap”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-19.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "type “2” into “Keys to hold, such as ctrl+v”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-20.png"
         },
         {
-          "action": "type “enter” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Tap”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-21.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "type “enter” into “Keys to hold, such as ctrl+v”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-22.png"
         },
         {
-          "action": "0.6 s after click “Tap”",
-          "file": "01-space-keeps-the-history-open-and-enter-p/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Tap”",
-          "file": "01-space-keeps-the-history-open-and-enter-p/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Tap”",
-          "file": "01-space-keeps-the-history-open-and-enter-p/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Tap”",
-          "file": "01-space-keeps-the-history-open-and-enter-p/step-26.png",
-          "watched": true
+          "action": "click “Tap”",
+          "file": "01-space-keeps-the-history-open-and-enter-p/step-23.png"
         }
       ]
     },
@@ -138,7 +123,7 @@
       "file": "02-escape-closes-a-history-kept-open-withou/final.png",
       "doc": "02-escape-closes-a-history-kept-open-withou/README.md",
       "ok": true,
-      "why": "After tapping Escape the picker window is gone: only the Shapeshifter E2E Target window and the panel are on the desktop. The app's \"Text field of Avalonia Application\" has no value, so nothing was pasted. The picker had stayed open after letting go of V and then Ctrl.",
+      "why": "After Ctrl+V was held, Space tapped, and V then Ctrl let go, the picker stayed open. After tapping Escape it closed: no picker is on screen. The editor's text box is still empty, so neither \"newest\" nor \"stay\" was pasted.",
       "data": [
         "typed “stay” into “Text”",
         "typed “newest” into “Text”",

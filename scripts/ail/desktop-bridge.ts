@@ -312,9 +312,10 @@ async function claim(signal?: AbortSignal): Promise<Slot | null> {
   return null;
 }
 
-// A session ends when its page stops asking (its browser context closed): the desktop is reset for the next one.
+// A session ends when its page stops asking (its browser context closed): the desktop is reset for the next one. A
+// page on a loaded machine can go quiet for several seconds while still open, so it is given 20 s.
 setInterval(() => {
-  for (const s of slots) if (s.session && Date.now() - s.seen > 6000) {
+  for (const s of slots) if (s.session && Date.now() - s.seen > 20000) {
     log(`desktop ${s.id}: session over, resetting`);
     s.session = null;
     void reset(s);

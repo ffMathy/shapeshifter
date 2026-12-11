@@ -1,0 +1,73 @@
+# TextActions · a Unix time also offers Paste as date and time, and a date and time Paste as Unix time
+
+✅ **Holds.** With 1795703400 selected, the actions are "Paste", "Paste as file", "Upload and paste link", "Paste as date and time" (Pastes 2026-11-26T14:30:00Z.), "Search the web", "Pin to clipboard". With 2026-11-26T14:30:00Z selected, they were "Paste", "Paste as file", "Upload and paste link", "Paste as Unix time" (Pastes 1795703400.), "Search the web", "Pin to clipboard". Both lists match the spec.
+
+_An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
+
+**The scenario**
+
+```gherkin
+Scenario: a Unix time also offers Paste as date and time, and a date and time Paste as Unix time
+Given the text "1795703400" was copied, and then "2026-11-26T14:30:00Z"
+When the user opens the actions of each
+Then the first's are "Paste", "Paste as file", "Upload and paste link", "Paste as date and time", "Search the web", "Pin to clipboard"
+And the second's are "Paste", "Paste as file", "Upload and paste link", "Paste as Unix time", "Search the web", "Pin to clipboard"
+```
+
+**Test data**
+
+- typed “1795703400” into “Text”
+- typed “2026-11-26T14:30:00Z” into “Text”
+- typed “ctrl+v” into “Keys to hold, such as ctrl+v”
+- typed “Down” into “Keys to hold, such as ctrl+v”
+- copied "1795703400", then "2026-11-26T14:30:00Z", so the history holds both
+
+**Steps** (14)
+
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
+
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
+
+2. after: type “1795703400” into “Text”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “1795703400” into “Text”">
+
+3. after: click “Run tool”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click “Run tool”">
+
+4. after: type “2026-11-26T14:30:00Z” into “Text”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “2026-11-26T14:30:00Z” into “Text”">
+
+5. after: click “Run tool”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
+
+6. after: click “Copied · 2 items in your history”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click “Copied · 2 items in your history”">
+
+7. after: click “Tray icon”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Tray icon”">
+
+8. after: click “Text field of Avalonia Application”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Text field of Avalonia Application”">
+
+9. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+
+10. 👁 watched, 0.5 s after click “Hold down”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 0.5 s after click “Hold down”">
+
+11. 👁 watched, 1.1 s after click “Hold down”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.1 s after click “Hold down”">
+
+12. 👁 watched, 1.6 s after click “Hold down”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.6 s after click “Hold down”">
+
+13. after: click “Hold down”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click “Hold down”">
+
+14. after: type “Down” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: type “Down” into “Keys to hold, such as ctrl+v”">
+
+**The screen it ended on**, after: click “Tap”
+
+<img src="final.png" width="512" alt="a Unix time also offers Paste as date and time, and a date and time Paste as Unix time: the final screen">

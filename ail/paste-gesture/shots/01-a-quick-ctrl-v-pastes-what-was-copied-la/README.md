@@ -1,6 +1,6 @@
 # PasteGesture · a quick Ctrl+V pastes what was copied last
 
-✅ **Holds.** After pressing Ctrl, tapping V and letting go of Ctrl, the target text box reads exactly "alpha", pasted once. No picker window appeared at any point: only the target window and the panel are on the desktop. The tools say "No keys held".
+✅ **Holds.** After copying "alpha", focusing the target app's text box, holding Ctrl, tapping V and letting go of Ctrl, the text box shows exactly "alpha" (pasted once, not twice). The desktop shows only the "Shapeshifter E2E Target" window and the panel. No picker window appeared in any of the screens watched after letting go, nor on the current one.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,9 +20,9 @@ And the picker never appears
 - typed “alpha” into “Text”
 - typed “ctrl” into “Keys to hold, such as ctrl+v”
 - typed “v” into “Keys to hold, such as ctrl+v”
-- the text "alpha" copied to the clipboard with the Copy text tool
+- "alpha" copied to the clipboard with the Copy text tool
 
-**Steps** (17)
+**Steps** (12)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -47,35 +47,20 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: type “v” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-07.png" width="512" alt="step 7: after: type “v” into “Keys to hold, such as ctrl+v”">
 
-8. 👁 watched, 0.4 s after click “Tap”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 0.4 s after click “Tap”">
+8. after: click “Tap”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Tap”">
 
-9. 👁 watched, 0.6 s after click “Tap”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.6 s after click “Tap”">
+9. after: type “ctrl” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “ctrl” into “Keys to hold, such as ctrl+v”">
 
-10. 👁 watched, 1 s after click “Tap”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1 s after click “Tap”">
+10. 👁 watched, 0.5 s after click “Let go”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 0.5 s after click “Let go”">
 
-11. 👁 watched, 1.2 s after click “Tap”<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.2 s after click “Tap”">
+11. 👁 watched, 1.1 s after click “Let go”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.1 s after click “Let go”">
 
-12. 👁 watched, 1.6 s after click “Tap”<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.6 s after click “Tap”">
-
-13. after: click “Tap”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click “Tap”">
-
-14. after: type “ctrl” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: type “ctrl” into “Keys to hold, such as ctrl+v”">
-
-15. 👁 watched, 0.5 s after click “Let go”<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 0.5 s after click “Let go”">
-
-16. 👁 watched, 1 s after click “Let go”<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 1 s after click “Let go”">
-
-17. 👁 watched, 1.6 s after click “Let go”<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 1.6 s after click “Let go”">
+12. 👁 watched, 1.5 s after click “Let go”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.5 s after click “Let go”">
 
 **The screen it ended on**, after: click “Let go”
 

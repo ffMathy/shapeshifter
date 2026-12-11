@@ -1,6 +1,6 @@
 # ActionsList · the actions of a text
 
-✅ **Holds.** it held when it was last performed
+✅ **Holds.** With "dotnet run --project src/App" chosen, the actions read in order: "Paste" with "Pastes clipboard contents as-is.", "Paste as file" with "Saves this text to a .txt file and pastes the file.", "Upload and paste link", "Search the web" and "Pin to clipboard", each with a description. "Paste" has a blue accent check mark at its end, and its title and clipboard icon are in the blue accent.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,12 +15,26 @@ And "Paste" is marked as the default with a check mark, its title and icon in th
 
 **Test data**
 
-- none: the scenario starts from the app as it opens
+- typed “dotnet run --project src/App” into “Text”
+- typed “ctrl+v” into “Keys to hold, such as ctrl+v”
+- the text "dotnet run --project src/App" copied to the clipboard from the E2E target window
 
-**Steps** (0)
+**Steps** (4)
 
-The agent took no action: it judged the screen the app opened on.
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-**The screen it ended on**
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-<img src="final.png" width="414" alt="the actions of a text: the final screen">
+2. after: type “dotnet run --project src/App” into “Text”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “dotnet run --project src/App” into “Text”">
+
+3. after: click “Run tool”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click “Run tool”">
+
+4. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+
+**The screen it ended on**, after: click “Hold down”
+
+<img src="final.png" width="512" alt="the actions of a text: the final screen">

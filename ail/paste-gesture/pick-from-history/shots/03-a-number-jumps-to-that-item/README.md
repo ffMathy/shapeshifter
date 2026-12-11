@@ -1,6 +1,6 @@
 # PickFromHistory · a number jumps to that item
 
-✅ **Holds.** After holding Ctrl+V, tapping 3 and letting go of V and then Ctrl, the picker closed. The text field now reads just "first", the oldest of the three copied items. No "3" appears in it.
+✅ **Holds.** Ctrl+V was held, 3 was tapped, then V and Ctrl were let go. The text editor's text box now reads just "first", the third item from the top, with no "3" typed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,13 +18,14 @@ Then "first" is pasted, and no "3" is typed
 - typed “first” into “Text”
 - typed “second” into “Text”
 - typed “third” into “Text”
+- chose “Click the text editor's text box” in “Tool to run”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “3” into “Keys to hold, such as ctrl+v”
 - typed “v” into “Keys to hold, such as ctrl+v”
 - typed “ctrl” into “Keys to hold, such as ctrl+v”
-- copied "first", then "second", then "third" with the desktop Copy text tool
+- copied "first", then "second", then "third" with the Copy text tool
 
-**Steps** (15)
+**Steps** (16)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -49,29 +50,32 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. after: click “Text field of Avalonia Application”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click “Text field of Avalonia Application”">
+8. after: choose “Click the text editor's text box” in “Tool to run”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: choose “Click the text editor's text box” in “Tool to run”">
 
-9. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+9. after: click “Run tool”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click “Run tool”">
 
-10. after: click “Hold down”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click “Hold down”">
+10. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-11. after: type “3” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: type “3” into “Keys to hold, such as ctrl+v”">
+11. after: click “Hold down”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click “Hold down”">
 
-12. after: click “Tap”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click “Tap”">
+12. after: type “3” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: type “3” into “Keys to hold, such as ctrl+v”">
 
-13. after: type “v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: type “v” into “Keys to hold, such as ctrl+v”">
+13. after: click “Tap”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click “Tap”">
 
-14. after: click “Let go”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: click “Let go”">
+14. after: type “v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: type “v” into “Keys to hold, such as ctrl+v”">
 
-15. after: type “ctrl” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: type “ctrl” into “Keys to hold, such as ctrl+v”">
+15. after: click “Let go”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click “Let go”">
+
+16. after: type “ctrl” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: type “ctrl” into “Keys to hold, such as ctrl+v”">
 
 **The screen it ended on**, after: click “Let go”
 

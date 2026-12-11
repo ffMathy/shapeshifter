@@ -1,6 +1,6 @@
 # PickerFooter · while it is kept open
 
-✅ **Holds.** it held when it was last performed
+✅ **Holds.** After one tap of Space while the picker was open, the footer reads "Enter" "Paste", "V" "↑↓" "Move", "1–9" "Jump", "←→" "Actions", "S" "Search", "Del" "Remove", "Esc" "Close", in that order, on the screen and in the accessibility tree.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -14,12 +14,54 @@ Then the footer shows "Enter" "Paste", "V" "↑↓" "Move", "1–9" "Jump", "←
 
 **Test data**
 
-- none: the scenario starts from the app as it opens
+- typed “Hello from the test” into “Text”
+- typed “ctrl+v” into “Keys to hold, such as ctrl+v”
+- typed “space” into “Keys to hold, such as ctrl+v”
+- copied the text "Hello from the test" so the history has one item, then held Ctrl+V to open the picker
 
-**Steps** (0)
+**Steps** (13)
 
-The agent took no action: it judged the screen the app opened on.
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-**The screen it ended on**
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-<img src="final.png" width="414" alt="while it is kept open: the final screen">
+2. after: type “Hello from the test” into “Text”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Hello from the test” into “Text”">
+
+3. after: click “Run tool”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click “Run tool”">
+
+4. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+
+5. 👁 watched, 0.6 s after click “Hold down”<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 0.6 s after click “Hold down”">
+
+6. 👁 watched, 1 s after click “Hold down”<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1 s after click “Hold down”">
+
+7. 👁 watched, 1.5 s after click “Hold down”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.5 s after click “Hold down”">
+
+8. 👁 watched, type “space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, type “space” into “Keys to hold, such as ctrl+v”">
+
+9. after: click “Hold down”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click “Hold down”">
+
+10. 👁 watched, 0.6 s after click “Tap”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 0.6 s after click “Tap”">
+
+11. 👁 watched, 1 s after click “Tap”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1 s after click “Tap”">
+
+12. 👁 watched, 1.5 s after click “Tap”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.5 s after click “Tap”">
+
+13. 👁 watched, 2 s after click “Tap”<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2 s after click “Tap”">
+
+**The screen it ended on**, after: click “Tap”
+
+<img src="final.png" width="512" alt="while it is kept open: the final screen">
