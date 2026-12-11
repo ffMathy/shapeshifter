@@ -22,6 +22,6 @@
     { "name": "Copy files", "inputs": ["File names, separated by spaces"], "run": "cd \"$AIL_STATE/files\" && l=$(for f in $INPUT1; do printf 'file://%s/%s\\r\\n' \"$PWD\" \"$f\"; done) && t=$(mktemp) && printf '%s' \"$l\" >\"$t\" && exec xclip -selection clipboard -t text/uri-list -i \"$t\" </dev/null >/dev/null 2>&1", "help": "The file manager copies files of the files folder" },
     { "name": "Show the text editor", "inputs": [], "run": "scripts/ail/target.sh focus", "help": "Brings the text editor to the front, its text box focused" },
     { "name": "Empty the text editor", "inputs": [], "run": "scripts/ail/target.sh clear", "help": "Empties the text editor's text box" },
-    { "name": "Read the clipboard", "inputs": [], "run": "xclip -selection clipboard -o -t TARGETS 2>/dev/null | tr '\\n' ' '; echo; xclip -selection clipboard -o 2>/dev/null | head -c 120", "help": "Shows the clipboard's formats and its text" }
+    { "name": "Read the clipboard", "inputs": [], "run": "scripts/ail/read-clipboard.sh", "help": "Shows the clipboard's formats, its text, a picture's size, and each copied file's path, size and contents" }
   ]
 }
