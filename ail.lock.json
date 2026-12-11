@@ -87,11 +87,13 @@
       "adopted": true
     },
     "DecodeBase64": {
-      "hash": "01cdda5a62bc0e594134dd4685cbdcafa86c7bb6272ed9885dd1107fb4614ef3",
+      "hash": "fa1fcc6e076d3398f97593c32d4099b2c4b16d900fe7e23d282daee24fd7f2dc",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/decode-base64/DecodeBase64.cs": "4bfd8b47bd8e9eb7e2e7446582c43ddf22bb58ea4d90295e39dc38bfa9cffb6b"
+        "src/Shapeshifter.Core/Ail/actions/decode-base64/DecodeBase64.cs": "684e3aaacdf0b5cdc3b322e0830be388e030a53071ef84f6251a839afee0bdd0"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "0978850e0f1420dda752b0133b3f67681aa2e3b5d653940486ca954cfbf86c57",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "ExtractZip": {
       "hash": "e759c82764c5d749ee54301aeaff54d88560a82caf3c08576c9f29a67c095e48",
@@ -186,11 +188,13 @@
       "by": "claude-code"
     },
     "PasteTrimmed": {
-      "hash": "45acc973ff441402daae0b33d468e21fb6c9ad483d088bbbecfe1d8b63d76cec",
+      "hash": "36f0eb9a2e081a65f6a724f88ad440e07f5523072692fe2dc5cf87e834d60a4e",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/paste-trimmed/PasteTrimmed.cs": "f7ee56f6ff06bd238eb6832f0ff5240175afdb4a582f7414f79e48e2179cb0c1"
+        "src/Shapeshifter.Core/Ail/actions/paste-trimmed/PasteTrimmed.cs": "86e1a53f348ef8ca34e9c03308413da983a7713647ca8b8a6056b31bd718a3d2"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "383e0ff391cb9b1c97d203cb41b503917dcf5e79a637c23fc196231929ef0549",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "PasteWithoutLocation": {
       "hash": "e42ae4a99fd907cd3099442d37211ed8880b29ee66b3cc2bca5fabfdaad79a0e",
@@ -340,11 +344,13 @@
       "by": "claude-code"
     },
     "UrlDecode": {
-      "hash": "5dfd558a40f0685eab7e5dc3cee562494c3c1155dd1c1d06ce25e3712f83c920",
+      "hash": "689bc6c4a9f480c7ca15f45afc254eb9b5b7861a1c2a16731da9eb0ceae64529",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/url-decode/UrlDecode.cs": "8dbc5ea444ad181fb91567d5121b7d395b807da61e75a18b708a5efaa9ff2351"
+        "src/Shapeshifter.Core/Ail/actions/url-decode/UrlDecode.cs": "e1c8c0e992ef44591fc1a4b7d0e0eb536a1b49cedb16027ede6453a1823dbd43"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "95ed2f50eaadd703ffa96ecb2cde5743545596ed77a7a5cfacd52014695de01a",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "WriteEmail": {
       "hash": "945b0009fde28a20d9845450d9173f2d8ef0a12243287c3e77e3bf2de4857b18",
