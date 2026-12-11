@@ -1,6 +1,6 @@
 # OfferedActions · plain text offers Paste, Paste as file, Upload and paste link, Search the web, and Pin
 
-✅ **Holds.** After copying "hello world", holding Ctrl+V until the picker opened and tapping Right, the Actions list shows "Paste", "Paste as file", "Upload and paste link", "Search the web", "Pin to clipboard", in that order.
+✅ **Holds.** With Ctrl+V held, the picker opened and Right was tapped. The Actions list for the copied text "hello world" reads, in order: "Paste", "Paste as file", "Upload and paste link", "Search the web", "Pin to clipboard".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ Then the actions are "Paste", "Paste as file", "Upload and paste link", "Search 
 - typed “hello world” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “right” into “Keys to hold, such as ctrl+v”
-- the plain text "hello world", copied with the Copy text tool
+- the plain text "hello world" copied with the Copy text desktop tool
 
 **Steps** (10)
 

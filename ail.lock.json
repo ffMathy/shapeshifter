@@ -435,7 +435,7 @@
       "key": "f70808d385ece45a3643d8b9dd7143e23eb7f5cd94cd82e8d5814b79dc24a6fd"
     },
     "BoxedSheet": {
-      "key": "7cbd49c8de1088653349370cf28b1888540f061a3e4d13ec241d861eefedf6d8",
+      "key": "1ed2ab2592440e8b8348d1c7ed60b66dcd8b081e07a3b7348bbd2d24565cbb24",
       "tests": [
         "the Linux picker",
         "without a compositor"
@@ -491,7 +491,7 @@
       "key": "a321f58fc14d2ff9e19f4893385ebe908c4f44d672df20104ed9ab14b8246d1e"
     },
     "FileActions": {
-      "key": "704a4ecf1e214b8406f00c869fa7dfc72bec5ef21fc147871531ad6451c8cf5b",
+      "key": "d91954f26a164aaaee3ed638f4020ab6e63cfe0117c91f1e48318675eb160db5",
       "tests": [
         "a large image also offers Paste smaller image",
         "a text file offers Paste, Paste path, Paste file contents, Paste as compressed file and Pin",
@@ -529,7 +529,7 @@
       "key": "4d444525365a8640837335d934ea5deb9d57bbaaa78c1a6df4ac9a8af423cea1"
     },
     "Languages": {
-      "key": "6ccc13af58273307ec01d778dc8301d3811d07da411bda5392af5d6c425d0da0",
+      "key": "f18d14f0e58e0cbfb836daed7a7d151df93d24e11a1ae416b727c0d0458c2bf9",
       "tests": [
         "the picker speaks the language SHAPESHIFTER_LANGUAGE names",
         "the Linux look's list headings stay in English",
@@ -546,7 +546,7 @@
       "key": "475f85941894245f209b3718d2f6fd4d9d57f7269ca459c90c597b2b90594e6f"
     },
     "MicaSheets": {
-      "key": "e28964f5afdfc4a8b8996417af95e09ca35bc53a7f501b153c312f8ba9fbc485",
+      "key": "b3cb41ef357a0c3896f3ea6aa2c7ac52f9884278e5ae05d8b775da5a2694fb3a",
       "tests": [
         "light",
         "dark"
@@ -559,7 +559,7 @@
       "key": "dd1d0b0fe68601fa3cc56edd31f55a8ceca8bb4a38aec03d9a3fcee7f80f3276"
     },
     "OfferedActions": {
-      "key": "db987675d3438c56f239f1b3a75a8cf1fe5d6bcce5a5414a73a01302c72ee236",
+      "key": "bc407f2099d1827dd8d8dcde5fea864219bd861685e99816b191c6a1a3ae75a8",
       "tests": [
         "plain text offers Paste, Paste as file, Upload and paste link, Search the web, and Pin",
         "an image offers Paste, Paste as file, Upload and paste link, and Pin",
@@ -570,7 +570,7 @@
       "key": "029fc770e7d204ff8178954580345e1178a824c6f495768ee65b693c2f05870b"
     },
     "PasteActions": {
-      "key": "bc3e15d8d621bbf7bc187c4a2e5527cf73857cff4551815793abd120684dbd4b",
+      "key": "7938dd79c0b7719d64897c826cfd43a5258193793873d19009326742a5d90ba8",
       "tests": [
         "Paste puts back every format",
         "Paste as plain text leaves the formatting out",
@@ -588,7 +588,7 @@
       "key": "d3fd9d45e47f7ba3f8f682067419c1cb74728db80e36ed78717e47ce94a6317a"
     },
     "PasteGesture": {
-      "key": "22ea39ec64b62289f8c12d9da33b7583b4cf326dc9a65421e4f846dcdb9e8a67",
+      "key": "1675ec03194f571de8397433f1ab87efa2ae51ed07839ca621c614a87c1582e1",
       "tests": [
         "a quick Ctrl+V pastes what was copied last",
         "keeping Ctrl held, each tap of V pastes again",
@@ -614,7 +614,7 @@
       "key": "e7035119a38f4ca12524cf5395493baf0aae43c65396ffd9b65996b8316653fd"
     },
     "Picker": {
-      "key": "965d845811209c2d3f5ad2586dc9a72fb9c152bf48bb374e773f3598b27c2d05",
+      "key": "71f341447a4c3473a225f83d001362616ad27f83ce1a00fc579bd554d9413c76",
       "tests": [
         "the parts of the picker",
         "one item is counted as such",
@@ -622,7 +622,7 @@
       ]
     },
     "PinItems": {
-      "key": "42d6b54cbaa409e0844af07c466bb867c6ce92657b79875347c394102da29032",
+      "key": "d0744b70b7cf7d6583e9fe003c0f27b06da24286b601256c85fa2d63ee12ff6a",
       "tests": [
         "pinning keeps an item at the top",
         "a pinned item offers Unpin, and unpinning lets it move down again",
@@ -648,6 +648,14 @@
     "ReformatJson": {
       "key": "d98cdf3f43e90415eacb432ab90305c2478d61d5cf0a53b10e76f622d0074c9a"
     },
+    "Refraction": {
+      "key": "cec7c6400952c85d5a93d299cd8f4c0507cedd4665f5c88da10da6bca67c98ae",
+      "tests": [
+        "the Mac picker",
+        "kept open",
+        "without the system's material"
+      ]
+    },
     "RelativeTime": {
       "key": "210c9fa91c4b9bf4624e0a0a3b917e1811a6267c57ff6853a4fa2b998c3247ba"
     },
@@ -658,7 +666,7 @@
       "key": "51778612bf55835a98e741c02cb5e5ad75f8ff918c8327b1717542d4706756ce"
     },
     "SearchBar": {
-      "key": "b63272a6a29b3d2c39be7b0bbe9834b1b7778bbf636a2274a40eadc54010cfa6",
+      "key": "469a8154e1ecad96312cc20f7666501cad3d57c087acb8fab185b03f69ca1332",
       "tests": [
         "the search begins",
         "the results",
@@ -701,6 +709,24 @@
     },
     "TempFolder": {
       "key": "ee11986e25c480b816141121980f7c61e6467b66f5b9e95d59e8a725f2cfc406"
+    },
+    "TrayMenu": {
+      "key": "68084fa58294ccd8add82e3511a3332c72fbcf443568c508d56c58dee1755b3a",
+      "tests": [
+        "clicking the tray icon opens the settings",
+        "Settings… opens the settings, and only once",
+        "About Shapeshifter opens the settings",
+        "Report a problem… opens a new GitHub issue with the version filled in",
+        "Open log folder opens the folder of the logs",
+        "Clear history forgets what was copied before"
+      ]
+    },
+    "TrayUpdateCheck": {
+      "key": "9e5ccf404f6c16ee31442b10b1f65fa7ea3ce86f19cb5468fdb3481325e45b2c",
+      "tests": [
+        "Check for updates… opens the releases page when this copy cannot update itself",
+        "a copy from an app store offers no update check"
+      ]
     },
     "UploadFile": {
       "key": "15c46427de8fe77d66092c66716b8876e412c5187a8b513e8f25ab9cf88a48a9"

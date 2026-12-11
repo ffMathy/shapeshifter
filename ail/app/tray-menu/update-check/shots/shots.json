@@ -1,0 +1,153 @@
+{
+  "node": "TrayUpdateCheck",
+  "shots": [
+    {
+      "test": "Check for updates… opens the releases page when this copy cannot update itself",
+      "dir": "01-check-for-updates-opens-the-releases-pag",
+      "file": "01-check-for-updates-opens-the-releases-pag/final.png",
+      "doc": "01-check-for-updates-opens-the-releases-pag/README.md",
+      "ok": true,
+      "why": "After choosing \"Check for updates…\" on a copy that cannot update itself (restarted as a non-store Linux copy, updates off), the desktop tools report \"Opened by the app: https://github.com/ffMathy/Shapeshifter/releases\", which is the project's releases page. Over 6 s of watching, the desktop shows only the E2E target window and the panel; no Shapeshifter Settings window opened.",
+      "data": [
+        "typed “alt+f4” into “Keys to hold, such as ctrl+v”",
+        "chose “Start Shapeshifter again with a look, t…” in “Tool to run”"
+      ],
+      "steps": [
+        {
+          "action": "click “Tray icon”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-01.png"
+        },
+        {
+          "action": "click “Right-click the next click”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-02.png"
+        },
+        {
+          "action": "type “alt+f4” into “Keys to hold, such as ctrl+v”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-03.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-04.png"
+        },
+        {
+          "action": "click “Right-click the next click”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-05.png"
+        },
+        {
+          "action": "click “Version 7.1.0”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-06.png"
+        },
+        {
+          "action": "click “Text field of Shapeshifter”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-07.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-08.png"
+        },
+        {
+          "action": "click “Shapeshifter Settings”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-09.png"
+        },
+        {
+          "action": "choose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-10.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-11.png"
+        },
+        {
+          "action": "click “Right-click the next click”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-12.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-13.png"
+        },
+        {
+          "action": "click “Check for updates...”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-14.png"
+        },
+        {
+          "action": "1.1 s after click “Check for updates...”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Check for updates...”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Check for updates...”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click “Check for updates...”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "5 s after click “Check for updates...”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "6 s after click “Check for updates...”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-20.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "a copy from an app store offers no update check",
+      "dir": "02-a-copy-from-an-app-store-offers-no-updat",
+      "file": "02-a-copy-from-an-app-store-offers-no-updat/final.png",
+      "doc": "02-a-copy-from-an-app-store-offers-no-updat/README.md",
+      "ok": true,
+      "why": "Started as a store copy (SHAPESHIFTER_STORE_COPY=1, Windows look), the tray menu has no \"Check for updates…\" item. It shows Settings..., Open log folder, Clear history, a separator, Report a problem..., About Shapeshifter 7.1.0, a separator and Quit Shapeshifter. That is the same as any copy's menu, minus the update item.",
+      "data": [
+        "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+        "typed “yes” into “Installed from an app store: yes or no …”",
+        "typed “windows” into “Look: linux, windows or macos (empty: l…”",
+        "Shapeshifter restarted as an app-store copy with the Windows look, through the desktop tool"
+      ],
+      "steps": [
+        {
+          "action": "choose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+          "file": "02-a-copy-from-an-app-store-offers-no-updat/step-01.png"
+        },
+        {
+          "action": "type “yes” into “Installed from an app store: yes or no …”",
+          "file": "02-a-copy-from-an-app-store-offers-no-updat/step-02.png"
+        },
+        {
+          "action": "type “windows” into “Look: linux, windows or macos (empty: l…”",
+          "file": "02-a-copy-from-an-app-store-offers-no-updat/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-a-copy-from-an-app-store-offers-no-updat/step-04.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "02-a-copy-from-an-app-store-offers-no-updat/step-05.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "02-a-copy-from-an-app-store-offers-no-updat/step-06.png"
+        },
+        {
+          "action": "click “Right-click the next click”",
+          "file": "02-a-copy-from-an-app-store-offers-no-updat/step-07.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "02-a-copy-from-an-app-store-offers-no-updat/step-08.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # TrayMenu · Settings… opens the settings, and only once
 
-✅ **Holds.** The first "Settings…" opened the settings window (one region "Window: Shapeshifter Settings"). After choosing "Settings…" again from the tray menu, the tree still holds exactly one "Window: Shapeshifter Settings" region and it is in front on screen, so the same window came forward and no second one opened.
+✅ **Holds.** The first "Settings…" opened the "Shapeshifter Settings" window. After choosing "Settings…" again from the tray menu, the desktop still has exactly one 'Window: Shapeshifter Settings' region, and it is drawn in front of the E2E Target window. No second settings window opened.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

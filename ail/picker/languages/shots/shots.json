@@ -7,12 +7,11 @@
       "file": "01-the-picker-speaks-the-language-shapeshif/final.png",
       "doc": "01-the-picker-speaks-the-language-shapeshif/README.md",
       "ok": true,
-      "why": "After holding Ctrl+V the picker appeared. It says \"Noch nichts kopiert\", the first key cap in the footer reads \"Strg\" (\"Loslassen zum Einfügen\"), and the Esc cap's hint reads \"Abbrechen\". \"Nothing copied yet\" appears nowhere on screen or in the accessibility tree.",
+      "why": "After Shapeshifter was restarted with display language \"de\" and Ctrl+V was held, the picker appeared. Its heading says \"Noch nichts kopiert\", the footer's modifier key cap says \"Strg\" (\"Strg Loslassen zum Einfügen\"), and the Esc hint says \"Abbrechen\". \"Nothing copied yet\" is not on the screen or in the accessibility tree.",
       "data": [
         "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
         "typed “de” into “Display language, such as de (empty: th…”",
-        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "Shapeshifter restarted through the desktop tool with display language \"de\"; nothing copied since"
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”"
       ],
       "steps": [
         {
@@ -28,45 +27,41 @@
           "file": "01-the-picker-speaks-the-language-shapeshif/step-03.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "01-the-picker-speaks-the-language-shapeshif/step-04.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Hold down”",
           "file": "01-the-picker-speaks-the-language-shapeshif/step-05.png"
         },
         {
-          "action": "click “Hold down”",
-          "file": "01-the-picker-speaks-the-language-shapeshif/step-06.png"
+          "action": "0.5 s after click “Hold down”",
+          "file": "01-the-picker-speaks-the-language-shapeshif/step-06.png",
+          "watched": true
         },
         {
-          "action": "0.5 s after click “Hold down”",
+          "action": "1 s after click “Hold down”",
           "file": "01-the-picker-speaks-the-language-shapeshif/step-07.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click “Hold down”",
+          "action": "1.5 s after click “Hold down”",
           "file": "01-the-picker-speaks-the-language-shapeshif/step-08.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Hold down”",
+          "action": "2 s after click “Hold down”",
           "file": "01-the-picker-speaks-the-language-shapeshif/step-09.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click “Hold down”",
+          "action": "2.5 s after click “Hold down”",
           "file": "01-the-picker-speaks-the-language-shapeshif/step-10.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click “Hold down”",
+          "action": "3 s after click “Hold down”",
           "file": "01-the-picker-speaks-the-language-shapeshif/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click “Hold down”",
-          "file": "01-the-picker-speaks-the-language-shapeshif/step-12.png",
           "watched": true
         }
       ]
@@ -77,14 +72,15 @@
       "file": "02-the-linux-look-s-list-headings-stay-in-e/final.png",
       "doc": "02-the-linux-look-s-list-headings-stay-in-e/README.md",
       "ok": true,
-      "why": "With SHAPESHIFTER_LANGUAGE=de and \"ein kurzer Text\" copied, holding Ctrl+V opened the picker. Its row says \"Gerade eben\" and the rest of the picker is German (\"15 Zeichen\", \"Einfügen\", \"Strg\", \"Abbrechen\"). The list headings still read \"History\" and \"Actions\", and the hint reads \"→ to choose\", in English.",
+      "why": "With Shapeshifter restarted in German and \"ein kurzer Text\" copied, holding Ctrl+V opened the picker. The history row says \"Gerade eben\", and the rest of the picker is German (\"Einfügen\", \"Strg\", \"Abbrechen\"). The Linux look's headings still say \"History\", \"Actions\" and \"→ to choose\".",
       "data": [
         "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
         "typed “de” into “Display language, such as de (empty: th…”",
         "chose “Copy text” in “Tool to run”",
         "typed “ein kurzer Text” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "copied the text \"ein kurzer Text\" from the E2E target window after restarting Shapeshifter in German (de)"
+        "Shapeshifter restarted with display language \"de\"",
+        "the clipboard history holds one item: \"ein kurzer Text\", copied from Shapeshifter E2E Target"
       ],
       "steps": [
         {
@@ -100,41 +96,42 @@
           "file": "02-the-linux-look-s-list-headings-stay-in-e/step-03.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "choose “Copy text” in “Tool to run”",
           "file": "02-the-linux-look-s-list-headings-stay-in-e/step-04.png"
         },
         {
-          "action": "choose “Copy text” in “Tool to run”",
+          "action": "type “ein kurzer Text” into “Text”",
           "file": "02-the-linux-look-s-list-headings-stay-in-e/step-05.png"
         },
         {
-          "action": "type “ein kurzer Text” into “Text”",
+          "action": "click “Run tool”",
           "file": "02-the-linux-look-s-list-headings-stay-in-e/step-06.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "02-the-linux-look-s-list-headings-stay-in-e/step-07.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Hold down”",
           "file": "02-the-linux-look-s-list-headings-stay-in-e/step-08.png"
         },
         {
-          "action": "click “Hold down”",
-          "file": "02-the-linux-look-s-list-headings-stay-in-e/step-09.png"
+          "action": "0.8 s after click “Hold down”",
+          "file": "02-the-linux-look-s-list-headings-stay-in-e/step-09.png",
+          "watched": true
         },
         {
-          "action": "1.1 s after click “Hold down”",
+          "action": "1.5 s after click “Hold down”",
           "file": "02-the-linux-look-s-list-headings-stay-in-e/step-10.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click “Hold down”",
+          "action": "2.3 s after click “Hold down”",
           "file": "02-the-linux-look-s-list-headings-stay-in-e/step-11.png",
           "watched": true
         },
         {
-          "action": "3 s after click “Hold down”",
+          "action": "3.1 s after click “Hold down”",
           "file": "02-the-linux-look-s-list-headings-stay-in-e/step-12.png",
           "watched": true
         }
@@ -146,7 +143,7 @@
       "file": "03-in-arabic-the-picker-is-laid-out-from-ri/final.png",
       "doc": "03-in-arabic-the-picker-is-laid-out-from-ri/README.md",
       "ok": true,
-      "why": "Started with SHAPESHIFTER_LANGUAGE=ar and holding Ctrl+V, the picker's footer started on the right with the \"Ctrl\" key cap. Restarted with \"de\" and holding Ctrl+V, the footer now starts on the left with \"Strg\" (\"Strg Loslassen zum Einfügen\" at the left of the first row), so it reads left to right in German.",
+      "why": "With SHAPESHIFTER_LANGUAGE \"ar\", holding Ctrl+V opened a mirrored picker whose footer starts on the right with the \"Ctrl\" key cap. After restarting with \"de\", the picker (\"Noch nichts kopiert\") has a footer that starts on the left with the \"Strg\" cap, followed by \"Loslassen zum Einfügen\", then \"Leertaste Offen halten\".",
       "data": [
         "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
         "typed “ar” into “Display language, such as de (empty: th…”",
@@ -167,65 +164,87 @@
           "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-03.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-04.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Hold down”",
           "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-05.png"
         },
         {
-          "action": "click “Hold down”",
-          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-06.png"
+          "action": "0.6 s after click “Hold down”",
+          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-06.png",
+          "watched": true
         },
         {
-          "action": "1 s after click “Hold down”",
+          "action": "1.1 s after click “Hold down”",
           "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-07.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Hold down”",
+          "action": "1.5 s after click “Hold down”",
           "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-08.png",
           "watched": true
         },
         {
-          "action": "3 s after click “Hold down”",
+          "action": "2 s after click “Hold down”",
           "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-09.png",
           "watched": true
         },
         {
-          "action": "click “Let go”",
-          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-10.png"
-        },
-        {
-          "action": "type “de” into “Display language, such as de (empty: th…”",
-          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-11.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-12.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-13.png"
-        },
-        {
-          "action": "click “Hold down”",
-          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-14.png"
-        },
-        {
-          "action": "1.1 s after click “Hold down”",
-          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-15.png",
+          "action": "2.5 s after click “Hold down”",
+          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-10.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click “Hold down”",
+          "action": "click “Let go”",
+          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "type “de” into “Display language, such as de (empty: th…”",
+          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-12.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-13.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-14.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-15.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
           "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-16.png",
           "watched": true
         },
         {
-          "action": "3 s after click “Hold down”",
+          "action": "1 s after click “Hold down”",
           "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Hold down”",
+          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Hold down”",
+          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-21.png",
           "watched": true
         }
       ]

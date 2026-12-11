@@ -1,6 +1,6 @@
 # Refraction · the Mac picker
 
-✅ **Holds.** it held when it was last performed
+✅ **Holds.** With the macos look and the paste shortcut set to cmd, holding the paste keys opened the picker after about 1.5 s. Its header reads "Clipboard", then "5 items" in a small rounded pill, then "Release ⌘ to paste" at its right end. The chosen row "fifth item" is a rounded capsule filled with the blue accent, with white text and a white chevron at its right end. One caveat: this Linux test desktop opened the picker for the held keys ctrl+v, not super+v. Holding super+v only typed v's. The "cmd" setting sets what the picker shows, and it shows ⌘ as required.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,12 +16,117 @@ And the chosen row is an accent capsule with a chevron at its end
 
 **Test data**
 
-- none: the scenario starts from the app as it opens
+- chose “Start Shapeshifter again with a look, t…” in “Tool to run”
+- typed “macos” into “Look: linux, windows or macos (empty: l…”
+- typed “cmd” into “Paste shortcut shown as: ctrl or cmd (e…”
+- chose “Copy text” in “Tool to run”
+- typed “first item” into “Text”
+- typed “second item” into “Text”
+- typed “third item” into “Text”
+- typed “fourth item” into “Text”
+- typed “fifth item” into “Text”
+- typed “cmd+v” into “Keys to hold, such as ctrl+v”
+- typed “ctrl+v” into “Keys to hold, such as ctrl+v”
+- Shapeshifter restarted with the macos look and the paste shortcut shown as cmd
+- five texts copied from the test window: "first item", "second item", "third item", "fourth item", "fifth item"
 
-**Steps** (0)
+**Steps** (31)
 
-The agent took no action: it judged the screen the app opened on.
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-**The screen it ended on**
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-<img src="final.png" width="384" alt="the Mac picker: the final screen">
+2. after: choose “Start Shapeshifter again with a look, t…” in “Tool to run”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: choose “Start Shapeshifter again with a look, t…” in “Tool to run”">
+
+3. after: type “macos” into “Look: linux, windows or macos (empty: l…”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “macos” into “Look: linux, windows or macos (empty: l…”">
+
+4. after: type “cmd” into “Paste shortcut shown as: ctrl or cmd (e…”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “cmd” into “Paste shortcut shown as: ctrl or cmd (e…”">
+
+5. after: click “Run tool”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
+
+6. after: wait 2 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 2 s">
+
+7. after: choose “Copy text” in “Tool to run”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: choose “Copy text” in “Tool to run”">
+
+8. after: type “first item” into “Text”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: type “first item” into “Text”">
+
+9. after: click “Run tool”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click “Run tool”">
+
+10. after: type “second item” into “Text”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “second item” into “Text”">
+
+11. after: click “Run tool”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click “Run tool”">
+
+12. after: type “third item” into “Text”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: type “third item” into “Text”">
+
+13. after: click “Run tool”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click “Run tool”">
+
+14. after: type “fourth item” into “Text”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: type “fourth item” into “Text”">
+
+15. after: click “Run tool”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click “Run tool”">
+
+16. after: type “fifth item” into “Text”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: type “fifth item” into “Text”">
+
+17. after: click “Run tool”<br>
+   <img src="step-17.png" width="512" alt="step 17: after: click “Run tool”">
+
+18. after: type “cmd+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-18.png" width="512" alt="step 18: after: type “cmd+v” into “Keys to hold, such as ctrl+v”">
+
+19. 👁 watched, 0.8 s after click “Hold down”<br>
+   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 0.8 s after click “Hold down”">
+
+20. 👁 watched, 1.6 s after click “Hold down”<br>
+   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 1.6 s after click “Hold down”">
+
+21. 👁 watched, 2.3 s after click “Hold down”<br>
+   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 2.3 s after click “Hold down”">
+
+22. 👁 watched, 3 s after click “Hold down”<br>
+   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 3 s after click “Hold down”">
+
+23. after: click “Hold down”<br>
+   <img src="step-23.png" width="512" alt="step 23: after: click “Hold down”">
+
+24. after: click “Let go”<br>
+   <img src="step-24.png" width="512" alt="step 24: after: click “Let go”">
+
+25. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-25.png" width="512" alt="step 25: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+
+26. 👁 watched, 0.5 s after click “Hold down”<br>
+   <img src="step-26.png" width="512" alt="step 26: 👁 watched, 0.5 s after click “Hold down”">
+
+27. 👁 watched, 1 s after click “Hold down”<br>
+   <img src="step-27.png" width="512" alt="step 27: 👁 watched, 1 s after click “Hold down”">
+
+28. 👁 watched, 1.6 s after click “Hold down”<br>
+   <img src="step-28.png" width="512" alt="step 28: 👁 watched, 1.6 s after click “Hold down”">
+
+29. 👁 watched, 2.1 s after click “Hold down”<br>
+   <img src="step-29.png" width="512" alt="step 29: 👁 watched, 2.1 s after click “Hold down”">
+
+30. 👁 watched, 2.5 s after click “Hold down”<br>
+   <img src="step-30.png" width="512" alt="step 30: 👁 watched, 2.5 s after click “Hold down”">
+
+31. 👁 watched, 3.1 s after click “Hold down”<br>
+   <img src="step-31.png" width="512" alt="step 31: 👁 watched, 3.1 s after click “Hold down”">
+
+**The screen it ended on**, after: click “Hold down”
+
+<img src="final.png" width="512" alt="the Mac picker: the final screen">

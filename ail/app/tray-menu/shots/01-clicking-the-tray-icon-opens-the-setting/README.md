@@ -1,6 +1,6 @@
 # TrayMenu · clicking the tray icon opens the settings
 
-✅ **Holds.** After one click on the tray icon ("Tray icon" in the xfce4-panel), the "Shapeshifter Settings" window is open. It shows the name, Version 7.1.0, and the History and Behaviour settings, so the settings window opened.
+✅ **Holds.** After one click on the tray icon, the window "Shapeshifter Settings" is open. It shows "Shapeshifter", "Version 7.1.0" and the History and Behaviour settings, so the settings window opened.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

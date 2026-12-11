@@ -7,21 +7,21 @@
       "file": "01-the-linux-picker/final.png",
       "doc": "01-the-linux-picker/README.md",
       "ok": true,
-      "why": "Holding Ctrl+V opened the picker. The header shows the clipboard icon with \"Shapeshifter\" centred. \"History\" sits above the history card with \"7 items\" at its right end. The chosen row \"dotnet run --project src/App\" has a pale blue tint and a blue ring, and its tile is white with a blue document icon. \"Actions\" and \"→ to choose\" head the actions card, and \"Paste\" is in blue with a blue check mark at its right end.",
+      "why": "While Ctrl+V is held the picker shows a header with the clipboard icon and \"Shapeshifter\" centred. \"History\" sits above the history card with \"7 items\" at the card's right end. The chosen row \"dotnet run --project src/App\" is tinted pale blue and ringed in blue, and its tile is white with a blue document icon. \"Actions\" and \"→ to choose\" head the actions card. \"Paste\" is written in blue with a blue check mark at its right end.",
       "data": [
-        "typed “Meeting notes for Thursday” into “Text”",
-        "typed “Groceries: milk, eggs, bread” into “Text”",
-        "typed “Call the dentist at 3pm” into “Text”",
-        "typed “Pick up the parcel from the post office” into “Text”",
-        "typed “Renew the library books” into “Text”",
-        "typed “Water the plants on the balcony” into “Text”",
+        "typed “git status” into “Text”",
+        "typed “npm install” into “Text”",
+        "typed “ls -la” into “Text”",
+        "typed “cd ~” into “Text”",
+        "typed “make build” into “Text”",
+        "typed “echo hi” into “Text”",
         "typed “dotnet run --project src/App” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "seven text items copied in this order: \"Meeting notes for Thursday\", \"Groceries: milk, eggs, bread\", \"Call the dentist at 3pm\", \"Pick up the parcel from the post office\", \"Renew the library books\", \"Water the plants on the balcony\", then \"dotnet run --project src/App\""
+        "seven copied texts, oldest first: git status, npm install, ls -la, cd ~, make build, echo hi, dotnet run --project src/App"
       ],
       "steps": [
         {
-          "action": "type “Meeting notes for Thursday” into “Text”",
+          "action": "type “git status” into “Text”",
           "file": "01-the-linux-picker/step-01.png"
         },
         {
@@ -29,7 +29,7 @@
           "file": "01-the-linux-picker/step-02.png"
         },
         {
-          "action": "type “Groceries: milk, eggs, bread” into “Text”",
+          "action": "type “npm install” into “Text”",
           "file": "01-the-linux-picker/step-03.png"
         },
         {
@@ -37,7 +37,7 @@
           "file": "01-the-linux-picker/step-04.png"
         },
         {
-          "action": "type “Call the dentist at 3pm” into “Text”",
+          "action": "type “ls -la” into “Text”",
           "file": "01-the-linux-picker/step-05.png"
         },
         {
@@ -45,7 +45,7 @@
           "file": "01-the-linux-picker/step-06.png"
         },
         {
-          "action": "type “Pick up the parcel from the post office” into “Text”",
+          "action": "type “cd ~” into “Text”",
           "file": "01-the-linux-picker/step-07.png"
         },
         {
@@ -53,7 +53,7 @@
           "file": "01-the-linux-picker/step-08.png"
         },
         {
-          "action": "type “Renew the library books” into “Text”",
+          "action": "type “make build” into “Text”",
           "file": "01-the-linux-picker/step-09.png"
         },
         {
@@ -61,7 +61,7 @@
           "file": "01-the-linux-picker/step-10.png"
         },
         {
-          "action": "type “Water the plants on the balcony” into “Text”",
+          "action": "type “echo hi” into “Text”",
           "file": "01-the-linux-picker/step-11.png"
         },
         {
@@ -85,12 +85,12 @@
           "file": "01-the-linux-picker/step-16.png"
         },
         {
-          "action": "0.5 s after click “Hold down”",
+          "action": "0.6 s after click “Hold down”",
           "file": "01-the-linux-picker/step-17.png",
           "watched": true
         },
         {
-          "action": "1 s after click “Hold down”",
+          "action": "1.1 s after click “Hold down”",
           "file": "01-the-linux-picker/step-18.png",
           "watched": true
         },
@@ -105,46 +105,13 @@
           "watched": true
         },
         {
-          "action": "2.5 s after click “Hold down”",
+          "action": "2.6 s after click “Hold down”",
           "file": "01-the-linux-picker/step-21.png",
           "watched": true
         },
         {
-          "action": "click “Let go”",
+          "action": "3.1 s after click “Hold down”",
           "file": "01-the-linux-picker/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "click “Text field of Avalonia Application”",
-          "file": "01-the-linux-picker/step-23.png"
-        },
-        {
-          "action": "click “Hold down”",
-          "file": "01-the-linux-picker/step-24.png"
-        },
-        {
-          "action": "0.9 s after click “Hold down”",
-          "file": "01-the-linux-picker/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "1.7 s after click “Hold down”",
-          "file": "01-the-linux-picker/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after click “Hold down”",
-          "file": "01-the-linux-picker/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "3.3 s after click “Hold down”",
-          "file": "01-the-linux-picker/step-28.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click “Hold down”",
-          "file": "01-the-linux-picker/step-29.png",
           "watched": true
         }
       ]
@@ -155,11 +122,11 @@
       "file": "02-without-a-compositor/final.png",
       "doc": "02-without-a-compositor/README.md",
       "ok": true,
-      "why": "Holding Ctrl+V on the bare X server opened the picker. The sheet fills its window to the edges. All four corners are square, not rounded by 12. A thin light grey hairline border (consistent with #C0BFBC; its exact value can't be measured from the screenshot) frames it against the black desktop. No soft shadow or blurred halo appears around it.",
+      "why": "With Ctrl+V held, the Shapeshifter picker window shows the sheet filling the whole window. Its corners are square (not rounded 12), a thin light-grey border consistent with #C0BFBC runs around the edge, and no shadow falls onto the black desktop around the window.",
       "data": [
         "typed “dotnet run --project src/App” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "copied \"dotnet run --project src/App\" from the Shapeshifter E2E Target window"
+        "copied \"dotnet run --project src/App\" from the E2E target window"
       ],
       "steps": [
         {
@@ -177,21 +144,6 @@
         {
           "action": "click “Hold down”",
           "file": "02-without-a-compositor/step-04.png"
-        },
-        {
-          "action": "1.1 s after click “Hold down”",
-          "file": "02-without-a-compositor/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Hold down”",
-          "file": "02-without-a-compositor/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click “Hold down”",
-          "file": "02-without-a-compositor/step-07.png",
-          "watched": true
         }
       ]
     }

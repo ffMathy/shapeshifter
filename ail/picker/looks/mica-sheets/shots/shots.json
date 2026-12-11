@@ -7,18 +7,22 @@
       "file": "01-light/final.png",
       "doc": "01-light/README.md",
       "ok": true,
-      "why": "The Clipboard history picker opened while Ctrl+V was held. Its header reads \"Clipboard history\" with \"3 items\" at the right end. The chosen row \"Third copied item\" has a light grey fill and a short blue accent pill at its left edge; its size looks like 3 × 16 but was not measured. The actions panel is headed \"Actions for this text\" and its first entry \"Paste\" has \"Default\" at its right end.",
+      "why": "The picker header shows the icon, \"Clipboard history\", and \"3 items\" at its right end. The chosen row \"Third copied text\" has a light grey fill and a short blue accent pill (about 3 × 16) at its left edge. The actions panel has the heading \"Actions for this text\", and the \"Paste\" entry has \"Default\" at its end.",
       "data": [
         "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
         "typed “windows” into “Look: linux, windows or macos (empty: l…”",
         "typed “light” into “Theme of the Windows look: light or dar…”",
         "chose “Copy text” in “Tool to run”",
-        "typed “First copied item” into “Text”",
-        "typed “Second copied item” into “Text”",
-        "typed “Third copied item” into “Text”",
+        "typed “First copied text” into “Text”",
+        "typed “Second copied text” into “Text”",
+        "typed “Third copied text” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "three texts copied in order: \"First copied item\", \"Second copied item\", \"Third copied item\"",
-        "Shapeshifter restarted with the windows look and light theme"
+        "typed “4” into “Keys to hold, such as ctrl+v”",
+        "typed “delete” into “Keys to hold, such as ctrl+v”",
+        "typed “escape” into “Keys to hold, such as ctrl+v”",
+        "Shapeshifter restarted with look=windows and theme=light",
+        "three texts copied in order: \"First copied text\", \"Second copied text\", \"Third copied text\"",
+        "an extra image item already in the history was removed with Del so the history held exactly three items"
       ],
       "steps": [
         {
@@ -38,73 +42,139 @@
           "file": "01-light/step-04.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "choose “Copy text” in “Tool to run”",
           "file": "01-light/step-05.png"
         },
         {
-          "action": "choose “Copy text” in “Tool to run”",
+          "action": "type “First copied text” into “Text”",
           "file": "01-light/step-06.png"
         },
         {
-          "action": "type “First copied item” into “Text”",
+          "action": "click “Run tool”",
           "file": "01-light/step-07.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “Second copied text” into “Text”",
           "file": "01-light/step-08.png"
         },
         {
-          "action": "type “Second copied item” into “Text”",
+          "action": "click “Run tool”",
           "file": "01-light/step-09.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “Third copied text” into “Text”",
           "file": "01-light/step-10.png"
         },
         {
-          "action": "type “Third copied item” into “Text”",
+          "action": "click “Run tool”",
           "file": "01-light/step-11.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "01-light/step-12.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Hold down”",
           "file": "01-light/step-13.png"
         },
         {
-          "action": "click “Hold down”",
-          "file": "01-light/step-14.png"
-        },
-        {
-          "action": "0.6 s after click “Hold down”",
-          "file": "01-light/step-15.png",
+          "action": "0.5 s after click “Hold down”",
+          "file": "01-light/step-14.png",
           "watched": true
         },
         {
           "action": "1.1 s after click “Hold down”",
+          "file": "01-light/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
           "file": "01-light/step-16.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click “Hold down”",
+          "action": "2.1 s after click “Hold down”",
           "file": "01-light/step-17.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click “Hold down”",
+          "action": "2.6 s after click “Hold down”",
           "file": "01-light/step-18.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click “Hold down”",
+          "action": "3.1 s after click “Hold down”",
           "file": "01-light/step-19.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click “Hold down”",
-          "file": "01-light/step-20.png",
+          "action": "type “4” into “Keys to hold, such as ctrl+v”",
+          "file": "01-light/step-20.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-light/step-21.png"
+        },
+        {
+          "action": "type “delete” into “Keys to hold, such as ctrl+v”",
+          "file": "01-light/step-22.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-light/step-23.png"
+        },
+        {
+          "action": "type “escape” into “Keys to hold, such as ctrl+v”",
+          "file": "01-light/step-24.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-light/step-25.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "01-light/step-26.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "01-light/step-27.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "01-light/step-28.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "01-light/step-29.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "01-light/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "01-light/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "01-light/step-32.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "01-light/step-33.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Hold down”",
+          "file": "01-light/step-34.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Hold down”",
+          "file": "01-light/step-35.png",
           "watched": true
         }
       ]
@@ -115,18 +185,17 @@
       "file": "02-dark/final.png",
       "doc": "02-dark/README.md",
       "ok": true,
-      "why": "With the Windows look and theme 'dark', holding Ctrl+V opened the picker as an opaque, square, dark-grey (#202020-like) window with a lighter (#454545-like) border and no shadow, so no compositor is in use. Its header, row and action text is white, with secondary text in light grey. The chosen row 'Second copied line' has a faint white fill, and its pill at the start edge is a light blue, a lighter shade of the accent.",
+      "why": "With the Windows look restarted with theme \"dark\" and Ctrl+V held, the \"Clipboard history\" picker shows a square, opaque near-black (#202020-like) flyout with no shadow. Its titles and text are white. The chosen row \"Second copied text\" has a faint lighter (white-tinted) fill. A short light-blue pill, a lighter shade of the blue accent, sits at the row's start edge. Colours were judged by eye from the screenshot, not measured.",
       "data": [
         "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
         "typed “windows” into “Look: linux, windows or macos (empty: l…”",
         "typed “dark” into “Theme of the Windows look: light or dar…”",
         "chose “Copy text” in “Tool to run”",
-        "typed “First copied line” into “Text”",
-        "typed “Second copied line” into “Text”",
+        "typed “First copied text” into “Text”",
+        "typed “Second copied text” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "chose “Click the text editor's text box” in “Tool to run”",
-        "Shapeshifter restarted with look=windows and theme=dark",
-        "two texts copied: \"First copied line\" and \"Second copied line\" (plus an image already in the history)"
+        "Shapeshifter restarted with look \"windows\" and theme \"dark\"",
+        "two texts copied from the test window: \"First copied text\" and \"Second copied text\""
       ],
       "steps": [
         {
@@ -146,96 +215,46 @@
           "file": "02-dark/step-04.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "choose “Copy text” in “Tool to run”",
           "file": "02-dark/step-05.png"
         },
         {
-          "action": "choose “Copy text” in “Tool to run”",
+          "action": "type “First copied text” into “Text”",
           "file": "02-dark/step-06.png"
         },
         {
-          "action": "type “First copied line” into “Text”",
+          "action": "click “Run tool”",
           "file": "02-dark/step-07.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “Second copied text” into “Text”",
           "file": "02-dark/step-08.png"
         },
         {
-          "action": "type “Second copied line” into “Text”",
+          "action": "click “Run tool”",
           "file": "02-dark/step-09.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "02-dark/step-10.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Hold down”",
           "file": "02-dark/step-11.png"
         },
         {
-          "action": "click “Hold down”",
-          "file": "02-dark/step-12.png"
-        },
-        {
-          "action": "1 s after click “Hold down”",
-          "file": "02-dark/step-13.png",
+          "action": "1.1 s after click “Hold down”",
+          "file": "02-dark/step-12.png",
           "watched": true
         },
         {
           "action": "2 s after click “Hold down”",
-          "file": "02-dark/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "wait 2 s",
-          "file": "02-dark/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "click “Let go”",
-          "file": "02-dark/step-16.png"
-        },
-        {
-          "action": "choose “Click the text editor's text box” in “Tool to run”",
-          "file": "02-dark/step-17.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "02-dark/step-18.png"
-        },
-        {
-          "action": "click “Hold down”",
-          "file": "02-dark/step-19.png"
-        },
-        {
-          "action": "0.6 s after click “Hold down”",
-          "file": "02-dark/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Hold down”",
-          "file": "02-dark/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Hold down”",
-          "file": "02-dark/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Hold down”",
-          "file": "02-dark/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after click “Hold down”",
-          "file": "02-dark/step-24.png",
+          "file": "02-dark/step-13.png",
           "watched": true
         },
         {
           "action": "3 s after click “Hold down”",
-          "file": "02-dark/step-25.png",
+          "file": "02-dark/step-14.png",
           "watched": true
         }
       ]

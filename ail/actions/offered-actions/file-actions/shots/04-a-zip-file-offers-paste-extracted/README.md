@@ -1,6 +1,6 @@
 # FileActions · a .zip file offers Paste extracted
 
-✅ **Holds.** With archive.zip selected in the Shapeshifter history, the Actions list shows "Paste", "Paste path", "Paste as compressed file", "Paste extracted", "Upload and paste link", "Show in file manager", "Pin to clipboard". That is exactly the scenario's list, in order.
+✅ **Holds.** Holding ctrl+v opened the Shapeshifter window for the copied archive.zip. Its Actions list shows "Paste", "Paste path", "Paste as compressed file", "Paste extracted", "Upload and paste link", "Show in file manager" and "Pin to clipboard". These are exactly the scenario's actions, in its order.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,14 +22,12 @@ Then they are "Paste", "Paste path", "Paste as compressed file", "Paste extracte
 - typed “notes.txt” into “File name”
 - typed “Some notes for the archive.” into “Contents”
 - chose “Copy files” in “Tool to run”
-- typed “archive.zip” into “File names, separated by spaces”
-- typed “ctrl+shift+v” into “Keys to hold, such as ctrl+v”
+- typed “archive.zip” into “File names of the files folder, or full…”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - a text file notes.txt containing "Some notes for the archive."
-- a zip file archive.zip containing notes.txt
-- archive.zip copied as a file to the clipboard
+- archive.zip made from notes.txt, copied as a file with the Copy files tool
 
-**Steps** (25)
+**Steps** (22)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -75,8 +73,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 14. after: choose “Copy files” in “Tool to run”<br>
    <img src="step-14.png" width="512" alt="step 14: after: choose “Copy files” in “Tool to run”">
 
-15. after: type “archive.zip” into “File names, separated by spaces”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: type “archive.zip” into “File names, separated by spaces”">
+15. after: type “archive.zip” into “File names of the files folder, or full…”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: type “archive.zip” into “File names of the files folder, or full…”">
 
 16. after: click “Run tool”<br>
    <img src="step-16.png" width="512" alt="step 16: after: click “Run tool”">
@@ -84,29 +82,20 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 17. after: click “Text field of Avalonia Application”<br>
    <img src="step-17.png" width="512" alt="step 17: after: click “Text field of Avalonia Application”">
 
-18. after: type “ctrl+shift+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-18.png" width="512" alt="step 18: after: type “ctrl+shift+v” into “Keys to hold, such as ctrl+v”">
+18. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-18.png" width="512" alt="step 18: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-19. after: click “Tap”<br>
-   <img src="step-19.png" width="512" alt="step 19: after: click “Tap”">
+19. 👁 watched, 0.6 s after click “Hold down”<br>
+   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 0.6 s after click “Hold down”">
 
-20. after: click “Tray icon”<br>
-   <img src="step-20.png" width="512" alt="step 20: after: click “Tray icon”">
+20. 👁 watched, 1 s after click “Hold down”<br>
+   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 1 s after click “Hold down”">
 
-21. after: click “Text field of Avalonia Application”<br>
-   <img src="step-21.png" width="512" alt="step 21: after: click “Text field of Avalonia Application”">
+21. 👁 watched, 1.6 s after click “Hold down”<br>
+   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 1.6 s after click “Hold down”">
 
-22. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-22.png" width="512" alt="step 22: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
-
-23. 👁 watched, 0.6 s after click “Hold down”<br>
-   <img src="step-23.png" width="512" alt="step 23: 👁 watched, 0.6 s after click “Hold down”">
-
-24. 👁 watched, 1.1 s after click “Hold down”<br>
-   <img src="step-24.png" width="512" alt="step 24: 👁 watched, 1.1 s after click “Hold down”">
-
-25. 👁 watched, 1.6 s after click “Hold down”<br>
-   <img src="step-25.png" width="512" alt="step 25: 👁 watched, 1.6 s after click “Hold down”">
+22. 👁 watched, 2.1 s after click “Hold down”<br>
+   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 2.1 s after click “Hold down”">
 
 **The screen it ended on**, after: click “Hold down”
 
