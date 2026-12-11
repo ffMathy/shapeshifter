@@ -1,5 +1,6 @@
-// ail-derived-from: PasteWithoutLocation@be1019cbdab18617
-using Shapeshifter.Core.Actions;
+// ail-derived-from: PasteWithoutLocation@1447a8b7f1c69754
+using System.Text.RegularExpressions;
+using Shapeshifter.Core.Ail;
 using Shapeshifter.Core.Clipboard;
 using Shapeshifter.Core.Tests.Actions;
 using SkiaSharp;
@@ -7,7 +8,7 @@ using Xunit;
 
 namespace Shapeshifter.Core.Ail.Tests;
 
-/// <summary>Derived checks for the PasteWithoutLocation node.</summary>
+/// <summary>Checks derived from the examples of the PasteWithoutLocation node.</summary>
 public sealed class PasteWithoutLocationTests
 {
     private static string FixturePath =>
@@ -15,10 +16,10 @@ public sealed class PasteWithoutLocationTests
 
     private static byte[] FixtureBytes() => File.ReadAllBytes(FixturePath);
 
-    private static byte[] SkiaPng()
+    private static byte[] MakePngWithSkia()
     {
         using var bitmap = new SKBitmap(4, 4);
-        bitmap.Erase(SKColors.Red);
+        bitmap.Erase(SKColors.CornflowerBlue);
         using var image = SKImage.FromBitmap(bitmap);
         using var data = image.Encode(SKEncodedImageFormat.Png, 100);
         return data.ToArray();
@@ -26,45 +27,34 @@ public sealed class PasteWithoutLocationTests
 
     private static (SKEncodedImageFormat Format, int Width, int Height) Describe(byte[] bytes)
     {
-        using var data = SKData.CreateCopy(bytes);
-        using var codec = SKCodec.Create(data);
+        using var codec = SKCodec.Create(new SKMemoryStream(bytes));
         Assert.NotNull(codec);
         return (codec.EncodedFormat, codec.Info.Width, codec.Info.Height);
     }
 
-    private static string WriteSourceFile(ActionTestHarness harness, string name, byte[] bytes)
-    {
-        var directory = Path.Combine(harness.Context.Paths.TempDirectory, "source-" + Guid.NewGuid().ToString("N"));
-        Directory.CreateDirectory(directory);
-        var path = Path.Combine(directory, name);
-        File.WriteAllBytes(path, bytes);
-        return path;
-    }
+    private static string Normalize(string path) =>
+        Path.GetFullPath(path).TrimEnd(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar);
 
-    /// <summary>example 1</summary>
     [Fact(DisplayName = "example 1: HasLocation(the fixture's bytes) => true")]
-    public void Example01HasLocationOfFixtureIsTrue()
+    public void Example01()
     {
         Assert.True(PasteWithoutLocationAction.HasLocation(FixtureBytes()));
     }
 
-    /// <summary>example 2</summary>
     [Fact(DisplayName = "example 2: HasLocation(a PNG made by SkiaSharp) => false")]
-    public void Example02HasLocationOfSkiaPngIsFalse()
+    public void Example02()
     {
-        Assert.False(PasteWithoutLocationAction.HasLocation(SkiaPng()));
+        Assert.False(PasteWithoutLocationAction.HasLocation(MakePngWithSkia()));
     }
 
-    /// <summary>example 3</summary>
     [Fact(DisplayName = "example 3: HasLocation([1, 2, 3]) => false")]
-    public void Example03HasLocationOfGarbageIsFalse()
+    public void Example03()
     {
         Assert.False(PasteWithoutLocationAction.HasLocation([1, 2, 3]));
     }
 
-    /// <summary>example 4</summary>
     [Fact(DisplayName = "example 4: Clean(the fixture's bytes) => a JPEG of 40 × 30 for which HasLocation is false")]
-    public void Example04CleanFixtureGivesJpegWithoutLocation()
+    public void Example04()
     {
         var cleaned = PasteWithoutLocationAction.Clean(FixtureBytes());
 
@@ -75,9 +65,8 @@ public sealed class PasteWithoutLocationTests
         Assert.False(PasteWithoutLocationAction.HasLocation(cleaned));
     }
 
-    /// <summary>example 5</summary>
     [Fact(DisplayName = "example 5: CanExecute(an Image item of the fixture's bytes) => true")]
-    public void Example05CanExecuteImageItemOfFixture()
+    public void Example05()
     {
         using var harness = new ActionTestHarness();
         var item = harness.AddToHistory(new ClipboardSnapshot { Image = FixtureBytes() });
@@ -85,31 +74,46 @@ public sealed class PasteWithoutLocationTests
         Assert.True(new PasteWithoutLocationAction().CanExecute(item));
     }
 
-    /// <summary>example 6</summary>
     [Fact(DisplayName = "example 6: CanExecute(files [a copy of the fixture]) => true")]
-    public void Example06CanExecuteFileCopyOfFixture()
+    public void Example06()
     {
-        using var harness = new ActionTestHarness();
-        var path = WriteSourceFile(harness, "photo.jpg", FixtureBytes());
-        var item = harness.AddToHistory(new ClipboardSnapshot { Files = [path] });
+        var dir = Directory.CreateTempSubdirectory("ail-pwl-");
+        try
+        {
+            var copy = Path.Combine(dir.FullName, "photo.jpg");
+            File.Copy(FixturePath, copy);
+            using var harness = new ActionTestHarness();
+            var item = harness.AddToHistory(new ClipboardSnapshot { Files = [copy] });
 
-        Assert.True(new PasteWithoutLocationAction().CanExecute(item));
+            Assert.True(new PasteWithoutLocationAction().CanExecute(item));
+        }
+        finally
+        {
+            dir.Delete(recursive: true);
+        }
     }
 
-    /// <summary>example 7</summary>
     [Fact(DisplayName = "example 7: CanExecute(files [a PNG file without metadata]) => false")]
-    public void Example07CanExecutePngFileWithoutMetadata()
+    public void Example07()
     {
-        using var harness = new ActionTestHarness();
-        var path = WriteSourceFile(harness, "plain.png", SkiaPng());
-        var item = harness.AddToHistory(new ClipboardSnapshot { Files = [path] });
+        var dir = Directory.CreateTempSubdirectory("ail-pwl-");
+        try
+        {
+            var png = Path.Combine(dir.FullName, "plain.png");
+            File.WriteAllBytes(png, MakePngWithSkia());
+            using var harness = new ActionTestHarness();
+            var item = harness.AddToHistory(new ClipboardSnapshot { Files = [png] });
 
-        Assert.False(new PasteWithoutLocationAction().CanExecute(item));
+            Assert.False(new PasteWithoutLocationAction().CanExecute(item));
+        }
+        finally
+        {
+            dir.Delete(recursive: true);
+        }
     }
 
-    /// <summary>example 8</summary>
     [Fact(DisplayName = "example 8: CanExecute(text \"hello\") => false")]
-    public void Example08CanExecuteTextIsFalse()
+    public void Example08()
     {
         using var harness = new ActionTestHarness();
         var item = harness.AddToHistory(new ClipboardSnapshot { Text = "hello" });
@@ -117,56 +121,60 @@ public sealed class PasteWithoutLocationTests
         Assert.False(new PasteWithoutLocationAction().CanExecute(item));
     }
 
-    /// <summary>example 9</summary>
     [Fact(DisplayName = "example 9: ExecuteAsync(an Image item of the fixture's bytes) => pastes { Image: a JPEG without a position }; the history is unchanged")]
-    public async Task Example09ExecuteImageItemPastesCleanJpeg()
+    public async Task Example09()
     {
         using var harness = new ActionTestHarness();
         var item = harness.AddToHistory(new ClipboardSnapshot { Image = FixtureBytes() });
-        var historyCount = harness.History.Items.Count;
+        var historyBefore = harness.History.Items.Select(i => i.Id).ToList();
 
         await new PasteWithoutLocationAction().ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
 
         var written = Assert.Single(harness.Backend.Writes);
-        Assert.NotNull(written.Image);
+        Assert.Equal(1, harness.Paste.Calls);
         var image = written.Image;
+        Assert.NotNull(image);
         Assert.Equal(SKEncodedImageFormat.Jpeg, Describe(image).Format);
         Assert.False(PasteWithoutLocationAction.HasLocation(image));
-        Assert.Equal(1, harness.Paste.Calls);
-        Assert.Equal(historyCount, harness.History.Items.Count);
+        Assert.Equal(historyBefore, harness.History.Items.Select(i => i.Id).ToList());
     }
 
-    /// <summary>example 10</summary>
     [Fact(DisplayName = "example 10: ExecuteAsync(files [\"…/holiday.jpg\", a copy of the fixture]) => pastes { Files: [\"<temp>/Without location/<8 hex>/holiday.jpg\"] }, a JPEG without a position; the original file is unchanged")]
-    public async Task Example10ExecuteFileItemPastesCleanCopy()
+    public async Task Example10()
     {
-        using var harness = new ActionTestHarness();
-        var original = FixtureBytes();
-        var path = WriteSourceFile(harness, "holiday.jpg", original);
-        var item = harness.AddToHistory(new ClipboardSnapshot { Files = [path] });
+        var dir = Directory.CreateTempSubdirectory("ail-pwl-");
+        try
+        {
+            var original = Path.Combine(dir.FullName, "holiday.jpg");
+            File.Copy(FixturePath, original);
+            var originalBytes = File.ReadAllBytes(original);
+            using var harness = new ActionTestHarness();
+            var item = harness.AddToHistory(new ClipboardSnapshot { Files = [original] });
 
-        await new PasteWithoutLocationAction().ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
+            await new PasteWithoutLocationAction().ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
 
-        var written = Assert.Single(harness.Backend.Writes);
-        var pasted = Assert.Single(written.Files);
-        Assert.Equal("holiday.jpg", Path.GetFileName(pasted));
+            var written = Assert.Single(harness.Backend.Writes);
+            Assert.Equal(1, harness.Paste.Calls);
+            var pasted = Assert.Single(written.Files);
+            Assert.Equal("holiday.jpg", Path.GetFileName(pasted));
+            var randomDir = Path.GetDirectoryName(Path.GetFullPath(pasted));
+            Assert.NotNull(randomDir);
+            Assert.Matches(new Regex("^[0-9a-fA-F]{8}$"), Path.GetFileName(randomDir));
+            var parent = Path.GetDirectoryName(randomDir);
+            Assert.NotNull(parent);
+            Assert.Equal(
+                Normalize(Path.Combine(harness.Paths.TempDirectory, "Without location")),
+                Normalize(parent));
 
-        var randomDirectory = Directory.GetParent(Path.GetFullPath(pasted));
-        Assert.NotNull(randomDirectory);
-        Assert.Equal(8, randomDirectory.Name.Length);
-        Assert.True(randomDirectory.Name.All(char.IsAsciiHexDigit), randomDirectory.Name);
+            var pastedBytes = File.ReadAllBytes(pasted);
+            Assert.Equal(SKEncodedImageFormat.Jpeg, Describe(pastedBytes).Format);
+            Assert.False(PasteWithoutLocationAction.HasLocation(pastedBytes));
 
-        var withoutLocation = randomDirectory.Parent;
-        Assert.NotNull(withoutLocation);
-        Assert.Equal(
-            Path.TrimEndingDirectorySeparator(Path.GetFullPath(Path.Combine(harness.Context.Paths.TempDirectory, "Without location"))),
-            Path.TrimEndingDirectorySeparator(withoutLocation.FullName));
-
-        var pastedBytes = File.ReadAllBytes(pasted);
-        Assert.Equal(SKEncodedImageFormat.Jpeg, Describe(pastedBytes).Format);
-        Assert.False(PasteWithoutLocationAction.HasLocation(pastedBytes));
-        Assert.Equal(1, harness.Paste.Calls);
-
-        Assert.Equal(original, File.ReadAllBytes(path));
+            Assert.Equal(originalBytes, File.ReadAllBytes(original));
+        }
+        finally
+        {
+            dir.Delete(recursive: true);
+        }
     }
 }

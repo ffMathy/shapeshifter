@@ -103,11 +103,13 @@
       "by": "claude-code"
     },
     "FilePath": {
-      "hash": "76631fe6a9d4bc999645008bcb56884b25ea194cd7c773622179334b6b4db9a1",
+      "hash": "635b00392de260a5a74e0c53d70347c9c434d857175869e78e929cae757dcb77",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/file-path/FilePath.cs": "9492bfb584cdd48ef82e35724c1af017acb889842babec055256d12b3a1f6b65"
+        "src/Shapeshifter.Core/Ail/actions/file-path/FilePath.cs": "dd136a1cc67341c8a761af8371ff837cae3b05a3d40c081a890d20399a33d084"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "202e1f2722cabf0a64907d793b1c03b3c04b0cc2ef42f9ce80952d3249e8addd",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "GeneralActions": {
       "hash": "5f50aa8046bc5c6e25aa20203a46a8f781820f90e5dba2a39dd5b343da715dad",
@@ -146,25 +148,31 @@
       "by": "claude-code"
     },
     "PasteAsMarkdown": {
-      "hash": "752d060163897f703f6e6fea8d818af66c66f0069a05dac2ace4b55ab2a64058",
+      "hash": "935a39e1211c4a9858cff3ee39ade776d80ff91131a7fe19696db6a09ddaf6ca",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/paste-as-markdown/PasteAsMarkdown.cs": "e9c468bb560765992250c3b6cb69726c3f26206832a54f8d81c4c03bcebca987"
+        "src/Shapeshifter.Core/Ail/actions/paste-as-markdown/PasteAsMarkdown.cs": "fd0c5efe66b415449b50609a29140fbf6f660eaef44adf152f0f2e86fe92bd32"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "527ca692fe283398c7bd26091e8d25e15326f393ebb2069fc71e5f60271ecc7c",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "PasteFileAsImage": {
-      "hash": "7414f04588fe792679fd6977f55c95d2a49eedea4598e78f3b8645d666bdc81b",
+      "hash": "02200991c570f761f4ecc2bb23e222c321f8e80153c8b58373dec8a5bff2b018",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/paste-file-as-image/PasteFileAsImage.cs": "c4e35d07410fe6214c24890fc32e922cb4edd0ff9950b137c0806e5429f730d9"
+        "src/Shapeshifter.Core/Ail/actions/paste-file-as-image/PasteFileAsImage.cs": "2d6bc0808e4158a7c013c99d51b7ece6663daeb33e885627aa0b047394d1b22a"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "143638d087bade888efd802126c259507d7da93fb798e128e00c44d045956f21",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "PasteFileContents": {
-      "hash": "1c35f3dc0345114a54e797235b4170ac94e3d3510c234a8a72291fbea298e45c",
+      "hash": "c58e029233302a333685df27d8436b5fe5554a035c0bbbe4a860551abef40034",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/paste-file-contents/PasteFileContents.cs": "206309c501cd2520469328c4d8eab1f4efacc3e03ebf1fa9218f65c29067f76f"
+        "src/Shapeshifter.Core/Ail/actions/paste-file-contents/PasteFileContents.cs": "b9a1cc2fbfc98720828b04ab474f4e7f286a6eac46366172b5026f8b3b74ab67"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "e3e8e90e49cfa43e6ebae7961e578afecf7866b451384ba54aeaf16bf61bb4d2",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "PastePaths": {
       "hash": "dfd6147ef18ccb54764e9a1ffd5fc8c608dfc6b1b44c4650f22260be395d4681",
@@ -281,11 +289,13 @@
       "spec": "6842d2a0e17e032dbcd92c7453a50cd5460a4a1429ba05e5355787e8da461b89"
     },
     "SearchWeb": {
-      "hash": "c07629737e68ef826483ff4a1910a08b334d9af3b3b24b0f43946d9a9cd54d64",
+      "hash": "df601beae761ab518faa1a8c67091e7e0e22526288291212bf25cf6e1412047a",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/search-web/SearchWeb.cs": "7b306637500be9607009cb7a2e0ad9fd6a761fee58e2121a3cdabde24a4bfae9"
+        "src/Shapeshifter.Core/Ail/actions/search-web/SearchWeb.cs": "800b0d94a4649e5100430df83c7ba65262008b0906e99a0b868f5c428757d3f1"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "702ae4f51a1fe2062c38b49f7c00109c2d6a5efd5ae3db34dbfece85b945f99e",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "SelfInstall": {
       "hash": "ec2d1314ebaa6679569364f54d76162cc35154cc6dc5146120499beaa68d6ffe",
@@ -302,11 +312,13 @@
       "spec": "3cf74aa3346e3daf368e8b9113bb94db22a7e444288b5595893cd782c9d9d8b0"
     },
     "ShowInFileManager": {
-      "hash": "92f4f57c0a2e9684ec1670cf4941727a12240150a39b63aa3d9a99a0f32b1dc6",
+      "hash": "794d8fdaf55c9b2cf9d0ee152105bc303e19c462679b41bb113692870e72b2d2",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/show-in-file-manager/ShowInFileManager.cs": "66b223fdeae9474cbd4c466409e9479a802bcd1a080842c340d14d072272ddaa"
+        "src/Shapeshifter.Core/Ail/actions/show-in-file-manager/ShowInFileManager.cs": "5cf089c97a9f58e091e4e83f1057c101e1cfefe21f8bfcc22522a6f508389ef9"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "a0098bcba55a3f3f59e8eaeb40173de7317bd55b22280f9bd81decd3007fe683",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "SingleInstance": {
       "hash": "e54a74a9cadde6ae8f90a48ae524c84ecc0fdf08fd8b56ae98fbfc5e6a1da5d8",
@@ -353,11 +365,13 @@
       "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "WriteEmail": {
-      "hash": "945b0009fde28a20d9845450d9173f2d8ef0a12243287c3e77e3bf2de4857b18",
+      "hash": "1cfa43aafd7a6e00e2ccab1d190feb38a121b789dfdc4b4fc9be6450752f76a6",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/write-email/WriteEmail.cs": "3c64c4946647994053ef071747cf7820afc1cc486d7c9fb37a2d77ca5c826d9a"
+        "src/Shapeshifter.Core/Ail/actions/write-email/WriteEmail.cs": "519a0bcbd7ed21f4846dc10985b1821011ef5a59ff912bd398735c7a4c0e347c"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "9901adcb4ddb498d8439bdf7cb939ffdaba7d571e39cdb362dca43b276a911c0",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     }
   },
   "glue": {}

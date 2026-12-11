@@ -1,30 +1,28 @@
-// ail-derived-from: PasteSmallerImage@198e82c7fd3bcd39
+// ail-derived-from: PasteSmallerImage@6124e28672af16d1
 using System.Globalization;
 using Shapeshifter.Core.Actions;
 using Shapeshifter.Core.Clipboard;
+using Shapeshifter.Core.Localization;
 using Shapeshifter.Core.Tests.Actions;
 using SkiaSharp;
 using Xunit;
 
 namespace Shapeshifter.Core.Ail.Tests;
 
-/// <summary>Derived checks for the PasteSmallerImage node.</summary>
+/// <summary>Derived checks for the PasteSmallerImage node's examples.</summary>
 public sealed class PasteSmallerImageTests
 {
-    private static byte[] Encode(int width, int height, SKEncodedImageFormat format, int quality)
+    private static readonly byte[] UnreadableBytes = [1, 2, 3];
+
+    private static byte[] MakeImage(int width, int height, SKEncodedImageFormat format)
     {
         using var bitmap = new SKBitmap(width, height);
-        bitmap.Erase(new SKColor(0x35, 0x84, 0xE4));
-        using var image = SKImage.FromBitmap(bitmap);
-        using var data = image.Encode(format, quality);
+        bitmap.Erase(SKColors.CornflowerBlue);
+        using var data = bitmap.Encode(format, 90);
         return data.ToArray();
     }
 
-    private static byte[] Png(int width, int height) => Encode(width, height, SKEncodedImageFormat.Png, 100);
-
-    private static byte[] Jpeg(int width, int height) => Encode(width, height, SKEncodedImageFormat.Jpeg, 90);
-
-    private static (SKEncodedImageFormat Format, int Width, int Height) Inspect(byte[] bytes)
+    private static (SKEncodedImageFormat Format, int Width, int Height) ReadHeader(byte[] bytes)
     {
         using var data = SKData.CreateCopy(bytes);
         using var codec = SKCodec.Create(data);
@@ -32,134 +30,151 @@ public sealed class PasteSmallerImageTests
         return (codec.EncodedFormat, codec.Info.Width, codec.Info.Height);
     }
 
+    /// <summary>NewSize(3840, 2160) gives 1920 × 1080.</summary>
     [Fact(DisplayName = "example 1: NewSize(3840, 2160) => { 1920, 1080 }")]
-    public void Example1()
+    public void Example1NewSizeLandscape()
     {
         var size = PasteSmallerImageAction.NewSize(3840, 2160);
         Assert.Equal(1920, size.Width);
         Assert.Equal(1080, size.Height);
     }
 
+    /// <summary>NewSize(1000, 4000) gives 480 × 1920.</summary>
     [Fact(DisplayName = "example 2: NewSize(1000, 4000) => { 480, 1920 }")]
-    public void Example2()
+    public void Example2NewSizePortrait()
     {
         var size = PasteSmallerImageAction.NewSize(1000, 4000);
         Assert.Equal(480, size.Width);
         Assert.Equal(1920, size.Height);
     }
 
+    /// <summary>NewSize(2000, 3) gives 1920 × 3.</summary>
     [Fact(DisplayName = "example 3: NewSize(2000, 3) => { 1920, 3 }")]
-    public void Example3()
+    public void Example3NewSizeRoundsHalfUp()
     {
         var size = PasteSmallerImageAction.NewSize(2000, 3);
         Assert.Equal(1920, size.Width);
         Assert.Equal(3, size.Height);
     }
 
+    /// <summary>NewSize(5000, 1) gives 1920 × 1; never below 1.</summary>
     [Fact(DisplayName = "example 4: NewSize(5000, 1) => { 1920, 1 }; never below 1")]
-    public void Example4()
+    public void Example4NewSizeNeverBelowOne()
     {
         var size = PasteSmallerImageAction.NewSize(5000, 1);
         Assert.Equal(1920, size.Width);
         Assert.Equal(1, size.Height);
     }
 
+    /// <summary>Measure reads a PNG's size from its header.</summary>
     [Fact(DisplayName = "example 5: Measure(a PNG of 2560 × 1440) => { 2560, 1440 }")]
-    public void Example5()
+    public void Example5MeasurePng()
     {
-        var size = PasteSmallerImageAction.Measure(Png(2560, 1440));
-        Assert.Equal<int?>(2560, size?.Width);
-        Assert.Equal<int?>(1440, size?.Height);
+        var image = MakeImage(2560, 1440, SKEncodedImageFormat.Png);
+        var size = PasteSmallerImageAction.Measure(image);
+        Assert.True(size is { Width: 2560, Height: 1440 }, $"Measured {size}");
     }
 
+    /// <summary>Measure gives nothing for bytes SkiaSharp cannot read.</summary>
     [Fact(DisplayName = "example 6: Measure([1, 2, 3]) => nothing")]
-    public void Example6()
+    public void Example6MeasureUnreadable()
     {
-        var size = PasteSmallerImageAction.Measure([1, 2, 3]);
-        Assert.Null(size);
+        var size = PasteSmallerImageAction.Measure(UnreadableBytes);
+        Assert.True(size is null, $"Measured {size}");
     }
 
+    /// <summary>A large PNG is offered and described with its new size.</summary>
     [Fact(DisplayName = "example 7: CanExecute(a PNG image of 2560 × 1440) => true;  GetDescription => \"Pastes this image scaled down to 1920 × 1080 pixels.\"")]
-    public void Example7()
+    public void Example7CanExecuteLargePngAndDescription()
     {
-        var previousUi = CultureInfo.CurrentUICulture;
-        var previous = CultureInfo.CurrentCulture;
+        var previousCulture = CultureInfo.CurrentCulture;
+        var previousUiCulture = CultureInfo.CurrentUICulture;
         try
         {
-            CultureInfo.CurrentUICulture = new CultureInfo("en");
-            CultureInfo.CurrentCulture = new CultureInfo("en");
+            CultureInfo.CurrentCulture = CultureInfo.GetCultureInfo("en-US");
+            CultureInfo.CurrentUICulture = CultureInfo.GetCultureInfo("en-US");
+
             using var harness = new ActionTestHarness();
-            var item = harness.AddToHistory(new ClipboardSnapshot { Image = Png(2560, 1440) });
+            var item = harness.AddToHistory(new ClipboardSnapshot { Image = MakeImage(2560, 1440, SKEncodedImageFormat.Png) });
             var action = new PasteSmallerImageAction();
+
             Assert.True(action.CanExecute(item));
             Assert.Equal("Pastes this image scaled down to 1920 × 1080 pixels.", action.GetDescription(item));
         }
         finally
         {
-            CultureInfo.CurrentUICulture = previousUi;
-            CultureInfo.CurrentCulture = previous;
+            CultureInfo.CurrentCulture = previousCulture;
+            CultureInfo.CurrentUICulture = previousUiCulture;
         }
     }
 
+    /// <summary>An image not larger than MaxSide is not offered.</summary>
     [Fact(DisplayName = "example 8: CanExecute(a PNG image of 1920 × 1200) => false; not larger than MaxSide")]
-    public void Example8()
+    public void Example8CanExecuteNotLarger()
     {
         using var harness = new ActionTestHarness();
-        var item = harness.AddToHistory(new ClipboardSnapshot { Image = Png(1920, 1200) });
+        var item = harness.AddToHistory(new ClipboardSnapshot { Image = MakeImage(1920, 1200, SKEncodedImageFormat.Png) });
         Assert.False(new PasteSmallerImageAction().CanExecute(item));
     }
 
+    /// <summary>Image bytes SkiaSharp cannot read are not offered.</summary>
     [Fact(DisplayName = "example 9: CanExecute(image bytes SkiaSharp cannot read) => false")]
-    public void Example9()
+    public void Example9CanExecuteUnreadable()
     {
         using var harness = new ActionTestHarness();
-        var item = harness.AddToHistory(new ClipboardSnapshot { Image = [1, 2, 3] });
+        var item = harness.AddToHistory(new ClipboardSnapshot { Image = UnreadableBytes });
         Assert.False(new PasteSmallerImageAction().CanExecute(item));
     }
 
+    /// <summary>Text is not offered.</summary>
     [Fact(DisplayName = "example 10: CanExecute(text \"hello\") => false")]
-    public void Example10()
+    public void Example10CanExecuteText()
     {
         using var harness = new ActionTestHarness();
         var item = harness.AddToHistory(new ClipboardSnapshot { Text = "hello" });
         Assert.False(new PasteSmallerImageAction().CanExecute(item));
     }
 
+    /// <summary>Shrinking a PNG gives a PNG of the new size.</summary>
     [Fact(DisplayName = "example 11: Shrink(a PNG of 2560 × 1440) => a PNG of 1920 × 1080")]
-    public void Example11()
+    public void Example11ShrinkPng()
     {
-        var result = Inspect(PasteSmallerImageAction.Shrink(Png(2560, 1440)));
-        Assert.Equal(SKEncodedImageFormat.Png, result.Format);
-        Assert.Equal(1920, result.Width);
-        Assert.Equal(1080, result.Height);
+        var result = PasteSmallerImageAction.Shrink(MakeImage(2560, 1440, SKEncodedImageFormat.Png));
+        var header = ReadHeader(result);
+        Assert.Equal(SKEncodedImageFormat.Png, header.Format);
+        Assert.Equal(1920, header.Width);
+        Assert.Equal(1080, header.Height);
     }
 
+    /// <summary>Shrinking a JPEG gives a JPEG of the new size.</summary>
     [Fact(DisplayName = "example 12: Shrink(a JPEG of 4000 × 3000) => a JPEG of 1920 × 1440")]
-    public void Example12()
+    public void Example12ShrinkJpeg()
     {
-        var result = Inspect(PasteSmallerImageAction.Shrink(Jpeg(4000, 3000)));
-        Assert.Equal(SKEncodedImageFormat.Jpeg, result.Format);
-        Assert.Equal(1920, result.Width);
-        Assert.Equal(1440, result.Height);
+        var result = PasteSmallerImageAction.Shrink(MakeImage(4000, 3000, SKEncodedImageFormat.Jpeg));
+        var header = ReadHeader(result);
+        Assert.Equal(SKEncodedImageFormat.Jpeg, header.Format);
+        Assert.Equal(1920, header.Width);
+        Assert.Equal(1440, header.Height);
     }
 
+    /// <summary>Executing pastes the smaller image and leaves the history unchanged.</summary>
     [Fact(DisplayName = "example 13: ExecuteAsync(a PNG image of 2560 × 1440) => pastes { Image: a PNG of 1920 × 1080 }; the history is unchanged")]
-    public async Task Example13()
+    public async Task Example13ExecutePastesSmallerImage()
     {
         using var harness = new ActionTestHarness();
-        var item = harness.AddToHistory(new ClipboardSnapshot { Image = Png(2560, 1440) });
-        var historyCount = harness.History.Items.Count;
+        var item = harness.AddToHistory(new ClipboardSnapshot { Image = MakeImage(2560, 1440, SKEncodedImageFormat.Png) });
+        var historyBefore = harness.History.Items.Count;
 
         await new PasteSmallerImageAction().ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
 
         Assert.Single(harness.Backend.Writes);
         var written = harness.Backend.Writes[0].Image;
         Assert.NotNull(written);
-        var result = Inspect(written);
-        Assert.Equal(SKEncodedImageFormat.Png, result.Format);
-        Assert.Equal(1920, result.Width);
-        Assert.Equal(1080, result.Height);
+        var header = ReadHeader(written);
+        Assert.Equal(SKEncodedImageFormat.Png, header.Format);
+        Assert.Equal(1920, header.Width);
+        Assert.Equal(1080, header.Height);
         Assert.Equal(1, harness.Paste.Calls);
-        Assert.Equal(historyCount, harness.History.Items.Count);
+        Assert.Equal(historyBefore, harness.History.Items.Count);
     }
 }

@@ -1,31 +1,29 @@
 using Shapeshifter.Core.Actions;
 using Shapeshifter.Core.Clipboard;
 using Shapeshifter.Core.Localization;
+
 using System.Text;
 
 namespace Shapeshifter.Core.Ail;
 
 /// <summary>
-/// An action that starts a new email to the address the item holds, in the user's chosen mail app.
+/// An action that opens a new email to an address copied on its own, through a mailto: link
+/// handled by the user's default e-mail app.
 /// </summary>
 public sealed class WriteEmailAction : IClipboardAction
 {
     private const string MailtoPrefix = "mailto:";
+    private const int MaxAddressLength = 254;
+    private const int MaxLocalPartLength = 64;
 
-    /// <summary>
-    /// The action's unique id.
-    /// </summary>
+    /// <summary>The unique id of this action.</summary>
     public string Id => "write-email";
 
-    /// <summary>
-    /// Where the action is placed among the actions.
-    /// </summary>
+    /// <summary>The position of this action among the actions offered for an item.</summary>
     public int Order => 210;
 
-    /// <summary>
-    /// Gets the action's title shown in the actions.
-    /// </summary>
-    /// <param name="item">The chosen item.</param>
+    /// <summary>Gets the title shown for this action.</summary>
+    /// <param name="item">The item the action would apply to.</param>
     /// <returns>The localized title.</returns>
     public string GetTitle(ClipboardItem item)
     {
@@ -33,10 +31,8 @@ public sealed class WriteEmailAction : IClipboardAction
         return Strings.ActionWriteEmail;
     }
 
-    /// <summary>
-    /// Gets the action's description, naming the address the email will be written to.
-    /// </summary>
-    /// <param name="item">The chosen item.</param>
+    /// <summary>Gets the description shown for this action, naming the address the email is to.</summary>
+    /// <param name="item">The item the action would apply to.</param>
     /// <returns>The localized description.</returns>
     public string GetDescription(ClipboardItem item)
     {
@@ -47,23 +43,19 @@ public sealed class WriteEmailAction : IClipboardAction
             : Localizer.Format(Strings.ActionWriteEmailDescription, address);
     }
 
-    /// <summary>
-    /// Tells whether the item is text holding a single email address on its own.
-    /// </summary>
-    /// <param name="item">The chosen item.</param>
-    /// <returns>True when the action can write an email to the item's address.</returns>
+    /// <summary>Tells whether the item is text holding one email address on its own.</summary>
+    /// <param name="item">The item to check.</param>
+    /// <returns>True when the action can be executed on the item.</returns>
     public bool CanExecute(ClipboardItem item)
     {
         ArgumentNullException.ThrowIfNull(item);
         return item.Kind == ClipboardContentKind.Text && ParseAddress(item.Snapshot.Text) is not null;
     }
 
-    /// <summary>
-    /// Opens a mailto link to the item's address with the system's default mail app; pastes nothing.
-    /// </summary>
-    /// <param name="item">The chosen item.</param>
+    /// <summary>Opens a new email to the item's address with the system's default e-mail app; pastes nothing.</summary>
+    /// <param name="item">The item holding the address.</param>
     /// <param name="context">The context giving access to the launcher.</param>
-    /// <param name="cancellationToken">Cancels the action.</param>
+    /// <param name="cancellationToken">A token to cancel the action.</param>
     /// <returns>A task that completes once the link has been handed to the system.</returns>
     public Task ExecuteAsync(ClipboardItem item, ActionContext context, CancellationToken cancellationToken = default)
     {
@@ -79,10 +71,11 @@ public sealed class WriteEmailAction : IClipboardAction
     }
 
     /// <summary>
-    /// Reads a single email address from text that holds it and nothing else, optionally as a mailto link.
+    /// Gives the email address the text holds on its own, as written, ignoring surrounding white space
+    /// and a leading "mailto:" in any letter case; otherwise nothing.
     /// </summary>
-    /// <param name="text">The text to read.</param>
-    /// <returns>The address as written, or null when the text is not exactly one address.</returns>
+    /// <param name="text">The text to parse.</param>
+    /// <returns>The address, or null when the text is not one address and nothing else.</returns>
     public static string? ParseAddress(string? text)
     {
         if (text is null)
@@ -96,7 +89,7 @@ public sealed class WriteEmailAction : IClipboardAction
             candidate = candidate[MailtoPrefix.Length..];
         }
 
-        if (candidate.Length == 0 || candidate.Length > 254)
+        if (candidate.Length == 0 || candidate.Length > MaxAddressLength)
         {
             return null;
         }
@@ -109,12 +102,12 @@ public sealed class WriteEmailAction : IClipboardAction
 
         var local = candidate[..at];
         var domain = candidate[(at + 1)..];
-        return IsLocalPart(local) && IsDomain(domain) ? candidate : null;
+        return IsValidLocalPart(local) && IsValidDomain(domain) ? candidate : null;
     }
 
-    private static bool IsLocalPart(string local)
+    private static bool IsValidLocalPart(string local)
     {
-        if (local.Length < 1 || local.Length > 64)
+        if (local.Length < 1 || local.Length > MaxLocalPartLength)
         {
             return false;
         }
@@ -135,10 +128,7 @@ public sealed class WriteEmailAction : IClipboardAction
         return true;
     }
 
-    private static bool IsLocalSymbol(Rune rune) =>
-        rune.Value is '.' or '_' or '%' or '+' or '-' or '\'';
-
-    private static bool IsDomain(string domain)
+    private static bool IsValidDomain(string domain)
     {
         var labels = domain.Split('.');
         if (labels.Length < 2)
@@ -162,9 +152,8 @@ public sealed class WriteEmailAction : IClipboardAction
             }
         }
 
-        var last = labels[^1];
         var letters = 0;
-        foreach (var rune in last.EnumerateRunes())
+        foreach (var rune in labels[^1].EnumerateRunes())
         {
             if (!Rune.IsLetter(rune))
             {
@@ -178,5 +167,8 @@ public sealed class WriteEmailAction : IClipboardAction
     }
 
     private static bool IsLetterOrDigit(Rune rune) =>
-        Rune.IsLetter(rune) || (rune.IsAscii && char.IsAsciiDigit((char)rune.Value));
+        Rune.IsLetter(rune) || (rune.Value >= '0' && rune.Value <= '9');
+
+    private static bool IsLocalSymbol(Rune rune) =>
+        rune.Value is '.' or '_' or '%' or '+' or '-' or '\'';
 }
