@@ -263,6 +263,8 @@ async function resetApp(slot: Slot, keep = false) {
   startTray(slot);
   const state = join(slot.dir, "state");
   if (!keep) rmSync(state, { recursive: true, force: true });
+  // A new session starts with an empty clipboard: what a tool's xclip still offers from the last session goes too.
+  if (!keep) sh(`for p in $(pgrep -x xclip); do tr '\\0' '\\n' </proc/$p/environ 2>/dev/null | grep -qx "DISPLAY=${slot.display}" && kill $p; done; true`, {});
   mkdirSync(state, { recursive: true });
   const env = { ...slot.env, AIL_STATE: state, AIL_OPENED: join(state, "opened.txt"), AIL_DISPLAY: slot.display, PATH: `${join(import.meta.dir, "bin")}:${process.env.PATH}` };
   slot.app = bg("sh", ["-c", config.app.start], env, join(slot.dir, "app.log"));
