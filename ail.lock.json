@@ -68,11 +68,13 @@
       "by": "claude-code"
     },
     "ConvertTimestamp": {
-      "hash": "e9c0afa56093b1b29d02e56479ff751a4b449f7129c2d4f1a3531d67741a2037",
+      "hash": "0698f221802ea85b00d7aaf1cc1e4800cb6a0ca082a6122eb1473771de2094f1",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/convert-timestamp/ConvertTimestamp.cs": "f867f2b846e21a3a3a18fe8d48cba915f15185b5fde1b7f521b405698a0ebf3e"
+        "src/Shapeshifter.Core/Ail/actions/convert-timestamp/ConvertTimestamp.cs": "355a221edd4ad78b869fd976d297ccd1643fba2cea3769c347192e1d1734e4f9"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "0820f5a3bcee455491a872bef7f764f59580f1d576ad09244a19d30e57a700d5",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "CopySource": {
       "hash": "53bf108c6933bc5187ec4d42ac8facc0c8199c8db8f5c02d863dc8db55ed2171",
