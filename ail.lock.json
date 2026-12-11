@@ -31,9 +31,9 @@
       "spec": "326592f09df00a08e05eb733b10580d536e0f349a7ed31a3471a33db983bd0e9"
     },
     "Catbox": {
-      "hash": "0ef1f0fbbda2fd4d7dc2633bda17aa30468de768a5941d8a865c003f27d7af09",
+      "hash": "ec9f5a03ed2c5a1217d5b3390f0090ebce13d6ab85c23fbc7d04c010fb6338dc",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/catbox/Catbox.cs": "115c3fbb1beb93339c7d34a492179037f2a94af770c978ab3be044dce68f22da"
+        "src/Shapeshifter.Core/Ail/actions/catbox/Catbox.cs": "dc9c9f6311db6ba868180d3d47b17a5c430556521e1f91bf9f4bbfff22b4b159"
       },
       "by": "claude-code",
       "intent": "64eb9a90217555ecefb3a4e025fb83307f108245ca5368e3c3e7ee2c11ff751d",
@@ -91,7 +91,7 @@
       "adopted": true
     },
     "DecodeBase64": {
-      "hash": "fa1fcc6e076d3398f97593c32d4099b2c4b16d900fe7e23d282daee24fd7f2dc",
+      "hash": "e6e76a97670073a03ca7e6e15a39473c07aaad9aac0c9b1693bfe4ff79a15da1",
       "files": {
         "src/Shapeshifter.Core/Ail/actions/decode-base64/DecodeBase64.cs": "684e3aaacdf0b5cdc3b322e0830be388e030a53071ef84f6251a839afee0bdd0"
       },
@@ -156,7 +156,7 @@
       "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "PasteAsMarkdown": {
-      "hash": "935a39e1211c4a9858cff3ee39ade776d80ff91131a7fe19696db6a09ddaf6ca",
+      "hash": "5747ae361d5b9649483cfb77ca58b186bd73b29096d424b5601c07c631f52ac4",
       "files": {
         "src/Shapeshifter.Core/Ail/actions/paste-as-markdown/PasteAsMarkdown.cs": "fd0c5efe66b415449b50609a29140fbf6f660eaef44adf152f0f2e86fe92bd32"
       },
@@ -210,7 +210,7 @@
       "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "PasteTrimmed": {
-      "hash": "36f0eb9a2e081a65f6a724f88ad440e07f5523072692fe2dc5cf87e834d60a4e",
+      "hash": "f8eb580d540f836a06c6b19b2fc5e0667538c7ea6bbd25f6909ed61e13391c91",
       "files": {
         "src/Shapeshifter.Core/Ail/actions/paste-trimmed/PasteTrimmed.cs": "86e1a53f348ef8ca34e9c03308413da983a7713647ca8b8a6056b31bd718a3d2"
       },
@@ -263,7 +263,7 @@
       "spec": "36c27dad4484195438bce2746ae353a0f0ba2d9e094de7b6b913ee090d6dfa5e"
     },
     "ReformatJson": {
-      "hash": "565c648776d502067056dcfcae3d248a21a0dfdf72f8cf00e3a1aff8643cdd11",
+      "hash": "b4b5f2f7ffbcb9cfbf2c553c540d3abc7c2c72a3f06b55edd618899647ac2f59",
       "files": {
         "src/Shapeshifter.Core/Ail/actions/reformat-json/ReformatJson.cs": "9a507835113ff83dcb0059be1b614698ceb6bc20653ebe04f8481101cd94145e"
       },
@@ -376,7 +376,7 @@
       "by": "claude-code"
     },
     "UrlDecode": {
-      "hash": "689bc6c4a9f480c7ca15f45afc254eb9b5b7861a1c2a16731da9eb0ceae64529",
+      "hash": "6a3fb4055b2c7eea54bfe0c06ebb91b0a72a18e41d9e4287c64c29db804e8261",
       "files": {
         "src/Shapeshifter.Core/Ail/actions/url-decode/UrlDecode.cs": "e1c8c0e992ef44591fc1a4b7d0e0eb536a1b49cedb16027ede6453a1823dbd43"
       },

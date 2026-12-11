@@ -1,12 +1,14 @@
-// ail-derived-from: PasteResult@9ce7213b27827370
+// ail-derived-from: PasteResult@af23e4c79ca5f979
 using System.Globalization;
+using System.Threading.Tasks;
+using Shapeshifter.Core.Ail;
 using Shapeshifter.Core.Clipboard;
 using Shapeshifter.Core.Tests.Actions;
 using Xunit;
 
 namespace Shapeshifter.Core.Ail.Tests;
 
-/// <summary>Derived checks for the PasteResult node's examples.</summary>
+/// <summary>Derived checks for the PasteResult node: its examples.</summary>
 public sealed class PasteResultTests
 {
     /// <summary>Calculate("12*7+3") gives "87".</summary>
@@ -49,11 +51,11 @@ public sealed class PasteResultTests
     [Fact(DisplayName = "example 10: Calculate(\"10 - 3\") => \"7\"")]
     public void Example10() => Assert.Equal("7", PasteResultAction.Calculate("10 - 3"));
 
-    /// <summary>Calculate("10-3") gives nothing: digits joined by one - without spaces.</summary>
+    /// <summary>Calculate("10-3") gives nothing.</summary>
     [Fact(DisplayName = "example 11: Calculate(\"10-3\") => nothing; digits joined by one - without spaces, like a phone number")]
     public void Example11() => Assert.Null(PasteResultAction.Calculate("10-3"));
 
-    /// <summary>Calculate("2026-11-26") gives nothing: a date.</summary>
+    /// <summary>Calculate("2026-11-26") gives nothing.</summary>
     [Fact(DisplayName = "example 12: Calculate(\"2026-11-26\") => nothing; a date")]
     public void Example12() => Assert.Null(PasteResultAction.Calculate("2026-11-26"));
 
@@ -61,19 +63,19 @@ public sealed class PasteResultTests
     [Fact(DisplayName = "example 13: Calculate(\"12/05\") => nothing")]
     public void Example13() => Assert.Null(PasteResultAction.Calculate("12/05"));
 
-    /// <summary>Calculate("1.2.3") gives nothing: a version.</summary>
+    /// <summary>Calculate("1.2.3") gives nothing.</summary>
     [Fact(DisplayName = "example 14: Calculate(\"1.2.3\") => nothing; a version")]
     public void Example14() => Assert.Null(PasteResultAction.Calculate("1.2.3"));
 
-    /// <summary>Calculate("42") gives nothing: no operator.</summary>
+    /// <summary>Calculate("42") gives nothing.</summary>
     [Fact(DisplayName = "example 15: Calculate(\"42\") => nothing; no operator")]
     public void Example15() => Assert.Null(PasteResultAction.Calculate("42"));
 
-    /// <summary>Calculate("1 / 0") gives nothing: not a finite number.</summary>
+    /// <summary>Calculate("1 / 0") gives nothing.</summary>
     [Fact(DisplayName = "example 16: Calculate(\"1 / 0\") => nothing; not a finite number")]
     public void Example16() => Assert.Null(PasteResultAction.Calculate("1 / 0"));
 
-    /// <summary>Calculate("99999999999 * 99999999999") gives nothing: too large.</summary>
+    /// <summary>Calculate("99999999999 * 99999999999") gives nothing.</summary>
     [Fact(DisplayName = "example 17: Calculate(\"99999999999 * 99999999999\") => nothing; too large for a long, so NCalc throws")]
     public void Example17() => Assert.Null(PasteResultAction.Calculate("99999999999 * 99999999999"));
 
@@ -81,28 +83,28 @@ public sealed class PasteResultTests
     [Fact(DisplayName = "example 18: Calculate(\"2 ^ 0.5\") => \"1.4142135624\"")]
     public void Example18() => Assert.Equal("1.4142135624", PasteResultAction.Calculate("2 ^ 0.5"));
 
-    /// <summary>Calculate("2 + x") gives nothing: a letter.</summary>
+    /// <summary>Calculate("2 + x") gives nothing.</summary>
     [Fact(DisplayName = "example 19: Calculate(\"2 + x\") => nothing; a letter")]
     public void Example19() => Assert.Null(PasteResultAction.Calculate("2 + x"));
 
-    /// <summary>Calculate("(1 + 2") gives nothing: NCalc cannot read it.</summary>
+    /// <summary>Calculate("(1 + 2") gives nothing.</summary>
     [Fact(DisplayName = "example 20: Calculate(\"(1 + 2\") => nothing; NCalc cannot read it")]
     public void Example20() => Assert.Null(PasteResultAction.Calculate("(1 + 2"));
 
-    /// <summary>Calculate("Sqrt(4)") gives nothing: functions are not read.</summary>
+    /// <summary>Calculate("Sqrt(4)") gives nothing.</summary>
     [Fact(DisplayName = "example 21: Calculate(\"Sqrt(4)\") => nothing; functions are not read")]
     public void Example21() => Assert.Null(PasteResultAction.Calculate("Sqrt(4)"));
 
-    /// <summary>CanExecute is true for text "12*7+3" and the description shows the result.</summary>
+    /// <summary>The action is offered for "12*7+3" and its description shows the result.</summary>
     [Fact(DisplayName = "example 22: CanExecute(text \"12*7+3\") => true;  GetDescription => \"Calculates this and pastes 87.\"")]
     public void Example22()
     {
-        var previous = CultureInfo.CurrentUICulture;
+        var previousUiCulture = CultureInfo.CurrentUICulture;
         var previousCulture = CultureInfo.CurrentCulture;
         try
         {
-            CultureInfo.CurrentUICulture = CultureInfo.InvariantCulture;
-            CultureInfo.CurrentCulture = CultureInfo.InvariantCulture;
+            CultureInfo.CurrentUICulture = new CultureInfo("en-US");
+            CultureInfo.CurrentCulture = new CultureInfo("en-US");
             using var harness = new ActionTestHarness();
             var item = harness.AddToHistory(new ClipboardSnapshot { Text = "12*7+3" });
             var action = new PasteResultAction();
@@ -112,18 +114,18 @@ public sealed class PasteResultTests
         }
         finally
         {
-            CultureInfo.CurrentUICulture = previous;
+            CultureInfo.CurrentUICulture = previousUiCulture;
             CultureInfo.CurrentCulture = previousCulture;
         }
     }
 
-    /// <summary>ExecuteAsync on text "12*7+3" pastes "87" and leaves the history unchanged.</summary>
+    /// <summary>Executing the action on "12*7+3" pastes "87" and leaves the history unchanged.</summary>
     [Fact(DisplayName = "example 23: ExecuteAsync(text \"12*7+3\") => pastes { Text: \"87\" }; the history is unchanged")]
     public async Task Example23()
     {
         using var harness = new ActionTestHarness();
         var item = harness.AddToHistory(new ClipboardSnapshot { Text = "12*7+3" });
-        var idsBefore = harness.History.Items.Select(i => i.Id).ToArray();
+        var countBefore = harness.History.Items.Count;
         var action = new PasteResultAction();
 
         await action.ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
@@ -131,6 +133,7 @@ public sealed class PasteResultTests
         var written = Assert.Single(harness.Backend.Writes);
         Assert.Equal("87", written.Text);
         Assert.Equal(1, harness.Paste.Calls);
-        Assert.Equal(idsBefore, harness.History.Items.Select(i => i.Id).ToArray());
+        Assert.Equal(countBefore, harness.History.Items.Count);
+        Assert.Equal(item.Id, harness.History.Items[0].Id);
     }
 }

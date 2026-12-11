@@ -28,14 +28,14 @@ public static class Catbox
     /// <param name="data">The file's contents.</param>
     /// <param name="fileName">The name the file is sent under.</param>
     /// <param name="mediaType">The file's content type, sent exactly as given.</param>
-    /// <param name="cancellation">Cancels the upload.</param>
+    /// <param name="cancellationToken">Cancels the upload.</param>
     /// <returns>The public link to the uploaded file.</returns>
     public static async Task<string> UploadAsync(
         HttpClient http,
         byte[] data,
         string fileName,
         string mediaType,
-        CancellationToken cancellation)
+        CancellationToken cancellationToken)
     {
         ArgumentNullException.ThrowIfNull(http);
         ArgumentNullException.ThrowIfNull(data);
@@ -47,7 +47,7 @@ public static class Catbox
             throw new InvalidOperationException("The file is larger than the 200 MB Catbox accepts.");
         }
 
-        using var timeout = CancellationTokenSource.CreateLinkedTokenSource(cancellation);
+        using var timeout = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
         timeout.CancelAfter(Timeout);
 
         using var form = new MultipartFormDataContent();
