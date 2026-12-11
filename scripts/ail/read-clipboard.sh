@@ -17,7 +17,7 @@ if grep -qw "text/uri-list" <<<"$targets"; then
       image/*) echo "  Picture: $(identify -format '%wx%h %m' "$path[0]" 2>/dev/null)" ;;
       application/zip) echo "  Zip holding: $(unzip -Z1 "$path" 2>/dev/null | head -20 | tr '\n' ' ')" ;;
     esac
-  done < <(xclip -selection clipboard -o -t text/uri-list 2>/dev/null)
+  done < <(xclip -selection clipboard -o -t text/uri-list 2>/dev/null; echo)
 fi
 for t in image/png image/jpeg image/bmp; do
   if grep -qw "$t" <<<"$targets"; then

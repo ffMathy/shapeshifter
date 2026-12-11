@@ -42,6 +42,14 @@
       "help": "The text editor copies text marked as a password manager's secret"
     },
     {
+      "name": "Copy text and point at the notification",
+      "inputs": [
+        "Text"
+      ],
+      "run": "scripts/ail/point-at-notification.sh \"$INPUT1\"",
+      "help": "The text editor copies the text, and the pointer moves onto the Copied notification as soon as it shows; says whether it was still there 0.5 s later"
+    },
+    {
       "name": "Copy a picture",
       "inputs": [
         "Width in pixels (empty: 4)",
@@ -86,6 +94,16 @@
       "help": "Saves a text file in the files folder"
     },
     {
+      "name": "Save a file in a folder",
+      "inputs": [
+        "Folder, such as /tmp/files",
+        "File name",
+        "Contents"
+      ],
+      "run": "mkdir -p \"$INPUT1\" && printf '%s' \"$INPUT3\" >\"$INPUT1/$INPUT2\" && echo \"saved $INPUT1/$INPUT2\"",
+      "help": "Saves a text file in any folder; Copy files with a full path copies it from there"
+    },
+    {
       "name": "Save a picture file",
       "inputs": [
         "File name, such as red.png",
@@ -106,10 +124,10 @@
     {
       "name": "Copy files",
       "inputs": [
-        "File names, separated by spaces"
+        "File names of the files folder, or full paths, separated by spaces"
       ],
-      "run": "cd \"$AIL_STATE/files\" && for f in $INPUT1; do [ -e \"$f\" ] || { echo \"there is no $f in the files folder: save it first with Save a file or Save a picture file\" >&2; exit 1; }; done && l=$(for f in $INPUT1; do printf 'file://%s/%s\\r\\n' \"$PWD\" \"$f\"; done) && t=$(mktemp) && printf '%s' \"$l\" >\"$t\" && exec xclip -selection clipboard -t text/uri-list -i \"$t\" </dev/null >/dev/null 2>&1",
-      "help": "The file manager copies files of the files folder"
+      "run": "cd \"$AIL_STATE/files\" && for f in $INPUT1; do [ -e \"$f\" ] || { echo \"there is no $f: save it first with a Save tool\" >&2; exit 1; }; done && l=$(for f in $INPUT1; do case $f in /*) p=$f ;; *) p=$PWD/$f ;; esac; printf 'file://%s\\r\\n' \"$p\"; done) && t=$(mktemp) && printf '%s' \"$l\" >\"$t\" && exec xclip -selection clipboard -t text/uri-list -i \"$t\" </dev/null >/dev/null 2>&1",
+      "help": "The file manager copies files: names in the files folder, or full paths"
     },
     {
       "name": "Title the text editor's window",
@@ -134,7 +152,7 @@
     {
       "name": "Open a terminal",
       "inputs": [],
-      "run": "(xterm -title Terminal -geometry 60x12+700+40 </dev/null >/dev/null 2>&1 &) && sleep 1 && w=$(xdotool search --sync --name '^Terminal$' | head -1) && xdotool windowactivate --sync \"$w\" && echo \"a terminal (another app, XTerm) is open and focused\"",
+      "run": "(xterm -T Terminal -xrm 'XTerm*allowTitleOps: false' -geometry 60x12+700+40 -e sh </dev/null >/dev/null 2>&1 &) && for i in $(seq 50); do w=$(xdotool search --onlyvisible --name '^Terminal$' | head -1); [ -n \"$w\" ] && break; sleep 0.1; done && [ -n \"$w\" ] && xdotool windowactivate --sync \"$w\" && echo \"a terminal (another app, XTerm) is open and focused\"",
       "help": "Opens a terminal, a second app to copy in or paste into, and brings it to the front focused"
     },
     {
@@ -148,6 +166,12 @@
       "inputs": [],
       "run": "scripts/ail/read-clipboard.sh",
       "help": "Shows the clipboard's formats, its text, a picture's size, and each copied file's path, size and contents"
+    },
+    {
+      "name": "List Shapeshifter's data folder",
+      "inputs": [],
+      "run": "cd \"$AIL_STATE/home\" && find . -mindepth 1 | sort | head -80 | while read -r f; do if [ -f \"$f\" ]; then echo \"$f ($(stat -c %s \"$f\") bytes)\"; else echo \"$f/\"; fi; done; true",
+      "help": "Lists the folders and files in Shapeshifter's data folder (its settings and a saved history), as a file manager shows them"
     },
     {
       "name": "Set the screen size",
