@@ -1,12 +1,16 @@
-// ail-derived-from: UploadImage@90c8926ed488a753
+// ail-derived-from: UploadImage@bea0b87e72ec7640
 using System.Globalization;
 using System.Net;
+using System.Net.Http;
+using Shapeshifter.Core.Actions;
+using Shapeshifter.Core.Ail;
 using Shapeshifter.Core.Clipboard;
 using Shapeshifter.Core.Tests.Actions;
+using Xunit;
 
 namespace Shapeshifter.Core.Ail.Tests;
 
-/// <summary>Derived checks for the UploadImage node: the Upload image action.</summary>
+/// <summary>Derived checks for the UploadImage node's examples.</summary>
 public sealed class UploadImageTests
 {
     private const string Link = "https://files.catbox.moe/abc123.png";
@@ -16,6 +20,7 @@ public sealed class UploadImageTests
         0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A,
         0x00, 0x00, 0x00, 0x0D, 0x49, 0x48, 0x44, 0x52,
         0x00, 0x00, 0x00, 0x01, 0x00, 0x00, 0x00, 0x01,
+        0x08, 0x06, 0x00, 0x00, 0x00,
     ];
 
     private static readonly byte[] JpegBytes =
@@ -25,42 +30,58 @@ public sealed class UploadImageTests
         0x00, 0x01, 0x00, 0x00, 0xFF, 0xD9,
     ];
 
+    private static HttpResponseMessage Answer(HttpStatusCode status, string body) =>
+        new(status) { Content = new StringContent(body) };
+
+    private static (string? FileName, string? MediaType) ReadUploadedFile(HttpRequestMessage request)
+    {
+        var multipart = Assert.IsAssignableFrom<MultipartContent>(request.Content);
+        foreach (var part in multipart)
+        {
+            var disposition = part.Headers.ContentDisposition;
+            if (disposition?.Name?.Trim('"') == "fileToUpload")
+            {
+                return (disposition.FileNameStar ?? disposition.FileName?.Trim('"'), part.Headers.ContentType?.ToString());
+            }
+        }
+
+        return (null, null);
+    }
+
     [Fact(DisplayName = "example 1: ExecuteAsync(PNG captured 2026-11-20 13:05:09 local) => uploads \"Image 2026-11-20 13.05.09.png\" as image/png")]
-    public async Task Example1UploadsPngNamedAfterLocalCaptureTime()
+    public async Task Example1()
     {
         using var harness = new ActionTestHarness();
+        var item = harness.AddToHistory(new ClipboardSnapshot { Image = PngBytes });
+        item.CapturedAt = new DateTimeOffset(new DateTime(2026, 11, 20, 13, 5, 9, DateTimeKind.Local));
         string? fileName = null;
         string? mediaType = null;
         harness.Handler.Respond = request =>
         {
-            (fileName, mediaType) = ReadFilePart(request);
+            (fileName, mediaType) = ReadUploadedFile(request);
             return Answer(HttpStatusCode.OK, Link);
         };
-        var item = harness.AddToHistory(new ClipboardSnapshot { Image = PngBytes });
-        item.CapturedAt = new DateTimeOffset(new DateTime(2026, 11, 20, 13, 5, 9, DateTimeKind.Local));
-        var action = new UploadImageAction();
 
-        await action.ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
+        await new UploadImageAction().ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
 
         Assert.Equal("Image 2026-11-20 13.05.09.png", fileName);
         Assert.Equal("image/png", mediaType);
     }
 
     [Fact(DisplayName = "example 2: ExecuteAsync(JPEG image) => uploads \"Image <time>.jpg\" as image/jpeg")]
-    public async Task Example2UploadsJpegWithJpgExtension()
+    public async Task Example2()
     {
         using var harness = new ActionTestHarness();
+        var item = harness.AddToHistory(new ClipboardSnapshot { Image = JpegBytes });
         string? fileName = null;
         string? mediaType = null;
         harness.Handler.Respond = request =>
         {
-            (fileName, mediaType) = ReadFilePart(request);
+            (fileName, mediaType) = ReadUploadedFile(request);
             return Answer(HttpStatusCode.OK, "https://files.catbox.moe/abc123.jpg");
         };
-        var item = harness.AddToHistory(new ClipboardSnapshot { Image = JpegBytes });
-        var action = new UploadImageAction();
 
-        await action.ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
+        await new UploadImageAction().ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
 
         var time = item.CapturedAt.ToLocalTime().ToString("yyyy-MM-dd HH.mm.ss", CultureInfo.InvariantCulture);
         Assert.Equal($"Image {time}.jpg", fileName);
@@ -68,28 +89,29 @@ public sealed class UploadImageTests
     }
 
     [Fact(DisplayName = "example 3: Catbox answers 200 \"https://files.catbox.moe/abc123.png\" => pastes the text \"https://files.catbox.moe/abc123.png\", and adds it to the history as its newest item")]
-    public async Task Example3PastesLinkAndAddsItToHistory()
+    public async Task Example3()
     {
         using var harness = new ActionTestHarness();
-        harness.Handler.Respond = _ => Answer(HttpStatusCode.OK, Link);
         var item = harness.AddToHistory(new ClipboardSnapshot { Image = PngBytes });
-        var action = new UploadImageAction();
+        harness.Handler.Respond = _ => Answer(HttpStatusCode.OK, Link);
 
-        await action.ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
+        await new UploadImageAction().ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
 
-        Assert.Single(harness.Backend.Writes);
-        Assert.Equal(Link, harness.Backend.Writes[0].Text);
-        Assert.Null(harness.Backend.Writes[0].Image);
+        var written = Assert.Single(harness.Backend.Writes);
+        Assert.Equal(Link, written.Text);
+        Assert.Null(written.Image);
+        Assert.Empty(written.Files);
         Assert.Equal(1, harness.Paste.Calls);
         Assert.Equal(Link, harness.History.Items[0].Snapshot.Text);
+        Assert.Null(harness.History.Items[0].Snapshot.Image);
     }
 
     [Fact(DisplayName = "example 4: ExecuteAsync(the same item again) => no second upload; the link remembered for that item is pasted again")]
-    public async Task Example4SameItemAgainPastesRememberedLink()
+    public async Task Example4()
     {
         using var harness = new ActionTestHarness();
-        harness.Handler.Respond = _ => Answer(HttpStatusCode.OK, Link);
         var item = harness.AddToHistory(new ClipboardSnapshot { Image = PngBytes });
+        harness.Handler.Respond = _ => Answer(HttpStatusCode.OK, Link);
         var action = new UploadImageAction();
 
         await action.ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
@@ -102,7 +124,7 @@ public sealed class UploadImageTests
     }
 
     [Fact(DisplayName = "example 5: CanExecute(text \"hello\") => false;  CanExecute(empty image) => false")]
-    public void Example5CannotExecuteOnTextOrEmptyImage()
+    public void Example5()
     {
         using var harness = new ActionTestHarness();
         var text = harness.AddToHistory(new ClipboardSnapshot { Text = "hello" });
@@ -114,45 +136,18 @@ public sealed class UploadImageTests
     }
 
     [Fact(DisplayName = "example 6: Catbox answers 412 \"File too large\" => HttpRequestException; nothing pasted, nothing added to the history")]
-    public async Task Example6RefusedUploadPastesNothing()
+    public async Task Example6()
     {
         using var harness = new ActionTestHarness();
-        harness.Handler.Respond = _ => Answer(HttpStatusCode.PreconditionFailed, "File too large");
         var item = harness.AddToHistory(new ClipboardSnapshot { Image = PngBytes });
-        var historyCount = harness.History.Items.Count;
-        var action = new UploadImageAction();
+        harness.Handler.Respond = _ => Answer(HttpStatusCode.PreconditionFailed, "File too large");
 
         await Assert.ThrowsAsync<HttpRequestException>(
-            () => action.ExecuteAsync(item, harness.Context, ActionTestHarness.Ct));
+            () => new UploadImageAction().ExecuteAsync(item, harness.Context, ActionTestHarness.Ct));
 
         Assert.Empty(harness.Backend.Writes);
         Assert.Equal(0, harness.Paste.Calls);
-        Assert.Equal(historyCount, harness.History.Items.Count);
+        var only = Assert.Single(harness.History.Items);
+        Assert.Equal(item.Id, only.Id);
     }
-
-    private static HttpResponseMessage Answer(HttpStatusCode status, string body) =>
-        new(status) { Content = new StringContent(body) };
-
-    private static (string? FileName, string? MediaType) ReadFilePart(HttpRequestMessage request)
-    {
-        if (request.Content is not MultipartFormDataContent form)
-        {
-            return (null, null);
-        }
-
-        foreach (var part in form)
-        {
-            var disposition = part.Headers.ContentDisposition;
-            if (disposition is null || Unquote(disposition.Name) != "fileToUpload")
-            {
-                continue;
-            }
-
-            return (Unquote(disposition.FileNameStar ?? disposition.FileName), part.Headers.ContentType?.MediaType);
-        }
-
-        return (null, null);
-    }
-
-    private static string? Unquote(string? value) => value?.Trim('"');
 }

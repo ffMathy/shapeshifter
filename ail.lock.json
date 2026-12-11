@@ -9,12 +9,11 @@
       "spec": "269d23358b7b4d7f0f0e1d6cd9e3ddad1678aedeb5ae6be011e5feb5e7bf7e0c"
     },
     "ActionCatalog": {
-      "hash": "06733455d81f435c07e3e8f9f251b25fe0806273e2a6cb5fefaeb34c334927bd",
-      "spec": "4112694dcf151b1841dc6612821a3c54780d31f69ef6c215cfe4e7af738ef0ce",
+      "hash": "1615bc2d8b41bc034d368fae348b02b19ae0e773574b9a6db275f2172defec57",
+      "spec": "066b1988f668740f7a1649dd9de21887f98645df475413dcb8e7149c956403c1",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "intent": "854db33c2c30b038beb17a57164ac841a6cb66e7612cb9cd0c3a830311b8276b"
+      "adopted": true
     },
     "AutoUpdate": {
       "hash": "1d6cfb0a71fdf5cba26792252cea46084c55a39a47466cd697c0be9101ec148d",
@@ -102,9 +101,9 @@
       "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "ExtractZip": {
-      "hash": "b0dc0d2dd13d6f2d2b424e4ff4f54aca9cf60f00da14c1d0712187cb340b7b93",
+      "hash": "2bd31295e44bf436eb9dd92d954f2c711fe67fe5928d4daf28ca6b6b9813df3c",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/extract-zip/ExtractZip.cs": "0eb159dd9017c57999e71b52ee39c0d4f0f34f92f8dc2094491af7f9c7db136f"
+        "src/Shapeshifter.Core/Ail/actions/extract-zip/ExtractZip.cs": "ad32f43aa9ccd088e5ccd3b940485905fc1574af5e2a54902ba13905c78daf0c"
       },
       "by": "claude-code",
       "intent": "a48ac451e4e641b57f566363c7c395b221184c934399be2e0bc0dab65c085d7a",
@@ -120,12 +119,11 @@
       "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "GeneralActions": {
-      "hash": "5f50aa8046bc5c6e25aa20203a46a8f781820f90e5dba2a39dd5b343da715dad",
-      "spec": "ca140ab96ec7678e525b5f5112dbb33f5653841bd3875474e404dd7069899381",
+      "hash": "0e113d0057ceece0f3b6471df4399f1b78636ddd7be91ce717ea22eb5598213d",
+      "spec": "01b4d2610b1753c836f4f80754a95636d4231fb73087d38455ca779ede098ef2",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "intent": "bbb3c61343dd6b3aee7a19198c976d4cbfcdaeb44c25abaa72494427e86a8c12"
+      "adopted": true
     },
     "GestureRules": {
       "hash": "7ac840ff57932ad5ed92bb8db4acbdd9b87bf30f71830eddc905d4b210a2b7bd",
@@ -149,7 +147,7 @@
       "spec": "555fb7d2c4bc1e3f41c00e58d55b8073bed9140c61d3dade37309e5f3b31d61b"
     },
     "OpenQrLink": {
-      "hash": "1b1d321f8be3e4ecc3f7a69d61d51197639ec2af90c81e246ff1011d82873e7d",
+      "hash": "db55be09a1e86e9beef5dacccd249ca9556778c807850c4569020553ce7f4b9c",
       "files": {
         "src/Shapeshifter.Core/Ail/actions/open-qr-link/OpenQrLink.cs": "36f7c342b02605c1ca6b168cd1c1448df2bb077318664d1bfd46f02ea1e5fc16"
       },
@@ -167,7 +165,7 @@
       "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "PasteFileAsImage": {
-      "hash": "02200991c570f761f4ecc2bb23e222c321f8e80153c8b58373dec8a5bff2b018",
+      "hash": "89cd65ecb4da72c95d0e6e397aa892c32f2b7df8bcd432f66a142e09ee2ab493",
       "files": {
         "src/Shapeshifter.Core/Ail/actions/paste-file-as-image/PasteFileAsImage.cs": "2d6bc0808e4158a7c013c99d51b7ece6663daeb33e885627aa0b047394d1b22a"
       },
@@ -176,7 +174,7 @@
       "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "PasteFileContents": {
-      "hash": "c58e029233302a333685df27d8436b5fe5554a035c0bbbe4a860551abef40034",
+      "hash": "f1ea4de1246c3eb929c21f93c9b3d6608f14ae05c81aa6888d270615ab63f98f",
       "files": {
         "src/Shapeshifter.Core/Ail/actions/paste-file-contents/PasteFileContents.cs": "b9a1cc2fbfc98720828b04ab474f4e7f286a6eac46366172b5026f8b3b74ab67"
       },
@@ -185,7 +183,7 @@
       "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "PastePaths": {
-      "hash": "f792c12da013d3e0364a4116cf0bfe04134974d04ad3f7fbc3164462b49cc8b8",
+      "hash": "034c05c791f5294e668da38b710310a4ddcdd2a5ae0224bfbadf4daa1787ced1",
       "files": {
         "src/Shapeshifter.Core/Ail/actions/paste-paths/PastePaths.cs": "2f398b5da54f9800c20fea3f9770cc70834f5bc1b77283d5e649b11064f343bb"
       },
@@ -203,7 +201,7 @@
       "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "PasteSmallerImage": {
-      "hash": "2c15c7a4dd9d63270f5bba2eee4cb7b23a199219661ef00b409b8c47c2353fa4",
+      "hash": "70a57e676f0b31aec4da9999fa7e9fd5bbd1904d2df971a8b082209705b26b47",
       "files": {
         "src/Shapeshifter.Core/Ail/actions/paste-smaller-image/PasteSmallerImage.cs": "c4a3eab9707f629993659ea3d0447a4bf01472b78a7a06039af0426681d0aed9"
       },
@@ -221,7 +219,7 @@
       "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "PasteWithoutLocation": {
-      "hash": "66b4d0b6309c0a8e12a5d684bf5f4471f641cdefadbef3b6de5e6817bf7aa648",
+      "hash": "2856a88777e53100d63ae0ab240f766c2a7028a7d1d8e033248308fdda8e7b8a",
       "files": {
         "src/Shapeshifter.Core/Ail/actions/paste-without-location/PasteWithoutLocation.cs": "2533b280beb97779c6fe70db33ff18fe39660794671d7c5d223fafc952bc1e3c"
       },
@@ -332,7 +330,7 @@
       "spec": "3cf74aa3346e3daf368e8b9113bb94db22a7e444288b5595893cd782c9d9d8b0"
     },
     "ShowInFileManager": {
-      "hash": "794d8fdaf55c9b2cf9d0ee152105bc303e19c462679b41bb113692870e72b2d2",
+      "hash": "bf125623c5bd277d9d489ddb0e735565b397df83cefdd448450914ff65382ec1",
       "files": {
         "src/Shapeshifter.Core/Ail/actions/show-in-file-manager/ShowInFileManager.cs": "5cf089c97a9f58e091e4e83f1057c101e1cfefe21f8bfcc22522a6f508389ef9"
       },
@@ -355,14 +353,16 @@
       "spec": "0fadf5c33f1e1fe7a3d02c2301fccaf01ce01f252c1aea2c5650c2ee76b14a34"
     },
     "UploadFile": {
-      "hash": "867a6c050a78ebe0c6cc03d2460fb5b8737612d8ebb9e5c3553714a37092d639",
+      "hash": "259e111c8c9140b2b0033474dcddc705e893394cbfe41df942a97629cde92797",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/upload-file/UploadFile.cs": "0ac68b1fec76f4ca78d50c19247ba6ab6859782d317db51c2dd56e8a61f4ae2c"
+        "src/Shapeshifter.Core/Ail/actions/upload-file/UploadFile.cs": "a2c92e752ccdd6ca88d67da812230b50b1d5b3bd9429a6891e94fa8c715a6ef2"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "af75e6b9d61047f227bb718d23d2582c90787352fc3bb6a8f1b9717b8cfe0a9a",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "UploadImage": {
-      "hash": "191d4d52ae52e5748aef7159d4e05a25707ef3332f37298d3934f156c79c66fb",
+      "hash": "eceae2c14484e8b579ed04058cc14e82936baaed6f979063c717b485c038fb88",
       "files": {
         "src/Shapeshifter.Core/Ail/actions/upload-image/UploadImage.cs": "bce39eb06d35359d965babf1d412f13d8c20f5b0c41b18445f15264725d4a9f9"
       },
@@ -371,11 +371,13 @@
       "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "UploadText": {
-      "hash": "d5e178e8fe6cca3708ba77c8d4af958a7c4d3475c4edac1b102ea2b404444761",
+      "hash": "ba1ef11588b2db2785fed52da689cccb80f2cd7cd0af62c3b4137bc9aec662b2",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/upload-text/UploadText.cs": "869d4d7b41e4713fb997c2044ac801b3e6d5f4735e0189fc68ae41645568aecd"
+        "src/Shapeshifter.Core/Ail/actions/upload-text/UploadText.cs": "178b7afdd8a9aad67480a262d89fa9d8661b394c08699b676ae185facc11896e"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "ef72d0fccd372a6dc113e3106e7d51a51ace294071270d6a166ed8a84ad659c6",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "UrlDecode": {
       "hash": "6a3fb4055b2c7eea54bfe0c06ebb91b0a72a18e41d9e4287c64c29db804e8261",
@@ -405,7 +407,7 @@
       "key": "6c12ad2b2bcc8bbb1ec060c265d73b4813267a81f8e01cbb5e6f60ffbddca372"
     },
     "ActionContext": {
-      "key": "8e503a59ad8ff1bff33def2a7f1af83b46bbc6a73dce02f1ff67aa83d8399730"
+      "key": "110b3378c8d76782c6fa92f94a9706d2c7a124b9d17c221e3007fe9cd557e2fc"
     },
     "App": {
       "key": "de9f74d39f98a2bb8d82130c112ab1f25b38a3ab9e2fad30fa392e4f658f3d68"
@@ -416,11 +418,14 @@
     "CaptureRules": {
       "key": "b9dd29ee9c28e4a76f9df1e89739d3fcaa63e3110bc7d7e163f6b959aafdb963"
     },
+    "Catbox": {
+      "key": "2e23dd0b7e97569b81189e0b94679cb8a602019e66803c5a587e565873fd4c37"
+    },
     "ChangeSources": {
       "key": "d5ba14735fde123936c18d97a36ceae27df4f4f167c121041f6bebc4dc2b2478"
     },
     "ClipboardAction": {
-      "key": "50d079518cc9dcad1c91f7cb4c444ed399741652730aabe19aa1ca0bce5a4de9"
+      "key": "9386636d7983df13d8f20735584f1d7576e30b43e49a7b626175bc93658bfb6e"
     },
     "ClipboardFormats": {
       "key": "0d1dec6faef3c15ddae144ade2f3c85968d760ad0ae922a743b5134c6d8d15b6"
@@ -430,6 +435,12 @@
     },
     "CoachRules": {
       "key": "bda4ba7cee4a4510d426fddfecc725fc9274d47a2183b3efecfd28b631b554a9"
+    },
+    "ConvertColor": {
+      "key": "60aa5192e525b185d72d4cbd310a6a3809ca2039d17166abc8feb9db845a46f1"
+    },
+    "ConvertTimestamp": {
+      "key": "70d2120a03413a850eb7ac254d397bda3367d933e576346dbcf805d01db872a3"
     },
     "CopiedHtml": {
       "key": "7771b469cc4d1b63fea653a7d8b9751d28f721c2afabee155a4d82be50d398ad"
@@ -441,16 +452,16 @@
       "key": "5c0dac20cd343a362ec147313c19e34a1f0e571fefd3e8ad288f21cc1635f079"
     },
     "DecodeBase64": {
-      "key": "29f5c42d4c25ac919f59b48d7dd1042a4041205d311ce42f58df6df3057869f9"
+      "key": "ab6624fb9bc429231bc98d7aea4a642795f72611d14f7d0def014559e809aa4f"
     },
     "ExtractZip": {
-      "key": "2c364ae8d2166b330b46142574df14f97fce8aebf0d23b7a808e1c5946106bab"
+      "key": "ee6c747e4e85efa43b36f7b7ca96be1baf793b5badcd64cb96a9b8d7d5725e5e"
     },
     "FileManager": {
       "key": "cc9e1c48f7e5bd2c5667c4b319de4af6d637ce1fff6d23242ed96480b7245442"
     },
     "FilePath": {
-      "key": "9999d257372d3741ee306a3502c9bdb8e49b1d1851eef2ca0ca37d9e933ce1e8"
+      "key": "381ccdbf1f18f5a0c8ff3b38544843111107a0cc4d54381e3c85f7a28e0afc03"
     },
     "Foundation": {
       "key": "b101b44cd56c16a9d025175aa67ab9052055feff6b4c811ba9e002ebad42083f"
@@ -480,28 +491,34 @@
       "key": "e2b44d85f69b04e463b8251240a19b1f1e075d40ec5df565c2625b7781f6892f"
     },
     "NewContent": {
-      "key": "ecc858a44ab1ad4fb8eaed9a531525ec90d5182567302735ae757b0641f75f44"
+      "key": "a4742c55114443d36ce309a269e25cdc01ac6fadd755f1e2b0887a22ad4b4af6"
     },
     "OpenQrLink": {
-      "key": "de63ca29238cbd89084cbd1434d530b8d88de0b67f868d53cad93467f49e991f"
+      "key": "a42e377c9689be2a3cf0f5d6510eea73332bc1b1d3e64a2f9bdb090f47bb564e"
     },
     "PasteAsMarkdown": {
-      "key": "847556b51b74efaf07452f76343ae5b3919d7c82fc437364e6193cf7a90e1e9f"
+      "key": "a878f01d21b1606d67694f0bf6bfea31a40a716b93f381392d2333b30aa3ee4a"
     },
     "PasteFileAsImage": {
-      "key": "c3ff70b06ac5a93bc6327ebf10030931ddc05eb883d432fd2f1f6856b078c97e"
+      "key": "fb1710e28977d957e54dc951bf15548cc6d8f4a7a0ca19891734950891b52bed"
     },
     "PasteFileContents": {
-      "key": "5d06bf7e423873e9252cd31ab4d2d14c5b8cb5e37519c55c37e6ddb7e6e933d7"
+      "key": "4db10a6fddc5eecbb534a215849f16c273eb450203676a6a77cf8c6381eb5a0a"
+    },
+    "PastePaths": {
+      "key": "1019210ddb21cf8e05393bd655cb85c52036e1b04dae03ec2ca99e0956ba5a74"
+    },
+    "PasteResult": {
+      "key": "cdeec1a673fa953bb475567c94a095b48ea210e760c344abb3b9146dab86b5d8"
     },
     "PasteSmallerImage": {
-      "key": "7241b12004772dfb5df97cd9480ff12503d2575f5064a4517770e25778c2939d"
+      "key": "41c060071bdb2eea4bee04e7f313dd861525ca181b78aac3ce35a56ad923d647"
     },
     "PasteTrimmed": {
-      "key": "05de3c0864ba4c89186abc02e8ff1c2191c4ac2d1cb25ea1fdfb2e2341ae8f8f"
+      "key": "03a909f7bc979755dd292ea38b14ccf6fc390274548b1ed0f811854e30a18666"
     },
     "PasteWithoutLocation": {
-      "key": "52969d8250a218cc2062f0d14458430f6ffbc39f47839dcd9fce76c81fc1dfbe"
+      "key": "18251cff4da460bf08cbee12a9568f00c17ec43569aa5de814e73a7c2012c436"
     },
     "PlacementRules": {
       "key": "e786564bd3b91674b2f16a5aebc0a69c6629f3ab24deef34215ecd0292188ab2"
@@ -517,6 +534,9 @@
     },
     "ProblemReport": {
       "key": "12de96f46bf9e08e0b5f94b68e69d6a1dfd4857434bba5e6761ff9dcbb4fbc1f"
+    },
+    "ReformatJson": {
+      "key": "36daf3063dbe125fa6f5f6fc194d4aafdc4be7ca3936b827ea9ff57ea118f318"
     },
     "RelativeTime": {
       "key": "7788c85ee17999bb8b6e69336a4b29e234c30046b5b961b518ab28de69d0eca7"
@@ -534,7 +554,7 @@
       "key": "9634f97af78724c65022b57d920f19e7009f8f6f320b4ab32dc6b7c07ba6db38"
     },
     "SearchWeb": {
-      "key": "5afb3be0ddd9725097f1747303204a21e01a40fc340ef1ab07ef8f560df1e056"
+      "key": "f69bfb2ead7730783f5f87b15678921bfc99aaaa077ac7599871041c32b6846c"
     },
     "SelfInstall": {
       "key": "4a615e408c7d218aeb4e1e3f6188f8c56346b10d412ebed3ad2c4e86b5a4ee4d"
@@ -546,7 +566,7 @@
       "key": "a0578f6e66ef752711bab0d95cea91ed4c49660a2fd80e981eaf2cb75317eaa9"
     },
     "ShowInFileManager": {
-      "key": "bcb1268ad096731b32725c9c442fabe860bb086400da3507041f61433e967be2"
+      "key": "9c2f7548ef0e97921c4355ea2ed0adedef60a26e64d1504f2a6780c9c2b7648f"
     },
     "SingleInstance": {
       "key": "7ac99c8a5beeb3de7880168525f99e1d3571b9f3e5f63308484f7f3ee33cee25"
@@ -557,11 +577,20 @@
     "TempFolder": {
       "key": "71e6dd32fc2388fbf5313b97e90ac6feae3d92ba94d7d60b6755b6657306075b"
     },
+    "UploadFile": {
+      "key": "2502991cbd436412403553743aa955e46d2e6bb1fa51160774348c7189cf58be"
+    },
+    "UploadImage": {
+      "key": "621c33009737d0685d01c83c9188c216d5aeb52ce9a1db22f1973221383b293b"
+    },
+    "UploadText": {
+      "key": "91c8b341854fa0c0cb88e0af89595a42197bc1697ca4d1eb34dbc036eeb27ce9"
+    },
     "UrlDecode": {
-      "key": "2ccab3a57d0d18dc0ddc12d5769f42f9c309aea9964ae76d24468019356d698d"
+      "key": "a19336b9393d0e951ace6cc19d9b44288d08f8e19f01ec29250a93566bdc418e"
     },
     "WriteEmail": {
-      "key": "713a75d7c7735cf4f0cd1e1f0b4563dd7a4b30abd214c756e75caa8c8f3942d3"
+      "key": "f0f90887795f527ab01d96d6471d485353707669face577320ccbe7b8e64ae65"
     }
   }
 }

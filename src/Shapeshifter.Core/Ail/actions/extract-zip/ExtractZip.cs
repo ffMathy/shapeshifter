@@ -153,7 +153,7 @@ public sealed class ExtractZipAction : IClipboardAction
             ? destination
             : destination + Path.DirectorySeparatorChar;
 
-        using var archive = ZipFile.OpenRead(zip);
+        using var archive = OpenArchive(zip);
 
         long total = 0;
         foreach (var entry in archive.Entries)
@@ -178,5 +178,27 @@ public sealed class ExtractZipAction : IClipboardAction
         var entries = new List<string>(Directory.EnumerateFileSystemEntries(destination));
         entries.Sort(StringComparer.OrdinalIgnoreCase);
         return entries;
+    }
+
+    /// <summary>
+    /// Opens an archive for reading, reporting any failure to read it as invalid data.
+    /// </summary>
+    /// <param name="zip">The path of the archive.</param>
+    /// <returns>The opened archive.</returns>
+    /// <exception cref="InvalidDataException">The archive cannot be read.</exception>
+    private static ZipArchive OpenArchive(string zip)
+    {
+        try
+        {
+            return ZipFile.OpenRead(zip);
+        }
+        catch (IOException exception)
+        {
+            throw new InvalidDataException("The archive cannot be read.", exception);
+        }
+        catch (UnauthorizedAccessException exception)
+        {
+            throw new InvalidDataException("The archive cannot be read.", exception);
+        }
     }
 }

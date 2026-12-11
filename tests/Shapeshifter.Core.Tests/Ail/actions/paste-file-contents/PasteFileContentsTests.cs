@@ -1,180 +1,236 @@
-// ail-derived-from: PasteFileContents@d6bc5720da1ffc14
+// ail-derived-from: PasteFileContents@b3d9dca7d660a1ae
 using System.Text;
-using Shapeshifter.Core.Ail;
 using Shapeshifter.Core.Clipboard;
 using Shapeshifter.Core.Tests.Actions;
-using Xunit;
 
 namespace Shapeshifter.Core.Ail.Tests;
 
-/// <summary>Derived checks for the PasteFileContents node's examples.</summary>
+/// <summary>
+/// Derived checks for the PasteFileContents node: one test per example in its spec.
+/// </summary>
 public sealed class PasteFileContentsTests
 {
+    private static string WriteTempFile(byte[] bytes)
+    {
+        var path = Path.Combine(Path.GetTempPath(), $"ail-pfc-{Guid.NewGuid():N}.txt");
+        File.WriteAllBytes(path, bytes);
+        return path;
+    }
+
+    private static void DeleteQuietly(string path)
+    {
+        try
+        {
+            if (File.Exists(path))
+            {
+                File.Delete(path);
+            }
+        }
+        catch (IOException)
+        {
+        }
+    }
+
+    /// <summary>A UTF-8 file with line feeds is read unchanged.</summary>
     [Fact(DisplayName = "example 1: ReadText(a file holding the UTF-8 bytes of \"line one\\nline two\\n\") => \"line one\\nline two\\n\"")]
-    public void Example01ReadTextUtf8LinesUnchanged()
+    public void Example1Utf8TextUnchanged()
     {
-        using var dir = new TempDir();
-        var path = dir.WriteFile("lines.txt", new UTF8Encoding(false).GetBytes("line one\nline two\n"));
-
-        Assert.Equal("line one\nline two\n", PasteFileContentsAction.ReadText(path));
+        var path = WriteTempFile(Encoding.UTF8.GetBytes("line one\nline two\n"));
+        try
+        {
+            Assert.Equal("line one\nline two\n", PasteFileContentsAction.ReadText(path));
+        }
+        finally
+        {
+            DeleteQuietly(path);
+        }
     }
 
+    /// <summary>A UTF-8 byte order mark is dropped.</summary>
     [Fact(DisplayName = "example 2: ReadText(a file holding EF BB BF and then \"héllo\") => \"héllo\"")]
-    public void Example02ReadTextDropsUtf8ByteOrderMark()
+    public void Example2Utf8BomDropped()
     {
-        using var dir = new TempDir();
-        byte[] bom = [0xEF, 0xBB, 0xBF];
-        byte[] bytes = [.. bom, .. new UTF8Encoding(false).GetBytes("héllo")];
-        var path = dir.WriteFile("bom.txt", bytes);
-
-        Assert.Equal("héllo", PasteFileContentsAction.ReadText(path));
+        byte[] bytes = [0xEF, 0xBB, 0xBF, .. Encoding.UTF8.GetBytes("héllo")];
+        var path = WriteTempFile(bytes);
+        try
+        {
+            Assert.Equal("héllo", PasteFileContentsAction.ReadText(path));
+        }
+        finally
+        {
+            DeleteQuietly(path);
+        }
     }
 
+    /// <summary>A UTF-16 little endian byte order mark means UTF-16 little endian.</summary>
     [Fact(DisplayName = "example 3: ReadText(a file holding FF FE and then \"hi\" in UTF-16 little endian) => \"hi\"")]
-    public void Example03ReadTextUtf16LittleEndian()
+    public void Example3Utf16LittleEndian()
     {
-        using var dir = new TempDir();
-        var path = dir.WriteFile("utf16.txt", [0xFF, 0xFE, 0x68, 0x00, 0x69, 0x00]);
-
-        Assert.Equal("hi", PasteFileContentsAction.ReadText(path));
+        byte[] bytes = [0xFF, 0xFE, 0x68, 0x00, 0x69, 0x00];
+        var path = WriteTempFile(bytes);
+        try
+        {
+            Assert.Equal("hi", PasteFileContentsAction.ReadText(path));
+        }
+        finally
+        {
+            DeleteQuietly(path);
+        }
     }
 
+    /// <summary>A binary file gives nothing.</summary>
     [Fact(DisplayName = "example 4: ReadText(a file holding the bytes 89 50 4E 47 00 01, a PNG's start) => nothing")]
-    public void Example04ReadTextPngStartGivesNothing()
+    public void Example4BinaryGivesNothing()
     {
-        using var dir = new TempDir();
-        var path = dir.WriteFile("image.png", [0x89, 0x50, 0x4E, 0x47, 0x00, 0x01]);
-
-        Assert.Null(PasteFileContentsAction.ReadText(path));
+        byte[] bytes = [0x89, 0x50, 0x4E, 0x47, 0x00, 0x01];
+        var path = WriteTempFile(bytes);
+        try
+        {
+            Assert.Null(PasteFileContentsAction.ReadText(path));
+        }
+        finally
+        {
+            DeleteQuietly(path);
+        }
     }
 
+    /// <summary>Invalid UTF-8 gives nothing.</summary>
     [Fact(DisplayName = "example 5: ReadText(a file holding C3 28) => nothing; not valid UTF-8")]
-    public void Example05ReadTextInvalidUtf8GivesNothing()
+    public void Example5InvalidUtf8GivesNothing()
     {
-        using var dir = new TempDir();
-        var path = dir.WriteFile("bad.txt", [0xC3, 0x28]);
-
-        Assert.Null(PasteFileContentsAction.ReadText(path));
+        byte[] bytes = [0xC3, 0x28];
+        var path = WriteTempFile(bytes);
+        try
+        {
+            Assert.Null(PasteFileContentsAction.ReadText(path));
+        }
+        finally
+        {
+            DeleteQuietly(path);
+        }
     }
 
+    /// <summary>An empty file gives nothing.</summary>
     [Fact(DisplayName = "example 6: ReadText(an empty file) => nothing")]
-    public void Example06ReadTextEmptyFileGivesNothing()
+    public void Example6EmptyFileGivesNothing()
     {
-        using var dir = new TempDir();
-        var path = dir.WriteFile("empty.txt", []);
-
-        Assert.Null(PasteFileContentsAction.ReadText(path));
+        var path = WriteTempFile([]);
+        try
+        {
+            Assert.Null(PasteFileContentsAction.ReadText(path));
+        }
+        finally
+        {
+            DeleteQuietly(path);
+        }
     }
 
+    /// <summary>A file larger than MaxBytes gives nothing.</summary>
     [Fact(DisplayName = "example 7: ReadText(a file of 1048577 bytes of \"a\") => nothing; larger than MaxBytes")]
-    public void Example07ReadTextLargerThanMaxBytesGivesNothing()
+    public void Example7TooLargeGivesNothing()
     {
-        using var dir = new TempDir();
         var bytes = new byte[1048577];
         Array.Fill(bytes, (byte)'a');
-        var path = dir.WriteFile("large.txt", bytes);
+        var path = WriteTempFile(bytes);
+        try
+        {
+            Assert.Null(PasteFileContentsAction.ReadText(path));
+        }
+        finally
+        {
+            DeleteQuietly(path);
+        }
+    }
 
+    /// <summary>A folder's path gives nothing.</summary>
+    [Fact(DisplayName = "example 8: ReadText(a folder's path) => nothing")]
+    public void Example8FolderGivesNothing()
+    {
+        var folder = Directory.CreateTempSubdirectory("ail-pfc-");
+        try
+        {
+            Assert.Null(PasteFileContentsAction.ReadText(folder.FullName));
+        }
+        finally
+        {
+            folder.Delete(recursive: true);
+        }
+    }
+
+    /// <summary>A path to nothing gives nothing.</summary>
+    [Fact(DisplayName = "example 9: ReadText(the path of nothing) => nothing")]
+    public void Example9MissingPathGivesNothing()
+    {
+        var path = Path.Combine(Path.GetTempPath(), $"ail-pfc-missing-{Guid.NewGuid():N}.txt");
         Assert.Null(PasteFileContentsAction.ReadText(path));
     }
 
-    [Fact(DisplayName = "example 8: ReadText(a folder's path) => nothing")]
-    public void Example08ReadTextFolderGivesNothing()
-    {
-        using var dir = new TempDir();
-        var folder = Path.Combine(dir.Path, "folder");
-        Directory.CreateDirectory(folder);
-
-        Assert.Null(PasteFileContentsAction.ReadText(folder));
-    }
-
-    [Fact(DisplayName = "example 9: ReadText(the path of nothing) => nothing")]
-    public void Example09ReadTextMissingPathGivesNothing()
-    {
-        using var dir = new TempDir();
-        var missing = Path.Combine(dir.Path, "does-not-exist.txt");
-
-        Assert.Null(PasteFileContentsAction.ReadText(missing));
-    }
-
+    /// <summary>One text file can be pasted as its contents.</summary>
     [Fact(DisplayName = "example 10: CanExecute(files [a text file]) => true")]
-    public void Example10CanExecuteOneTextFile()
+    public void Example10OneTextFileCanExecute()
     {
-        using var dir = new TempDir();
-        var path = dir.WriteFile("notes.txt", new UTF8Encoding(false).GetBytes("some notes"));
         using var harness = new ActionTestHarness();
-        var item = harness.AddToHistory(new ClipboardSnapshot { Files = [path] });
-
-        Assert.True(new PasteFileContentsAction().CanExecute(item));
+        var path = WriteTempFile(Encoding.UTF8.GetBytes("some text"));
+        try
+        {
+            var item = harness.AddToHistory(new ClipboardSnapshot { Files = [path] });
+            Assert.True(new PasteFileContentsAction().CanExecute(item));
+        }
+        finally
+        {
+            DeleteQuietly(path);
+        }
     }
 
+    /// <summary>Several files cannot be pasted as contents.</summary>
     [Fact(DisplayName = "example 11: CanExecute(files [a text file, another text file]) => false; only one file")]
-    public void Example11CanExecuteTwoTextFilesIsFalse()
+    public void Example11TwoFilesCannotExecute()
     {
-        using var dir = new TempDir();
-        var first = dir.WriteFile("one.txt", new UTF8Encoding(false).GetBytes("first"));
-        var second = dir.WriteFile("two.txt", new UTF8Encoding(false).GetBytes("second"));
         using var harness = new ActionTestHarness();
-        var item = harness.AddToHistory(new ClipboardSnapshot { Files = [first, second] });
-
-        Assert.False(new PasteFileContentsAction().CanExecute(item));
+        var first = WriteTempFile(Encoding.UTF8.GetBytes("first"));
+        var second = WriteTempFile(Encoding.UTF8.GetBytes("second"));
+        try
+        {
+            var item = harness.AddToHistory(new ClipboardSnapshot { Files = [first, second] });
+            Assert.False(new PasteFileContentsAction().CanExecute(item));
+        }
+        finally
+        {
+            DeleteQuietly(first);
+            DeleteQuietly(second);
+        }
     }
 
+    /// <summary>A text item is not a file.</summary>
     [Fact(DisplayName = "example 12: CanExecute(text \"hello\") => false")]
-    public void Example12CanExecuteTextIsFalse()
+    public void Example12TextCannotExecute()
     {
         using var harness = new ActionTestHarness();
         var item = harness.AddToHistory(new ClipboardSnapshot { Text = "hello" });
-
         Assert.False(new PasteFileContentsAction().CanExecute(item));
     }
 
+    /// <summary>Executing pastes the file's text unchanged and leaves the history alone.</summary>
     [Fact(DisplayName = "example 13: ExecuteAsync(files [a file holding \"a\\r\\nb\"]) => pastes { Text: \"a\\r\\nb\" }; the history is unchanged")]
-    public async Task Example13ExecuteAsyncPastesFileTextAndLeavesHistory()
+    public async Task Example13ExecutePastesContents()
     {
-        using var dir = new TempDir();
-        var path = dir.WriteFile("crlf.txt", new UTF8Encoding(false).GetBytes("a\r\nb"));
         using var harness = new ActionTestHarness();
-        var item = harness.AddToHistory(new ClipboardSnapshot { Files = [path] });
-
-        await new PasteFileContentsAction().ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
-
-        var written = Assert.Single(harness.Backend.Writes);
-        Assert.Equal("a\r\nb", written.Text);
-        Assert.Equal(1, harness.Paste.Calls);
-        var only = Assert.Single(harness.History.Items);
-        Assert.Equal(item.Id, only.Id);
-    }
-
-    /// <summary>A temporary folder for one test, removed when disposed.</summary>
-    private sealed class TempDir : IDisposable
-    {
-        public TempDir()
+        var path = WriteTempFile(Encoding.UTF8.GetBytes("a\r\nb"));
+        try
         {
-            Path = System.IO.Path.Combine(System.IO.Path.GetTempPath(), "ail-pfc-" + Guid.NewGuid().ToString("N"));
-            Directory.CreateDirectory(Path);
+            var item = harness.AddToHistory(new ClipboardSnapshot { Files = [path] });
+            ClipboardItem[] before = [.. harness.History.Items];
+
+            await new PasteFileContentsAction().ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
+
+            Assert.Single(harness.Backend.Writes);
+            Assert.Equal("a\r\nb", harness.Backend.Writes[0].Text);
+            Assert.Equal(1, harness.Paste.Calls);
+            Assert.Equal(before, harness.History.Items);
         }
-
-        public string Path { get; }
-
-        public string WriteFile(string name, byte[] bytes)
+        finally
         {
-            var path = System.IO.Path.Combine(Path, name);
-            File.WriteAllBytes(path, bytes);
-            return path;
-        }
-
-        public void Dispose()
-        {
-            try
-            {
-                Directory.Delete(Path, recursive: true);
-            }
-            catch (IOException)
-            {
-            }
-            catch (UnauthorizedAccessException)
-            {
-            }
+            DeleteQuietly(path);
         }
     }
 }
