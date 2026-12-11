@@ -382,5 +382,172 @@
       "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     }
   },
-  "glue": {}
+  "glue": {},
+  "checked": {
+    "AccentShades": {
+      "key": "4444d5b8b92065a106b082b562023f28f07e581c739b881a22e75156047dfae2"
+    },
+    "ActionCatalog": {
+      "key": "6c12ad2b2bcc8bbb1ec060c265d73b4813267a81f8e01cbb5e6f60ffbddca372"
+    },
+    "ActionContext": {
+      "key": "8e503a59ad8ff1bff33def2a7f1af83b46bbc6a73dce02f1ff67aa83d8399730"
+    },
+    "App": {
+      "key": "de9f74d39f98a2bb8d82130c112ab1f25b38a3ab9e2fad30fa392e4f658f3d68"
+    },
+    "AutoUpdate": {
+      "key": "abb84d562a9ddea2aa67c0cc5d9a27abc4f6397d90ba4fe08cf6f3eb4bcf24be"
+    },
+    "CaptureRules": {
+      "key": "b9dd29ee9c28e4a76f9df1e89739d3fcaa63e3110bc7d7e163f6b959aafdb963"
+    },
+    "ChangeSources": {
+      "key": "d5ba14735fde123936c18d97a36ceae27df4f4f167c121041f6bebc4dc2b2478"
+    },
+    "ClipboardAction": {
+      "key": "50d079518cc9dcad1c91f7cb4c444ed399741652730aabe19aa1ca0bce5a4de9"
+    },
+    "ClipboardFormats": {
+      "key": "0d1dec6faef3c15ddae144ade2f3c85968d760ad0ae922a743b5134c6d8d15b6"
+    },
+    "ClipboardItem": {
+      "key": "d2c33209891b54992d251bdc13319fe8c1aab2e2a68e6665ea8f5ac71a3a83d0"
+    },
+    "CoachRules": {
+      "key": "bda4ba7cee4a4510d426fddfecc725fc9274d47a2183b3efecfd28b631b554a9"
+    },
+    "CopiedHtml": {
+      "key": "7771b469cc4d1b63fea653a7d8b9751d28f721c2afabee155a4d82be50d398ad"
+    },
+    "CopySource": {
+      "key": "0b888f721c90e51af7b90d99bb9255fb5155f884b7e2c6aff4627d3153e2e2dd"
+    },
+    "DataLocations": {
+      "key": "5c0dac20cd343a362ec147313c19e34a1f0e571fefd3e8ad288f21cc1635f079"
+    },
+    "DecodeBase64": {
+      "key": "29f5c42d4c25ac919f59b48d7dd1042a4041205d311ce42f58df6df3057869f9"
+    },
+    "ExtractZip": {
+      "key": "2c364ae8d2166b330b46142574df14f97fce8aebf0d23b7a808e1c5946106bab"
+    },
+    "FileManager": {
+      "key": "cc9e1c48f7e5bd2c5667c4b319de4af6d637ce1fff6d23242ed96480b7245442"
+    },
+    "FilePath": {
+      "key": "9999d257372d3741ee306a3502c9bdb8e49b1d1851eef2ca0ca37d9e933ce1e8"
+    },
+    "Foundation": {
+      "key": "b101b44cd56c16a9d025175aa67ab9052055feff6b4c811ba9e002ebad42083f"
+    },
+    "GeneralActions": {
+      "key": "762e3a63dab2b0c175d9b89b64184d04afcfb60b2f40a4030de3b917eb604ffc"
+    },
+    "GestureRules": {
+      "key": "c3ed692ef44a0b5c9ff18434a9b764d53c4c843c28ba899bbf196233973b3491"
+    },
+    "ImageFormat": {
+      "key": "487359ff45662471f2369b85c582ca6a92c0875a40c2e6345ff53669c7cb374d"
+    },
+    "LanguageRules": {
+      "key": "b5d60fc3269dfba62768380861578cc28b674aebb64ae2c05aed2eae51375fd5"
+    },
+    "Launcher": {
+      "key": "0b3a128f836c4633b8fcd575143be6704929d8831a29510b8e1fd6ddd5ee1688"
+    },
+    "Localization": {
+      "key": "a541ee742373ee0aa03b02988197f3fa62b7b70e27e2dfa6d585015fc9806ee6"
+    },
+    "Looks": {
+      "key": "d8fc3e82d879202b51bef289d140fe31af0265bb03b81cd22fa612318006d5f2"
+    },
+    "NativeMaterial": {
+      "key": "e2b44d85f69b04e463b8251240a19b1f1e075d40ec5df565c2625b7781f6892f"
+    },
+    "NewContent": {
+      "key": "ecc858a44ab1ad4fb8eaed9a531525ec90d5182567302735ae757b0641f75f44"
+    },
+    "OpenQrLink": {
+      "key": "de63ca29238cbd89084cbd1434d530b8d88de0b67f868d53cad93467f49e991f"
+    },
+    "PasteAsMarkdown": {
+      "key": "847556b51b74efaf07452f76343ae5b3919d7c82fc437364e6193cf7a90e1e9f"
+    },
+    "PasteFileAsImage": {
+      "key": "c3ff70b06ac5a93bc6327ebf10030931ddc05eb883d432fd2f1f6856b078c97e"
+    },
+    "PasteFileContents": {
+      "key": "5d06bf7e423873e9252cd31ab4d2d14c5b8cb5e37519c55c37e6ddb7e6e933d7"
+    },
+    "PasteSmallerImage": {
+      "key": "7241b12004772dfb5df97cd9480ff12503d2575f5064a4517770e25778c2939d"
+    },
+    "PasteTrimmed": {
+      "key": "05de3c0864ba4c89186abc02e8ff1c2191c4ac2d1cb25ea1fdfb2e2341ae8f8f"
+    },
+    "PasteWithoutLocation": {
+      "key": "52969d8250a218cc2062f0d14458430f6ffbc39f47839dcd9fce76c81fc1dfbe"
+    },
+    "PlacementRules": {
+      "key": "e786564bd3b91674b2f16a5aebc0a69c6629f3ab24deef34215ecd0292188ab2"
+    },
+    "PlatformRequirements": {
+      "key": "b599bc08e1da2c6684836fa406b31f8d28aacafa4d6059560a98e380d0468015"
+    },
+    "Preferences": {
+      "key": "bd4103092c4eb44b716c45bbf01cef989cccdf37f9487ac1bf0a516ba351d9f2"
+    },
+    "PreviewRules": {
+      "key": "d9b8a1efa5fceee7a1534ebbab99d199461c00fab32572d3cc141140c1a4ada7"
+    },
+    "ProblemReport": {
+      "key": "12de96f46bf9e08e0b5f94b68e69d6a1dfd4857434bba5e6761ff9dcbb4fbc1f"
+    },
+    "RelativeTime": {
+      "key": "7788c85ee17999bb8b6e69336a4b29e234c30046b5b961b518ab28de69d0eca7"
+    },
+    "RowContent": {
+      "key": "36ee53f9061cd308ce72cfc0d63a6f0680643764769241e6ba985b0feadba624"
+    },
+    "SavedItems": {
+      "key": "4ddb288d700223b3a1668c432843638a79dd7b875a1a6a4679033fd27b6c97ef"
+    },
+    "SearchFocus": {
+      "key": "7adf63cbb073275fc68bafb474d385cb97b135b7888d07c82a034d56bca574d0"
+    },
+    "SearchRules": {
+      "key": "9634f97af78724c65022b57d920f19e7009f8f6f320b4ab32dc6b7c07ba6db38"
+    },
+    "SearchWeb": {
+      "key": "5afb3be0ddd9725097f1747303204a21e01a40fc340ef1ab07ef8f560df1e056"
+    },
+    "SelfInstall": {
+      "key": "4a615e408c7d218aeb4e1e3f6188f8c56346b10d412ebed3ad2c4e86b5a4ee4d"
+    },
+    "Shapeshifter": {
+      "key": "ae95af0d32bc308da793d8ab40b93ec9092b419db667acdd7f57cbc8cce9be02"
+    },
+    "ShortcutChoice": {
+      "key": "a0578f6e66ef752711bab0d95cea91ed4c49660a2fd80e981eaf2cb75317eaa9"
+    },
+    "ShowInFileManager": {
+      "key": "bcb1268ad096731b32725c9c442fabe860bb086400da3507041f61433e967be2"
+    },
+    "SingleInstance": {
+      "key": "7ac99c8a5beeb3de7880168525f99e1d3571b9f3e5f63308484f7f3ee33cee25"
+    },
+    "StartAtLogin": {
+      "key": "0d5c07408bdea7b6a79a55d7a41f9774d6160d60198ddc0a55114dd3fc9b8c5a"
+    },
+    "TempFolder": {
+      "key": "71e6dd32fc2388fbf5313b97e90ac6feae3d92ba94d7d60b6755b6657306075b"
+    },
+    "UrlDecode": {
+      "key": "2ccab3a57d0d18dc0ddc12d5769f42f9c309aea9964ae76d24468019356d698d"
+    },
+    "WriteEmail": {
+      "key": "713a75d7c7735cf4f0cd1e1f0b4563dd7a4b30abd214c756e75caa8c8f3942d3"
+    }
+  }
 }
