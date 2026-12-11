@@ -1,6 +1,6 @@
 # PickFromHistory · pressing V again picks the next older item
 
-✅ **Holds.** After letting go of Ctrl, no picker window shows any more, and the app's text field contains just "two", pasted once. Before that, holding Ctrl+V opened the picker on "three", and letting go of V and tapping V again moved the choice to "two".
+✅ **Holds.** After letting go of Ctrl, no picker window is left on the desktop, and the app's text field holds exactly "two" (the accessibility tree shows the textbox value "two"). It was pasted once and stayed that way through 3 s of watching. Before that, "one", "two" and "three" were copied in that order; Ctrl+V was held until the picker appeared, V was let go and tapped once more, and Ctrl was let go.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,7 +22,7 @@ Then the picker closes and "two" is pasted, once
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “v” into “Keys to hold, such as ctrl+v”
 - typed “ctrl” into “Keys to hold, such as ctrl+v”
-- the clipboard history: "one", "two" and "three" copied in that order with the desktop Copy text tool
+- clipboard history: "one", then "two", then "three" copied with the desktop Copy text tool
 
 **Steps** (24)
 
@@ -58,8 +58,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 10. 👁 watched, 0.6 s after click “Hold down”<br>
    <img src="step-10.png" width="512" alt="step 10: 👁 watched, 0.6 s after click “Hold down”">
 
-11. 👁 watched, 1.2 s after click “Hold down”<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.2 s after click “Hold down”">
+11. 👁 watched, 1.1 s after click “Hold down”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.1 s after click “Hold down”">
 
 12. 👁 watched, 1.6 s after click “Hold down”<br>
    <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.6 s after click “Hold down”">
@@ -94,8 +94,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 22. 👁 watched, 2 s after click “Let go”<br>
    <img src="step-22.png" width="512" alt="step 22: 👁 watched, 2 s after click “Let go”">
 
-23. 👁 watched, 2.6 s after click “Let go”<br>
-   <img src="step-23.png" width="512" alt="step 23: 👁 watched, 2.6 s after click “Let go”">
+23. 👁 watched, 2.5 s after click “Let go”<br>
+   <img src="step-23.png" width="512" alt="step 23: 👁 watched, 2.5 s after click “Let go”">
 
 24. 👁 watched, 3 s after click “Let go”<br>
    <img src="step-24.png" width="512" alt="step 24: 👁 watched, 3 s after click “Let go”">

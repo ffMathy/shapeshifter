@@ -1,6 +1,6 @@
 # PickFromHistory · a number jumps to that item
 
-❌ **Does not hold.** The gesture pasted nothing: after holding Ctrl+V, tapping 3 and letting go of V and then Ctrl, the app's text field stayed empty. A later quick Ctrl+V tap put "third" in it, which shows keys reach the app and the history holds the copies. The spec says "first" is pasted, and no "3" is typed.
+✅ **Holds.** After holding Ctrl+V, tapping 3 and letting go of V and then Ctrl, the picker closed. The text field now reads just "first", the oldest of the three copied items. No "3" appears in it.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,9 +22,9 @@ Then "first" is pasted, and no "3" is typed
 - typed “3” into “Keys to hold, such as ctrl+v”
 - typed “v” into “Keys to hold, such as ctrl+v”
 - typed “ctrl” into “Keys to hold, such as ctrl+v”
-- clipboard history: "first", then "second", then "third" copied through the desktop Copy text tool
+- copied "first", then "second", then "third" with the desktop Copy text tool
 
-**Steps** (18)
+**Steps** (15)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -73,15 +73,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 15. after: type “ctrl” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-15.png" width="512" alt="step 15: after: type “ctrl” into “Keys to hold, such as ctrl+v”">
 
-16. after: click “Let go”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: click “Let go”">
-
-17. after: click “Text field of Avalonia Application”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: click “Text field of Avalonia Application”">
-
-18. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-18.png" width="512" alt="step 18: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
-
-**The screen it ended on**, after: click “Tap”
+**The screen it ended on**, after: click “Let go”
 
 <img src="final.png" width="512" alt="a number jumps to that item: the final screen">

@@ -482,6 +482,16 @@
     "ExtractZip": {
       "key": "ee6c747e4e85efa43b36f7b7ca96be1baf793b5badcd64cb96a9b8d7d5725e5e"
     },
+    "FileActions": {
+      "key": "704a4ecf1e214b8406f00c869fa7dfc72bec5ef21fc147871531ad6451c8cf5b",
+      "tests": [
+        "a large image also offers Paste smaller image",
+        "a text file offers Paste, Paste path, Paste file contents, Paste as compressed file and Pin",
+        "an image file offers Paste as image",
+        "a .zip file offers Paste extracted",
+        "several files offer the same as one file, with Paste paths"
+      ]
+    },
     "FileManager": {
       "key": "cc9e1c48f7e5bd2c5667c4b319de4af6d637ce1fff6d23242ed96480b7245442"
     },
@@ -500,8 +510,23 @@
     "ImageFormat": {
       "key": "487359ff45662471f2369b85c582ca6a92c0875a40c2e6345ff53669c7cb374d"
     },
+    "KeepHistoryOpen": {
+      "key": "7d47901eaeebbbeb540e72568def2bb2b8b4dfedf649c1dc27d981c9f29d1d65",
+      "tests": [
+        "Space keeps the history open, and Enter pastes",
+        "Escape closes a history kept open, without pasting"
+      ]
+    },
     "LanguageRules": {
       "key": "b5d60fc3269dfba62768380861578cc28b674aebb64ae2c05aed2eae51375fd5"
+    },
+    "Languages": {
+      "key": "6ccc13af58273307ec01d778dc8301d3811d07da411bda5392af5d6c425d0da0",
+      "tests": [
+        "the picker speaks the language SHAPESHIFTER_LANGUAGE names",
+        "the Linux look's list headings stay in English",
+        "in Arabic the picker is laid out from right to left"
+      ]
     },
     "Launcher": {
       "key": "0b3a128f836c4633b8fcd575143be6704929d8831a29510b8e1fd6ddd5ee1688"
@@ -511,6 +536,13 @@
     },
     "Looks": {
       "key": "d8fc3e82d879202b51bef289d140fe31af0265bb03b81cd22fa612318006d5f2"
+    },
+    "MicaSheets": {
+      "key": "e28964f5afdfc4a8b8996417af95e09ca35bc53a7f501b153c312f8ba9fbc485",
+      "tests": [
+        "light",
+        "dark"
+      ]
     },
     "NativeMaterial": {
       "key": "e2b44d85f69b04e463b8251240a19b1f1e075d40ec5df565c2625b7781f6892f"
@@ -572,6 +604,23 @@
     },
     "PasteWithoutLocation": {
       "key": "18251cff4da460bf08cbee12a9568f00c17ec43569aa5de814e73a7c2012c436"
+    },
+    "Picker": {
+      "key": "965d845811209c2d3f5ad2586dc9a72fb9c152bf48bb374e773f3598b27c2d05",
+      "tests": [
+        "the parts of the picker",
+        "one item is counted as such",
+        "a long history scrolls"
+      ]
+    },
+    "PinItems": {
+      "key": "42d6b54cbaa409e0844af07c466bb867c6ce92657b79875347c394102da29032",
+      "tests": [
+        "pinning keeps an item at the top",
+        "a pinned item offers Unpin, and unpinning lets it move down again",
+        "pinned items come back after a restart, the rest does not",
+        "a deleted pinned item does not come back"
+      ]
     },
     "PlacementRules": {
       "key": "e786564bd3b91674b2f16a5aebc0a69c6629f3ab24deef34215ecd0292188ab2"

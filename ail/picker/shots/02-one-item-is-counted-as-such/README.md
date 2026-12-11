@@ -1,6 +1,6 @@
 # Picker · one item is counted as such
 
-✅ **Holds.** it held when it was last performed
+✅ **Holds.** Ctrl+V was held after copying only "solo". The picker appeared with the single row "solo" under "History", and the count beside it says "1 item".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,12 +15,35 @@ Then the count says "1 item"
 
 **Test data**
 
-- none: the scenario starts from the app as it opens
+- typed “solo” into “Text”
+- typed “ctrl+v” into “Keys to hold, such as ctrl+v”
+- copied the text "solo" as the only clipboard item
 
-**Steps** (0)
+**Steps** (7)
 
-The agent took no action: it judged the screen the app opened on.
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-**The screen it ended on**
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-<img src="final.png" width="414" alt="one item is counted as such: the final screen">
+2. after: type “solo” into “Text”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “solo” into “Text”">
+
+3. after: click “Run tool”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click “Run tool”">
+
+4. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+
+5. 👁 watched, 1 s after click “Hold down”<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1 s after click “Hold down”">
+
+6. 👁 watched, 2.1 s after click “Hold down”<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 2.1 s after click “Hold down”">
+
+7. 👁 watched, 3 s after click “Hold down”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 3 s after click “Hold down”">
+
+**The screen it ended on**, after: click “Hold down”
+
+<img src="final.png" width="512" alt="one item is counted as such: the final screen">

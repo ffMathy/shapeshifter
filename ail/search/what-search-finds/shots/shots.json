@@ -1,0 +1,1044 @@
+{
+  "node": "WhatSearchFinds",
+  "shots": [
+    {
+      "test": "every word must occur, in any order, ignoring case and accents",
+      "dir": "01-every-word-must-occur-in-any-order-ignor",
+      "file": "01-every-word-must-occur-in-any-order-ignor/final.png",
+      "doc": "01-every-word-must-occur-in-any-order-ignor/README.md",
+      "ok": true,
+      "why": "After searching \"BRULEE creme\" in the picker and tapping Enter, the text editor shows \"Crème brûlée\". The more recent \"crème fraîche\" was not pasted, so the search matched both words in any order, ignoring case and accents.",
+      "data": [
+        "typed “Crème brûlée” into “Text”",
+        "typed “crème fraîche” into “Text”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “space” into “Keys to hold, such as ctrl+v”",
+        "typed “s” into “Keys to hold, such as ctrl+v”",
+        "typed “BRULEE creme” into “Text field of Shapeshifter”",
+        "typed “shift+b” into “Keys to hold, such as ctrl+v”",
+        "typed “ctrl” into “Keys to hold, such as ctrl+v”",
+        "typed “enter” into “Keys to hold, such as ctrl+v”",
+        "copied \"Crème brûlée\", then \"crème fraîche\", with the Copy text tool"
+      ],
+      "steps": [
+        {
+          "action": "type “Crème brûlée” into “Text”",
+          "file": "01-every-word-must-occur-in-any-order-ignor/step-01.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-every-word-must-occur-in-any-order-ignor/step-02.png"
+        },
+        {
+          "action": "type “crème fraîche” into “Text”",
+          "file": "01-every-word-must-occur-in-any-order-ignor/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-every-word-must-occur-in-any-order-ignor/step-04.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "01-every-word-must-occur-in-any-order-ignor/step-05.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "01-every-word-must-occur-in-any-order-ignor/step-06.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "01-every-word-must-occur-in-any-order-ignor/step-07.png"
+        },
+        {
+          "action": "type “space” into “Keys to hold, such as ctrl+v”",
+          "file": "01-every-word-must-occur-in-any-order-ignor/step-08.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-every-word-must-occur-in-any-order-ignor/step-09.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "01-every-word-must-occur-in-any-order-ignor/step-10.png"
+        },
+        {
+          "action": "type “s” into “Keys to hold, such as ctrl+v”",
+          "file": "01-every-word-must-occur-in-any-order-ignor/step-11.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-every-word-must-occur-in-any-order-ignor/step-12.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "01-every-word-must-occur-in-any-order-ignor/step-13.png"
+        },
+        {
+          "action": "click “Text field of Shapeshifter”",
+          "file": "01-every-word-must-occur-in-any-order-ignor/step-14.png"
+        },
+        {
+          "action": "type “BRULEE creme” into “Text field of Shapeshifter”",
+          "file": "01-every-word-must-occur-in-any-order-ignor/step-15.png"
+        },
+        {
+          "action": "type “shift+b” into “Keys to hold, such as ctrl+v”",
+          "file": "01-every-word-must-occur-in-any-order-ignor/step-16.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-every-word-must-occur-in-any-order-ignor/step-17.png"
+        },
+        {
+          "action": "click “Text field of Shapeshifter”",
+          "file": "01-every-word-must-occur-in-any-order-ignor/step-18.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-every-word-must-occur-in-any-order-ignor/step-19.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "01-every-word-must-occur-in-any-order-ignor/step-20.png"
+        },
+        {
+          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
+          "file": "01-every-word-must-occur-in-any-order-ignor/step-21.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "01-every-word-must-occur-in-any-order-ignor/step-22.png"
+        },
+        {
+          "action": "click “Text field of Shapeshifter”",
+          "file": "01-every-word-must-occur-in-any-order-ignor/step-23.png"
+        },
+        {
+          "action": "type “BRULEE creme” into “Text field of Shapeshifter”",
+          "file": "01-every-word-must-occur-in-any-order-ignor/step-24.png"
+        },
+        {
+          "action": "type “enter” into “Keys to hold, such as ctrl+v”",
+          "file": "01-every-word-must-occur-in-any-order-ignor/step-25.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-every-word-must-occur-in-any-order-ignor/step-26.png"
+        }
+      ]
+    },
+    {
+      "test": "a search that finds nothing says so",
+      "dir": "02-a-search-that-finds-nothing-says-so",
+      "file": "02-a-search-that-finds-nothing-says-so/final.png",
+      "doc": "02-a-search-that-finds-nothing-says-so/README.md",
+      "ok": true,
+      "why": "Searching \"walnut pecan\" made the picker show \"No matches\" and \"Nothing you copied contains “walnut pecan”.\" After Enter was tapped (status \"Tapped Return\"), over 1.5 s the picker stayed open with \"walnut pecan\" in its search box and both messages still shown. Its search box still shows the text caret. Nothing was pasted: the target text field stayed empty.",
+      "data": [
+        "typed “walnut” into “Text”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “space” into “Keys to hold, such as ctrl+v”",
+        "typed “s” into “Keys to hold, such as ctrl+v”",
+        "typed “walnut pecan” into “Search everything you copied”",
+        "typed “walnut pecan” into “Text field of Shapeshifter”",
+        "typed “enter” into “Keys to hold, such as ctrl+v”",
+        "\"walnut\" copied with the desktop Copy text tool"
+      ],
+      "steps": [
+        {
+          "action": "type “walnut” into “Text”",
+          "file": "02-a-search-that-finds-nothing-says-so/step-01.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-a-search-that-finds-nothing-says-so/step-02.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "02-a-search-that-finds-nothing-says-so/step-03.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "02-a-search-that-finds-nothing-says-so/step-04.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "02-a-search-that-finds-nothing-says-so/step-05.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "02-a-search-that-finds-nothing-says-so/step-06.png"
+        },
+        {
+          "action": "0.7 s after click “Hold down”",
+          "file": "02-a-search-that-finds-nothing-says-so/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "02-a-search-that-finds-nothing-says-so/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "02-a-search-that-finds-nothing-says-so/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "type “space” into “Keys to hold, such as ctrl+v”",
+          "file": "02-a-search-that-finds-nothing-says-so/step-10.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-a-search-that-finds-nothing-says-so/step-11.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "02-a-search-that-finds-nothing-says-so/step-12.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "02-a-search-that-finds-nothing-says-so/step-13.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "02-a-search-that-finds-nothing-says-so/step-14.png"
+        },
+        {
+          "action": "type “s” into “Keys to hold, such as ctrl+v”",
+          "file": "02-a-search-that-finds-nothing-says-so/step-15.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-a-search-that-finds-nothing-says-so/step-16.png"
+        },
+        {
+          "action": "type “walnut pecan” into “Search everything you copied”",
+          "file": "02-a-search-that-finds-nothing-says-so/step-17.png"
+        },
+        {
+          "action": "type “walnut pecan” into “Text field of Shapeshifter”",
+          "file": "02-a-search-that-finds-nothing-says-so/step-18.png"
+        },
+        {
+          "action": "type “enter” into “Keys to hold, such as ctrl+v”",
+          "file": "02-a-search-that-finds-nothing-says-so/step-19.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-a-search-that-finds-nothing-says-so/step-20.png"
+        },
+        {
+          "action": "0.5 s after click “Tap”",
+          "file": "02-a-search-that-finds-nothing-says-so/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Tap”",
+          "file": "02-a-search-that-finds-nothing-says-so/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Tap”",
+          "file": "02-a-search-that-finds-nothing-says-so/step-23.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "the whole text is searched, not only its first line",
+      "dir": "03-the-whole-text-is-searched-not-only-its",
+      "file": "03-the-whole-text-is-searched-not-only-its/final.png",
+      "doc": "03-the-whole-text-is-searched-not-only-its/README.md",
+      "ok": true,
+      "why": "Searching \"saffron\" found the list item \"milk eggs bread saffron\" (\"4 lines · 23 characters\"). After Enter the picker closed and the E2E Target editor shows all four lines, \"milk\", \"eggs\", \"bread\" and \"saffron\", each on its own line, with the cursor after saffron. The whole list was pasted, not just its first line.",
+      "data": [
+        "typed “milk\neggs\nbread\nsaffron” into “Text”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “saffron” into “Text field of Shapeshifter”",
+        "a 4-line shopping list \"milk / eggs / bread / saffron\" copied as plain text with the Copy text tool"
+      ],
+      "steps": [
+        {
+          "action": "type “milk\neggs\nbread\nsaffron” into “Text”",
+          "file": "03-the-whole-text-is-searched-not-only-its/step-01.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-the-whole-text-is-searched-not-only-its/step-02.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "03-the-whole-text-is-searched-not-only-its/step-03.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "03-the-whole-text-is-searched-not-only-its/step-04.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "03-the-whole-text-is-searched-not-only-its/step-05.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "03-the-whole-text-is-searched-not-only-its/step-06.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "03-the-whole-text-is-searched-not-only-its/step-07.png"
+        },
+        {
+          "action": "0.6 s after click “Hold down”",
+          "file": "03-the-whole-text-is-searched-not-only-its/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "03-the-whole-text-is-searched-not-only-its/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "03-the-whole-text-is-searched-not-only-its/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "press Space on “Window: Shapeshifter”",
+          "file": "03-the-whole-text-is-searched-not-only-its/step-11.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "03-the-whole-text-is-searched-not-only-its/step-12.png"
+        },
+        {
+          "action": "press s on “Window: Shapeshifter”",
+          "file": "03-the-whole-text-is-searched-not-only-its/step-13.png"
+        },
+        {
+          "action": "type “saffron” into “Text field of Shapeshifter”",
+          "file": "03-the-whole-text-is-searched-not-only-its/step-14.png"
+        },
+        {
+          "action": "press Enter on “Text field of Shapeshifter”",
+          "file": "03-the-whole-text-is-searched-not-only-its/step-15.png"
+        }
+      ]
+    },
+    {
+      "test": "copied HTML is searched by its words, not its markup",
+      "dir": "04-copied-html-is-searched-by-its-words-not",
+      "file": "04-copied-html-is-searched-by-its-words-not/final.png",
+      "doc": "04-copied-html-is-searched-by-its-words-not/README.md",
+      "ok": false,
+      "why": "not decided after 60 actions",
+      "data": [
+        "chose “Copy text and HTML” in “Tool to run”",
+        "typed “<span class=\"marker\">Hello tangerine</s…” into “HTML”",
+        "typed “Hello tangerine” into “Text”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “space” into “Keys to hold, such as ctrl+v”",
+        "typed “s” into “Keys to hold, such as ctrl+v”",
+        "typed “marker” into “Text field of Shapeshifter”",
+        "typed “m” into “Keys to hold, such as ctrl+v”",
+        "typed “a” into “Keys to hold, such as ctrl+v”",
+        "typed “r” into “Keys to hold, such as ctrl+v”",
+        "typed “k” into “Keys to hold, such as ctrl+v”",
+        "typed “e” into “Keys to hold, such as ctrl+v”",
+        "typed “ctrl+a” into “Keys to hold, such as ctrl+v”",
+        "typed “h” into “Keys to hold, such as ctrl+v”",
+        "typed “l” into “Keys to hold, such as ctrl+v”",
+        "typed “o” into “Keys to hold, such as ctrl+v”",
+        "typed “t” into “Keys to hold, such as ctrl+v”",
+        "typed “n” into “Keys to hold, such as ctrl+v”",
+        "typed “g” into “Keys to hold, such as ctrl+v”"
+      ],
+      "steps": [
+        {
+          "action": "choose “Copy text and HTML” in “Tool to run”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-01.png"
+        },
+        {
+          "action": "type “<span class=\"marker\">Hello tangerine</s…” into “HTML”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-03.png"
+        },
+        {
+          "action": "type “Hello tangerine” into “Text”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-04.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-05.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-06.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-07.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-08.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-09.png"
+        },
+        {
+          "action": "0.6 s after click “Hold down”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "type “space” into “Keys to hold, such as ctrl+v”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-12.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-13.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-14.png"
+        },
+        {
+          "action": "type “s” into “Keys to hold, such as ctrl+v”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-15.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-16.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-17.png"
+        },
+        {
+          "action": "click “Text field of Shapeshifter”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-18.png"
+        },
+        {
+          "action": "type “marker” into “Text field of Shapeshifter”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-19.png"
+        },
+        {
+          "action": "type “m” into “Keys to hold, such as ctrl+v”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-20.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-21.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-22.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-23.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-24.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-25.png"
+        },
+        {
+          "action": "click “Text field of Shapeshifter”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-26.png"
+        },
+        {
+          "action": "type “m” into “Keys to hold, such as ctrl+v”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-27.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-28.png"
+        },
+        {
+          "action": "type “a” into “Keys to hold, such as ctrl+v”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-29.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-30.png"
+        },
+        {
+          "action": "type “r” into “Keys to hold, such as ctrl+v”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-31.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-32.png"
+        },
+        {
+          "action": "type “k” into “Keys to hold, such as ctrl+v”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-33.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-34.png"
+        },
+        {
+          "action": "type “e” into “Keys to hold, such as ctrl+v”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-35.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-36.png"
+        },
+        {
+          "action": "type “r” into “Keys to hold, such as ctrl+v”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-37.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-38.png"
+        },
+        {
+          "action": "type “ctrl+a” into “Keys to hold, such as ctrl+v”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-39.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-40.png"
+        },
+        {
+          "action": "type “h” into “Keys to hold, such as ctrl+v”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-41.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-42.png"
+        },
+        {
+          "action": "type “e” into “Keys to hold, such as ctrl+v”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-43.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-44.png"
+        },
+        {
+          "action": "type “l” into “Keys to hold, such as ctrl+v”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-45.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-46.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-47.png"
+        },
+        {
+          "action": "type “o” into “Keys to hold, such as ctrl+v”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-48.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-49.png"
+        },
+        {
+          "action": "type “space” into “Keys to hold, such as ctrl+v”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-50.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-51.png"
+        },
+        {
+          "action": "type “t” into “Keys to hold, such as ctrl+v”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-52.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-53.png"
+        },
+        {
+          "action": "type “a” into “Keys to hold, such as ctrl+v”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-54.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-55.png"
+        },
+        {
+          "action": "type “n” into “Keys to hold, such as ctrl+v”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-56.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-57.png"
+        },
+        {
+          "action": "type “g” into “Keys to hold, such as ctrl+v”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-58.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-59.png"
+        },
+        {
+          "action": "type “e” into “Keys to hold, such as ctrl+v”",
+          "file": "04-copied-html-is-searched-by-its-words-not/step-60.png"
+        }
+      ]
+    },
+    {
+      "test": "a copied file is found by its path and by the word file",
+      "dir": "05-a-copied-file-is-found-by-its-path-and-b",
+      "file": "05-a-copied-file-is-found-by-its-path-and-b/final.png",
+      "doc": "05-a-copied-file-is-found-by-its-path-and-b/README.md",
+      "ok": true,
+      "why": "After copying \"plain note\" over the clipboard, I opened the picker, searched \"file report\" and pressed Enter. Reading the clipboard then shows \"Formats: TARGETS MULTIPLE text/uri-list · File: …/state/files/report.txt (report.txt, 16 bytes) · Contents: Quarterly report\", so the copied file is back on the clipboard as a file.",
+      "data": [
+        "chose “Save a file” in “Tool to run”",
+        "typed “report.txt” into “File name”",
+        "typed “Quarterly report” into “Contents”",
+        "chose “Copy files” in “Tool to run”",
+        "typed “report.txt” into “File names, separated by spaces”",
+        "typed “ctrl+shift+v” into “Keys to hold, such as ctrl+v”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “space” into “Keys to hold, such as ctrl+v”",
+        "typed “s” into “Keys to hold, such as ctrl+v”",
+        "typed “file report” into “Text field of Shapeshifter”",
+        "chose “Read the clipboard” in “Tool to run”",
+        "chose “Copy text” in “Tool to run”",
+        "typed “plain note” into “Text”",
+        "a file report.txt (\"Quarterly report\") saved and copied as a file",
+        "then the text \"plain note\" copied over it"
+      ],
+      "steps": [
+        {
+          "action": "choose “Save a file” in “Tool to run”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-01.png"
+        },
+        {
+          "action": "type “report.txt” into “File name”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-02.png"
+        },
+        {
+          "action": "type “Quarterly report” into “Contents”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-04.png"
+        },
+        {
+          "action": "choose “Copy files” in “Tool to run”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-05.png"
+        },
+        {
+          "action": "type “report.txt” into “File names, separated by spaces”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-06.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-07.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-08.png"
+        },
+        {
+          "action": "type “ctrl+shift+v” into “Keys to hold, such as ctrl+v”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-09.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-10.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-11.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-12.png"
+        },
+        {
+          "action": "type “space” into “Keys to hold, such as ctrl+v”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-13.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-14.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-15.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-16.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-17.png"
+        },
+        {
+          "action": "type “s” into “Keys to hold, such as ctrl+v”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-18.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-19.png"
+        },
+        {
+          "action": "type “file report” into “Text field of Shapeshifter”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-20.png"
+        },
+        {
+          "action": "press Enter on “Text field of Shapeshifter”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-21.png"
+        },
+        {
+          "action": "choose “Read the clipboard” in “Tool to run”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-22.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-23.png"
+        },
+        {
+          "action": "choose “Copy text” in “Tool to run”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-24.png"
+        },
+        {
+          "action": "type “plain note” into “Text”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-25.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-26.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-27.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-28.png"
+        },
+        {
+          "action": "type “space” into “Keys to hold, such as ctrl+v”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-29.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-30.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-31.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-32.png"
+        },
+        {
+          "action": "type “s” into “Keys to hold, such as ctrl+v”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-33.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-34.png"
+        },
+        {
+          "action": "type “file report” into “Text field of Shapeshifter”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-35.png"
+        },
+        {
+          "action": "press Enter on “Text field of Shapeshifter”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-36.png"
+        },
+        {
+          "action": "choose “Read the clipboard” in “Tool to run”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-37.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "05-a-copied-file-is-found-by-its-path-and-b/step-38.png"
+        }
+      ]
+    },
+    {
+      "test": "a copied picture is found by the word image",
+      "dir": "06-a-copied-picture-is-found-by-the-word-im",
+      "file": "06-a-copied-picture-is-found-by-the-word-im/final.png",
+      "doc": "06-a-copied-picture-is-found-by-the-word-im/README.md",
+      "ok": true,
+      "why": "With \"image album\" in the picker's search box, the History shows \"1 item\": \"Image · 24 × 24\", from window \"album\". The caption \"holiday caption\", copied after it in the same window, is not listed. So only the picture is left, titled \"Image · 24 × 24\".",
+      "data": [
+        "chose “Title the text editor's window” in “Tool to run”",
+        "typed “album” into “Title, such as album”",
+        "chose “Copy a picture” in “Tool to run”",
+        "typed “24” into “Width in pixels (empty: 4)”",
+        "typed “24” into “Height in pixels (empty: 3)”",
+        "chose “Copy text” in “Tool to run”",
+        "typed “holiday caption” into “Text”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “space” into “Keys to hold, such as ctrl+v”",
+        "typed “s” into “Keys to hold, such as ctrl+v”",
+        "typed “image album” into “Text field of Shapeshifter”",
+        "the text editor's window titled \"album\"",
+        "a 24 × 24 picture copied in that window",
+        "then the caption \"holiday caption\" copied in that window"
+      ],
+      "steps": [
+        {
+          "action": "choose “Title the text editor's window” in “Tool to run”",
+          "file": "06-a-copied-picture-is-found-by-the-word-im/step-01.png"
+        },
+        {
+          "action": "type “album” into “Title, such as album”",
+          "file": "06-a-copied-picture-is-found-by-the-word-im/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "06-a-copied-picture-is-found-by-the-word-im/step-03.png"
+        },
+        {
+          "action": "choose “Copy a picture” in “Tool to run”",
+          "file": "06-a-copied-picture-is-found-by-the-word-im/step-04.png"
+        },
+        {
+          "action": "type “24” into “Width in pixels (empty: 4)”",
+          "file": "06-a-copied-picture-is-found-by-the-word-im/step-05.png"
+        },
+        {
+          "action": "type “24” into “Height in pixels (empty: 3)”",
+          "file": "06-a-copied-picture-is-found-by-the-word-im/step-06.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "06-a-copied-picture-is-found-by-the-word-im/step-07.png"
+        },
+        {
+          "action": "choose “Copy text” in “Tool to run”",
+          "file": "06-a-copied-picture-is-found-by-the-word-im/step-08.png"
+        },
+        {
+          "action": "type “holiday caption” into “Text”",
+          "file": "06-a-copied-picture-is-found-by-the-word-im/step-09.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "06-a-copied-picture-is-found-by-the-word-im/step-10.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "06-a-copied-picture-is-found-by-the-word-im/step-11.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "06-a-copied-picture-is-found-by-the-word-im/step-12.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "06-a-copied-picture-is-found-by-the-word-im/step-13.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "06-a-copied-picture-is-found-by-the-word-im/step-14.png"
+        },
+        {
+          "action": "0.6 s after click “Hold down”",
+          "file": "06-a-copied-picture-is-found-by-the-word-im/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "06-a-copied-picture-is-found-by-the-word-im/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "06-a-copied-picture-is-found-by-the-word-im/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "type “space” into “Keys to hold, such as ctrl+v”",
+          "file": "06-a-copied-picture-is-found-by-the-word-im/step-18.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "06-a-copied-picture-is-found-by-the-word-im/step-19.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "06-a-copied-picture-is-found-by-the-word-im/step-20.png"
+        },
+        {
+          "action": "type “s” into “Keys to hold, such as ctrl+v”",
+          "file": "06-a-copied-picture-is-found-by-the-word-im/step-21.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "06-a-copied-picture-is-found-by-the-word-im/step-22.png"
+        },
+        {
+          "action": "type “image album” into “Text field of Shapeshifter”",
+          "file": "06-a-copied-picture-is-found-by-the-word-im/step-23.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "06-a-copied-picture-is-found-by-the-word-im/step-24.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "06-a-copied-picture-is-found-by-the-word-im/step-25.png"
+        },
+        {
+          "action": "type “image album” into “Text field of Shapeshifter”",
+          "file": "06-a-copied-picture-is-found-by-the-word-im/step-26.png"
+        }
+      ]
+    },
+    {
+      "test": "an item is found by the window it was copied from",
+      "dir": "07-an-item-is-found-by-the-window-it-was-co",
+      "file": "07-an-item-is-found-by-the-window-it-was-co/final.png",
+      "doc": "07-an-item-is-found-by-the-window-it-was-co/README.md",
+      "ok": true,
+      "why": "I emptied the text editor and opened the picker with Ctrl+V. I searched for \"notes\", the title of the window the text was copied in, and pressed Enter. The picker closed and the editor in the \"notes\" window now shows \"sunny weather\", so the item was found by its window and pasted.",
+      "data": [
+        "chose “Title the text editor's window” in “Tool to run”",
+        "typed “notes” into “Title, such as album”",
+        "typed “sunny weather” into “Text field of Avalonia Application”",
+        "typed “ctrl+a” into “Keys to hold, such as ctrl+v”",
+        "typed “ctrl+c” into “Keys to hold, such as ctrl+v”",
+        "chose “Empty the text editor” in “Tool to run”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “space” into “Keys to hold, such as ctrl+v”",
+        "typed “s” into “Keys to hold, such as ctrl+v”",
+        "typed “notes” into “Text field of Shapeshifter”",
+        "the text editor's window titled \"notes\"",
+        "\"sunny weather\" typed in that editor and copied with Ctrl+A, Ctrl+C"
+      ],
+      "steps": [
+        {
+          "action": "choose “Title the text editor's window” in “Tool to run”",
+          "file": "07-an-item-is-found-by-the-window-it-was-co/step-01.png"
+        },
+        {
+          "action": "type “notes” into “Title, such as album”",
+          "file": "07-an-item-is-found-by-the-window-it-was-co/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "07-an-item-is-found-by-the-window-it-was-co/step-03.png"
+        },
+        {
+          "action": "type “sunny weather” into “Text field of Avalonia Application”",
+          "file": "07-an-item-is-found-by-the-window-it-was-co/step-04.png"
+        },
+        {
+          "action": "type “ctrl+a” into “Keys to hold, such as ctrl+v”",
+          "file": "07-an-item-is-found-by-the-window-it-was-co/step-05.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "07-an-item-is-found-by-the-window-it-was-co/step-06.png"
+        },
+        {
+          "action": "type “ctrl+c” into “Keys to hold, such as ctrl+v”",
+          "file": "07-an-item-is-found-by-the-window-it-was-co/step-07.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "07-an-item-is-found-by-the-window-it-was-co/step-08.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "07-an-item-is-found-by-the-window-it-was-co/step-09.png"
+        },
+        {
+          "action": "choose “Empty the text editor” in “Tool to run”",
+          "file": "07-an-item-is-found-by-the-window-it-was-co/step-10.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "07-an-item-is-found-by-the-window-it-was-co/step-11.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "07-an-item-is-found-by-the-window-it-was-co/step-12.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "07-an-item-is-found-by-the-window-it-was-co/step-13.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "07-an-item-is-found-by-the-window-it-was-co/step-14.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "07-an-item-is-found-by-the-window-it-was-co/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "07-an-item-is-found-by-the-window-it-was-co/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "07-an-item-is-found-by-the-window-it-was-co/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "type “space” into “Keys to hold, such as ctrl+v”",
+          "file": "07-an-item-is-found-by-the-window-it-was-co/step-18.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "07-an-item-is-found-by-the-window-it-was-co/step-19.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "07-an-item-is-found-by-the-window-it-was-co/step-20.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "07-an-item-is-found-by-the-window-it-was-co/step-21.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "07-an-item-is-found-by-the-window-it-was-co/step-22.png"
+        },
+        {
+          "action": "type “s” into “Keys to hold, such as ctrl+v”",
+          "file": "07-an-item-is-found-by-the-window-it-was-co/step-23.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "07-an-item-is-found-by-the-window-it-was-co/step-24.png"
+        },
+        {
+          "action": "type “notes” into “Text field of Shapeshifter”",
+          "file": "07-an-item-is-found-by-the-window-it-was-co/step-25.png"
+        },
+        {
+          "action": "press Enter on “Text field of Shapeshifter”",
+          "file": "07-an-item-is-found-by-the-window-it-was-co/step-26.png"
+        }
+      ]
+    }
+  ]
+}

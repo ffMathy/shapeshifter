@@ -7,7 +7,7 @@
       "file": "01-space-keeps-the-history-open-and-enter-p/final.png",
       "doc": "01-space-keeps-the-history-open-and-enter-p/README.md",
       "ok": true,
-      "why": "After letting go of V and then Ctrl the picker stayed open. The two Downs moved the highlight down to oak, 2 jumped it to elm, and Enter closed the picker. The only window left is the target, and its text box reads exactly \"elm\", pasted once. No space, digit '2' or new line reached it.",
+      "why": "After letting go of V and then Ctrl, the picker stayed open. After tapping Down, Down, 2 and Enter without Ctrl, the picker closed. The app's text box holds exactly \"elm\", pasted once, with the cursor still on the first line. No space, digit or new line reached the text box: its accessible value is \"elm\".",
       "data": [
         "typed “oak” into “Text”",
         "typed “elm” into “Text”",
@@ -19,7 +19,7 @@
         "typed “down” into “Keys to hold, such as ctrl+v”",
         "typed “2” into “Keys to hold, such as ctrl+v”",
         "typed “enter” into “Keys to hold, such as ctrl+v”",
-        "clipboard history: \"oak\", then \"elm\", then \"ash\" copied in that order with the desktop Copy text tool"
+        "three clipboard copies made with the Copy text tool, in order: \"oak\", \"elm\", \"ash\""
       ],
       "steps": [
         {
@@ -109,6 +109,26 @@
         {
           "action": "click “Tap”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-22.png"
+        },
+        {
+          "action": "0.6 s after click “Tap”",
+          "file": "01-space-keeps-the-history-open-and-enter-p/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Tap”",
+          "file": "01-space-keeps-the-history-open-and-enter-p/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Tap”",
+          "file": "01-space-keeps-the-history-open-and-enter-p/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Tap”",
+          "file": "01-space-keeps-the-history-open-and-enter-p/step-26.png",
+          "watched": true
         }
       ]
     },
@@ -117,8 +137,8 @@
       "dir": "02-escape-closes-a-history-kept-open-withou",
       "file": "02-escape-closes-a-history-kept-open-withou/final.png",
       "doc": "02-escape-closes-a-history-kept-open-withou/README.md",
-      "ok": false,
-      "why": "The text field is still empty after Escape, so nothing was pasted. But the picker was never open, so I can't confirm that Escape closed it. After holding Ctrl+V and tapping Space (status \"Tapped space\"), the screen showed no picker, though the spec says Space shows it at once and keeps it open. It also didn't appear after letting go of V and then of Ctrl. The only windows on screen were \"Shapeshifter E2E Target\" with its empty text field and the xfce4 panel. The scenario needs a history kept open that Escape then closes; the app never showed one.",
+      "ok": true,
+      "why": "After tapping Escape the picker window is gone: only the Shapeshifter E2E Target window and the panel are on the desktop. The app's \"Text field of Avalonia Application\" has no value, so nothing was pasted. The picker had stayed open after letting go of V and then Ctrl.",
       "data": [
         "typed “stay” into “Text”",
         "typed “newest” into “Text”",
@@ -127,7 +147,7 @@
         "typed “v” into “Keys to hold, such as ctrl+v”",
         "typed “ctrl” into “Keys to hold, such as ctrl+v”",
         "typed “escape” into “Keys to hold, such as ctrl+v”",
-        "copied \"stay\" and then \"newest\" with the desktop Copy text tool"
+        "copied \"stay\" and then \"newest\" with the Copy text tool"
       ],
       "steps": [
         {
@@ -167,118 +187,28 @@
           "file": "02-escape-closes-a-history-kept-open-withou/step-09.png"
         },
         {
-          "action": "0.5 s after click “Tap”",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Tap”",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Tap”",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "wait 1 s",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-13.png"
-        },
-        {
           "action": "type “v” into “Keys to hold, such as ctrl+v”",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-14.png"
+          "file": "02-escape-closes-a-history-kept-open-withou/step-10.png"
         },
         {
           "action": "click “Let go”",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-15.png"
-        },
-        {
-          "action": "0.6 s after click “Let go”",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Let go”",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Let go”",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-18.png",
-          "watched": true
+          "file": "02-escape-closes-a-history-kept-open-withou/step-11.png"
         },
         {
           "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-19.png"
+          "file": "02-escape-closes-a-history-kept-open-withou/step-12.png"
         },
         {
           "action": "click “Let go”",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-20.png"
-        },
-        {
-          "action": "0.5 s after click “Let go”",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Let go”",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Let go”",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "click “Tap”",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click “Tap”",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Tap”",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Tap”",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-27.png",
-          "watched": true
+          "file": "02-escape-closes-a-history-kept-open-withou/step-13.png"
         },
         {
           "action": "type “escape” into “Keys to hold, such as ctrl+v”",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-28.png",
-          "watched": true
+          "file": "02-escape-closes-a-history-kept-open-withou/step-14.png"
         },
         {
           "action": "click “Tap”",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-29.png"
-        },
-        {
-          "action": "0.5 s after click “Tap”",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-30.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Tap”",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Tap”",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-32.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Tap”",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-33.png",
-          "watched": true
+          "file": "02-escape-closes-a-history-kept-open-withou/step-15.png"
         }
       ]
     }
