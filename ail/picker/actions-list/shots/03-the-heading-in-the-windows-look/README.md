@@ -1,6 +1,6 @@
 # ActionsList · the heading in the Windows look
 
-✅ **Holds.** In the Windows look (restarted with 'windows'), with the text "dotnet run --project src/App" chosen, the actions pane's heading says "Actions for this text". "Default" is written dim at the right end of the "Paste" entry, which is the first action.
+✅ **Holds.** In the Windows look, with "dotnet run --project src/App" chosen, the actions pane's heading says "Actions for this text". The first entry "Paste" has "Default" written at its end, in small dim text on the right of its row.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,9 +19,10 @@ Then the heading says "Actions for this text", and "Default" is written at the e
 - chose “Copy text” in “Tool to run”
 - typed “dotnet run --project src/App” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- the text "dotnet run --project src/App" copied from the Shapeshifter E2E Target window; Shapeshifter restarted in the Windows look
+- Shapeshifter restarted in the Windows look
+- the text "dotnet run --project src/App" copied, the only item in the history
 
-**Steps** (9)
+**Steps** (8)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -37,20 +38,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. after: wait 2 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 2 s">
+5. after: choose “Copy text” in “Tool to run”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: choose “Copy text” in “Tool to run”">
 
-6. after: choose “Copy text” in “Tool to run”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: choose “Copy text” in “Tool to run”">
+6. after: type “dotnet run --project src/App” into “Text”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “dotnet run --project src/App” into “Text”">
 
-7. after: type “dotnet run --project src/App” into “Text”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: type “dotnet run --project src/App” into “Text”">
+7. after: click “Run tool”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. after: click “Run tool”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
-
-9. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+8. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
 **The screen it ended on**, after: click “Hold down”
 
