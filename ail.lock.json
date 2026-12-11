@@ -61,14 +61,16 @@
       "spec": "8ec4158480beaf34f3043f1fb7f5212c9494120349a0bd18e52e16f7d0be8913"
     },
     "ConvertColor": {
-      "hash": "09cac53b3d046fc4426138a36078879fe6abd9394be09e3b9dff7f917373fd23",
+      "hash": "7b59dfbf492d0fbf68b1bcdc870254ab4f3dbc4b050e152c2ac0a20e1bb8f0bc",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/convert-color/ConvertColor.cs": "c533ff1c654ffca85f5adcaa0a10c7560cc556c47d6fee9572b7829b26cab961"
+        "src/Shapeshifter.Core/Ail/actions/convert-color/ConvertColor.cs": "d315c95a4fd3f5adf2fc00cae2a6db7d3eec3e88e675998a4da2a951685d5f9f"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "1eefa0fde1fd7d819ecceaf92f04755f53d2ce5819c4d4c0ccffa723637928ad",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "ConvertTimestamp": {
-      "hash": "0698f221802ea85b00d7aaf1cc1e4800cb6a0ca082a6122eb1473771de2094f1",
+      "hash": "54eb720cb487d9740e29591c1f2bbd2e1ca2cc2f61fef08a5f544023782d8aeb",
       "files": {
         "src/Shapeshifter.Core/Ail/actions/convert-timestamp/ConvertTimestamp.cs": "355a221edd4ad78b869fd976d297ccd1643fba2cea3769c347192e1d1734e4f9"
       },
@@ -109,7 +111,7 @@
       "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "FilePath": {
-      "hash": "635b00392de260a5a74e0c53d70347c9c434d857175869e78e929cae757dcb77",
+      "hash": "d533d0cbf4dc02cd69cb9fffab20defce49553678e7df700dbee5b87c89ce793",
       "files": {
         "src/Shapeshifter.Core/Ail/actions/file-path/FilePath.cs": "dd136a1cc67341c8a761af8371ff837cae3b05a3d40c081a890d20399a33d084"
       },
@@ -192,7 +194,7 @@
       "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "PasteResult": {
-      "hash": "1ded76b64186748d00e5a62065dd89171ba7ff8c03cfaf71de651619827a48fa",
+      "hash": "05a8dae3e04d4cf48373adc6934da4b0b36d61d84457f9e931fc76466269c6df",
       "files": {
         "src/Shapeshifter.Core/Ail/actions/paste-result/PasteResult.cs": "500786abdaea4fccd2e5caec4525b29cc07318aeeb277024f8a9d343f2085cfe"
       },
@@ -307,7 +309,7 @@
       "spec": "6842d2a0e17e032dbcd92c7453a50cd5460a4a1429ba05e5355787e8da461b89"
     },
     "SearchWeb": {
-      "hash": "df601beae761ab518faa1a8c67091e7e0e22526288291212bf25cf6e1412047a",
+      "hash": "11b811ac1845cd50114420287953ff561115b40cca277faf3d0561514e2c9dff",
       "files": {
         "src/Shapeshifter.Core/Ail/actions/search-web/SearchWeb.cs": "800b0d94a4649e5100430df83c7ba65262008b0906e99a0b868f5c428757d3f1"
       },
@@ -385,7 +387,7 @@
       "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "WriteEmail": {
-      "hash": "1cfa43aafd7a6e00e2ccab1d190feb38a121b789dfdc4b4fc9be6450752f76a6",
+      "hash": "0f86f5e7f9f171c7047c98dfa961322f2f737fe5ef9d47cc1210400d39a7554d",
       "files": {
         "src/Shapeshifter.Core/Ail/actions/write-email/WriteEmail.cs": "519a0bcbd7ed21f4846dc10985b1821011ef5a59ff912bd398735c7a4c0e347c"
       },
