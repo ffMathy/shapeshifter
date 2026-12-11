@@ -60,6 +60,23 @@
       "help": "Another app owns the clipboard with these contents in one format"
     },
     {
+      "name": "Copy two texts quickly",
+      "inputs": [
+        "First text",
+        "Second text"
+      ],
+      "run": "f=$(mktemp) && g=$(mktemp) && printf '%s' \"$INPUT1\" >\"$f\" && printf '%s' \"$INPUT2\" >\"$g\" && (xclip -selection clipboard -i \"$f\" </dev/null >/dev/null 2>&1 &) && sleep 0.05 && (xclip -selection clipboard -i \"$g\" </dev/null >/dev/null 2>&1 &) && echo \"copied the two texts 50 ms apart\"",
+      "help": "An app writes the first text and then the second to the clipboard, 50 ms apart"
+    },
+    {
+      "name": "Copy text with no window active",
+      "inputs": [
+        "Text"
+      ],
+      "run": "w=$(xdotool search --name 'Shapeshifter E2E Target' | head -1); [ -n \"$w\" ] && xdotool windowminimize \"$w\"; f=$(mktemp) && printf '%s' \"$INPUT1\" >\"$f\" && (xclip -selection clipboard -i \"$f\" </dev/null >/dev/null 2>&1 &) && echo \"copied with no window active\"",
+      "help": "Minimises the text editor, then a program with no window of its own copies the text, so no window can be named as where it was copied"
+    },
+    {
       "name": "Save a file",
       "inputs": [
         "File name",
@@ -121,7 +138,7 @@
       "help": "Shows the clipboard's formats, its text, a picture's size, and each copied file's path, size and contents"
     },
     {
-      "name": "Start Shapeshifter again",
+      "name": "Start Shapeshifter again with a look, theme, display language or as a store copy",
       "inputs": [
         "Look: linux, windows or macos (empty: linux)",
         "Theme of the Windows look: light or dark (empty: follows the system)",
@@ -130,7 +147,7 @@
       ],
       "restart": true,
       "run": "{ echo \"SHAPESHIFTER_LOOK=${INPUT1:-linux}\"; [ -n \"$INPUT2\" ] && echo \"SHAPESHIFTER_THEME=$INPUT2\"; [ -n \"$INPUT3\" ] && echo \"SHAPESHIFTER_LANGUAGE=$INPUT3\"; [ \"$INPUT4\" = yes ] && echo SHAPESHIFTER_STORE_COPY=1; true; } >\"$AIL_STATE/app.env\" && echo \"starting Shapeshifter again with $(tr '\\n' ' ' <\"$AIL_STATE/app.env\")\"",
-      "help": "Quits Shapeshifter if it runs, then starts it again with its history and settings kept, wearing the look, theme and language given, as a copy from an app store or not. Also starts it after it was quit from its tray menu"
+      "help": "Quits Shapeshifter if it runs and starts it again, its history and settings kept: in the Windows, Mac (macos) or Linux look, a light or dark theme, a display language such as de or ar, or acting as a copy an app store installed. The way to set up a Given that names a look, a language or a store install; also starts it after it was quit from its tray menu"
     }
   ]
 }

@@ -31,3 +31,7 @@ fi
 if grep -qw "text/html" <<<"$targets"; then
   echo "HTML: $(xclip -selection clipboard -o -t text/html 2>/dev/null | head -c 600)"
 fi
+for t in $targets; do
+  case $t in TARGETS|MULTIPLE|TIMESTAMP|SAVE_TARGETS|UTF8_STRING|UTF16_STRING|STRING|TEXT|COMPOUND_TEXT|text/plain*|text/html|text/uri-list|image/*) continue ;; esac
+  echo "$t: $(xclip -selection clipboard -o -t "$t" 2>/dev/null | head -c 300 | od -An -c | tr -s ' ' | head -c 600)"
+done
