@@ -13,7 +13,8 @@
       "spec": "066b1988f668740f7a1649dd9de21887f98645df475413dcb8e7149c956403c1",
       "files": {},
       "by": "adopted",
-      "adopted": true
+      "adopted": true,
+      "intent": "854db33c2c30b038beb17a57164ac841a6cb66e7612cb9cd0c3a830311b8276b"
     },
     "AutoUpdate": {
       "hash": "1d6cfb0a71fdf5cba26792252cea46084c55a39a47466cd697c0be9101ec148d",
@@ -123,7 +124,8 @@
       "spec": "01b4d2610b1753c836f4f80754a95636d4231fb73087d38455ca779ede098ef2",
       "files": {},
       "by": "adopted",
-      "adopted": true
+      "adopted": true,
+      "intent": "bbb3c61343dd6b3aee7a19198c976d4cbfcdaeb44c25abaa72494427e86a8c12"
     },
     "GestureRules": {
       "hash": "7ac840ff57932ad5ed92bb8db4acbdd9b87bf30f71830eddc905d4b210a2b7bd",
