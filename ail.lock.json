@@ -9,8 +9,8 @@
       "spec": "e2141e9afe7979ecc218d977b333c2dd0d533f5120debd1a144f9d1e36cee25a"
     },
     "ActionCatalog": {
-      "hash": "907062282678c21aa93a1e05e52ec518eb2ccbc9ffa4293b56a0de8ec00a6d7a",
-      "spec": "b294e2923c4ece7ee0e7648b47662adf4a8f7911e45e9872c2c594c035f57562",
+      "hash": "06733455d81f435c07e3e8f9f251b25fe0806273e2a6cb5fefaeb34c334927bd",
+      "spec": "4112694dcf151b1841dc6612821a3c54780d31f69ef6c215cfe4e7af738ef0ce",
       "files": {},
       "by": "adopted",
       "adopted": true
@@ -105,6 +105,13 @@
         "src/Shapeshifter.Core/Ail/actions/file-path/FilePath.cs": "9492bfb584cdd48ef82e35724c1af017acb889842babec055256d12b3a1f6b65"
       },
       "by": "claude-code"
+    },
+    "GeneralActions": {
+      "hash": "5f50aa8046bc5c6e25aa20203a46a8f781820f90e5dba2a39dd5b343da715dad",
+      "spec": "ca140ab96ec7678e525b5f5112dbb33f5653841bd3875474e404dd7069899381",
+      "files": {},
+      "by": "adopted",
+      "adopted": true
     },
     "GestureRules": {
       "hash": "7ac840ff57932ad5ed92bb8db4acbdd9b87bf30f71830eddc905d4b210a2b7bd",
@@ -345,59 +352,5 @@
       "by": "claude-code"
     }
   },
-  "glue": {},
-  "hand": {
-    "Actions": {
-      "shots": "adb0f4c4431849b6",
-      "look": "6c23ccdd8edf7ab279b943ae946cfc281b0956fac34c3615f0774731f1f6f99e"
-    },
-    "ActionsList": {
-      "shots": "9845a3dcfcd9456f",
-      "look": "373a677c45b3467dda6158e6f66201a9a91d5f22e03da3182ce6baa6e202ef6d"
-    },
-    "BoxedSheet": {
-      "shots": "a498c56d1888ec88",
-      "look": "38238c020c955b84b8c463d6ff9e9b8424dbc4fd0a9ecc03d03dc96b65690403"
-    },
-    "EmptyPicker": {
-      "shots": "4acad5c12853298b",
-      "look": "25a94899660a7da367879c14e1765141e8b29f564b83a893a1ecd27a2b80515f"
-    },
-    "HistoryRow": {
-      "shots": "9b01e1d5e807caa8",
-      "look": "06215980c119a7f44b0a0a0b99f01e0e72291024ad30773fe78476d9a4eff827"
-    },
-    "MicaSheets": {
-      "shots": "c3529f4f680c45ee",
-      "look": "cbf37a62501f56b95c126102b21707ac9361c0e65020d9094708e36b887a6b95"
-    },
-    "NotificationCard": {
-      "shots": "4258d2fd339e9550",
-      "look": "3f315100e7aa22d5696380410f83533d4b43e62e030549012fc38558951af14a"
-    },
-    "Picker": {
-      "shots": "f0aabbdff554e176",
-      "look": "2b53d03af0db0a25c3dc031fe34e4b6dead6c255cb5fcc9d9af44a70c3607d76"
-    },
-    "PickerFooter": {
-      "shots": "c4152e526476394b",
-      "look": "73dd0630810efcfd67846943242a0406945ae89f33bff051dd26aed3a26162b0"
-    },
-    "PreviewCard": {
-      "shots": "b5d9d5592b12af5d",
-      "look": "a97f6241f64578d8160177d1cbebd14b37d409c4c3ffa60e353cb416c6bf7921"
-    },
-    "Refraction": {
-      "shots": "dbc0b6b43f6c84f9",
-      "look": "4018613b8682b55b0478263d5c2263c82c22769cb63bf551da0e5456f6852504"
-    },
-    "SearchBar": {
-      "shots": "a9735bfd1c003f47",
-      "look": "42343e6cfb104468462dd004f7ec1e74c1cca485e81b593f27286294848733d7"
-    },
-    "SettingsWindow": {
-      "shots": "d9d6acfe1ad7379e",
-      "look": "7e73023d272096a50b3722622aea245681b6afb59348434b5d586d99c628f26a"
-    }
-  }
+  "glue": {}
 }
