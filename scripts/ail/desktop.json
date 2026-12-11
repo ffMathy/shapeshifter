@@ -108,7 +108,7 @@
       "inputs": [
         "File names, separated by spaces"
       ],
-      "run": "cd \"$AIL_STATE/files\" && l=$(for f in $INPUT1; do printf 'file://%s/%s\\r\\n' \"$PWD\" \"$f\"; done) && t=$(mktemp) && printf '%s' \"$l\" >\"$t\" && exec xclip -selection clipboard -t text/uri-list -i \"$t\" </dev/null >/dev/null 2>&1",
+      "run": "cd \"$AIL_STATE/files\" && for f in $INPUT1; do [ -e \"$f\" ] || { echo \"there is no $f in the files folder: save it first with Save a file or Save a picture file\" >&2; exit 1; }; done && l=$(for f in $INPUT1; do printf 'file://%s/%s\\r\\n' \"$PWD\" \"$f\"; done) && t=$(mktemp) && printf '%s' \"$l\" >\"$t\" && exec xclip -selection clipboard -t text/uri-list -i \"$t\" </dev/null >/dev/null 2>&1",
       "help": "The file manager copies files of the files folder"
     },
     {
