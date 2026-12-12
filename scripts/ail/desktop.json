@@ -21,8 +21,8 @@
       "inputs": [
         "Text"
       ],
-      "run": "scripts/ail/target.sh copy-text \"$INPUT1\"",
-      "help": "The text editor copies the text, as any app does"
+      "run": "scripts/ail/target.sh copy-text \"$(printf '%s' \"$INPUT1\" | sed 's/\\\\n/\\n/g')\"",
+      "help": "The text editor copies the text, as any app does. Write \\n for a line break: \"milk\\nbread\\nsaffron\" copies three lines"
     },
     {
       "name": "Copy text and HTML",
