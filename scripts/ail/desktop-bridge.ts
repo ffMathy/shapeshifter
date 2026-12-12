@@ -79,6 +79,15 @@ interface Slot {
 
 const slots: Slot[] = [];
 
+/** As sh, but without holding up the bridge: the other desktops' pages, and this one's screens, are served meanwhile. */
+async function shAsync(cmd: string, env: Record<string, string>, timeout = 30000): Promise<{ ok: boolean; out: string }> {
+  const p = Bun.spawn(["sh", "-c", cmd], { cwd: root, env: { ...process.env, ...env }, stdout: "pipe", stderr: "pipe" });
+  const timer = setTimeout(() => p.kill("SIGKILL"), timeout);
+  const [out, err, code] = await Promise.all([new Response(p.stdout).text(), new Response(p.stderr).text(), p.exited]);
+  clearTimeout(timer);
+  return { ok: code === 0, out: `${out}${err}`.trim() };
+}
+
 function sh(cmd: string, env: Record<string, string>, timeout = 30000): { ok: boolean; out: string } {
   const r = spawnSync("sh", ["-c", cmd], { cwd: root, env: { ...process.env, ...env }, timeout, encoding: "utf8" });
   return { ok: r.status === 0, out: `${r.stdout ?? ""}${r.stderr ?? ""}`.trim() };
@@ -518,7 +527,7 @@ async function serve(req: Request): Promise<Response> {
       const inputs: string[] = Array.isArray(body.inputs) ? body.inputs.map(String) : [];
       const env: Record<string, string> = { ...slot.env, AIL_STATE: join(slot.dir, "state"), AIL_ROOT: root };
       inputs.forEach((v, i) => { env[`INPUT${i + 1}`] = v; });
-      const r = tool.screen ? resize(slot, inputs) : sh(tool.run, env, 60000);
+      const r = tool.screen ? resize(slot, inputs) : await shAsync(tool.run, env, 60000);
       if (tool.screen && r.ok) {
         slot.resetting = restartDesktop(slot).finally(() => { slot.resetting = null; });
         await slot.resetting;

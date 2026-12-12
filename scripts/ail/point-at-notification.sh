@@ -3,6 +3,8 @@
 # onto the Copied notification as soon as it shows, as a hand reaching for it does. It says whether the notification
 # was still there 0.5 s later. The notification shows for about 1.5 s, too short to find it on the screen first.
 set -uo pipefail
+# Out of the notification's way first: one that appears under the pointer goes away at once.
+xdotool mousemove 0 0
 before=$(xdotool search --onlyvisible --name '^Shapeshifter$' 2>/dev/null | sort)
 scripts/ail/target.sh copy-text "$1" >/dev/null || { echo "the text editor did not copy" >&2; exit 1; }
 for _ in $(seq 40); do
@@ -12,8 +14,9 @@ for _ in $(seq 40); do
   sleep 0.05
 done
 [ -n "${new:-}" ] || { echo "copied; no notification showed within 2 s"; exit 0; }
-eval "$(xdotool getwindowgeometry --shell "$new")"
-xdotool mousemove --sync $((X + WIDTH / 2)) $((Y + HEIGHT / 2))
-echo "copied; the pointer is on the notification at $((X + WIDTH / 2)),$((Y + HEIGHT / 2))"
+# xwininfo, not xdotool: xdotool's position was off by 30 pixels, above the notification.
+read -r x y < <(xwininfo -id "$new" | awk '/Absolute upper-left X/{x=$4} /Absolute upper-left Y/{y=$4} /Width:/{w=$2} /Height:/{h=$2} END{print x + int(w / 2), y + int(h / 2)}')
+xdotool mousemove --sync "$x" "$y"
+echo "copied; a notification showed at the bottom centre, and the pointer is on it (screen pixel $x,$y)"
 sleep 0.5
 if xdotool search --onlyvisible --name '^Shapeshifter$' 2>/dev/null | grep -qx "$new"; then echo "0.5 s later the notification is still there"; else echo "0.5 s later the notification is gone"; fi
