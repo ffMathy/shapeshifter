@@ -7,16 +7,16 @@
       "file": "01-plain-text-offers-paste-paste-as-file-up/final.png",
       "doc": "01-plain-text-offers-paste-paste-as-file-up/README.md",
       "ok": true,
-      "why": "With ctrl+v held and Right tapped, the Actions list for the copied text \"hello world\" shows, in order, \"Paste\", \"Paste as file\", \"Upload and paste link\", \"Search the web\" and \"Pin to clipboard\". These are exactly the five the scenario names, in that order.",
+      "why": "With 'Hello plain text' copied, Ctrl+V held until the picker opened and Right tapped, the Actions list reads \"Paste\", \"Paste as file\", \"Upload and paste link\", \"Search the web\", \"Pin to clipboard\", in that order.",
       "data": [
-        "typed “hello world” into “Text”",
+        "typed “Hello plain text” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “right” into “Keys to hold, such as ctrl+v”",
-        "the plain text \"hello world\" copied from the Shapeshifter E2E Target window"
+        "copied the plain text 'Hello plain text' from the text editor"
       ],
       "steps": [
         {
-          "action": "type “hello world” into “Text”",
+          "action": "type “Hello plain text” into “Text”",
           "file": "01-plain-text-offers-paste-paste-as-file-up/step-01.png"
         },
         {
@@ -24,40 +24,44 @@
           "file": "01-plain-text-offers-paste-paste-as-file-up/step-02.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Text field of Avalonia Application”",
           "file": "01-plain-text-offers-paste-paste-as-file-up/step-03.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "01-plain-text-offers-paste-paste-as-file-up/step-04.png"
         },
         {
-          "action": "0.5 s after click “Hold down”",
-          "file": "01-plain-text-offers-paste-paste-as-file-up/step-05.png",
-          "watched": true
+          "action": "click “Hold down”",
+          "file": "01-plain-text-offers-paste-paste-as-file-up/step-05.png"
         },
         {
-          "action": "1 s after click “Hold down”",
+          "action": "0.5 s after click “Hold down”",
           "file": "01-plain-text-offers-paste-paste-as-file-up/step-06.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Hold down”",
+          "action": "1 s after click “Hold down”",
           "file": "01-plain-text-offers-paste-paste-as-file-up/step-07.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click “Hold down”",
+          "action": "1.5 s after click “Hold down”",
           "file": "01-plain-text-offers-paste-paste-as-file-up/step-08.png",
           "watched": true
         },
         {
+          "action": "2 s after click “Hold down”",
+          "file": "01-plain-text-offers-paste-paste-as-file-up/step-09.png",
+          "watched": true
+        },
+        {
           "action": "type “right” into “Keys to hold, such as ctrl+v”",
-          "file": "01-plain-text-offers-paste-paste-as-file-up/step-09.png"
+          "file": "01-plain-text-offers-paste-paste-as-file-up/step-10.png"
         },
         {
           "action": "click “Tap”",
-          "file": "01-plain-text-offers-paste-paste-as-file-up/step-10.png"
+          "file": "01-plain-text-offers-paste-paste-as-file-up/step-11.png"
         }
       ]
     },
@@ -67,12 +71,12 @@
       "file": "02-an-image-offers-paste-paste-as-file-uplo/final.png",
       "doc": "02-an-image-offers-paste-paste-as-file-uplo/README.md",
       "ok": true,
-      "why": "With an image copied, Ctrl+V held until the picker appeared, then Right tapped, the Actions list shows exactly \"Paste\", \"Paste as file\", \"Upload and paste link\", \"Pin to clipboard\", in that order.",
+      "why": "With the copied 4 × 3 image open in the picker, its Actions list shows exactly \"Paste\", \"Paste as file\", \"Upload and paste link\", \"Pin to clipboard\", in that order.",
       "data": [
         "chose “Copy a picture” in “Tool to run”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "typed “Right” into “Keys to hold, such as ctrl+v”",
-        "a 4 × 3 picture copied with the desktop tool \"Copy a picture\""
+        "chose “Read the clipboard” in “Tool to run”",
+        "a 4 × 3 picture copied with the desktop tool \"Copy a picture\" from the Shapeshifter E2E Target window"
       ],
       "steps": [
         {
@@ -101,7 +105,7 @@
           "watched": true
         },
         {
-          "action": "1.1 s after click “Hold down”",
+          "action": "1 s after click “Hold down”",
           "file": "02-an-image-offers-paste-paste-as-file-uplo/step-07.png",
           "watched": true
         },
@@ -111,13 +115,85 @@
           "watched": true
         },
         {
-          "action": "type “Right” into “Keys to hold, such as ctrl+v”",
+          "action": "wait 1.5 s",
           "file": "02-an-image-offers-paste-paste-as-file-uplo/step-09.png",
           "watched": true
         },
         {
-          "action": "click “Tap”",
-          "file": "02-an-image-offers-paste-paste-as-file-uplo/step-10.png"
+          "action": "0.5 s after wait 1.5 s",
+          "file": "02-an-image-offers-paste-paste-as-file-uplo/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after wait 1.5 s",
+          "file": "02-an-image-offers-paste-paste-as-file-uplo/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after wait 1.5 s",
+          "file": "02-an-image-offers-paste-paste-as-file-uplo/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "click “Let go”",
+          "file": "02-an-image-offers-paste-paste-as-file-uplo/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "0.5 s after click “Let go”",
+          "file": "02-an-image-offers-paste-paste-as-file-uplo/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Let go”",
+          "file": "02-an-image-offers-paste-paste-as-file-uplo/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Let go”",
+          "file": "02-an-image-offers-paste-paste-as-file-uplo/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "choose “Read the clipboard” in “Tool to run”",
+          "file": "02-an-image-offers-paste-paste-as-file-uplo/step-17.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-an-image-offers-paste-paste-as-file-uplo/step-18.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "02-an-image-offers-paste-paste-as-file-uplo/step-19.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "02-an-image-offers-paste-paste-as-file-uplo/step-20.png"
+        },
+        {
+          "action": "0.8 s after click “Hold down”",
+          "file": "02-an-image-offers-paste-paste-as-file-uplo/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "02-an-image-offers-paste-paste-as-file-uplo/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "2.4 s after click “Hold down”",
+          "file": "02-an-image-offers-paste-paste-as-file-uplo/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "3.2 s after click “Hold down”",
+          "file": "02-an-image-offers-paste-paste-as-file-uplo/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "4 s after click “Hold down”",
+          "file": "02-an-image-offers-paste-paste-as-file-uplo/step-25.png",
+          "watched": true
         }
       ]
     },
@@ -127,15 +203,14 @@
       "file": "03-other-data-offers-only-paste-and-pin/final.png",
       "doc": "03-other-data-offers-only-paste-and-pin/README.md",
       "ok": true,
-      "why": "With Ctrl+V held, the picker shows the item \"application/x-custom-data\" (preview reads \"Other data\"). After tapping Right, the Actions list holds exactly two actions: \"Paste\" (\"Pastes clipboard contents as-is.\") and \"Pin to clipboard\" (\"Keeps this item at the top, saved for next time.\"), as the scenario says.",
+      "why": "With an application/x-shapeshifter-test item copied (preview reads \"Other data\"), the picker's Actions list after tapping Right shows exactly \"Paste\" (\"Pastes clipboard contents as-is.\") then \"Pin to clipboard\" (\"Keeps this item at the top, saved for next time.\"), and nothing else.",
       "data": [
         "chose “Copy as a format” in “Tool to run”",
-        "typed “application/x-custom-data” into “Format, such as text/html”",
-        "typed “custom payload 123” into “Contents”",
+        "typed “application/x-shapeshifter-test” into “Format, such as text/html”",
+        "typed “custom-data-123” into “Contents”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "chose “Click the text editor's text box” in “Tool to run”",
         "typed “right” into “Keys to hold, such as ctrl+v”",
-        "a clipboard item copied in the custom format application/x-custom-data with contents \"custom payload 123\" (neither text, image nor files)"
+        "a clipboard item in the custom format application/x-shapeshifter-test with contents \"custom-data-123\", copied from the Shapeshifter E2E Target window"
       ],
       "steps": [
         {
@@ -143,11 +218,11 @@
           "file": "03-other-data-offers-only-paste-and-pin/step-01.png"
         },
         {
-          "action": "type “application/x-custom-data” into “Format, such as text/html”",
+          "action": "type “application/x-shapeshifter-test” into “Format, such as text/html”",
           "file": "03-other-data-offers-only-paste-and-pin/step-02.png"
         },
         {
-          "action": "type “custom payload 123” into “Contents”",
+          "action": "type “custom-data-123” into “Contents”",
           "file": "03-other-data-offers-only-paste-and-pin/step-03.png"
         },
         {
@@ -163,7 +238,7 @@
           "file": "03-other-data-offers-only-paste-and-pin/step-06.png"
         },
         {
-          "action": "0.5 s after click “Hold down”",
+          "action": "0.6 s after click “Hold down”",
           "file": "03-other-data-offers-only-paste-and-pin/step-07.png",
           "watched": true
         },
@@ -183,78 +258,18 @@
           "watched": true
         },
         {
-          "action": "click “Let go”",
-          "file": "03-other-data-offers-only-paste-and-pin/step-11.png"
-        },
-        {
-          "action": "choose “Click the text editor's text box” in “Tool to run”",
-          "file": "03-other-data-offers-only-paste-and-pin/step-12.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "03-other-data-offers-only-paste-and-pin/step-13.png"
-        },
-        {
-          "action": "click “Hold down”",
-          "file": "03-other-data-offers-only-paste-and-pin/step-14.png"
-        },
-        {
-          "action": "0.5 s after click “Hold down”",
-          "file": "03-other-data-offers-only-paste-and-pin/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Hold down”",
-          "file": "03-other-data-offers-only-paste-and-pin/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Hold down”",
-          "file": "03-other-data-offers-only-paste-and-pin/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Hold down”",
-          "file": "03-other-data-offers-only-paste-and-pin/step-18.png",
-          "watched": true
-        },
-        {
           "action": "2.5 s after click “Hold down”",
-          "file": "03-other-data-offers-only-paste-and-pin/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after click “Hold down”",
-          "file": "03-other-data-offers-only-paste-and-pin/step-20.png",
+          "file": "03-other-data-offers-only-paste-and-pin/step-11.png",
           "watched": true
         },
         {
           "action": "type “right” into “Keys to hold, such as ctrl+v”",
-          "file": "03-other-data-offers-only-paste-and-pin/step-21.png"
+          "file": "03-other-data-offers-only-paste-and-pin/step-12.png",
+          "watched": true
         },
         {
           "action": "click “Tap”",
-          "file": "03-other-data-offers-only-paste-and-pin/step-22.png"
-        },
-        {
-          "action": "0.5 s after click “Tap”",
-          "file": "03-other-data-offers-only-paste-and-pin/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Tap”",
-          "file": "03-other-data-offers-only-paste-and-pin/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Tap”",
-          "file": "03-other-data-offers-only-paste-and-pin/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Tap”",
-          "file": "03-other-data-offers-only-paste-and-pin/step-26.png",
-          "watched": true
+          "file": "03-other-data-offers-only-paste-and-pin/step-13.png"
         }
       ]
     }

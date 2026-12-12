@@ -1,6 +1,6 @@
 # PickerFooter · while it is kept open
 
-✅ **Holds.** After one tap of Space while Ctrl+V was held, the footer reads "Enter" "Paste", "V" "↑↓" "Move", "1–9" "Jump", "←→" "Actions", "S" "Search", "Del" "Remove", "Esc" "Close", exactly as the scenario says.
+✅ **Holds.** After tapping Space, the picker's footer reads "Enter" "Paste", "V" "↑↓" "Move", "1–9" "Jump", "←→" "Actions", "S" "Search", "Del" "Remove", "Esc" "Close". That is exactly the kept-open hints, in that order.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,9 +17,9 @@ Then the footer shows "Enter" "Paste", "V" "↑↓" "Move", "1–9" "Jump", "←
 - typed “Hello from the clipboard” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “space” into “Keys to hold, such as ctrl+v”
-- copied the text "Hello from the clipboard" so the history holds one item
+- copied the text "Hello from the clipboard" into the clipboard history, then held Ctrl+V until the picker appeared
 
-**Steps** (12)
+**Steps** (13)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -58,6 +58,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 12. 👁 watched, 1.5 s after click “Tap”<br>
    <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.5 s after click “Tap”">
+
+13. 👁 watched, 2 s after click “Tap”<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2 s after click “Tap”">
 
 **The screen it ended on**, after: click “Tap”
 

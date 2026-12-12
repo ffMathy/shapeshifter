@@ -1,6 +1,6 @@
 # CoachingTips · a second tip within five minutes is not shown
 
-✅ **Holds.** A tip appeared when "a" was copied again (step 6), less than a minute earlier. Copying "b" again, which is also in the history, brought up nothing: on every screen watched for 4 s after the copy there is neither a tip nor the "Copied" notification, only the target window and the empty desktop.
+✅ **Holds.** A tip was shown less than five minutes earlier, when "alpha one" was copied again (run 3). I then copied "beta two" again, which is also already in the history. The tool reports "Run 4, Copy text: done (OK)". On all eight screens watched over the next 4 seconds, and on the screen now, there is no tip and no "Copied" notification: only the target window with its text cursor blinking.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,10 +15,9 @@ Then neither a tip nor the "Copied" notification appears
 
 **Test data**
 
-- typed “a” into “Text”
-- typed “b” into “Text”
-- copied "a", then "b", then "a" again, which showed the "Already in your history" tip
-- then copied "b" again within a minute of that tip
+- typed “alpha one” into “Text”
+- typed “beta two” into “Text”
+- copied "alpha one", then "beta two", then "alpha one" again (this showed the first tip), then "beta two" again within five minutes
 
 **Steps** (30)
 
@@ -27,8 +26,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “a” into “Text”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “a” into “Text”">
+2. after: type “alpha one” into “Text”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “alpha one” into “Text”">
 
 3. 👁 watched, 0.5 s after click “Run tool”<br>
    <img src="step-03.png" width="512" alt="step 3: 👁 watched, 0.5 s after click “Run tool”">
@@ -45,8 +44,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. after: type “b” into “Text”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “b” into “Text”">
+8. after: type “beta two” into “Text”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: type “beta two” into “Text”">
 
 9. 👁 watched, 0.5 s after click “Run tool”<br>
    <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.5 s after click “Run tool”">
@@ -63,8 +62,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 13. after: click “Run tool”<br>
    <img src="step-13.png" width="512" alt="step 13: after: click “Run tool”">
 
-14. after: type “a” into “Text”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: type “a” into “Text”">
+14. after: type “alpha one” into “Text”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: type “alpha one” into “Text”">
 
 15. 👁 watched, 0.5 s after click “Run tool”<br>
    <img src="step-15.png" width="512" alt="step 15: 👁 watched, 0.5 s after click “Run tool”">
@@ -81,14 +80,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 19. 👁 watched, 2.5 s after click “Run tool”<br>
    <img src="step-19.png" width="512" alt="step 19: 👁 watched, 2.5 s after click “Run tool”">
 
-20. 👁 watched, wait 6 s<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, wait 6 s">
+20. 👁 watched, 3 s after click “Run tool”<br>
+   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 3 s after click “Run tool”">
 
 21. after: click “Run tool”<br>
    <img src="step-21.png" width="512" alt="step 21: after: click “Run tool”">
 
-22. after: type “b” into “Text”<br>
-   <img src="step-22.png" width="512" alt="step 22: after: type “b” into “Text”">
+22. after: type “beta two” into “Text”<br>
+   <img src="step-22.png" width="512" alt="step 22: after: type “beta two” into “Text”">
 
 23. 👁 watched, 0.5 s after click “Run tool”<br>
    <img src="step-23.png" width="512" alt="step 23: 👁 watched, 0.5 s after click “Run tool”">

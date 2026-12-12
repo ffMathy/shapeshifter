@@ -1,12 +1,6 @@
 # SettingsWindow · the settings window shows every setting with its current value
 
-✅ **Holds.** I opened the settings window from the tray icon on Linux.
-- "Delay before the history appears" shows 300 and "Items to remember" shows 50.
-- The "Remember history after restart" switch is off.
-- "Copy notifications" and "Tips" are on.
-- "Start at login" is shown as it is (off).
-- "Automatic updates" is on: the switch is pressed, though greyed because of SHAPESHIFTER_NO_UPDATE, still showing its saved state.
-- The History card holds only the delay, items to remember and remember history rows, with no "Shortcut" row.
+✅ **Holds.** The settings window opened from the tray icon. It shows the delay 300 and items to remember 50. "Remember history after restart" is off, "Copy notifications" and "Tips" are on, and "Start at login" is off. "Automatic updates" is on: it is greyed because of SHAPESHIFTER_NO_UPDATE, but it still shows its saved state. The History card holds only the delay, items to remember and remember history rows, with no "Shortcut" row.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

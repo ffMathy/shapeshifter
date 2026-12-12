@@ -1,6 +1,6 @@
 # HistoryRow · an image
 
-✅ **Holds.** With Ctrl+V held, the picker's history row for the copied 320 × 200 picture has a tile showing the picture itself (the red-to-blue gradient thumbnail), and its title reads "Image · 320 × 200". The copy came from the named window "Shapeshifter E2E Target", so the row shows that name as its second line. The scenario's "no second line when no window was named" case did not come up, and the desktop tools offer no way to copy a picture with no window active.
+✅ **Holds.** The history row's tile is a thumbnail of the copied image itself (the same red-to-blue gradient as the preview), and the row says "Image · 320 × 200". A window was named here, so the second line correctly shows "Shapeshifter E2E Target". The tools have no 'copy a picture with no window active' option, so the no-window case was not shown.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,9 +18,9 @@ Then its tile is the image itself and its row says "Image · 320 × 200", with n
 - typed “320” into “Width in pixels (empty: 4)”
 - typed “200” into “Height in pixels (empty: 3)”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- a 320 × 200 picture copied with the "Copy a picture" desktop tool, from the window "Shapeshifter E2E Target"
+- a 320 × 200 red-to-blue gradient picture copied with the desktop tool 'Copy a picture', with the window 'Shapeshifter E2E Target' active
 
-**Steps** (12)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -42,23 +42,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-06.png" width="512" alt="step 6: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-7. 👁 watched, 0.5 s after click “Hold down”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.5 s after click “Hold down”">
+7. 👁 watched, 1 s after click “Hold down”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1 s after click “Hold down”">
 
-8. 👁 watched, 1 s after click “Hold down”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1 s after click “Hold down”">
+8. 👁 watched, 2 s after click “Hold down”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2 s after click “Hold down”">
 
-9. 👁 watched, 1.5 s after click “Hold down”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.5 s after click “Hold down”">
-
-10. 👁 watched, 2 s after click “Hold down”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2 s after click “Hold down”">
-
-11. 👁 watched, 2.5 s after click “Hold down”<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 2.5 s after click “Hold down”">
-
-12. 👁 watched, 3 s after click “Hold down”<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 3 s after click “Hold down”">
+9. 👁 watched, 3 s after click “Hold down”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 3 s after click “Hold down”">
 
 **The screen it ended on**, after: click “Hold down”
 

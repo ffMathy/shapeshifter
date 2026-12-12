@@ -1,6 +1,6 @@
 # ActionsList · the actions of a text
 
-✅ **Holds.** With "dotnet run --project src/App" chosen, the actions are, in order: "Paste" with "Pastes clipboard contents as-is.", "Paste as file" with "Saves this text to a .txt file and pastes the file.", "Upload and paste link" with "Uploads this text to Catbox and pastes a public link to it.", "Search the web" with "Searches DuckDuckGo for this text in your browser.", and "Pin to clipboard" with "Keeps this item at the top, saved for next time." "Paste" has a blue check mark at its end, and its title and clipboard icon are in the accent blue.
+✅ **Holds.** With "dotnet run --project src/App" chosen, the actions list reads in order: "Paste" ("Pastes clipboard contents as-is."), "Paste as file" ("Saves this text to a .txt file and pastes the file."), "Upload and paste link" ("Uploads this text to Catbox and pastes a public link to it."), "Search the web" ("Searches DuckDuckGo for this text in your browser.") and "Pin to clipboard" ("Keeps this item at the top, saved for next time."). "Paste" has a blue check mark at its end, and its title and clipboard icon are in the blue accent while the other entries are neutral.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ And "Paste" is marked as the default with a check mark, its title and icon in th
 
 - typed “dotnet run --project src/App” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- the text "dotnet run --project src/App" copied from the Shapeshifter E2E Target window, so it is the one history item
+- the text "dotnet run --project src/App" copied from the Shapeshifter E2E Target window
 
 **Steps** (4)
 

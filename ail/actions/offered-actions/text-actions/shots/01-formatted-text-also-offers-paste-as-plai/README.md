@@ -1,6 +1,6 @@
 # TextActions · formatted text also offers Paste as plain text and Paste as Markdown
 
-✅ **Holds.** With the formatted text "Hello bold world" (HTML &lt;p&gt;Hello &lt;b&gt;bold&lt;/b&gt; world&lt;/p&gt;) selected in the history, the Actions panel lists, in order: "Paste", "Paste as file", "Paste as plain text", "Paste as Markdown", "Upload and paste link", "Search the web", "Pin to clipboard". This matches the scenario exactly.
+✅ **Holds.** Holding Ctrl+V opened the history with "Hello bold world" selected. Its Actions panel lists "Paste", "Paste as file", "Paste as plain text", "Paste as Markdown", "Upload and paste link", "Search the web", "Pin to clipboard", exactly as the scenario states.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,9 +19,9 @@ Then they are "Paste", "Paste as file", "Paste as plain text", "Paste as Markdow
 - typed “Hello bold world” into “Text”
 - typed “&lt;p&gt;Hello &lt;b&gt;bold&lt;/b&gt; world&lt;/p&gt;” into “HTML”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- copied text "Hello bold world" with HTML "&lt;p&gt;Hello &lt;b&gt;bold&lt;/b&gt; world&lt;/p&gt;" through the desktop tool "Copy text and HTML"
+- copied formatted text: plain "Hello bold world" with HTML "&lt;p&gt;Hello &lt;b&gt;bold&lt;/b&gt; world&lt;/p&gt;"
 
-**Steps** (11)
+**Steps** (17)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -37,26 +37,44 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: type “&lt;p&gt;Hello &lt;b&gt;bold&lt;/b&gt; world&lt;/p&gt;” into “HTML”<br>
    <img src="step-04.png" width="512" alt="step 4: after: type “&lt;p&gt;Hello &lt;b&gt;bold&lt;/b&gt; world&lt;/p&gt;” into “HTML”">
 
-5. after: click “Run tool”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
+5. 👁 watched, 0.5 s after click “Run tool”<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 0.5 s after click “Run tool”">
 
-6. after: click “Tray icon”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click “Tray icon”">
+6. 👁 watched, 1 s after click “Run tool”<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1 s after click “Run tool”">
 
-7. after: click “Text field of Avalonia Application”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click “Text field of Avalonia Application”">
+7. 👁 watched, 1.5 s after click “Run tool”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.5 s after click “Run tool”">
 
-8. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+8. 👁 watched, 2 s after click “Run tool”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2 s after click “Run tool”">
 
-9. 👁 watched, 0.6 s after click “Hold down”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.6 s after click “Hold down”">
+9. 👁 watched, 2.5 s after click “Run tool”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.5 s after click “Run tool”">
 
-10. 👁 watched, 1 s after click “Hold down”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1 s after click “Hold down”">
+10. 👁 watched, 3 s after click “Run tool”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 3 s after click “Run tool”">
 
-11. 👁 watched, 1.5 s after click “Hold down”<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.5 s after click “Hold down”">
+11. after: click “Run tool”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click “Run tool”">
+
+12. after: click “Tray icon”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click “Tray icon”">
+
+13. after: click “Text field of Avalonia Application”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click “Text field of Avalonia Application”">
+
+14. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+
+15. 👁 watched, 0.5 s after click “Hold down”<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 0.5 s after click “Hold down”">
+
+16. 👁 watched, 1 s after click “Hold down”<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 1 s after click “Hold down”">
+
+17. 👁 watched, 1.5 s after click “Hold down”<br>
+   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 1.5 s after click “Hold down”">
 
 **The screen it ended on**, after: click “Hold down”
 

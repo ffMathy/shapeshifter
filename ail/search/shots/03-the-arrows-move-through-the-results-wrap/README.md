@@ -1,6 +1,6 @@
 # SearchHistory · the arrows move through the results, wrapping around
 
-✅ **Holds.** After searching "kiwi", tapping Up and then Enter, the Shapeshifter picker is gone. The target app's text box reads exactly "kiwi red": Up wrapped from the first result (kiwi blue, the newest) to the last result (kiwi red), and Enter pasted it.
+✅ **Holds.** After searching "kiwi", tapping Up and Enter, the picker closed and the target app's text box shows "kiwi red" exactly once. Up wrapped to the last result, the oldest copy, and that is what was pasted.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -23,7 +23,7 @@ Then "kiwi red", the last result, is pasted
 - typed “kiwi” into “Text field of Shapeshifter”
 - typed “up” into “Keys to hold, such as ctrl+v”
 - typed “enter” into “Keys to hold, such as ctrl+v”
-- copied "kiwi red", then "kiwi green", then "kiwi blue" with the desktop Copy text tool
+- copied "kiwi red", then "kiwi green", then "kiwi blue" with the Copy text tool
 
 **Steps** (18)
 

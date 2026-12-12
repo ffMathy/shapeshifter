@@ -1,6 +1,6 @@
 # SearchHistory · typing narrows the history, and Enter pastes into the app the user came from
 
-✅ **Holds.** While I typed "fig" into the search, the editor's text box stayed empty. After tapping Enter, the Shapeshifter picker is gone from the screen and the tree. The editor window "Shapeshifter E2E Target" is active, with the caret blinking in its text box, and the box holds "fig" exactly once.
+✅ **Holds.** The picker is gone: the tree shows no Shapeshifter window, only the target window. Its text box was still empty after typing "fig" into the search (checked before Enter). After tapping Enter it reads "fig", exactly once, and its caret blinks after the text, so the target window has the focus again.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,12 +20,13 @@ Then the picker closes, the other app has the focus again, and "fig" is pasted, 
 - typed “plum” into “Text”
 - typed “fig” into “Text”
 - typed “lime” into “Text”
+- chose “Click the text editor's text box” in “Tool to run”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “s” into “Keys to hold, such as ctrl+v”
 - typed “fig” into “Text field of Shapeshifter”
 - typed “enter” into “Keys to hold, such as ctrl+v”
-- copied "plum", then "fig", then "lime" with the Copy text tool
-- the text editor's text box was focused and empty before the search
+- three copied texts in order: "plum", "fig", "lime"
+- a search started with Ctrl+V held and S tapped, with the query "fig"
 
 **Steps** (21)
 
@@ -52,23 +53,23 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. after: click “Text field of Avalonia Application”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click “Text field of Avalonia Application”">
+8. after: choose “Click the text editor's text box” in “Tool to run”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: choose “Click the text editor's text box” in “Tool to run”">
 
-9. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+9. after: click “Run tool”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click “Run tool”">
 
-10. after: click “Hold down”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click “Hold down”">
+10. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-11. after: type “s” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: type “s” into “Keys to hold, such as ctrl+v”">
+11. after: click “Hold down”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click “Hold down”">
 
-12. after: click “Tap”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click “Tap”">
+12. after: type “s” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: type “s” into “Keys to hold, such as ctrl+v”">
 
-13. after: click “Let go”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click “Let go”">
+13. after: click “Tap”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click “Tap”">
 
 14. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-14.png" width="512" alt="step 14: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">

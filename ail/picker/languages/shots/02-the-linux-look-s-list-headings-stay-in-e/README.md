@@ -1,6 +1,6 @@
 # Languages · the Linux look's list headings stay in English
 
-✅ **Holds.** Holding Ctrl+V brought up the picker. The history row for "ein kurzer Text" says "Gerade eben", yet the list headings read "History" and "Actions" and the hint says "→ to choose", in English. The rest of the picker is German (Einfügen, Strg, Abbrechen).
+✅ **Holds.** With the picker open under German (Strg, Abbrechen, Einfügen), the row for "ein kurzer Text" says "Gerade eben". The list headings stay in English: "History" above the history, "Actions" above the actions, and "→ to choose" beside it.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,14 +17,13 @@ Then the row says "Gerade eben", yet the headings say "History", "Actions" and "
 
 - chose “Start Shapeshifter again with a look, t…” in “Tool to run”
 - typed “de” into “Display language, such as de (empty: th…”
-- typed “linux” into “Look: linux, windows or macos (empty: l…”
 - chose “Copy text” in “Tool to run”
 - typed “ein kurzer Text” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- Shapeshifter restarted with display language de and the Linux look
-- the text "ein kurzer Text" copied from the Shapeshifter E2E Target window
+- Shapeshifter restarted with display language "de"
+- copied "ein kurzer Text" in the Shapeshifter E2E Target window
 
-**Steps** (32)
+**Steps** (15)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -37,11 +36,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: type “de” into “Display language, such as de (empty: th…”<br>
    <img src="step-03.png" width="512" alt="step 3: after: type “de” into “Display language, such as de (empty: th…”">
 
-4. after: type “linux” into “Look: linux, windows or macos (empty: l…”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “linux” into “Look: linux, windows or macos (empty: l…”">
+4. after: click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. after: click “Run tool”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
+5. after: wait 2 s<br>
+   <img src="step-05.png" width="512" alt="step 5: after: wait 2 s">
 
 6. after: choose “Copy text” in “Tool to run”<br>
    <img src="step-06.png" width="512" alt="step 6: after: choose “Copy text” in “Tool to run”">
@@ -61,8 +60,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 11. 👁 watched, 1 s after click “Hold down”<br>
    <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1 s after click “Hold down”">
 
-12. 👁 watched, 1.5 s after click “Hold down”<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.5 s after click “Hold down”">
+12. 👁 watched, 1.6 s after click “Hold down”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.6 s after click “Hold down”">
 
 13. 👁 watched, 2 s after click “Hold down”<br>
    <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2 s after click “Hold down”">
@@ -70,59 +69,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 14. 👁 watched, 2.5 s after click “Hold down”<br>
    <img src="step-14.png" width="512" alt="step 14: 👁 watched, 2.5 s after click “Hold down”">
 
-15. 👁 watched, wait 2 s<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, wait 2 s">
-
-16. 👁 watched, 0.5 s after wait 2 s<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 0.5 s after wait 2 s">
-
-17. 👁 watched, 1 s after wait 2 s<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 1 s after wait 2 s">
-
-18. 👁 watched, 1.5 s after wait 2 s<br>
-   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 1.5 s after wait 2 s">
-
-19. 👁 watched, 2 s after wait 2 s<br>
-   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 2 s after wait 2 s">
-
-20. 👁 watched, 2.5 s after wait 2 s<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 2.5 s after wait 2 s">
-
-21. 👁 watched, 3 s after wait 2 s<br>
-   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 3 s after wait 2 s">
-
-22. after: click “Hold down”<br>
-   <img src="step-22.png" width="512" alt="step 22: after: click “Hold down”">
-
-23. after: click “Let go”<br>
-   <img src="step-23.png" width="512" alt="step 23: after: click “Let go”">
-
-24. after: click “Run tool”<br>
-   <img src="step-24.png" width="512" alt="step 24: after: click “Run tool”">
-
-25. 👁 watched, 0.5 s after click “Hold down”<br>
-   <img src="step-25.png" width="512" alt="step 25: 👁 watched, 0.5 s after click “Hold down”">
-
-26. 👁 watched, 1 s after click “Hold down”<br>
-   <img src="step-26.png" width="512" alt="step 26: 👁 watched, 1 s after click “Hold down”">
-
-27. 👁 watched, 1.5 s after click “Hold down”<br>
-   <img src="step-27.png" width="512" alt="step 27: 👁 watched, 1.5 s after click “Hold down”">
-
-28. 👁 watched, 2 s after click “Hold down”<br>
-   <img src="step-28.png" width="512" alt="step 28: 👁 watched, 2 s after click “Hold down”">
-
-29. 👁 watched, 2.5 s after click “Hold down”<br>
-   <img src="step-29.png" width="512" alt="step 29: 👁 watched, 2.5 s after click “Hold down”">
-
-30. 👁 watched, 3 s after click “Hold down”<br>
-   <img src="step-30.png" width="512" alt="step 30: 👁 watched, 3 s after click “Hold down”">
-
-31. 👁 watched, 3.5 s after click “Hold down”<br>
-   <img src="step-31.png" width="512" alt="step 31: 👁 watched, 3.5 s after click “Hold down”">
-
-32. 👁 watched, 4 s after click “Hold down”<br>
-   <img src="step-32.png" width="512" alt="step 32: 👁 watched, 4 s after click “Hold down”">
+15. 👁 watched, 3 s after click “Hold down”<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 3 s after click “Hold down”">
 
 **The screen it ended on**, after: click “Hold down”
 

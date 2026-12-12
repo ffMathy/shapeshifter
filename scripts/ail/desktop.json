@@ -234,6 +234,12 @@
       ],
       "run": "scripts/ail/key-sequence.sh \"$INPUT1\"",
       "help": "Presses and lets go of keys in one go, with waits in milliseconds between them (at most 5000 each): for what must happen faster than one action a turn, such as letting go of Ctrl a moment before V within the show delay. Keys are named as xdotool names them: ctrl, shift, alt, super, v, Return, space. Every key held down should be let go by the end"
+    },
+    {
+      "name": "List what the app opened",
+      "inputs": [],
+      "run": "if [ -s \"$AIL_STATE/opened.txt\" ]; then tail -n 5 \"$AIL_STATE/opened.txt\" | sed 's/^/opened: /'; else echo 'the app has opened nothing yet'; fi",
+      "help": "The test desktop has no browser or file manager: a link or folder the app opens is recorded instead, and this lists the last five, newest last"
     }
   ],
   "ocrOtherWindows": [

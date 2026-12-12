@@ -7,7 +7,7 @@
       "file": "01-the-settings-window-shows-every-setting/final.png",
       "doc": "01-the-settings-window-shows-every-setting/README.md",
       "ok": true,
-      "why": "I opened the settings window from the tray icon on Linux.\n- \"Delay before the history appears\" shows 300 and \"Items to remember\" shows 50.\n- The \"Remember history after restart\" switch is off.\n- \"Copy notifications\" and \"Tips\" are on.\n- \"Start at login\" is shown as it is (off).\n- \"Automatic updates\" is on: the switch is pressed, though greyed because of SHAPESHIFTER_NO_UPDATE, still showing its saved state.\n- The History card holds only the delay, items to remember and remember history rows, with no \"Shortcut\" row.",
+      "why": "The settings window opened from the tray icon. It shows the delay 300 and items to remember 50. \"Remember history after restart\" is off, \"Copy notifications\" and \"Tips\" are on, and \"Start at login\" is off. \"Automatic updates\" is on: it is greyed because of SHAPESHIFTER_NO_UPDATE, but it still shows its saved state. The History card holds only the delay, items to remember and remember history rows, with no \"Shortcut\" row.",
       "steps": [
         {
           "action": "click “Tray icon”",
@@ -21,11 +21,13 @@
       "file": "02-a-copy-from-an-app-store-leaves-out-upda/final.png",
       "doc": "02-a-copy-from-an-app-store-leaves-out-upda/README.md",
       "ok": true,
-      "why": "Restarted as a store copy (SHAPESHIFTER_STORE_COPY=1, Windows look). The settings window's Behaviour group ends with Copy notifications, Tips and Start at login, with no \"Automatic updates\" row. The button row holds only \"Clear history\" and \"Open log folder\", with no \"Check for updates\". The \"Start at login\" row, \"Clear history\" and \"Open log folder\" are shown as in any copy. The Start at login switch is greyed because this platform has no start at login.",
+      "why": "After restarting Shapeshifter in the Windows look as a store copy and opening settings from the tray icon, the Behaviour card ends with Copy notifications, Tips and \"Start at login\" (greyed, as this platform has no start at login). There is no \"Automatic updates\" row. The button row holds only \"Clear history\" and \"Open log folder\", with no \"Check for updates\" button. The accessibility tree confirms neither appears anywhere in the window.",
       "data": [
         "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
         "typed “windows” into “Look: linux, windows or macos (empty: l…”",
-        "typed “yes” into “Installed from an app store: yes or no …”"
+        "typed “yes” into “Installed from an app store: yes or no …”",
+        "chose “Click Shapeshifter's tray icon” in “Tool to run”",
+        "Shapeshifter restarted in the Windows look as an app-store copy (store: yes)"
       ],
       "steps": [
         {
@@ -45,8 +47,12 @@
           "file": "02-a-copy-from-an-app-store-leaves-out-upda/step-04.png"
         },
         {
-          "action": "click “Tray icon”",
+          "action": "choose “Click Shapeshifter's tray icon” in “Tool to run”",
           "file": "02-a-copy-from-an-app-store-leaves-out-upda/step-05.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-a-copy-from-an-app-store-leaves-out-upda/step-06.png"
         }
       ]
     }

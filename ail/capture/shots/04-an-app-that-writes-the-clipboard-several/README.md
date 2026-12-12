@@ -1,6 +1,6 @@
 # Capture · an app that writes the clipboard several times at once adds one item
 
-✅ **Holds.** With Ctrl+V held, the history shows "2 items": "final" first, then "steady". "draft" is not in it, so the two quick writes added a single item.
+✅ **Holds.** The history opened with Ctrl+V held reads "2 items": "final" first, then "steady". No "draft" item was added for the two quick clipboard writes.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,12 +19,11 @@ Then the history starts "final", "steady"
 - chose “Copy two texts quickly” in “Tool to run”
 - typed “draft” into “First text”
 - typed “final” into “Second text”
-- chose “Click Shapeshifter's tray icon” in “Tool to run”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- "steady" copied in the E2E Target text editor
-- "draft" then "final" put on the clipboard a moment apart with the 'Copy two texts quickly' tool
+- "steady" copied with the Copy text tool
+- "draft" then "final" put on the clipboard a moment apart with the Copy two texts quickly tool
 
-**Steps** (15)
+**Steps** (12)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -49,29 +48,20 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. after: click “Tray icon”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click “Tray icon”">
+8. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-9. after: choose “Click Shapeshifter's tray icon” in “Tool to run”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: choose “Click Shapeshifter's tray icon” in “Tool to run”">
+9. 👁 watched, 0.5 s after click “Hold down”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.5 s after click “Hold down”">
 
-10. after: click “Run tool”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click “Run tool”">
+10. 👁 watched, 1 s after click “Hold down”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1 s after click “Hold down”">
 
-11. after: click “Text field of Avalonia Application”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click “Text field of Avalonia Application”">
+11. 👁 watched, 1.5 s after click “Hold down”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.5 s after click “Hold down”">
 
-12. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
-
-13. 👁 watched, 0.6 s after click “Hold down”<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 0.6 s after click “Hold down”">
-
-14. 👁 watched, 1.1 s after click “Hold down”<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.1 s after click “Hold down”">
-
-15. 👁 watched, 1.6 s after click “Hold down”<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 1.6 s after click “Hold down”">
+12. 👁 watched, 2 s after click “Hold down”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2 s after click “Hold down”">
 
 **The screen it ended on**, after: click “Hold down”
 

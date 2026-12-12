@@ -1,6 +1,6 @@
 # TrayMenu · Report a problem… opens a new GitHub issue with the version filled in
 
-✅ **Holds.** After choosing "Report a problem…" the app opened https://github.com/ffMathy/Shapeshifter/issues/new?labels=bug&amp;body=…, a new issue on the project's GitHub page labelled bug. Its body asks "What happened?", "What did you expect to happen?" and "Steps to reproduce". Its Environment line reads "Shapeshifter 7.1.0 · Ubuntu 24.04.5 LTS · X64 · X11": the version, the system, the processor and X11. Over the 4 s watched, no settings window appeared; only the E2E target window and the panel are on the desktop.
+✅ **Holds.** After choosing "Report a problem…", the desktop tools show the app opened https://github.com/ffMathy/Shapeshifter/issues/new?labels=bug, so it is a new issue labelled as a bug. Its body asks "What happened?", "What did you expect to happen?" and "Steps to reproduce". It names the environment as "Shapeshifter 7.1.0 · Ubuntu 24.04.5 LTS · X64 · X11". In the 4 seconds watched after the click, no settings window opened; only the target text editor window is on the desktop.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

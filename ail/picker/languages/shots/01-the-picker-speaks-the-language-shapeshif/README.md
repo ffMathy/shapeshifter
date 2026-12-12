@@ -1,6 +1,6 @@
 # Languages · the picker speaks the language SHAPESHIFTER_LANGUAGE names
 
-✅ **Holds.** After holding Ctrl+V the picker appeared in German. It says "Noch nichts kopiert", the modifier's key cap reads "Strg" ("Strg — Loslassen zum Einfügen"), and the Esc key cap's hint is "Abbrechen". "Nothing copied yet" appears nowhere in the window or the accessibility tree.
+✅ **Holds.** With ctrl+v held, the Shapeshifter picker shows the heading "Noch nichts kopiert". The modifier's key cap reads "Strg" ("Strg Loslassen zum Einfügen"), and Esc's hint reads "Abbrechen". "Nothing copied yet" appears nowhere on the screen or in the accessibility tree.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,8 +19,9 @@ And "Nothing copied yet" is nowhere
 - chose “Start Shapeshifter again with a look, t…” in “Tool to run”
 - typed “de” into “Display language, such as de (empty: th…”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
+- Shapeshifter restarted with display language "de" (SHAPESHIFTER_LANGUAGE), with nothing copied since
 
-**Steps** (11)
+**Steps** (8)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -39,23 +40,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-05.png" width="512" alt="step 5: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-6. 👁 watched, 0.5 s after click “Hold down”<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 0.5 s after click “Hold down”">
+6. 👁 watched, 1 s after click “Hold down”<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1 s after click “Hold down”">
 
-7. 👁 watched, 1 s after click “Hold down”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1 s after click “Hold down”">
+7. 👁 watched, 2 s after click “Hold down”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 2 s after click “Hold down”">
 
-8. 👁 watched, 1.5 s after click “Hold down”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.5 s after click “Hold down”">
-
-9. 👁 watched, 2 s after click “Hold down”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2 s after click “Hold down”">
-
-10. 👁 watched, 2.5 s after click “Hold down”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.5 s after click “Hold down”">
-
-11. 👁 watched, 3 s after click “Hold down”<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 3 s after click “Hold down”">
+8. 👁 watched, 3 s after click “Hold down”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 3 s after click “Hold down”">
 
 **The screen it ended on**, after: click “Hold down”
 

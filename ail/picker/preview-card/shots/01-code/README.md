@@ -1,6 +1,6 @@
 # PreviewCard · code
 
-✅ **Holds.** With Ctrl+V held, the picker appeared. Its preview card shows "dotnet run --project src/App" in a monospaced font, unlike the proportional row text in the history. The strip below it shows a small icon and "28 characters".
+✅ **Holds.** While Ctrl+V is held the picker is open. Its preview card shows "dotnet run --project src/App" in a monospaced font, unlike the proportional font of the history row. The strip along the card's bottom has a small line icon and the caption "28 characters".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,9 +17,9 @@ Then the card shows "dotnet run --project src/App" in a monospaced font, and the
 
 - typed “dotnet run --project src/App” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- copied the text "dotnet run --project src/App" from the E2E target window
+- the text "dotnet run --project src/App" copied from the Shapeshifter E2E Target window
 
-**Steps** (23)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -50,47 +50,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. 👁 watched, 2.5 s after click “Hold down”<br>
    <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.5 s after click “Hold down”">
 
-10. 👁 watched, wait 2 s<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, wait 2 s">
-
-11. 👁 watched, 1 s after wait 2 s<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1 s after wait 2 s">
-
-12. 👁 watched, 2 s after wait 2 s<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2 s after wait 2 s">
-
-13. 👁 watched, 3 s after wait 2 s<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 3 s after wait 2 s">
-
-14. 👁 watched, 4 s after wait 2 s<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 4 s after wait 2 s">
-
-15. after: click “Hold down”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: click “Hold down”">
-
-16. after: click “Let go”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: click “Let go”">
-
-17. after: click “Text field of Avalonia Application”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: click “Text field of Avalonia Application”">
-
-18. 👁 watched, 0.5 s after click “Hold down”<br>
-   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 0.5 s after click “Hold down”">
-
-19. 👁 watched, 1 s after click “Hold down”<br>
-   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 1 s after click “Hold down”">
-
-20. 👁 watched, 1.5 s after click “Hold down”<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 1.5 s after click “Hold down”">
-
-21. 👁 watched, 2 s after click “Hold down”<br>
-   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 2 s after click “Hold down”">
-
-22. 👁 watched, 2.5 s after click “Hold down”<br>
-   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 2.5 s after click “Hold down”">
-
-23. 👁 watched, 3 s after click “Hold down”<br>
-   <img src="step-23.png" width="512" alt="step 23: 👁 watched, 3 s after click “Hold down”">
+10. 👁 watched, 3 s after click “Hold down”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 3 s after click “Hold down”">
 
 **The screen it ended on**, after: click “Hold down”
 

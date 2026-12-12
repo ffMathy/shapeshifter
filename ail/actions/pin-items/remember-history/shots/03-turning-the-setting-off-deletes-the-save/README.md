@@ -1,6 +1,6 @@
 # RememberHistory · turning the setting off deletes the saved history
 
-✅ **Holds.** With the setting on and 'saved' copied, listing the data folder showed History/order.json. After the setting was turned off, listing again showed no History folder. After copying 'after', quitting from the tray and starting again, holding Ctrl+V opens a picker whose history shows just 1 item, 'after', and no 'saved'.
+✅ **Holds.** With the setting on, the data folder listing showed History/order.json; after turning the setting off the listing no longer had the History folder. After copying "after", quitting from the tray menu and starting Shapeshifter again, holding Ctrl+V opens the picker with History "1 item": only "after" is listed, and "saved" is not shown.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -24,9 +24,11 @@ Then the history does not show "saved"
 - typed “after” into “Text”
 - chose “Start Shapeshifter again with a look, t…” in “Tool to run”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- copied 'saved' with the setting on, then 'after' after turning it off
+- turned "Remember history after restart" on in the settings, then off again
+- copied "saved" while the setting was on
+- copied "after" after the setting was turned off
 
-**Steps** (18)
+**Steps** (19)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -66,23 +68,26 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 12. after: click “Run tool”<br>
    <img src="step-12.png" width="512" alt="step 12: after: click “Run tool”">
 
-13. after: click “Right-click the next click”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click “Right-click the next click”">
+13. after: click “Tray icon”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click “Tray icon”">
 
-14. after: click “Tray icon”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: click “Tray icon”">
+14. after: click “Right-click the next click”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click “Right-click the next click”">
 
-15. after: click “Quit Shapeshifter”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: click “Quit Shapeshifter”">
+15. after: click “Tray icon”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click “Tray icon”">
 
-16. after: choose “Start Shapeshifter again with a look, t…” in “Tool to run”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: choose “Start Shapeshifter again with a look, t…” in “Tool to run”">
+16. after: click “Quit Shapeshifter”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click “Quit Shapeshifter”">
 
-17. after: click “Run tool”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: click “Run tool”">
+17. after: choose “Start Shapeshifter again with a look, t…” in “Tool to run”<br>
+   <img src="step-17.png" width="512" alt="step 17: after: choose “Start Shapeshifter again with a look, t…” in “Tool to run”">
 
-18. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-18.png" width="512" alt="step 18: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+18. after: click “Run tool”<br>
+   <img src="step-18.png" width="512" alt="step 18: after: click “Run tool”">
+
+19. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-19.png" width="512" alt="step 19: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
 **The screen it ended on**, after: click “Hold down”
 

@@ -7,12 +7,11 @@
       "file": "01-space-keeps-the-history-open-and-enter-p/final.png",
       "doc": "01-space-keeps-the-history-open-and-enter-p/README.md",
       "ok": true,
-      "why": "Letting go of V and then Ctrl after Space left the picker open, waiting for a choice. After Down, Down, 2 and Enter without Ctrl, the picker window is gone and the text box reads exactly \"elm\": one copy, with no space, no digit and no new line (the caret stays at the end of that single line).",
+      "why": "After Ctrl+V, Space, and letting go of V then Ctrl, the picker stayed open (checked at step 16). After Down, Down, 2 and Enter, the picker window is gone. The app's text box reads exactly \"elm\": it was pasted once, with no space, digit or new line typed into it.",
       "data": [
         "typed “oak” into “Text”",
         "typed “elm” into “Text”",
         "typed “ash” into “Text”",
-        "chose “Click the text editor's text box” in “Tool to run”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “space” into “Keys to hold, such as ctrl+v”",
         "typed “v” into “Keys to hold, such as ctrl+v”",
@@ -20,7 +19,7 @@
         "typed “down” into “Keys to hold, such as ctrl+v”",
         "typed “2” into “Keys to hold, such as ctrl+v”",
         "typed “enter” into “Keys to hold, such as ctrl+v”",
-        "clipboard history: \"oak\", then \"elm\", then \"ash\" copied in that order"
+        "copied \"oak\", then \"elm\", then \"ash\" with the Copy text tool"
       ],
       "steps": [
         {
@@ -48,47 +47,47 @@
           "file": "01-space-keeps-the-history-open-and-enter-p/step-06.png"
         },
         {
-          "action": "choose “Click the text editor's text box” in “Tool to run”",
+          "action": "click “Text field of Avalonia Application”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-07.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-08.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Hold down”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-09.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "type “space” into “Keys to hold, such as ctrl+v”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-10.png"
         },
         {
-          "action": "type “space” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Tap”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-11.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "type “v” into “Keys to hold, such as ctrl+v”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-12.png"
         },
         {
-          "action": "type “v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Let go”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-13.png"
         },
         {
-          "action": "click “Let go”",
+          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-14.png"
         },
         {
-          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Let go”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-15.png"
         },
         {
-          "action": "click “Let go”",
+          "action": "type “down” into “Keys to hold, such as ctrl+v”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-16.png"
         },
         {
-          "action": "type “down” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Tap”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-17.png"
         },
         {
@@ -96,43 +95,39 @@
           "file": "01-space-keeps-the-history-open-and-enter-p/step-18.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "type “2” into “Keys to hold, such as ctrl+v”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-19.png"
         },
         {
-          "action": "type “2” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Tap”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-20.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "type “enter” into “Keys to hold, such as ctrl+v”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-21.png"
         },
         {
-          "action": "type “enter” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Tap”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-22.png"
         },
         {
-          "action": "click “Tap”",
-          "file": "01-space-keeps-the-history-open-and-enter-p/step-23.png"
-        },
-        {
           "action": "0.5 s after click “Tap”",
-          "file": "01-space-keeps-the-history-open-and-enter-p/step-24.png",
+          "file": "01-space-keeps-the-history-open-and-enter-p/step-23.png",
           "watched": true
         },
         {
           "action": "1 s after click “Tap”",
+          "file": "01-space-keeps-the-history-open-and-enter-p/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Tap”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-25.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click “Tap”",
-          "file": "01-space-keeps-the-history-open-and-enter-p/step-26.png",
-          "watched": true
-        },
-        {
           "action": "2 s after click “Tap”",
-          "file": "01-space-keeps-the-history-open-and-enter-p/step-27.png",
+          "file": "01-space-keeps-the-history-open-and-enter-p/step-26.png",
           "watched": true
         }
       ]
@@ -143,7 +138,7 @@
       "file": "02-escape-closes-a-history-kept-open-withou/final.png",
       "doc": "02-escape-closes-a-history-kept-open-withou/README.md",
       "ok": true,
-      "why": "After holding Ctrl+V and tapping Space, the picker stayed open even after V and then Ctrl were let go. Tapping Escape closed it: no picker shows now, and the editor's text box is still empty, so neither \"newest\" nor \"stay\" was pasted.",
+      "why": "The picker stayed open after letting go of V and then Ctrl. After tapping Escape it closed: no picker shows on any of the watched screens. The target's text box is still empty, so nothing was pasted.",
       "data": [
         "typed “stay” into “Text”",
         "typed “newest” into “Text”",
@@ -152,7 +147,7 @@
         "typed “v” into “Keys to hold, such as ctrl+v”",
         "typed “ctrl” into “Keys to hold, such as ctrl+v”",
         "typed “escape” into “Keys to hold, such as ctrl+v”",
-        "copied \"stay\" and then \"newest\" with the Copy text desktop tool"
+        "copied \"stay\" and then \"newest\" with the desktop Copy text tool"
       ],
       "steps": [
         {
@@ -216,8 +211,24 @@
           "file": "02-escape-closes-a-history-kept-open-withou/step-15.png"
         },
         {
-          "action": "wait 1.5 s",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-16.png"
+          "action": "0.5 s after click “Tap”",
+          "file": "02-escape-closes-a-history-kept-open-withou/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Tap”",
+          "file": "02-escape-closes-a-history-kept-open-withou/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Tap”",
+          "file": "02-escape-closes-a-history-kept-open-withou/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Tap”",
+          "file": "02-escape-closes-a-history-kept-open-withou/step-19.png",
+          "watched": true
         }
       ]
     }

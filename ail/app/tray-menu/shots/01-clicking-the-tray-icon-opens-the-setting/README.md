@@ -1,6 +1,6 @@
 # TrayMenu · clicking the tray icon opens the settings
 
-✅ **Holds.** After clicking the tray icon in the panel, the "Shapeshifter Settings" window is open, showing "Shapeshifter", "Version 7.1.0" and the History and Behaviour settings.
+✅ **Holds.** After clicking the tray icon, the "Shapeshifter Settings" window is open on the desktop, showing Shapeshifter, Version 7.1.0 and the History and Behaviour settings.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

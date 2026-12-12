@@ -7,19 +7,18 @@
       "file": "01-paste-puts-back-every-format/final.png",
       "doc": "01-paste-puts-back-every-format/README.md",
       "ok": true,
-      "why": "After holding Ctrl+V until the picker appeared, tapping Down and letting go, the editor's text box shows \"rich\". Reading the clipboard shows formats including text/plain and text/html, with Text: \"rich\" and HTML: \"<b>rich</b>\". That matches how it was copied, plain text and formatting both.",
+      "why": "After letting go of Ctrl the text box shows \"rich\". Reading the clipboard reports \"Text: rich · HTML: <b>rich</b>\" with formats text/plain and text/html, so \"rich\" is back as plain text and with its formatting.",
       "data": [
         "chose “Copy text and HTML” in “Tool to run”",
         "typed “rich” into “Text”",
         "typed “<b>rich</b>” into “HTML”",
         "chose “Copy text” in “Tool to run”",
         "typed “plain” into “Text”",
-        "chose “Click the text editor's text box” in “Tool to run”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “down” into “Keys to hold, such as ctrl+v”",
+        "typed “ctrl” into “Keys to hold, such as ctrl+v”",
         "chose “Read the clipboard” in “Tool to run”",
-        "\"rich\" copied as text and HTML (<b>rich</b>)",
-        "then \"plain\" copied as plain text"
+        "\"rich\" copied as text with HTML <b>rich</b>, then \"plain\" copied as text"
       ],
       "steps": [
         {
@@ -51,53 +50,52 @@
           "file": "01-paste-puts-back-every-format/step-07.png"
         },
         {
-          "action": "choose “Click the text editor's text box” in “Tool to run”",
+          "action": "click “Text field of Avalonia Application”",
           "file": "01-paste-puts-back-every-format/step-08.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "01-paste-puts-back-every-format/step-09.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Hold down”",
           "file": "01-paste-puts-back-every-format/step-10.png"
         },
         {
-          "action": "click “Hold down”",
-          "file": "01-paste-puts-back-every-format/step-11.png"
-        },
-        {
           "action": "0.5 s after click “Hold down”",
-          "file": "01-paste-puts-back-every-format/step-12.png",
+          "file": "01-paste-puts-back-every-format/step-11.png",
           "watched": true
         },
         {
           "action": "1 s after click “Hold down”",
-          "file": "01-paste-puts-back-every-format/step-13.png",
+          "file": "01-paste-puts-back-every-format/step-12.png",
           "watched": true
         },
         {
           "action": "1.5 s after click “Hold down”",
-          "file": "01-paste-puts-back-every-format/step-14.png",
+          "file": "01-paste-puts-back-every-format/step-13.png",
           "watched": true
         },
         {
           "action": "2 s after click “Hold down”",
-          "file": "01-paste-puts-back-every-format/step-15.png",
+          "file": "01-paste-puts-back-every-format/step-14.png",
           "watched": true
         },
         {
           "action": "2.5 s after click “Hold down”",
-          "file": "01-paste-puts-back-every-format/step-16.png",
+          "file": "01-paste-puts-back-every-format/step-15.png",
           "watched": true
         },
         {
           "action": "type “down” into “Keys to hold, such as ctrl+v”",
-          "file": "01-paste-puts-back-every-format/step-17.png",
-          "watched": true
+          "file": "01-paste-puts-back-every-format/step-16.png"
         },
         {
           "action": "click “Tap”",
+          "file": "01-paste-puts-back-every-format/step-17.png"
+        },
+        {
+          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
           "file": "01-paste-puts-back-every-format/step-18.png"
         },
         {
@@ -120,55 +118,13 @@
           "watched": true
         },
         {
-          "action": "2 s after click “Let go”",
+          "action": "choose “Read the clipboard” in “Tool to run”",
           "file": "01-paste-puts-back-every-format/step-23.png",
           "watched": true
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "01-paste-puts-back-every-format/step-24.png"
-        },
-        {
-          "action": "click “Let go”",
-          "file": "01-paste-puts-back-every-format/step-25.png"
-        },
-        {
-          "action": "0.5 s after click “Let go”",
-          "file": "01-paste-puts-back-every-format/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Let go”",
-          "file": "01-paste-puts-back-every-format/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Let go”",
-          "file": "01-paste-puts-back-every-format/step-28.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Let go”",
-          "file": "01-paste-puts-back-every-format/step-29.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after click “Let go”",
-          "file": "01-paste-puts-back-every-format/step-30.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after click “Let go”",
-          "file": "01-paste-puts-back-every-format/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "choose “Read the clipboard” in “Tool to run”",
-          "file": "01-paste-puts-back-every-format/step-32.png"
-        },
-        {
           "action": "click “Run tool”",
-          "file": "01-paste-puts-back-every-format/step-33.png"
+          "file": "01-paste-puts-back-every-format/step-24.png"
         }
       ]
     },
@@ -178,14 +134,14 @@
       "file": "02-paste-as-plain-text-leaves-the-formattin/final.png",
       "doc": "02-paste-as-plain-text-leaves-the-formattin/README.md",
       "ok": true,
-      "why": "After choosing \"Paste as plain text\" and letting go of Ctrl, the text box shows \"styled\". Reading the clipboard gives only plain-text formats (UTF16_STRING, UTF8_STRING, text/plain, text/plain;charset=utf-8, STRING) with the text \"styled\". It has no text/html, so the formatting was left out.",
+      "why": "After choosing \"Paste as plain text\" and letting go of Ctrl, the editor's text field shows \"styled\". Read the clipboard reports only plain-text formats (TARGETS MULTIPLE UTF16_STRING UTF8_STRING text/plain text/plain;charset=utf-8 STRING), with no HTML format, and the text is \"styled\".",
       "data": [
         "chose “Copy text and HTML” in “Tool to run”",
         "typed “styled” into “Text”",
         "typed “<b>styled</b>” into “HTML”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "chose “Read the clipboard” in “Tool to run”",
-        "\"styled\" copied as text plus the HTML <b>styled</b>"
+        "\"styled\" copied as text with HTML \"<b>styled</b>\""
       ],
       "steps": [
         {
@@ -213,52 +169,47 @@
           "file": "02-paste-as-plain-text-leaves-the-formattin/step-06.png"
         },
         {
-          "action": "0.5 s after click “Hold down”",
+          "action": "1 s after click “Hold down”",
           "file": "02-paste-as-plain-text-leaves-the-formattin/step-07.png",
           "watched": true
         },
         {
-          "action": "1 s after click “Hold down”",
+          "action": "2 s after click “Hold down”",
           "file": "02-paste-as-plain-text-leaves-the-formattin/step-08.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Hold down”",
+          "action": "click “Paste as plain text”",
           "file": "02-paste-as-plain-text-leaves-the-formattin/step-09.png",
           "watched": true
         },
         {
-          "action": "click “Paste as plain text”",
-          "file": "02-paste-as-plain-text-leaves-the-formattin/step-10.png",
-          "watched": true
-        },
-        {
           "action": "click “Let go”",
-          "file": "02-paste-as-plain-text-leaves-the-formattin/step-11.png"
+          "file": "02-paste-as-plain-text-leaves-the-formattin/step-10.png"
         },
         {
           "action": "0.5 s after click “Let go”",
-          "file": "02-paste-as-plain-text-leaves-the-formattin/step-12.png",
+          "file": "02-paste-as-plain-text-leaves-the-formattin/step-11.png",
           "watched": true
         },
         {
           "action": "1 s after click “Let go”",
-          "file": "02-paste-as-plain-text-leaves-the-formattin/step-13.png",
+          "file": "02-paste-as-plain-text-leaves-the-formattin/step-12.png",
           "watched": true
         },
         {
           "action": "1.5 s after click “Let go”",
-          "file": "02-paste-as-plain-text-leaves-the-formattin/step-14.png",
+          "file": "02-paste-as-plain-text-leaves-the-formattin/step-13.png",
           "watched": true
         },
         {
           "action": "choose “Read the clipboard” in “Tool to run”",
-          "file": "02-paste-as-plain-text-leaves-the-formattin/step-15.png",
+          "file": "02-paste-as-plain-text-leaves-the-formattin/step-14.png",
           "watched": true
         },
         {
           "action": "click “Run tool”",
-          "file": "02-paste-as-plain-text-leaves-the-formattin/step-16.png"
+          "file": "02-paste-as-plain-text-leaves-the-formattin/step-15.png"
         }
       ]
     },
@@ -268,18 +219,19 @@
       "file": "03-paste-as-file-turns-text-into-a-txt-file/final.png",
       "doc": "03-paste-as-file-turns-text-into-a-txt-file/README.md",
       "ok": true,
-      "why": "After choosing \"Paste as file\" and letting go of Ctrl, the target text box stays empty. Reading the clipboard shows only the text/uri-list format (plus TARGETS and MULTIPLE). It lists one file, \"Text 2026-12-12 03.34.52.txt\", in its own folder under temp/Text files. Its contents read \"first line · second line\", the two copied lines. The file is 25 bytes, while the two lines alone come to 22, so the extra bytes are probably an encoding mark or line endings; the shown contents match the copied text.",
+      "why": "Reading the clipboard shows only one file (formats TARGETS, MULTIPLE, text/uri-list): \"Text 2026-12-12 05.50.15.txt\", with contents \"First line · Second line\", which is the copied two-line text. The file is 25 bytes where the two lines are 22, so it may carry a byte-order mark or different line endings; the text read back is the same. The target window's text box stayed empty after Ctrl was let go with \"Paste as file\" chosen.",
       "data": [
-        "typed “first line\nsecond line” into “Text”",
+        "typed “First line\nSecond line” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "chose “Click the text editor's text box” in “Tool to run”",
         "typed “right” into “Keys to hold, such as ctrl+v”",
         "typed “down” into “Keys to hold, such as ctrl+v”",
         "chose “Read the clipboard” in “Tool to run”",
-        "a two-line text \"first line\" / \"second line\" copied with the Copy text tool"
+        "a two-line text \"First line\" / \"Second line\" copied with the Copy text tool"
       ],
       "steps": [
         {
-          "action": "type “first line\nsecond line” into “Text”",
+          "action": "type “First line\nSecond line” into “Text”",
           "file": "03-paste-as-file-turns-text-into-a-txt-file/step-01.png"
         },
         {
@@ -291,84 +243,167 @@
           "file": "03-paste-as-file-turns-text-into-a-txt-file/step-03.png"
         },
         {
-          "action": "click “Text field of Avalonia Application”",
+          "action": "click “Hold down”",
           "file": "03-paste-as-file-turns-text-into-a-txt-file/step-04.png"
         },
         {
-          "action": "click “Hold down”",
-          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-05.png"
+          "action": "0.5 s after click “Hold down”",
+          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-05.png",
+          "watched": true
         },
         {
-          "action": "0.5 s after click “Hold down”",
+          "action": "1 s after click “Hold down”",
           "file": "03-paste-as-file-turns-text-into-a-txt-file/step-06.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click “Hold down”",
+          "action": "1.5 s after click “Hold down”",
           "file": "03-paste-as-file-turns-text-into-a-txt-file/step-07.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Hold down”",
+          "action": "wait 1.5 s",
           "file": "03-paste-as-file-turns-text-into-a-txt-file/step-08.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Hold down”",
+          "action": "1 s after wait 1.5 s",
           "file": "03-paste-as-file-turns-text-into-a-txt-file/step-09.png",
           "watched": true
         },
         {
-          "action": "type “right” into “Keys to hold, such as ctrl+v”",
-          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-10.png"
+          "action": "2 s after wait 1.5 s",
+          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-10.png",
+          "watched": true
         },
         {
-          "action": "click “Tap”",
-          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-11.png"
-        },
-        {
-          "action": "type “down” into “Keys to hold, such as ctrl+v”",
-          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-12.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-13.png"
-        },
-        {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-14.png"
+          "action": "3 s after wait 1.5 s",
+          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-11.png",
+          "watched": true
         },
         {
           "action": "click “Let go”",
+          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-12.png"
+        },
+        {
+          "action": "choose “Click the text editor's text box” in “Tool to run”",
+          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-13.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-14.png"
+        },
+        {
+          "action": "click “Hold down”",
           "file": "03-paste-as-file-turns-text-into-a-txt-file/step-15.png"
         },
         {
-          "action": "0.5 s after click “Let go”",
+          "action": "0.5 s after click “Hold down”",
           "file": "03-paste-as-file-turns-text-into-a-txt-file/step-16.png",
           "watched": true
         },
         {
-          "action": "1 s after click “Let go”",
+          "action": "1 s after click “Hold down”",
           "file": "03-paste-as-file-turns-text-into-a-txt-file/step-17.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Let go”",
+          "action": "1.6 s after click “Hold down”",
           "file": "03-paste-as-file-turns-text-into-a-txt-file/step-18.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Let go”",
+          "action": "2 s after click “Hold down”",
           "file": "03-paste-as-file-turns-text-into-a-txt-file/step-19.png",
           "watched": true
         },
         {
+          "action": "2.5 s after click “Hold down”",
+          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Hold down”",
+          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "type “right” into “Keys to hold, such as ctrl+v”",
+          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-22.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-23.png"
+        },
+        {
+          "action": "type “down” into “Keys to hold, such as ctrl+v”",
+          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-24.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-25.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-26.png"
+        },
+        {
+          "action": "0.5 s after click “Let go”",
+          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Let go”",
+          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Let go”",
+          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "click “Let go”",
+          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-31.png"
+        },
+        {
+          "action": "0.5 s after click “Let go”",
+          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-32.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Let go”",
+          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-33.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Let go”",
+          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-34.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Let go”",
+          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-35.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Let go”",
+          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-36.png",
+          "watched": true
+        },
+        {
           "action": "choose “Read the clipboard” in “Tool to run”",
-          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-20.png"
+          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-37.png",
+          "watched": true
         },
         {
           "action": "click “Run tool”",
-          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-21.png"
+          "file": "03-paste-as-file-turns-text-into-a-txt-file/step-38.png"
         }
       ]
     },
@@ -378,14 +413,12 @@
       "file": "04-paste-as-file-turns-an-image-into-an-ima/final.png",
       "doc": "04-paste-as-file-turns-an-image-into-an-ima/README.md",
       "ok": true,
-      "why": "After choosing \"Paste as file\" and letting go of Ctrl, Read the clipboard shows the formats \"TARGETS MULTIPLE text/uri-list\" and one file, \".../Image files/4158db8f.../Image 2026-12-12 03.37.32.png\" (132 bytes). Its picture is a \"4x3 PNG\", the same size as the 4x3 PNG that was copied. That is one \"Image <date> <time>.png\" file showing that image at its size.",
+      "why": "After Paste as file and letting go of Ctrl, Read the clipboard shows formats TARGETS MULTIPLE text/uri-list with one file, \"Image 2026-12-12 05.53.11.png\" (132 bytes), and the picture is a 4x3 PNG, the size of the copied image.",
       "data": [
         "chose “Copy a picture” in “Tool to run”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "typed “right” into “Keys to hold, such as ctrl+v”",
-        "typed “down” into “Keys to hold, such as ctrl+v”",
         "chose “Read the clipboard” in “Tool to run”",
-        "a 4x3 PNG picture copied with the desktop tool \"Copy a picture\""
+        "a 4x3 PNG picture copied with the \"Copy a picture\" desktop tool"
       ],
       "steps": [
         {
@@ -397,84 +430,75 @@
           "file": "04-paste-as-file-turns-an-image-into-an-ima/step-02.png"
         },
         {
-          "action": "click “Text field of Avalonia Application”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "04-paste-as-file-turns-an-image-into-an-ima/step-03.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Hold down”",
           "file": "04-paste-as-file-turns-an-image-into-an-ima/step-04.png"
         },
         {
-          "action": "click “Hold down”",
-          "file": "04-paste-as-file-turns-an-image-into-an-ima/step-05.png"
+          "action": "0.5 s after click “Hold down”",
+          "file": "04-paste-as-file-turns-an-image-into-an-ima/step-05.png",
+          "watched": true
         },
         {
-          "action": "0.5 s after click “Hold down”",
+          "action": "1 s after click “Hold down”",
           "file": "04-paste-as-file-turns-an-image-into-an-ima/step-06.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click “Hold down”",
+          "action": "1.5 s after click “Hold down”",
           "file": "04-paste-as-file-turns-an-image-into-an-ima/step-07.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Hold down”",
+          "action": "2 s after click “Hold down”",
           "file": "04-paste-as-file-turns-an-image-into-an-ima/step-08.png",
           "watched": true
         },
         {
-          "action": "type “right” into “Keys to hold, such as ctrl+v”",
-          "file": "04-paste-as-file-turns-an-image-into-an-ima/step-09.png",
+          "action": "click “Paste as file”",
+          "file": "04-paste-as-file-turns-an-image-into-an-ima/step-09.png"
+        },
+        {
+          "action": "0.5 s after click “Paste as file”",
+          "file": "04-paste-as-file-turns-an-image-into-an-ima/step-10.png",
           "watched": true
         },
         {
-          "action": "click “Tap”",
-          "file": "04-paste-as-file-turns-an-image-into-an-ima/step-10.png"
-        },
-        {
-          "action": "type “down” into “Keys to hold, such as ctrl+v”",
-          "file": "04-paste-as-file-turns-an-image-into-an-ima/step-11.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "04-paste-as-file-turns-an-image-into-an-ima/step-12.png"
-        },
-        {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "04-paste-as-file-turns-an-image-into-an-ima/step-13.png"
+          "action": "1 s after click “Paste as file”",
+          "file": "04-paste-as-file-turns-an-image-into-an-ima/step-11.png",
+          "watched": true
         },
         {
           "action": "click “Let go”",
-          "file": "04-paste-as-file-turns-an-image-into-an-ima/step-14.png"
+          "file": "04-paste-as-file-turns-an-image-into-an-ima/step-12.png",
+          "watched": true
         },
         {
           "action": "0.5 s after click “Let go”",
-          "file": "04-paste-as-file-turns-an-image-into-an-ima/step-15.png",
+          "file": "04-paste-as-file-turns-an-image-into-an-ima/step-13.png",
           "watched": true
         },
         {
           "action": "1 s after click “Let go”",
-          "file": "04-paste-as-file-turns-an-image-into-an-ima/step-16.png",
+          "file": "04-paste-as-file-turns-an-image-into-an-ima/step-14.png",
           "watched": true
         },
         {
           "action": "1.5 s after click “Let go”",
-          "file": "04-paste-as-file-turns-an-image-into-an-ima/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Let go”",
-          "file": "04-paste-as-file-turns-an-image-into-an-ima/step-18.png",
+          "file": "04-paste-as-file-turns-an-image-into-an-ima/step-15.png",
           "watched": true
         },
         {
           "action": "choose “Read the clipboard” in “Tool to run”",
-          "file": "04-paste-as-file-turns-an-image-into-an-ima/step-19.png"
+          "file": "04-paste-as-file-turns-an-image-into-an-ima/step-16.png",
+          "watched": true
         },
         {
           "action": "click “Run tool”",
-          "file": "04-paste-as-file-turns-an-image-into-an-ima/step-20.png"
+          "file": "04-paste-as-file-turns-an-image-into-an-ima/step-17.png"
         }
       ]
     }

@@ -1,6 +1,6 @@
 # SettingsWindow · a copy from an app store leaves out updating
 
-✅ **Holds.** Restarted as a store copy (SHAPESHIFTER_STORE_COPY=1, Windows look). The settings window's Behaviour group ends with Copy notifications, Tips and Start at login, with no "Automatic updates" row. The button row holds only "Clear history" and "Open log folder", with no "Check for updates". The "Start at login" row, "Clear history" and "Open log folder" are shown as in any copy. The Start at login switch is greyed because this platform has no start at login.
+✅ **Holds.** After restarting Shapeshifter in the Windows look as a store copy and opening settings from the tray icon, the Behaviour card ends with Copy notifications, Tips and "Start at login" (greyed, as this platform has no start at login). There is no "Automatic updates" row. The button row holds only "Clear history" and "Open log folder", with no "Check for updates" button. The accessibility tree confirms neither appears anywhere in the window.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,8 +19,10 @@ And start at login, clear history and open log folder are shown as in any copy
 - chose “Start Shapeshifter again with a look, t…” in “Tool to run”
 - typed “windows” into “Look: linux, windows or macos (empty: l…”
 - typed “yes” into “Installed from an app store: yes or no …”
+- chose “Click Shapeshifter's tray icon” in “Tool to run”
+- Shapeshifter restarted in the Windows look as an app-store copy (store: yes)
 
-**Steps** (5)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -39,6 +41,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click “Run tool”<br>
    <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-**The screen it ended on**, after: click “Tray icon”
+6. after: choose “Click Shapeshifter's tray icon” in “Tool to run”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: choose “Click Shapeshifter's tray icon” in “Tool to run”">
+
+**The screen it ended on**, after: click “Run tool”
 
 <img src="final.png" width="512" alt="a copy from an app store leaves out updating: the final screen">

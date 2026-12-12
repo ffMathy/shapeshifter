@@ -1,6 +1,6 @@
 # CopyNotification · pointing at the notification makes it go away
 
-❌ **Does not hold.** After Run tool the "Copied · 1 item in your history" notification appeared at the bottom centre (screen at 0.8 s). The tool's status says the pointer was then put on it (screen pixel 622,706) and that "0.5 s later the notification is still there". The watched screens agree: it stays visible at 1.0, 1.3, 1.5, 1.8 and 2.0 s and only disappears by 2.3 s, its normal ~1.5 s lifetime. The scenario says pointing at it makes it "gone at once".
+✅ **Holds.** 'Copied · 1 item in your history' showed at the bottom centre (watched screens 2-4, 0.5-1.0 s). The tool reports the pointer was moved onto it (pixel 640,738), and by 1.3 s (screen 5) it is gone. That is well before the 1.5 s timeout, and it stays gone after.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,10 +16,10 @@ Then it is gone at once
 **Test data**
 
 - chose “Copy text and point at the notification” in “Tool to run”
-- typed “pointer-test-7341” into “Text”
-- copied the text "pointer-test-7341" in the target app, giving 1 item in the history
+- typed “point-at-me 7731” into “Text”
+- copied the new text "point-at-me 7731" in the target app to raise a notification
 
-**Steps** (13)
+**Steps** (15)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -29,8 +29,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: choose “Copy text and point at the notification” in “Tool to run”<br>
    <img src="step-02.png" width="512" alt="step 2: after: choose “Copy text and point at the notification” in “Tool to run”">
 
-3. after: type “pointer-test-7341” into “Text”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “pointer-test-7341” into “Text”">
+3. after: type “point-at-me 7731” into “Text”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “point-at-me 7731” into “Text”">
 
 4. 👁 watched, 0.3 s after click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: 👁 watched, 0.3 s after click “Run tool”">
@@ -61,6 +61,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 13. 👁 watched, 2.5 s after click “Run tool”<br>
    <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2.5 s after click “Run tool”">
+
+14. 👁 watched, 2.8 s after click “Run tool”<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 2.8 s after click “Run tool”">
+
+15. 👁 watched, 3 s after click “Run tool”<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 3 s after click “Run tool”">
 
 **The screen it ended on**, after: click “Run tool”
 

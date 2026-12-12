@@ -1,6 +1,6 @@
 # TextActions · the path of an existing file also offers Copy file at this path and Show in file manager
 
-✅ **Holds.** With the copied path of the existing file selected in the history, the Actions list shows "Paste", "Paste as file", "Upload and paste link", "Copy file at this path", "Search the web", "Show in file manager", "Pin to clipboard", exactly as the scenario states.
+✅ **Holds.** I copied the path of an existing file (/home/user/shapeshifter/.ail/desktop/2/state/files/report.txt) as text and opened the history. Its actions are "Paste", "Paste as file", "Upload and paste link", "Copy file at this path", "Search the web", "Show in file manager", "Pin to clipboard". That is exactly the list and order the scenario states.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,12 +19,13 @@ Then they are "Paste", "Paste as file", "Upload and paste link", "Copy file at t
 - typed “report.txt” into “File name”
 - typed “Quarterly report” into “Contents”
 - chose “Copy text” in “Tool to run”
-- typed “/home/user/shapeshifter/.ail/desktop/0/…” into “Text”
+- typed “/home/user/shapeshifter/.ail/desktop/2/…” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- a file report.txt containing "Quarterly report", saved at /home/user/shapeshifter/.ail/desktop/0/state/files/report.txt
-- that file's full path copied as text from the E2E target window
+- chose “Click the text editor's text box” in “Tool to run”
+- a file report.txt containing "Quarterly report", saved with the Save a file tool at /home/user/shapeshifter/.ail/desktop/2/state/files/report.txt
+- that file's path copied as text
 
-**Steps** (14)
+**Steps** (17)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -46,8 +47,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: choose “Copy text” in “Tool to run”<br>
    <img src="step-06.png" width="512" alt="step 6: after: choose “Copy text” in “Tool to run”">
 
-7. after: type “/home/user/shapeshifter/.ail/desktop/0/…” into “Text”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: type “/home/user/shapeshifter/.ail/desktop/0/…” into “Text”">
+7. after: type “/home/user/shapeshifter/.ail/desktop/2/…” into “Text”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “/home/user/shapeshifter/.ail/desktop/2/…” into “Text”">
 
 8. after: click “Run tool”<br>
    <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
@@ -61,14 +62,23 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 11. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-11.png" width="512" alt="step 11: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-12. 👁 watched, 0.5 s after click “Hold down”<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 0.5 s after click “Hold down”">
+12. after: click “Hold down”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click “Hold down”">
 
-13. 👁 watched, 1 s after click “Hold down”<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1 s after click “Hold down”">
+13. after: wait 1 s<br>
+   <img src="step-13.png" width="512" alt="step 13: after: wait 1 s">
 
-14. 👁 watched, 1.6 s after click “Hold down”<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.6 s after click “Hold down”">
+14. after: wait 1.5 s<br>
+   <img src="step-14.png" width="512" alt="step 14: after: wait 1.5 s">
+
+15. after: click “Let go”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click “Let go”">
+
+16. after: choose “Click the text editor's text box” in “Tool to run”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: choose “Click the text editor's text box” in “Tool to run”">
+
+17. after: click “Run tool”<br>
+   <img src="step-17.png" width="512" alt="step 17: after: click “Run tool”">
 
 **The screen it ended on**, after: click “Hold down”
 

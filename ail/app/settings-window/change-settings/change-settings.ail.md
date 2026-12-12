@@ -40,7 +40,7 @@ node ChangeSettings : flow   level: 2-experience   @existing
       When the user clicks "Project page"
       Then the browser opens the project's GitHub page
     Scenario: Check for updates opens the releases page when this copy cannot update itself
-      Given this copy cannot update itself, as a build from source cannot
+      Given this copy cannot update itself, as a build from source or a copy with updates turned off ("Updates are turned off") cannot
       When the user presses "Check for updates"
       Then the browser opens the project's releases page
     Scenario: Open log folder opens the folder of the logs

@@ -1,6 +1,6 @@
 # Capture · each copy joins the history, newest first
 
-✅ **Holds.** After copying "older" and then "newer" with the desktop copy tool, I held Ctrl+V in the target app and picked the second history item, "older", below the newest, "newer". On release, the target's text field shows "older".
+✅ **Holds.** After copying "older" and then "newer", I held Ctrl+V in the text editor and picked the second history item, "older". When I let go, the editor's text field shows "older", so the older copy was pasted.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ Then "older" is pasted
 - typed “older” into “Text”
 - typed “newer” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- "older" copied, then "newer" copied, both from outside Shapeshifter
+- "older" and then "newer" copied with the desktop Copy text tool
 
 **Steps** (9)
 

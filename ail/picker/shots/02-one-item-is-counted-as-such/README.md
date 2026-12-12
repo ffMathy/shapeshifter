@@ -1,6 +1,6 @@
 # Picker · one item is counted as such
 
-✅ **Holds.** After copying only "solo" and holding Ctrl+V, the picker appeared. Its history lists the single row "solo", and the count beside "History" reads "1 item", as the scenario requires.
+✅ **Holds.** After holding Ctrl+V with only "solo" copied, the picker shows the History heading with "1 item" beside it, and one row reads "solo".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ Then the count says "1 item"
 
 - typed “solo” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- one clipboard item, the text "solo", copied from the Shapeshifter E2E Target window
+- copied the text "solo" once, so it is the only item in the history
 
 **Steps** (10)
 

@@ -1,6 +1,6 @@
 # SearchHistory · S starts a search, even before the history appears
 
-✅ **Holds.** After holding Ctrl+V, tapping S and letting go, the Shapeshifter picker appeared with an empty search box showing the "Search everything you copied" placeholder (seen at step 10). A letter tapped afterwards ("x") landed in the picker's search box ("Nothing you copied contains “x”"), so the picker has the keyboard focus. The text box of the other app (Shapeshifter E2E Target) stays empty, so no "s" reached it.
+✅ **Holds.** After holding Ctrl+V, tapping S and letting go, the Shapeshifter picker is shown. Its search box is empty, shows the placeholder "Search everything you copied" and has the text caret, so the picker has the keyboard focus. The target app's text box is still empty: no "s" reached it.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -21,10 +21,9 @@ And no "s" reaches the text box
 - typed “pear” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “s” into “Keys to hold, such as ctrl+v”
-- typed “x” into “Keys to hold, such as ctrl+v”
-- "pear" copied to the clipboard with the Copy text tool
+- copied "pear" from the Shapeshifter E2E Target window
 
-**Steps** (11)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -52,15 +51,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: click “Tap”<br>
    <img src="step-08.png" width="512" alt="step 8: after: click “Tap”">
 
-9. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+9. after: click “Let go”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click “Let go”">
 
-10. after: click “Let go”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click “Let go”">
+10. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-11. after: type “x” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: type “x” into “Keys to hold, such as ctrl+v”">
-
-**The screen it ended on**, after: click “Tap”
+**The screen it ended on**, after: click “Let go”
 
 <img src="final.png" width="512" alt="S starts a search, even before the history appears: the final screen">

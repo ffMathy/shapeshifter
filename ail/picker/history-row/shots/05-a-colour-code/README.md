@@ -1,6 +1,6 @@
 # HistoryRow · a colour code
 
-✅ **Holds.** With Ctrl+V held, the picker shows the history row for the copied colour code. Its tile at the start is filled with the blue #2c5497, and its title says "#2c5497". Its second line reads "Shapeshifter E2E Target", with "Just now" at the end.
+✅ **Holds.** With Ctrl+V held, the picker shows one history row whose tile is filled with a solid blue matching #2c5497 (rgb(44, 84, 151), as the 'Paste as RGB colour' action states), and the row's text says "#2c5497".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ Then its tile is filled with that blue and the row says "#2c5497"
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - the text "#2c5497" copied in the window "Shapeshifter E2E Target" with the Copy text tool
 
-**Steps** (10)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -34,23 +34,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-04.png" width="512" alt="step 4: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-5. 👁 watched, 0.5 s after click “Hold down”<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 0.5 s after click “Hold down”">
+5. 👁 watched, 1 s after click “Hold down”<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1 s after click “Hold down”">
 
-6. 👁 watched, 1 s after click “Hold down”<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1 s after click “Hold down”">
+6. 👁 watched, 2 s after click “Hold down”<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 2 s after click “Hold down”">
 
-7. 👁 watched, 1.5 s after click “Hold down”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.5 s after click “Hold down”">
-
-8. 👁 watched, 2 s after click “Hold down”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2 s after click “Hold down”">
-
-9. 👁 watched, 2.5 s after click “Hold down”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.5 s after click “Hold down”">
-
-10. 👁 watched, 3 s after click “Hold down”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 3 s after click “Hold down”">
+7. 👁 watched, 3 s after click “Hold down”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 3 s after click “Hold down”">
 
 **The screen it ended on**, after: click “Hold down”
 

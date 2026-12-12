@@ -1,6 +1,6 @@
 # CoachingTips · copying something from the history again shows a tip
 
-✅ **Holds.** After copying "a", then "b", then "a" again, a tip appeared in the notification's place with the title "Already in your history" and the text "No need to copy it again: hold Ctrl+V to pick it from your history." No "Copied" notification showed. The tip was on screen from 1 s through 7 s after the copy and was gone at 8 s, so it stayed about seven seconds. These were the first copies of this session (runs 1–3), so no tip had been shown before.
+✅ **Holds.** After copying "a", then "b", then "a" again, a tip appeared in the notification's place: "Already in your history" / "No need to copy it again: hold Ctrl+V to pick it from your history." It was visible from the 1 s through the 7 s watched screens and gone at 8 s, so it stayed about seven seconds. No "Copied" notification showed instead.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,7 +19,7 @@ And it stays for about seven seconds
 
 - typed “a” into “Text”
 - typed “b” into “Text”
-- copied "a", then "b", then "a" again with the desktop's Copy text tool
+- copied "a", then "b", then "a" again with the desktop Copy text tool
 
 **Steps** (15)
 

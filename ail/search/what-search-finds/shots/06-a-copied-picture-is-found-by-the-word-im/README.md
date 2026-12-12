@@ -1,6 +1,6 @@
 # WhatSearchFinds · a copied picture is found by the word image
 
-✅ **Holds.** After searching "image album" the picker's History shows "1 item": the only entry left is "Image · 24 × 24", from the window "album". The caption copied after it in the same window is gone from the results.
+✅ **Holds.** After searching "image album", the History list says "1 item". That item is "Image · 24 × 24" with window "album", and its preview is the picture. The caption "holiday caption" copied after it in the same window no longer shows.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -21,16 +21,16 @@ Then only the picture is left, titled "Image · 24 × 24"
 - typed “24” into “Width in pixels (empty: 4)”
 - typed “24” into “Height in pixels (empty: 3)”
 - chose “Copy text” in “Tool to run”
-- typed “caption” into “Text”
-- chose “Click Shapeshifter's tray icon” in “Tool to run”
+- typed “holiday caption” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “space” into “Keys to hold, such as ctrl+v”
+- typed “s” into “Keys to hold, such as ctrl+v”
 - typed “image album” into “Text field of Shapeshifter”
 - the text editor's window titled "album"
 - a 24 × 24 picture copied in that window
-- then the text "caption" copied in that window
+- then the caption "holiday caption" copied in that window
 
-**Steps** (20)
+**Steps** (23)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -61,38 +61,47 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. after: choose “Copy text” in “Tool to run”<br>
    <img src="step-09.png" width="512" alt="step 9: after: choose “Copy text” in “Tool to run”">
 
-10. after: type “caption” into “Text”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: type “caption” into “Text”">
+10. after: type “holiday caption” into “Text”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “holiday caption” into “Text”">
 
 11. after: click “Run tool”<br>
    <img src="step-11.png" width="512" alt="step 11: after: click “Run tool”">
 
-12. after: choose “Click Shapeshifter's tray icon” in “Tool to run”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: choose “Click Shapeshifter's tray icon” in “Tool to run”">
+12. after: click “Tray icon”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click “Tray icon”">
 
-13. after: click “Run tool”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click “Run tool”">
+13. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-14. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+14. 👁 watched, 0.6 s after click “Hold down”<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 0.6 s after click “Hold down”">
 
-15. after: click “Hold down”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: click “Hold down”">
+15. 👁 watched, 1.1 s after click “Hold down”<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 1.1 s after click “Hold down”">
 
-16. after: type “space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: type “space” into “Keys to hold, such as ctrl+v”">
+16. 👁 watched, type “space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, type “space” into “Keys to hold, such as ctrl+v”">
 
-17. after: click “Tap”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: click “Tap”">
+17. after: click “Hold down”<br>
+   <img src="step-17.png" width="512" alt="step 17: after: click “Hold down”">
 
-18. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-18.png" width="512" alt="step 18: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+18. after: click “Tap”<br>
+   <img src="step-18.png" width="512" alt="step 18: after: click “Tap”">
 
 19. after: click “Let go”<br>
    <img src="step-19.png" width="512" alt="step 19: after: click “Let go”">
 
-20. after: press s<br>
-   <img src="step-20.png" width="512" alt="step 20: after: press s">
+20. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-20.png" width="512" alt="step 20: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+
+21. after: click “Let go”<br>
+   <img src="step-21.png" width="512" alt="step 21: after: click “Let go”">
+
+22. after: type “s” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-22.png" width="512" alt="step 22: after: type “s” into “Keys to hold, such as ctrl+v”">
+
+23. after: click “Tap”<br>
+   <img src="step-23.png" width="512" alt="step 23: after: click “Tap”">
 
 **The screen it ended on**, after: type “image album” into “Text field of Shapeshifter”
 

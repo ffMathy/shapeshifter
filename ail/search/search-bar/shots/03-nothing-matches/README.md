@@ -1,6 +1,6 @@
 # SearchBar · nothing matches
 
-✅ **Holds.** With the query "z", the history pane shows "No matches" in bold and "Nothing you copied contains “z”." in place of the list. There is no "History" heading and no count. The actions pane with "Actions" (→ to choose) keeps its place on the right, so the picker stays full width. Above "Actions" the preview is an empty card with grey shading at its bottom and a small text icon.
+✅ **Holds.** After typing the query "zqxwv" (which matches nothing in the history), the history pane shows "No matches" (bold) and "Nothing you copied contains “zqxwv”.", with no "History" heading or count. The actions pane ("Actions", "→ to choose") is still on the right, so the picker keeps its width. Above "Actions" is an empty preview card with grey shading at its bottom and a small text icon.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,22 +16,22 @@ And the preview above "Actions" is an empty card, grey shading at its bottom, wi
 
 **Test data**
 
-- typed “Hello from the clipboard” into “Text”
+- typed “Grocery list: apples, bread” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “s” into “Keys to hold, such as ctrl+v”
-- typed “zqxjk” into “Text field of Shapeshifter”
 - typed “z” into “Keys to hold, such as ctrl+v”
-- one copied text, "Hello from the clipboard", in the history
+- typed “zqxwv” into “Text field of Shapeshifter”
+- a copied text "Grocery list: apples, bread" in the history, made with the Copy text tool
 
-**Steps** (16)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “Hello from the clipboard” into “Text”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “Hello from the clipboard” into “Text”">
+2. after: type “Grocery list: apples, bread” into “Text”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Grocery list: apples, bread” into “Text”">
 
 3. after: click “Run tool”<br>
    <img src="step-03.png" width="512" alt="step 3: after: click “Run tool”">
@@ -48,33 +48,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: click “Tap”<br>
    <img src="step-07.png" width="512" alt="step 7: after: click “Tap”">
 
-8. after: type “zqxjk” into “Text field of Shapeshifter”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “zqxjk” into “Text field of Shapeshifter”">
+8. after: type “z” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: type “z” into “Keys to hold, such as ctrl+v”">
 
-9. after: type “z” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “z” into “Keys to hold, such as ctrl+v”">
+9. after: click “Tap”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click “Tap”">
 
-10. after: click “Tap”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click “Tap”">
+10. after: type “zqxwv” into “Text field of Shapeshifter”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “zqxwv” into “Text field of Shapeshifter”">
 
-11. after: click “Let go”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click “Let go”">
-
-12. after: click “Tap”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click “Tap”">
-
-13. after: click “Let go”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click “Let go”">
-
-14. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
-
-15. after: click “Let go”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: click “Let go”">
-
-16. after: type “z” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: type “z” into “Keys to hold, such as ctrl+v”">
-
-**The screen it ended on**, after: click “Tap”
+**The screen it ended on**, after: type “zqxwv” into “Text field of Shapeshifter”
 
 <img src="final.png" width="512" alt="nothing matches: the final screen">

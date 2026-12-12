@@ -1,6 +1,6 @@
 # TextActions · text with links also offers the link actions
 
-✅ **Holds.** With the copied text "see https://example.com/a.png and https://example.org" selected in the history, its Actions list shows "Paste", "Paste as file", "Upload and paste link", "Copy image from link", "Open links", "Search the web", "Pin to clipboard". That is exactly the list the scenario states, in the same order.
+✅ **Holds.** The history shows the copied item "see https://example.com/a.png and https://example.org" with its Actions panel open. It lists, in order: "Paste", "Paste as file", "Upload and paste link", "Copy image from link", "Open links", "Search the web", "Pin to clipboard". This matches the scenario.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ Then they are "Paste", "Paste as file", "Upload and paste link", "Copy image fro
 
 - typed “see https://example.com/a.png and https…” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- the text "see https://example.com/a.png and https://example.org" copied with the Copy text tool
+- copied the text "see https://example.com/a.png and https://example.org" from the E2E target window with the 'Copy text' tool
 
 **Steps** (9)
 

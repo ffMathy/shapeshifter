@@ -1,6 +1,6 @@
 # WhatSearchFinds · copied HTML is searched by its words, not its markup
 
-✅ **Holds.** Searching "marker" showed "No matches" in the picker. Searching "hello tangerine" found the fragment, and tapping Enter pasted "Hello tangerine" into the editor. Reading the clipboard then shows formats including text/html, with HTML: &lt;span class="marker"&gt;Hello tangerine&lt;/span&gt;, so the fragment is back on the clipboard as HTML.
+✅ **Holds.** Searching "marker" showed "No matches" (seen at step 15). After searching "hello tangerine" and tapping Enter, the picker closed and the target field shows "Hello tangerine". Reading the clipboard reports the text/html format with HTML &lt;span class="marker"&gt;Hello tangerine&lt;/span&gt;, so the fragment is on the clipboard as HTML.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -57,23 +57,23 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-08.png" width="512" alt="step 8: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-9. 👁 watched, 0.5 s after click “Hold down”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.5 s after click “Hold down”">
+9. 👁 watched, 0.6 s after click “Hold down”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.6 s after click “Hold down”">
 
 10. 👁 watched, 1.1 s after click “Hold down”<br>
    <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.1 s after click “Hold down”">
 
-11. after: click “Hold down”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click “Hold down”">
+11. 👁 watched, 1.5 s after click “Hold down”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.5 s after click “Hold down”">
 
-12. after: type “space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: type “space” into “Keys to hold, such as ctrl+v”">
+12. after: click “Hold down”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click “Hold down”">
 
-13. after: click “Tap”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click “Tap”">
+13. after: type “space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: type “space” into “Keys to hold, such as ctrl+v”">
 
-14. after: click “Let go”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: click “Let go”">
+14. after: click “Tap”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click “Tap”">
 
 15. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-15.png" width="512" alt="step 15: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">

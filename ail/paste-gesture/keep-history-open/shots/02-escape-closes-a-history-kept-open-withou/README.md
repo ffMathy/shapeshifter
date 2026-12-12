@@ -1,6 +1,6 @@
 # KeepHistoryOpen · Escape closes a history kept open, without pasting
 
-✅ **Holds.** After holding Ctrl+V and tapping Space, the picker stayed open even after V and then Ctrl were let go. Tapping Escape closed it: no picker shows now, and the editor's text box is still empty, so neither "newest" nor "stay" was pasted.
+✅ **Holds.** The picker stayed open after letting go of V and then Ctrl. After tapping Escape it closed: no picker shows on any of the watched screens. The target's text box is still empty, so nothing was pasted.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -23,9 +23,9 @@ Then the picker closes and nothing is pasted
 - typed “v” into “Keys to hold, such as ctrl+v”
 - typed “ctrl” into “Keys to hold, such as ctrl+v”
 - typed “escape” into “Keys to hold, such as ctrl+v”
-- copied "stay" and then "newest" with the Copy text desktop tool
+- copied "stay" and then "newest" with the desktop Copy text tool
 
-**Steps** (16)
+**Steps** (19)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -74,9 +74,18 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 15. after: type “escape” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-15.png" width="512" alt="step 15: after: type “escape” into “Keys to hold, such as ctrl+v”">
 
-16. after: click “Tap”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: click “Tap”">
+16. 👁 watched, 0.5 s after click “Tap”<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 0.5 s after click “Tap”">
 
-**The screen it ended on**, after: wait 1.5 s
+17. 👁 watched, 1 s after click “Tap”<br>
+   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 1 s after click “Tap”">
+
+18. 👁 watched, 1.5 s after click “Tap”<br>
+   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 1.5 s after click “Tap”">
+
+19. 👁 watched, 2 s after click “Tap”<br>
+   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 2 s after click “Tap”">
+
+**The screen it ended on**, after: click “Tap”
 
 <img src="final.png" width="512" alt="Escape closes a history kept open, without pasting: the final screen">

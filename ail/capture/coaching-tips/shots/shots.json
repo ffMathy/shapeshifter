@@ -7,10 +7,10 @@
       "file": "01-copying-the-same-thing-twice-in-a-row-sh/final.png",
       "doc": "01-copying-the-same-thing-twice-in-a-row-sh/README.md",
       "ok": true,
-      "why": "After \"double\" was copied a second time (Run 2, Copy text: done (OK)), the 8 screens over 4 seconds show only the target window and the desktop tools: no \"Already in your history\" tip and no \"Copied\" notification.",
+      "why": "The status reads \"Run 2, Copy text: done (OK)\", so \"double\" was copied a second time right after the first. In all 16 screens watched over 8 seconds after that copy, the desktop shows only the editor window and the tools bar. No tip (such as \"Already in your history\") and no \"Copied\" notification appeared.",
       "data": [
         "typed “double” into “Text”",
-        "the text \"double\" copied twice in a row with the Copy text tool"
+        "\"double\" copied twice in a row with the desktop tool \"Copy text\""
       ],
       "steps": [
         {
@@ -42,47 +42,93 @@
           "watched": true
         },
         {
-          "action": "click “Run tool”",
-          "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-07.png"
+          "action": "2.5 s after click “Run tool”",
+          "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-07.png",
+          "watched": true
         },
         {
-          "action": "0.5 s after click “Run tool”",
+          "action": "click “Run tool”",
           "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-08.png",
           "watched": true
         },
         {
-          "action": "1 s after click “Run tool”",
+          "action": "0.5 s after click “Run tool”",
           "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-09.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Run tool”",
+          "action": "1 s after click “Run tool”",
           "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-10.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Run tool”",
+          "action": "1.5 s after click “Run tool”",
           "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-11.png",
           "watched": true
         },
         {
-          "action": "2.5 s after click “Run tool”",
+          "action": "2 s after click “Run tool”",
           "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-12.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click “Run tool”",
+          "action": "2.5 s after click “Run tool”",
           "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-13.png",
           "watched": true
         },
         {
-          "action": "3.5 s after click “Run tool”",
+          "action": "3 s after click “Run tool”",
           "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-14.png",
           "watched": true
         },
         {
-          "action": "4 s after click “Run tool”",
+          "action": "3.5 s after click “Run tool”",
           "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "4 s after click “Run tool”",
+          "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "4.5 s after click “Run tool”",
+          "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "5 s after click “Run tool”",
+          "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "5.5 s after click “Run tool”",
+          "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "6 s after click “Run tool”",
+          "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "6.5 s after click “Run tool”",
+          "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "7 s after click “Run tool”",
+          "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "7.5 s after click “Run tool”",
+          "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "8 s after click “Run tool”",
+          "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-24.png",
           "watched": true
         }
       ]
@@ -93,11 +139,11 @@
       "file": "02-with-tips-off-copying-something-again-sh/final.png",
       "doc": "02-with-tips-off-copying-something-again-sh/README.md",
       "ok": true,
-      "why": "Tips was turned off in the settings (the \"Tips\" switch is not pressed). I copied \"a\", then \"b\", then \"a\" again (status \"Run 3, Copy text: done (OK)\"). In the 16 screens watched over 8 s after the last copy, no tip (\"Already in your history\") and no \"Copied\" notification appeared. Only the settings window and the target window were on screen.",
+      "why": "With the Tips switch off (not pressed) and \"a\", then \"b\" copied, copying \"a\" again (Run 3, Copy text: done (OK)) showed nothing. On all 8 screens watched over 8 seconds there was no tip and no \"Copied\" notification. Copy notifications is on, so a \"Copied\" notification could have shown.",
       "data": [
         "typed “a” into “Text”",
         "typed “b” into “Text”",
-        "clipboard history with \"a\" then \"b\" copied, with Tips turned off"
+        "clipboard history: \"a\", then \"b\" copied, then \"a\" copied again, all with Tips turned off"
       ],
       "steps": [
         {
@@ -133,83 +179,43 @@
           "file": "02-with-tips-off-copying-something-again-sh/step-08.png"
         },
         {
-          "action": "0.5 s after click “Run tool”",
+          "action": "1 s after click “Run tool”",
           "file": "02-with-tips-off-copying-something-again-sh/step-09.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click “Run tool”",
+          "action": "2 s after click “Run tool”",
           "file": "02-with-tips-off-copying-something-again-sh/step-10.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Run tool”",
+          "action": "3 s after click “Run tool”",
           "file": "02-with-tips-off-copying-something-again-sh/step-11.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Run tool”",
+          "action": "4.1 s after click “Run tool”",
           "file": "02-with-tips-off-copying-something-again-sh/step-12.png",
           "watched": true
         },
         {
-          "action": "2.5 s after click “Run tool”",
+          "action": "5 s after click “Run tool”",
           "file": "02-with-tips-off-copying-something-again-sh/step-13.png",
           "watched": true
         },
         {
-          "action": "3 s after click “Run tool”",
+          "action": "6 s after click “Run tool”",
           "file": "02-with-tips-off-copying-something-again-sh/step-14.png",
           "watched": true
         },
         {
-          "action": "3.5 s after click “Run tool”",
+          "action": "7.1 s after click “Run tool”",
           "file": "02-with-tips-off-copying-something-again-sh/step-15.png",
           "watched": true
         },
         {
-          "action": "4 s after click “Run tool”",
-          "file": "02-with-tips-off-copying-something-again-sh/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "4.5 s after click “Run tool”",
-          "file": "02-with-tips-off-copying-something-again-sh/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "5 s after click “Run tool”",
-          "file": "02-with-tips-off-copying-something-again-sh/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "5.5 s after click “Run tool”",
-          "file": "02-with-tips-off-copying-something-again-sh/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "6 s after click “Run tool”",
-          "file": "02-with-tips-off-copying-something-again-sh/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "6.5 s after click “Run tool”",
-          "file": "02-with-tips-off-copying-something-again-sh/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "7 s after click “Run tool”",
-          "file": "02-with-tips-off-copying-something-again-sh/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "7.5 s after click “Run tool”",
-          "file": "02-with-tips-off-copying-something-again-sh/step-23.png",
-          "watched": true
-        },
-        {
           "action": "8 s after click “Run tool”",
-          "file": "02-with-tips-off-copying-something-again-sh/step-24.png",
+          "file": "02-with-tips-off-copying-something-again-sh/step-16.png",
           "watched": true
         }
       ]
@@ -220,11 +226,11 @@
       "file": "03-copying-something-from-the-history-again/final.png",
       "doc": "03-copying-something-from-the-history-again/README.md",
       "ok": true,
-      "why": "After copying \"a\", then \"b\", then \"a\" again, a tip appeared in the notification's place with the title \"Already in your history\" and the text \"No need to copy it again: hold Ctrl+V to pick it from your history.\" No \"Copied\" notification showed. The tip was on screen from 1 s through 7 s after the copy and was gone at 8 s, so it stayed about seven seconds. These were the first copies of this session (runs 1–3), so no tip had been shown before.",
+      "why": "After copying \"a\", then \"b\", then \"a\" again, a tip appeared in the notification's place: \"Already in your history\" / \"No need to copy it again: hold Ctrl+V to pick it from your history.\" It was visible from the 1 s through the 7 s watched screens and gone at 8 s, so it stayed about seven seconds. No \"Copied\" notification showed instead.",
       "data": [
         "typed “a” into “Text”",
         "typed “b” into “Text”",
-        "copied \"a\", then \"b\", then \"a\" again with the desktop's Copy text tool"
+        "copied \"a\", then \"b\", then \"a\" again with the desktop Copy text tool"
       ],
       "steps": [
         {
@@ -304,16 +310,15 @@
       "file": "04-a-second-tip-within-five-minutes-is-not/final.png",
       "doc": "04-a-second-tip-within-five-minutes-is-not/README.md",
       "ok": true,
-      "why": "A tip appeared when \"a\" was copied again (step 6), less than a minute earlier. Copying \"b\" again, which is also in the history, brought up nothing: on every screen watched for 4 s after the copy there is neither a tip nor the \"Copied\" notification, only the target window and the empty desktop.",
+      "why": "A tip was shown less than five minutes earlier, when \"alpha one\" was copied again (run 3). I then copied \"beta two\" again, which is also already in the history. The tool reports \"Run 4, Copy text: done (OK)\". On all eight screens watched over the next 4 seconds, and on the screen now, there is no tip and no \"Copied\" notification: only the target window with its text cursor blinking.",
       "data": [
-        "typed “a” into “Text”",
-        "typed “b” into “Text”",
-        "copied \"a\", then \"b\", then \"a\" again, which showed the \"Already in your history\" tip",
-        "then copied \"b\" again within a minute of that tip"
+        "typed “alpha one” into “Text”",
+        "typed “beta two” into “Text”",
+        "copied \"alpha one\", then \"beta two\", then \"alpha one\" again (this showed the first tip), then \"beta two\" again within five minutes"
       ],
       "steps": [
         {
-          "action": "type “a” into “Text”",
+          "action": "type “alpha one” into “Text”",
           "file": "04-a-second-tip-within-five-minutes-is-not/step-01.png"
         },
         {
@@ -341,7 +346,7 @@
           "watched": true
         },
         {
-          "action": "type “b” into “Text”",
+          "action": "type “beta two” into “Text”",
           "file": "04-a-second-tip-within-five-minutes-is-not/step-07.png"
         },
         {
@@ -369,7 +374,7 @@
           "watched": true
         },
         {
-          "action": "type “a” into “Text”",
+          "action": "type “alpha one” into “Text”",
           "file": "04-a-second-tip-within-five-minutes-is-not/step-13.png"
         },
         {
@@ -402,12 +407,12 @@
           "watched": true
         },
         {
-          "action": "wait 6 s",
+          "action": "3 s after click “Run tool”",
           "file": "04-a-second-tip-within-five-minutes-is-not/step-20.png",
           "watched": true
         },
         {
-          "action": "type “b” into “Text”",
+          "action": "type “beta two” into “Text”",
           "file": "04-a-second-tip-within-five-minutes-is-not/step-21.png"
         },
         {
@@ -461,401 +466,80 @@
       "dir": "05-copying-back-and-forth-between-two-apps",
       "file": "05-copying-back-and-forth-between-two-apps/final.png",
       "doc": "05-copying-back-and-forth-between-two-apps/README.md",
-      "ok": false,
-      "why": "not decided after 60 actions",
+      "ok": true,
+      "why": "After the text editor copied \"first copy\", a quick Ctrl+V pasted it in XTerm and the editor copied \"second copy\" seconds later, a tip appeared (watched screens 3–10): \"Did you know?\" / \"You can copy several things from Shapeshifter.EndToEnd.TargetApp first, then hold Ctrl+V in XTerm to pick each one from your history.\" It names the first app and the other app, as the scenario states.",
       "data": [
-        "chose “Show the text editor” in “Tool to run”",
-        "chose “Open a terminal” in “Tool to run”",
-        "typed “first thing” into “Text field of Avalonia Application”",
-        "typed “ctrl+a” into “Keys to hold, such as ctrl+v”",
-        "typed “ctrl+c” into “Keys to hold, such as ctrl+v”",
-        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "typed “second thing” into “Text field of Avalonia Application”",
-        "typed “third thing” into “Text field of Avalonia Application”",
-        "typed “fourth thing” into “Text field of Avalonia Application”",
-        "chose “Copy text” in “Tool to run”",
-        "typed “fifth thing” into “Text field of Avalonia Application”",
-        "typed “sixth thing” into “Text”",
-        "typed “seventh thing” into “Text”",
-        "typed “eighth thing” into “Text”",
-        "typed “ninth thing” into “Text”"
+        "chose “Copy, paste in the terminal and copy ag…” in “Tool to run”",
+        "typed “first copy” into “First text”",
+        "typed “second copy” into “Second text”",
+        "the text editor copied \"first copy\", a quick Ctrl+V pasted it into XTerm, then the text editor copied \"second copy\""
       ],
       "steps": [
         {
-          "action": "choose “Show the text editor” in “Tool to run”",
+          "action": "choose “Copy, paste in the terminal and copy ag…” in “Tool to run”",
           "file": "05-copying-back-and-forth-between-two-apps/step-01.png"
         },
         {
-          "action": "choose “Open a terminal” in “Tool to run”",
+          "action": "type “first copy” into “First text”",
           "file": "05-copying-back-and-forth-between-two-apps/step-02.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “second copy” into “Second text”",
           "file": "05-copying-back-and-forth-between-two-apps/step-03.png"
         },
         {
-          "action": "type “first thing” into “Text field of Avalonia Application”",
+          "action": "click “Run tool”",
           "file": "05-copying-back-and-forth-between-two-apps/step-04.png"
         },
         {
-          "action": "click “first thing”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-05.png"
-        },
-        {
-          "action": "click",
-          "file": "05-copying-back-and-forth-between-two-apps/step-06.png"
-        },
-        {
-          "action": "type “ctrl+a” into “Keys to hold, such as ctrl+v”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-07.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-08.png"
-        },
-        {
-          "action": "type “ctrl+c” into “Keys to hold, such as ctrl+v”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-09.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-10.png"
-        },
-        {
-          "action": "click “Inside XTerm's window: a click here cli…”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-11.png"
-        },
-        {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-12.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-13.png"
-        },
-        {
-          "action": "type “second thing” into “Text field of Avalonia Application”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-14.png"
-        },
-        {
-          "action": "type “ctrl+a” into “Keys to hold, such as ctrl+v”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-15.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-16.png"
-        },
-        {
-          "action": "type “ctrl+c” into “Keys to hold, such as ctrl+v”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-17.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-18.png"
-        },
-        {
-          "action": "1 s after click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-19.png",
+          "action": "0.8 s after click “Run tool”",
+          "file": "05-copying-back-and-forth-between-two-apps/step-05.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-20.png",
+          "action": "1.6 s after click “Run tool”",
+          "file": "05-copying-back-and-forth-between-two-apps/step-06.png",
           "watched": true
         },
         {
-          "action": "3 s after click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-21.png",
+          "action": "2.4 s after click “Run tool”",
+          "file": "05-copying-back-and-forth-between-two-apps/step-07.png",
           "watched": true
         },
         {
-          "action": "4 s after click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "5 s after click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "6 s after click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "7 s after click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "type “third thing” into “Text field of Avalonia Application”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "type “ctrl+a” into “Keys to hold, such as ctrl+v”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-27.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-28.png"
-        },
-        {
-          "action": "type “ctrl+c” into “Keys to hold, such as ctrl+v”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-29.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-30.png"
-        },
-        {
-          "action": "click “Inside XTerm's window: a click here cli…”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-31.png"
-        },
-        {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-32.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-33.png"
-        },
-        {
-          "action": "type “fourth thing” into “Text field of Avalonia Application”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-34.png"
-        },
-        {
-          "action": "type “ctrl+a” into “Keys to hold, such as ctrl+v”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-35.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-36.png"
-        },
-        {
-          "action": "type “ctrl+c” into “Keys to hold, such as ctrl+v”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-37.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-38.png"
-        },
-        {
-          "action": "1 s after click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-39.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-40.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-41.png",
-          "watched": true
-        },
-        {
-          "action": "4 s after click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-42.png",
-          "watched": true
-        },
-        {
-          "action": "5 s after click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-43.png",
-          "watched": true
-        },
-        {
-          "action": "6 s after click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-44.png",
-          "watched": true
-        },
-        {
-          "action": "7 s after click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-45.png",
-          "watched": true
-        },
-        {
-          "action": "choose “Copy text” in “Tool to run”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-46.png",
-          "watched": true
-        },
-        {
-          "action": "type “fifth thing” into “Text field of Avalonia Application”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-47.png"
-        },
-        {
-          "action": "type “ctrl+a” into “Keys to hold, such as ctrl+v”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-48.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-49.png"
-        },
-        {
-          "action": "type “ctrl+c” into “Keys to hold, such as ctrl+v”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-50.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-51.png"
-        },
-        {
-          "action": "click “Inside XTerm's window: a click here cli…”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-52.png"
-        },
-        {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-53.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-54.png"
-        },
-        {
-          "action": "type “sixth thing” into “Text”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-55.png"
-        },
-        {
-          "action": "click",
-          "file": "05-copying-back-and-forth-between-two-apps/step-56.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-57.png"
-        },
-        {
-          "action": "1 s after click “Run tool”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-58.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Run tool”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-59.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after click “Run tool”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-60.png",
+          "action": "3.2 s after click “Run tool”",
+          "file": "05-copying-back-and-forth-between-two-apps/step-08.png",
           "watched": true
         },
         {
           "action": "4 s after click “Run tool”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-61.png",
+          "file": "05-copying-back-and-forth-between-two-apps/step-09.png",
           "watched": true
         },
         {
-          "action": "5 s after click “Run tool”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-62.png",
+          "action": "4.8 s after click “Run tool”",
+          "file": "05-copying-back-and-forth-between-two-apps/step-10.png",
           "watched": true
         },
         {
-          "action": "6 s after click “Run tool”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-63.png",
+          "action": "5.6 s after click “Run tool”",
+          "file": "05-copying-back-and-forth-between-two-apps/step-11.png",
           "watched": true
         },
         {
-          "action": "7 s after click “Run tool”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-64.png",
+          "action": "6.4 s after click “Run tool”",
+          "file": "05-copying-back-and-forth-between-two-apps/step-12.png",
           "watched": true
         },
         {
-          "action": "type “seventh thing” into “Text”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-65.png",
-          "watched": true
-        },
-        {
-          "action": "click “Text field of Avalonia Application”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-66.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-67.png"
-        },
-        {
-          "action": "click “Inside XTerm's window: a click here cli…”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-68.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-69.png"
-        },
-        {
-          "action": "type “eighth thing” into “Text”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-70.png"
-        },
-        {
-          "action": "click “Text field of Avalonia Application”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-71.png"
-        },
-        {
-          "action": "click",
-          "file": "05-copying-back-and-forth-between-two-apps/step-72.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-73.png"
-        },
-        {
-          "action": "1 s after click “Run tool”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-74.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Run tool”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-75.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after click “Run tool”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-76.png",
-          "watched": true
-        },
-        {
-          "action": "4 s after click “Run tool”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-77.png",
-          "watched": true
-        },
-        {
-          "action": "5 s after click “Run tool”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-78.png",
-          "watched": true
-        },
-        {
-          "action": "6 s after click “Run tool”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-79.png",
-          "watched": true
-        },
-        {
-          "action": "7 s after click “Run tool”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-80.png",
+          "action": "7.2 s after click “Run tool”",
+          "file": "05-copying-back-and-forth-between-two-apps/step-13.png",
           "watched": true
         },
         {
           "action": "8 s after click “Run tool”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-81.png",
+          "file": "05-copying-back-and-forth-between-two-apps/step-14.png",
           "watched": true
-        },
-        {
-          "action": "type “ninth thing” into “Text”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-82.png"
-        },
-        {
-          "action": "click “Text field of Avalonia Application”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-83.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-84.png"
-        },
-        {
-          "action": "click “Inside XTerm's window: a click here cli…”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-85.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-86.png"
         }
       ]
     }
