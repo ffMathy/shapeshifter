@@ -225,7 +225,7 @@
         "Button: left (empty) or right"
       ],
       "run": "g=$(xdotool search --onlyvisible --class wrapper-2.0 | tail -1) && [ -n \"$g\" ] && set -- $(xwininfo -id \"$g\" | awk '/Absolute upper-left X/{x=$4} /Absolute upper-left Y/{y=$4} /Width:/{w=$2} /Height:/{h=$2} END{print x + int(w / 2), y + int(h / 2)}') && b=1 && { [ \"$INPUT1\" = right ] && b=3 || true; } && xdotool mousemove --sync \"$1\" \"$2\" sleep 0.5 click $b && echo \"clicked the tray icon at $1,$2 with the ${INPUT1:-left} button\"",
-      "help": "Clicks Shapeshifter's icon in the panel's tray, its only icon: left opens the settings, right its menu"
+      "help": "Clicks Shapeshifter's icon in the panel's tray, its only icon: left opens the settings; right opens its menu (Settings…, Open log folder, Clear history, Check for updates…, Report a problem…, About, Quit). The settings window is taller than an 800-pixel screen: its bottom buttons are reached through this menu, or after Set the screen size. What the app opens (a link, a folder) is listed under \"Opened by the app\""
     }
   ],
   "ocrOtherWindows": [
