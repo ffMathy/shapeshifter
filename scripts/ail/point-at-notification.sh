@@ -14,8 +14,12 @@ for _ in $(seq 40); do
   sleep 0.05
 done
 [ -n "${new:-}" ] || { echo "copied; no notification showed within 2 s"; exit 0; }
-# xwininfo, not xdotool: xdotool's position was off by 30 pixels, above the notification.
-read -r x y < <(xwininfo -id "$new" | awk '/Absolute upper-left X/{x=$4} /Absolute upper-left Y/{y=$4} /Width:/{w=$2} /Height:/{h=$2} END{print x + int(w / 2), y + int(h / 2)}')
+# xwininfo, not xdotool: xdotool's position was off. The window can show before it has its size and place, 30 pixels
+# off under load, so it is read until two reads 0.1 s apart agree.
+centre() { xwininfo -id "$new" 2>/dev/null | awk '/Absolute upper-left X/{x=$4} /Absolute upper-left Y/{y=$4} /Width:/{w=$2} /Height:/{h=$2} END{print x + int(w / 2), y + int(h / 2)}'; }
+prev=$(centre)
+for _ in $(seq 10); do sleep 0.1; now=$(centre); [ "$now" = "$prev" ] && break; prev=$now; done
+read -r x y <<<"$now"
 xdotool mousemove --sync "$x" "$y"
 echo "copied; a notification showed at the bottom centre, and the pointer is on it (screen pixel $x,$y)"
 sleep 0.5
