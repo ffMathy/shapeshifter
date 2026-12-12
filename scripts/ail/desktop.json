@@ -106,11 +106,11 @@
     {
       "name": "Save a picture file",
       "inputs": [
-        "File name, such as red.png",
+        "File name, such as red.png, or a full path, such as /tmp/pictures/sunset.png",
         "Colour, such as red"
       ],
-      "run": "mkdir -p \"$AIL_STATE/files\" && convert -size 320x200 \"xc:${INPUT2:-red}\" \"$AIL_STATE/files/$INPUT1\" && echo \"saved $AIL_STATE/files/$INPUT1\"",
-      "help": "Saves a picture of one colour in the files folder, in the format its extension names"
+      "run": "case \"$INPUT1\" in /*) f=$INPUT1 ;; *) f=$AIL_STATE/files/$INPUT1 ;; esac; mkdir -p \"$(dirname \"$f\")\" && convert -size 320x200 \"xc:${INPUT2:-red}\" \"$f\" && echo \"saved $f\"",
+      "help": "Saves a picture of one colour, in the format its extension names: in the files folder, or at a full path"
     },
     {
       "name": "Zip files",
