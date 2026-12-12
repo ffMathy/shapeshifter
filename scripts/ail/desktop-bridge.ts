@@ -176,7 +176,11 @@ function ocrElements(slot: Slot): unknown[] {
         ocrCache.set(key, lines);
         if (ocrCache.size > 200) ocrCache.delete(ocrCache.keys().next().value!);
       }
-      out.push({ role: "window", name: menu ? `${cls}: a menu, read from the screen` : `${cls}: another app's window, read from the screen`, x, y, w, h, app: cls, depth: 0, win: 1000 + Number(id) % 1000, states: ["sensitive"] }, ...lines);
+      out.push({ role: "window", name: menu ? `${cls}: a menu, read from the screen` : `${cls}: another app's window, read from the screen`, x, y, w, h, app: cls, depth: 0, win: 1000 + Number(id) % 1000, states: ["sensitive"] });
+      // The page's windows never take the pointer themselves, only what is in them: a window whose text could not be read
+      // (an empty terminal) left nothing to click to bring it to the front. Its whole inside can be clicked.
+      if (!menu) out.push({ role: "group", name: `Inside ${cls}'s window: a click here clicks there`, x, y, w, h, app: cls, depth: 1, win: 1000 + Number(id) % 1000, states: ["sensitive"] });
+      out.push(...lines);
     }
   }
   return out;
