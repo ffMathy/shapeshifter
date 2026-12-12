@@ -62,7 +62,7 @@ interface Slot {
   id: number; display: string; dir: string; env: Record<string, string>; w: number; h: number;
   procs: ChildProcess[]; app: ChildProcess | null; atspi: ChildProcess | null;
   atspiQueue: ((line: string) => void)[]; atspiBuffer: string;
-  session: string | null; seen: number; state: "starting" | "ready" | "busy" | "failed"; detail: string;
+  session: string | null; seen: number; /** When the page last said goodbye (it was closed, or is reloading). */ byeAt?: number; state: "starting" | "ready" | "busy" | "failed"; detail: string;
   held: Set<string>; version: number; shot: { at: number; png: Buffer } | null;
   status: string; resetting: Promise<void> | null;
   /** The last tree read, and the screen and actions it was read at. */
@@ -306,6 +306,7 @@ async function claim(signal?: AbortSignal): Promise<Slot | null> {
     if (free) {
       if (free.state === "failed") { void reset(free); }
       free.session = crypto.randomUUID();
+      free.byeAt = undefined;
       free.seen = Date.now();
       return free;
     }
@@ -315,9 +316,11 @@ async function claim(signal?: AbortSignal): Promise<Slot | null> {
 }
 
 // A session ends when its page stops asking (its browser context closed): the desktop is reset for the next one. A
-// page on a loaded machine can go quiet for several seconds while still open, so it is given 20 s.
+// page on a loaded machine can go quiet for several seconds while still open, so it is given 20 s. A page whose socket
+// (/api/live) closed and that is not back within 3 s (a reload, or the agent going to / again, comes back at once)
+// ends it sooner: the next check's page waits for a desktop for at most 30 s, and 20 s of that went on waiting here.
 setInterval(() => {
-  for (const s of slots) if (s.session && Date.now() - s.seen > 20000) {
+  for (const s of slots) if (s.session && (Date.now() - s.seen > 20000 || (s.byeAt && s.seen <= s.byeAt && Date.now() - s.byeAt > 3000))) {
     log(`desktop ${s.id}: session over, resetting`);
     s.session = null;
     void reset(s);
@@ -370,6 +373,18 @@ function xdo(slot: Slot, args: string[]) {
   slot.version++;
 }
 
+const MODIFIER_KEYS = new Set(["ctrl", "shift", "alt", "super", "ISO_Level3_Shift"]);
+
+/**
+ * Lets go of the letters held with a hold (the V of ctrl+v) before Enter. xdotool and the app both type through the X
+ * server's one test keyboard, which drops a press of a key it already has down: the app's own Ctrl+V, sent when Enter
+ * pastes, then lost its V and pasted nothing. A real keyboard is another device, so its held V never stood in the way.
+ * Let go of after the picker is shown, V does nothing in the app, so the order of the two does not change what happens.
+ */
+function releaseHeldLetters(slot: Slot) {
+  for (const k of [...slot.held].filter((h) => !MODIFIER_KEYS.has(h))) { xdo(slot, ["keyup", k]); slot.held.delete(k); }
+}
+
 function opened(slot: Slot): string[] {
   const f = join(slot.dir, "state", "opened.txt");
   return existsSync(f) ? readFileSync(f, "utf8").split("\n").filter(Boolean).slice(-3) : [];
@@ -388,6 +403,8 @@ function slotOf(req: Request): Slot | null {
 }
 
 const json = (v: unknown, status = 200) => new Response(JSON.stringify(v), { status, headers: { "content-type": "application/json", "cache-control": "no-store" } });
+
+let server: ReturnType<typeof Bun.serve<{ slot: Slot; session: string | null }>>;
 
 async function serve(req: Request): Promise<Response> {
   const url = new URL(req.url);
@@ -410,6 +427,11 @@ async function serve(req: Request): Promise<Response> {
   if (!slot) return json({ error: "no desktop for this session: open / first" }, 409);
   const body = req.method === "POST" ? await req.json().catch(() => ({})) as Record<string, any> : {};
   switch (url.pathname) {
+    case "/api/live": {
+      // Held open by the page while it is there; its close says the page went.
+      if (server.upgrade(req, { data: { slot, session: slot.session } })) return undefined as unknown as Response;
+      return json({ error: "expected a WebSocket" }, 400);
+    }
     case "/api/state": {
       const elements = slot.state === "ready" ? [...await currentTree(slot), ...ocrElements(slot)] : [];
       return json({ version: slot.version, size: `${slot.w}x${slot.h}`, state: slot.state, detail: slot.detail, elements, held: [...slot.held], opened: opened(slot), status: slot.status });
@@ -448,7 +470,7 @@ async function serve(req: Request): Promise<Response> {
         if (body.type === "down" && typeof body.key === "string" && body.key.length === 1) xdo(slot, ["type", "--delay", "0", body.key]);
         return json({ ok: true });
       }
-      if (body.type === "down") { xdo(slot, ["keydown", k]); }
+      if (body.type === "down") { if (/^(Return|KP_Enter)$/.test(k)) releaseHeldLetters(slot); xdo(slot, ["keydown", k]); }
       else xdo(slot, ["keyup", k]);
       return json({ ok: true });
     }
@@ -476,11 +498,10 @@ async function serve(req: Request): Promise<Response> {
       else if (body.action === "up") {
         // A key held down here never repeats, as a real one does, so a person never holds a letter on its own past a
         // moment: letting go of a modifier lets go of the other keys still held first (ctrl after ctrl+v lets go of v).
-        const MODIFIERS = new Set(["ctrl", "shift", "alt", "super", "ISO_Level3_Shift"]);
-        const first = keys.some((k) => MODIFIERS.has(k)) ? [...slot.held].filter((k) => !MODIFIERS.has(k) && !keys.includes(k)) : [];
+        const first = keys.some((k) => MODIFIER_KEYS.has(k)) ? [...slot.held].filter((k) => !MODIFIER_KEYS.has(k) && !keys.includes(k)) : [];
         for (const k of [...first, ...[...keys].reverse()]) { xdo(slot, ["keyup", k]); slot.held.delete(k); }
       }
-      else xdo(slot, ["key", keys.join("+")]);
+      else { if (keys.some((k) => /^(Return|KP_Enter)$/.test(k))) releaseHeldLetters(slot); xdo(slot, ["key", keys.join("+")]); }
       slot.status = body.action === "down" ? `Holding ${keys.join("+")}` : body.action === "up" ? `Let go of ${keys.join("+")}` : `Tapped ${keys.join("+")}`;
       return json({ ok: true });
     }
@@ -527,7 +548,10 @@ async function main() {
   process.on("SIGTERM", stopAll);
   process.on("SIGINT", stopAll);
   process.on("SIGHUP", stopAll);
-  Bun.serve({ port: PORT, hostname: "127.0.0.1", idleTimeout: 120, fetch: serve });
+  server = Bun.serve<{ slot: Slot; session: string | null }>({
+    port: PORT, hostname: "127.0.0.1", idleTimeout: 120, fetch: serve,
+    websocket: { message() {}, close(ws) { const { slot: s, session } = ws.data; if (s.session && s.session === session) s.byeAt = Date.now(); } },
+  });
   log(`serving http://127.0.0.1:${PORT}/ with ${SLOTS} desktop(s) of ${W}×${H}`);
   for (const s of slots) {
     await startDesktop(s);

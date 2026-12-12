@@ -80,6 +80,9 @@ function showInputs() {
   if (t?.help) toolSel.title = t.help;
 }
 toolSel.addEventListener("change", showInputs);
+// The bridge frees this desktop for the next check soon after this socket closes (the page went), unless the page comes
+// back (a reload). A closed browser context fires no pagehide, so a goodbye sent then would never arrive.
+new WebSocket(`ws://${location.host}/api/live`);
 showInputs();
 document.getElementById("runTool").addEventListener("click", () => send("/api/tool", { name: toolSel.value, inputs: [...toolInputs.querySelectorAll("textarea")].map((i) => i.value) }));
 const keysInput = document.getElementById("keys");

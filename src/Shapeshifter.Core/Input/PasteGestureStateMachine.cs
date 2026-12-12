@@ -107,6 +107,10 @@ public readonly record struct GestureResult(bool Suppress, IReadOnlyList<Gesture
 /// The navigation keys then work without the modifier, Enter performs the selected action and Escape closes the picker.
 /// </item>
 /// <item>Enter performs the selected action right away, whether or not the picker is kept open.</item>
+/// <item>
+/// A click on an item or an action in the picker chooses it (<see cref="ChooseItem"/>, <see cref="ChooseAction"/>), as
+/// the keys would: releasing the modifier then performs it.
+/// </item>
 /// <item>V pressed together with Shift, Alt/AltGr or another modifier is left alone (Ctrl+Shift+V, AltGr+V).</item>
 /// </list>
 /// <para>
@@ -206,6 +210,33 @@ public sealed class PasteGestureStateMachine
             return GestureResult.PassThrough;
         }
 
+        return new GestureResult(false, [ShowOrUpdate()]);
+    }
+
+    /// <summary>The user clicked item <paramref name="index"/> in the picker: it becomes the chosen one.</summary>
+    public GestureResult ChooseItem(int index)
+    {
+        if (!active || !pickerVisible || index < 0 || index >= items.Count)
+        {
+            return GestureResult.PassThrough;
+        }
+
+        pane = PickerPane.Items;
+        Select(index);
+        return new GestureResult(false, [ShowOrUpdate()]);
+    }
+
+    /// <summary>The user clicked action <paramref name="index"/> of the chosen item in the picker: it becomes the chosen one.</summary>
+    public GestureResult ChooseAction(int index)
+    {
+        if (!active || !pickerVisible || items.Count == 0 || index < 0 || index >= items[selectedIndex].ActionCount)
+        {
+            return GestureResult.PassThrough;
+        }
+
+        pane = PickerPane.Actions;
+        selectedActionIndex = index;
+        selectionChanged = true;
         return new GestureResult(false, [ShowOrUpdate()]);
     }
 
