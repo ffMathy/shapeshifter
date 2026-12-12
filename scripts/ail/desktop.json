@@ -77,6 +77,15 @@
       "help": "An app writes the first text and then the second to the clipboard, 50 ms apart"
     },
     {
+      "name": "Copy, paste in the terminal and copy again",
+      "inputs": [
+        "First text",
+        "Second text"
+      ],
+      "run": "scripts/ail/copy-back-and-forth.sh \"$INPUT1\" \"$INPUT2\"",
+      "help": "Within a few seconds, as a person does: the text editor copies the first text, a quick Ctrl+V pastes it in the terminal (another app), and the text editor copies the second"
+    },
+    {
       "name": "Copy text with no window active",
       "inputs": [
         "Text"
