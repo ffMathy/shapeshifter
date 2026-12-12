@@ -1,6 +1,6 @@
 # TextActions · formatted text also offers Paste as plain text and Paste as Markdown
 
-✅ **Holds.** After copying "Hello bold world" with HTML "&lt;p&gt;Hello &lt;b&gt;bold&lt;/b&gt; world&lt;/p&gt;" and pressing → in the history, the Actions list shows, in order: "Paste", "Paste as file", "Paste as plain text", "Paste as Markdown", "Upload and paste link", "Search the web", "Pin to clipboard". This matches the scenario exactly.
+✅ **Holds.** With the formatted text "Hello bold world" (HTML &lt;p&gt;Hello &lt;b&gt;bold&lt;/b&gt; world&lt;/p&gt;) selected in the history, the Actions panel lists, in order: "Paste", "Paste as file", "Paste as plain text", "Paste as Markdown", "Upload and paste link", "Search the web", "Pin to clipboard". This matches the scenario exactly.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,10 +19,9 @@ Then they are "Paste", "Paste as file", "Paste as plain text", "Paste as Markdow
 - typed “Hello bold world” into “Text”
 - typed “&lt;p&gt;Hello &lt;b&gt;bold&lt;/b&gt; world&lt;/p&gt;” into “HTML”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- typed “right” into “Keys to hold, such as ctrl+v”
-- a copied text "Hello bold world" with HTML "&lt;p&gt;Hello &lt;b&gt;bold&lt;/b&gt; world&lt;/p&gt;", the only item in Shapeshifter's history
+- copied text "Hello bold world" with HTML "&lt;p&gt;Hello &lt;b&gt;bold&lt;/b&gt; world&lt;/p&gt;" through the desktop tool "Copy text and HTML"
 
-**Steps** (10)
+**Steps** (11)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -50,12 +49,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-08.png" width="512" alt="step 8: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-9. after: click “Hold down”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click “Hold down”">
+9. 👁 watched, 0.6 s after click “Hold down”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.6 s after click “Hold down”">
 
-10. after: type “right” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: type “right” into “Keys to hold, such as ctrl+v”">
+10. 👁 watched, 1 s after click “Hold down”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1 s after click “Hold down”">
 
-**The screen it ended on**, after: click “Tap”
+11. 👁 watched, 1.5 s after click “Hold down”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.5 s after click “Hold down”">
+
+**The screen it ended on**, after: click “Hold down”
 
 <img src="final.png" width="512" alt="formatted text also offers Paste as plain text and Paste as Markdown: the final screen">

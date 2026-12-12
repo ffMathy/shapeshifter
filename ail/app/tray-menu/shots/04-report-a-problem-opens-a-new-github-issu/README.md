@@ -1,6 +1,6 @@
 # TrayMenu · Report a problem… opens a new GitHub issue with the version filled in
 
-✅ **Holds.** After choosing "Report a problem…" the app opened https://github.com/ffMathy/Shapeshifter/issues/new?labels=bug, a new issue on the project's GitHub page labelled as a bug. Its body asks "What happened?", "What did you expect to happen?" and "Steps to reproduce". It names the environment as "Shapeshifter 7.1.0 · Ubuntu 24.04.5 LTS · X64 · X11": the version, system, processor and X11. In the 4 s watched afterwards no settings window opened; only the test text editor window is on the desktop.
+✅ **Holds.** After choosing "Report a problem…" the app opened https://github.com/ffMathy/Shapeshifter/issues/new?labels=bug&amp;body=…, a new issue on the project's GitHub page labelled bug. Its body asks "What happened?", "What did you expect to happen?" and "Steps to reproduce". Its Environment line reads "Shapeshifter 7.1.0 · Ubuntu 24.04.5 LTS · X64 · X11": the version, the system, the processor and X11. Over the 4 s watched, no settings window appeared; only the E2E target window and the panel are on the desktop.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -35,14 +35,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. 👁 watched, 1 s after click “Report a problem...”<br>
    <img src="step-04.png" width="512" alt="step 4: 👁 watched, 1 s after click “Report a problem...”">
 
-5. 👁 watched, 2.1 s after click “Report a problem...”<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 2.1 s after click “Report a problem...”">
+5. 👁 watched, 2 s after click “Report a problem...”<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 2 s after click “Report a problem...”">
 
 6. 👁 watched, 3 s after click “Report a problem...”<br>
    <img src="step-06.png" width="512" alt="step 6: 👁 watched, 3 s after click “Report a problem...”">
 
-7. 👁 watched, 4.1 s after click “Report a problem...”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 4.1 s after click “Report a problem...”">
+7. 👁 watched, 4 s after click “Report a problem...”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 4 s after click “Report a problem...”">
 
 **The screen it ended on**, after: click “Report a problem...”
 

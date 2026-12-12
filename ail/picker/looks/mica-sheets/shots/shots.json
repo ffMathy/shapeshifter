@@ -7,22 +7,18 @@
       "file": "01-light/final.png",
       "doc": "01-light/README.md",
       "ok": true,
-      "why": "The picker header shows the icon, \"Clipboard history\", and \"3 items\" at its right end. The chosen row \"Third copied text\" has a light grey fill and a short blue accent pill (about 3 × 16) at its left edge. The actions panel has the heading \"Actions for this text\", and the \"Paste\" entry has \"Default\" at its end.",
+      "why": "With Ctrl+V held, the Windows-look picker in light mode shows a header reading \"Clipboard history\" with \"3 items\" at its right end. The chosen row \"Third copied item\" has a light grey fill and a short blue accent pill at its left (start) edge, its size about 3 × 16 by eye. The actions panel reads \"Actions for this text\", and its first entry \"Paste\" has \"Default\" at its end.",
       "data": [
         "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
         "typed “windows” into “Look: linux, windows or macos (empty: l…”",
         "typed “light” into “Theme of the Windows look: light or dar…”",
         "chose “Copy text” in “Tool to run”",
-        "typed “First copied text” into “Text”",
-        "typed “Second copied text” into “Text”",
-        "typed “Third copied text” into “Text”",
+        "typed “First copied item” into “Text”",
+        "typed “Second copied item” into “Text”",
+        "typed “Third copied item” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "typed “4” into “Keys to hold, such as ctrl+v”",
-        "typed “delete” into “Keys to hold, such as ctrl+v”",
-        "typed “escape” into “Keys to hold, such as ctrl+v”",
-        "Shapeshifter restarted with look=windows and theme=light",
-        "three texts copied in order: \"First copied text\", \"Second copied text\", \"Third copied text\"",
-        "an extra image item already in the history was removed with Del so the history held exactly three items"
+        "Shapeshifter restarted with the windows look and light theme",
+        "three texts copied in order: \"First copied item\", \"Second copied item\", \"Third copied item\""
       ],
       "steps": [
         {
@@ -46,7 +42,7 @@
           "file": "01-light/step-05.png"
         },
         {
-          "action": "type “First copied text” into “Text”",
+          "action": "type “First copied item” into “Text”",
           "file": "01-light/step-06.png"
         },
         {
@@ -54,7 +50,7 @@
           "file": "01-light/step-07.png"
         },
         {
-          "action": "type “Second copied text” into “Text”",
+          "action": "type “Second copied item” into “Text”",
           "file": "01-light/step-08.png"
         },
         {
@@ -62,7 +58,7 @@
           "file": "01-light/step-09.png"
         },
         {
-          "action": "type “Third copied text” into “Text”",
+          "action": "type “Third copied item” into “Text”",
           "file": "01-light/step-10.png"
         },
         {
@@ -83,7 +79,7 @@
           "watched": true
         },
         {
-          "action": "1.1 s after click “Hold down”",
+          "action": "1 s after click “Hold down”",
           "file": "01-light/step-15.png",
           "watched": true
         },
@@ -93,88 +89,18 @@
           "watched": true
         },
         {
-          "action": "2.1 s after click “Hold down”",
+          "action": "2 s after click “Hold down”",
           "file": "01-light/step-17.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click “Hold down”",
+          "action": "2.5 s after click “Hold down”",
           "file": "01-light/step-18.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click “Hold down”",
-          "file": "01-light/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "type “4” into “Keys to hold, such as ctrl+v”",
-          "file": "01-light/step-20.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "01-light/step-21.png"
-        },
-        {
-          "action": "type “delete” into “Keys to hold, such as ctrl+v”",
-          "file": "01-light/step-22.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "01-light/step-23.png"
-        },
-        {
-          "action": "type “escape” into “Keys to hold, such as ctrl+v”",
-          "file": "01-light/step-24.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "01-light/step-25.png"
-        },
-        {
-          "action": "click “Let go”",
-          "file": "01-light/step-26.png"
-        },
-        {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "01-light/step-27.png"
-        },
-        {
-          "action": "click “Let go”",
-          "file": "01-light/step-28.png"
-        },
-        {
-          "action": "click “Hold down”",
-          "file": "01-light/step-29.png"
-        },
-        {
-          "action": "0.5 s after click “Hold down”",
-          "file": "01-light/step-30.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Hold down”",
-          "file": "01-light/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Hold down”",
-          "file": "01-light/step-32.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Hold down”",
-          "file": "01-light/step-33.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after click “Hold down”",
-          "file": "01-light/step-34.png",
-          "watched": true
-        },
-        {
           "action": "3 s after click “Hold down”",
-          "file": "01-light/step-35.png",
+          "file": "01-light/step-19.png",
           "watched": true
         }
       ]
@@ -185,17 +111,15 @@
       "file": "02-dark/final.png",
       "doc": "02-dark/README.md",
       "ok": true,
-      "why": "With the Windows look restarted with theme \"dark\" and Ctrl+V held, the \"Clipboard history\" picker shows a square, opaque near-black (#202020-like) flyout with no shadow. Its titles and text are white. The chosen row \"Second copied text\" has a faint lighter (white-tinted) fill. A short light-blue pill, a lighter shade of the blue accent, sits at the row's start edge. Colours were judged by eye from the screenshot, not measured.",
+      "why": "With the Windows look and SHAPESHIFTER_THEME=dark, holding Ctrl+V opens the picker as a square, shadowless flyout (no compositor) in near-black #202020. The header \"Clipboard history\", the row \"Dark mode sample text\" and the action titles are in white. The chosen row has a faint white fill that is a little lighter than the flyout, and the pill at its start edge is a light blue, lighter than the default accent. These colours were judged by eye on the screenshot, not measured to exact hex values.",
       "data": [
         "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
         "typed “windows” into “Look: linux, windows or macos (empty: l…”",
         "typed “dark” into “Theme of the Windows look: light or dar…”",
         "chose “Copy text” in “Tool to run”",
-        "typed “First copied text” into “Text”",
-        "typed “Second copied text” into “Text”",
+        "typed “Dark mode sample text” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "Shapeshifter restarted with look \"windows\" and theme \"dark\"",
-        "two texts copied from the test window: \"First copied text\" and \"Second copied text\""
+        "one text copied, \"Dark mode sample text\", from the Shapeshifter E2E Target window, after starting Shapeshifter again with look windows and theme dark"
       ],
       "steps": [
         {
@@ -219,7 +143,7 @@
           "file": "02-dark/step-05.png"
         },
         {
-          "action": "type “First copied text” into “Text”",
+          "action": "type “Dark mode sample text” into “Text”",
           "file": "02-dark/step-06.png"
         },
         {
@@ -227,34 +151,26 @@
           "file": "02-dark/step-07.png"
         },
         {
-          "action": "type “Second copied text” into “Text”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "02-dark/step-08.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "click “Hold down”",
           "file": "02-dark/step-09.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "02-dark/step-10.png"
-        },
-        {
-          "action": "click “Hold down”",
-          "file": "02-dark/step-11.png"
-        },
-        {
-          "action": "1.1 s after click “Hold down”",
-          "file": "02-dark/step-12.png",
+          "action": "1 s after click “Hold down”",
+          "file": "02-dark/step-10.png",
           "watched": true
         },
         {
           "action": "2 s after click “Hold down”",
-          "file": "02-dark/step-13.png",
+          "file": "02-dark/step-11.png",
           "watched": true
         },
         {
           "action": "3 s after click “Hold down”",
-          "file": "02-dark/step-14.png",
+          "file": "02-dark/step-12.png",
           "watched": true
         }
       ]

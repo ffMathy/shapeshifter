@@ -7,7 +7,7 @@
       "file": "01-the-picker-speaks-the-language-shapeshif/final.png",
       "doc": "01-the-picker-speaks-the-language-shapeshif/README.md",
       "ok": true,
-      "why": "After Shapeshifter was restarted with display language \"de\" and Ctrl+V was held, the picker appeared. Its heading says \"Noch nichts kopiert\", the footer's modifier key cap says \"Strg\" (\"Strg Loslassen zum Einfügen\"), and the Esc hint says \"Abbrechen\". \"Nothing copied yet\" is not on the screen or in the accessibility tree.",
+      "why": "After holding Ctrl+V the picker appeared in German. It says \"Noch nichts kopiert\", the modifier's key cap reads \"Strg\" (\"Strg — Loslassen zum Einfügen\"), and the Esc key cap's hint is \"Abbrechen\". \"Nothing copied yet\" appears nowhere in the window or the accessibility tree.",
       "data": [
         "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
         "typed “de” into “Display language, such as de (empty: th…”",
@@ -72,15 +72,16 @@
       "file": "02-the-linux-look-s-list-headings-stay-in-e/final.png",
       "doc": "02-the-linux-look-s-list-headings-stay-in-e/README.md",
       "ok": true,
-      "why": "With Shapeshifter restarted in German and \"ein kurzer Text\" copied, holding Ctrl+V opened the picker. The history row says \"Gerade eben\", and the rest of the picker is German (\"Einfügen\", \"Strg\", \"Abbrechen\"). The Linux look's headings still say \"History\", \"Actions\" and \"→ to choose\".",
+      "why": "Holding Ctrl+V brought up the picker. The history row for \"ein kurzer Text\" says \"Gerade eben\", yet the list headings read \"History\" and \"Actions\" and the hint says \"→ to choose\", in English. The rest of the picker is German (Einfügen, Strg, Abbrechen).",
       "data": [
         "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
         "typed “de” into “Display language, such as de (empty: th…”",
+        "typed “linux” into “Look: linux, windows or macos (empty: l…”",
         "chose “Copy text” in “Tool to run”",
         "typed “ein kurzer Text” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "Shapeshifter restarted with display language \"de\"",
-        "the clipboard history holds one item: \"ein kurzer Text\", copied from Shapeshifter E2E Target"
+        "Shapeshifter restarted with display language de and the Linux look",
+        "the text \"ein kurzer Text\" copied from the Shapeshifter E2E Target window"
       ],
       "steps": [
         {
@@ -92,47 +93,143 @@
           "file": "02-the-linux-look-s-list-headings-stay-in-e/step-02.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “linux” into “Look: linux, windows or macos (empty: l…”",
           "file": "02-the-linux-look-s-list-headings-stay-in-e/step-03.png"
         },
         {
-          "action": "choose “Copy text” in “Tool to run”",
+          "action": "click “Run tool”",
           "file": "02-the-linux-look-s-list-headings-stay-in-e/step-04.png"
         },
         {
-          "action": "type “ein kurzer Text” into “Text”",
+          "action": "choose “Copy text” in “Tool to run”",
           "file": "02-the-linux-look-s-list-headings-stay-in-e/step-05.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “ein kurzer Text” into “Text”",
           "file": "02-the-linux-look-s-list-headings-stay-in-e/step-06.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Run tool”",
           "file": "02-the-linux-look-s-list-headings-stay-in-e/step-07.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "02-the-linux-look-s-list-headings-stay-in-e/step-08.png"
         },
         {
-          "action": "0.8 s after click “Hold down”",
-          "file": "02-the-linux-look-s-list-headings-stay-in-e/step-09.png",
-          "watched": true
+          "action": "click “Hold down”",
+          "file": "02-the-linux-look-s-list-headings-stay-in-e/step-09.png"
         },
         {
-          "action": "1.5 s after click “Hold down”",
+          "action": "0.5 s after click “Hold down”",
           "file": "02-the-linux-look-s-list-headings-stay-in-e/step-10.png",
           "watched": true
         },
         {
-          "action": "2.3 s after click “Hold down”",
+          "action": "1 s after click “Hold down”",
           "file": "02-the-linux-look-s-list-headings-stay-in-e/step-11.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click “Hold down”",
+          "action": "1.5 s after click “Hold down”",
           "file": "02-the-linux-look-s-list-headings-stay-in-e/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "02-the-linux-look-s-list-headings-stay-in-e/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Hold down”",
+          "file": "02-the-linux-look-s-list-headings-stay-in-e/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "wait 2 s",
+          "file": "02-the-linux-look-s-list-headings-stay-in-e/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "0.5 s after wait 2 s",
+          "file": "02-the-linux-look-s-list-headings-stay-in-e/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after wait 2 s",
+          "file": "02-the-linux-look-s-list-headings-stay-in-e/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after wait 2 s",
+          "file": "02-the-linux-look-s-list-headings-stay-in-e/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after wait 2 s",
+          "file": "02-the-linux-look-s-list-headings-stay-in-e/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after wait 2 s",
+          "file": "02-the-linux-look-s-list-headings-stay-in-e/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after wait 2 s",
+          "file": "02-the-linux-look-s-list-headings-stay-in-e/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "click “Let go”",
+          "file": "02-the-linux-look-s-list-headings-stay-in-e/step-22.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-the-linux-look-s-list-headings-stay-in-e/step-23.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "02-the-linux-look-s-list-headings-stay-in-e/step-24.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "02-the-linux-look-s-list-headings-stay-in-e/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "02-the-linux-look-s-list-headings-stay-in-e/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "02-the-linux-look-s-list-headings-stay-in-e/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "02-the-linux-look-s-list-headings-stay-in-e/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Hold down”",
+          "file": "02-the-linux-look-s-list-headings-stay-in-e/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Hold down”",
+          "file": "02-the-linux-look-s-list-headings-stay-in-e/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "3.5 s after click “Hold down”",
+          "file": "02-the-linux-look-s-list-headings-stay-in-e/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "4 s after click “Hold down”",
+          "file": "02-the-linux-look-s-list-headings-stay-in-e/step-32.png",
           "watched": true
         }
       ]
@@ -143,12 +240,13 @@
       "file": "03-in-arabic-the-picker-is-laid-out-from-ri/final.png",
       "doc": "03-in-arabic-the-picker-is-laid-out-from-ri/README.md",
       "ok": true,
-      "why": "With SHAPESHIFTER_LANGUAGE \"ar\", holding Ctrl+V opened a mirrored picker whose footer starts on the right with the \"Ctrl\" key cap. After restarting with \"de\", the picker (\"Noch nichts kopiert\") has a footer that starts on the left with the \"Strg\" cap, followed by \"Loslassen zum Einfügen\", then \"Leertaste Offen halten\".",
+      "why": "With SHAPESHIFTER_LANGUAGE=ar, holding Ctrl+V opened the picker, and its footer started on the right with the \"Ctrl\" key cap (mirrored layout). After restarting with \"de\" and holding Ctrl+V again, the footer's first row starts on the left with \"Strg\" (\"Loslassen zum Einfügen\"), followed by \"Leertaste Offen halten\" to its right.",
       "data": [
         "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
         "typed “ar” into “Display language, such as de (empty: th…”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "typed “de” into “Display language, such as de (empty: th…”"
+        "typed “de” into “Display language, such as de (empty: th…”",
+        "Shapeshifter restarted with display language ar, then again with de; nothing copied"
       ],
       "steps": [
         {
@@ -172,12 +270,12 @@
           "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-05.png"
         },
         {
-          "action": "0.6 s after click “Hold down”",
+          "action": "0.5 s after click “Hold down”",
           "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-06.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click “Hold down”",
+          "action": "1 s after click “Hold down”",
           "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-07.png",
           "watched": true
         },
@@ -187,64 +285,40 @@
           "watched": true
         },
         {
-          "action": "2 s after click “Hold down”",
+          "action": "click “Let go”",
           "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-09.png",
           "watched": true
         },
         {
-          "action": "2.5 s after click “Hold down”",
-          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "click “Let go”",
-          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-11.png",
-          "watched": true
-        },
-        {
           "action": "type “de” into “Display language, such as de (empty: th…”",
-          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-12.png"
+          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-10.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-13.png"
-        },
-        {
-          "action": "wait 2 s",
-          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-14.png"
+          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-11.png"
         },
         {
           "action": "click “Hold down”",
-          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-15.png"
+          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-12.png"
         },
         {
-          "action": "0.5 s after click “Hold down”",
-          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Hold down”",
-          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-17.png",
+          "action": "0.8 s after click “Hold down”",
+          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-13.png",
           "watched": true
         },
         {
           "action": "1.5 s after click “Hold down”",
-          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-18.png",
+          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-14.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Hold down”",
-          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after click “Hold down”",
-          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-20.png",
+          "action": "2.3 s after click “Hold down”",
+          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-15.png",
           "watched": true
         },
         {
           "action": "3 s after click “Hold down”",
-          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-21.png",
+          "file": "03-in-arabic-the-picker-is-laid-out-from-ri/step-16.png",
           "watched": true
         }
       ]

@@ -1,6 +1,6 @@
 # OfferedActions · plain text offers Paste, Paste as file, Upload and paste link, Search the web, and Pin
 
-✅ **Holds.** With Ctrl+V held, the picker opened and Right was tapped. The Actions list for the copied text "hello world" reads, in order: "Paste", "Paste as file", "Upload and paste link", "Search the web", "Pin to clipboard".
+✅ **Holds.** With ctrl+v held and Right tapped, the Actions list for the copied text "hello world" shows, in order, "Paste", "Paste as file", "Upload and paste link", "Search the web" and "Pin to clipboard". These are exactly the five the scenario names, in that order.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ Then the actions are "Paste", "Paste as file", "Upload and paste link", "Search 
 - typed “hello world” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “right” into “Keys to hold, such as ctrl+v”
-- the plain text "hello world" copied with the Copy text desktop tool
+- the plain text "hello world" copied from the Shapeshifter E2E Target window
 
 **Steps** (10)
 
@@ -45,8 +45,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. 👁 watched, 1.5 s after click “Hold down”<br>
    <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.5 s after click “Hold down”">
 
-8. 👁 watched, 2 s after click “Hold down”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2 s after click “Hold down”">
+8. 👁 watched, 2.1 s after click “Hold down”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2.1 s after click “Hold down”">
 
 9. after: click “Hold down”<br>
    <img src="step-09.png" width="512" alt="step 9: after: click “Hold down”">

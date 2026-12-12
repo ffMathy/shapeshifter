@@ -1,6 +1,6 @@
 # TextActions · an e-mail address also offers Write email
 
-✅ **Holds.** With "anna@example.com" copied and its actions opened from the history (Ctrl+V held, then →), the Actions list reads exactly "Paste", "Paste as file", "Upload and paste link", "Write email" (Opens a new email to anna@example.com.), "Search the web", "Pin to clipboard", in that order.
+✅ **Holds.** After copying "anna@example.com" and holding Ctrl+V, the history shows anna@example.com selected. Its Actions list reads, in order: "Paste", "Paste as file", "Upload and paste link", "Write email" ("Opens a new email to anna@example.com."), "Search the web", "Pin to clipboard". That matches the scenario exactly.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,9 +17,9 @@ Then they are "Paste", "Paste as file", "Upload and paste link", "Write email", 
 
 - typed “anna@example.com” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- typed “right” into “Keys to hold, such as ctrl+v”
+- copied the text "anna@example.com" from the Shapeshifter E2E Target window
 
-**Steps** (11)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -44,18 +44,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. 👁 watched, 0.6 s after click “Hold down”<br>
    <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.6 s after click “Hold down”">
 
-8. 👁 watched, 1.1 s after click “Hold down”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click “Hold down”">
+8. 👁 watched, 1 s after click “Hold down”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1 s after click “Hold down”">
 
 9. 👁 watched, 1.6 s after click “Hold down”<br>
    <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.6 s after click “Hold down”">
 
-10. after: click “Hold down”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click “Hold down”">
-
-11. after: type “right” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: type “right” into “Keys to hold, such as ctrl+v”">
-
-**The screen it ended on**, after: click “Tap”
+**The screen it ended on**, after: click “Hold down”
 
 <img src="final.png" width="512" alt="an e-mail address also offers Write email: the final screen">

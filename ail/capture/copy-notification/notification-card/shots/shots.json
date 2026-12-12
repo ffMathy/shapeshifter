@@ -7,10 +7,10 @@
       "file": "01-a-copy-on-linux/final.png",
       "doc": "01-a-copy-on-linux/README.md",
       "ok": true,
-      "why": "1.6 s after the copy, a dark pill with one line of white text, \"Copied · 1 item in your history\", appeared. It spans about x 418–606, so it is centred on the 1024-wide screen. Its bottom edge is at about y 606, 8 points above the top of the xfce4-panel at y 614, which is the bottom of the usable screen. Its corners are square, but the spec's \"Linux, no compositor\" look says that is expected on the test desktop. The pill was gone again by about 3 s.",
+      "why": "After copying, a dark pill with one line of white text \"Copied · 1 item in your history\" appeared, centred horizontally (x≈418–606 on a 1024-wide screen) with its bottom about 8 points above the usable desktop's bottom edge (≈614). Its corners are square, which the spec's 'Linux, no compositor' look allows on the test desktop.",
       "data": [
         "typed “Hello from the copy test” into “Text”",
-        "copied the text \"Hello from the copy test\" with the Copy text tool"
+        "copied the text \"Hello from the copy test\" with the desktop tool \"Copy text\""
       ],
       "steps": [
         {
@@ -27,12 +27,12 @@
           "watched": true
         },
         {
-          "action": "1.1 s after click “Run tool”",
+          "action": "1 s after click “Run tool”",
           "file": "01-a-copy-on-linux/step-04.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click “Run tool”",
+          "action": "1.5 s after click “Run tool”",
           "file": "01-a-copy-on-linux/step-05.png",
           "watched": true
         },
@@ -42,12 +42,12 @@
           "watched": true
         },
         {
-          "action": "2.6 s after click “Run tool”",
+          "action": "2.5 s after click “Run tool”",
           "file": "01-a-copy-on-linux/step-07.png",
           "watched": true
         },
         {
-          "action": "3 s after click “Run tool”",
+          "action": "3.1 s after click “Run tool”",
           "file": "01-a-copy-on-linux/step-08.png",
           "watched": true
         }
@@ -59,11 +59,11 @@
       "file": "02-a-tip-on-linux/final.png",
       "doc": "02-a-tip-on-linux/README.md",
       "ok": true,
-      "why": "After copying \"Tip test sentence\" again, a tip appeared at the bottom centre (about x 345 to 678, so its centre is near 512 of 1024). It is a dark pill with a bold white title, \"Already in your history\". Under it is the sentence \"No need to copy it again: hold Ctrl+V to pick it from your history.\" wrapped onto two lines. The pill is about 333 px wide, within 420.",
+      "why": "After copying 'hello tip' again while it was already in the history, the dark pill at the bottom centre shows a bold title \"Already in your history\" over the wrapped sentence \"No need to copy it again: hold Ctrl+V to pick it from your history.\" It wraps onto two lines and is about 333 px wide, so within 420 points.",
       "data": [
-        "typed “Tip test sentence” into “Text”",
-        "typed “Another copied line” into “Text”",
-        "the clipboard history holds \"Tip test sentence\" (copied twice) and \"Another copied line\"; \"Tip test sentence\" was then copied again, which showed the tip"
+        "typed “hello tip” into “Text”",
+        "typed “other text” into “Text”",
+        "clipboard history with 'hello tip' then 'other text', after which 'hello tip' was copied again to trigger the tip"
       ],
       "steps": [
         {
@@ -71,7 +71,7 @@
           "file": "02-a-tip-on-linux/step-01.png"
         },
         {
-          "action": "type “Tip test sentence” into “Text”",
+          "action": "type “hello tip” into “Text”",
           "file": "02-a-tip-on-linux/step-02.png"
         },
         {
@@ -79,179 +79,138 @@
           "file": "02-a-tip-on-linux/step-03.png"
         },
         {
-          "action": "0.6 s after click “Run tool”",
+          "action": "1.1 s after click “Run tool”",
           "file": "02-a-tip-on-linux/step-04.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click “Run tool”",
+          "action": "2 s after click “Run tool”",
           "file": "02-a-tip-on-linux/step-05.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click “Run tool”",
+          "action": "3 s after click “Run tool”",
           "file": "02-a-tip-on-linux/step-06.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click “Run tool”",
-          "file": "02-a-tip-on-linux/step-07.png",
-          "watched": true
+          "action": "click “Run tool”",
+          "file": "02-a-tip-on-linux/step-07.png"
         },
         {
-          "action": "2.5 s after click “Run tool”",
+          "action": "0.5 s after click “Run tool”",
           "file": "02-a-tip-on-linux/step-08.png",
           "watched": true
         },
         {
-          "action": "click “Run tool”",
+          "action": "1 s after click “Run tool”",
           "file": "02-a-tip-on-linux/step-09.png",
           "watched": true
         },
         {
-          "action": "0.4 s after click “Run tool”",
+          "action": "1.6 s after click “Run tool”",
           "file": "02-a-tip-on-linux/step-10.png",
           "watched": true
         },
         {
-          "action": "0.9 s after click “Run tool”",
+          "action": "2 s after click “Run tool”",
           "file": "02-a-tip-on-linux/step-11.png",
           "watched": true
         },
         {
-          "action": "1.3 s after click “Run tool”",
+          "action": "2.5 s after click “Run tool”",
           "file": "02-a-tip-on-linux/step-12.png",
           "watched": true
         },
         {
-          "action": "1.8 s after click “Run tool”",
+          "action": "3 s after click “Run tool”",
           "file": "02-a-tip-on-linux/step-13.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click “Run tool”",
-          "file": "02-a-tip-on-linux/step-14.png",
-          "watched": true
+          "action": "type “other text” into “Text”",
+          "file": "02-a-tip-on-linux/step-14.png"
         },
         {
-          "action": "2.5 s after click “Run tool”",
-          "file": "02-a-tip-on-linux/step-15.png",
-          "watched": true
+          "action": "click “Run tool”",
+          "file": "02-a-tip-on-linux/step-15.png"
         },
         {
-          "action": "2.9 s after click “Run tool”",
+          "action": "0.6 s after click “Run tool”",
           "file": "02-a-tip-on-linux/step-16.png",
           "watched": true
         },
         {
-          "action": "3.2 s after click “Run tool”",
+          "action": "1 s after click “Run tool”",
           "file": "02-a-tip-on-linux/step-17.png",
           "watched": true
         },
         {
-          "action": "3.7 s after click “Run tool”",
+          "action": "1.6 s after click “Run tool”",
           "file": "02-a-tip-on-linux/step-18.png",
           "watched": true
         },
         {
-          "action": "4.1 s after click “Run tool”",
+          "action": "2.1 s after click “Run tool”",
           "file": "02-a-tip-on-linux/step-19.png",
           "watched": true
         },
         {
-          "action": "type “Another copied line” into “Text”",
-          "file": "02-a-tip-on-linux/step-20.png"
+          "action": "2.5 s after click “Run tool”",
+          "file": "02-a-tip-on-linux/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Run tool”",
+          "file": "02-a-tip-on-linux/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "type “hello tip” into “Text”",
+          "file": "02-a-tip-on-linux/step-22.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "02-a-tip-on-linux/step-21.png"
+          "file": "02-a-tip-on-linux/step-23.png"
         },
         {
           "action": "0.6 s after click “Run tool”",
-          "file": "02-a-tip-on-linux/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Run tool”",
-          "file": "02-a-tip-on-linux/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Run tool”",
           "file": "02-a-tip-on-linux/step-24.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click “Run tool”",
+          "action": "1 s after click “Run tool”",
           "file": "02-a-tip-on-linux/step-25.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click “Run tool”",
+          "action": "1.5 s after click “Run tool”",
           "file": "02-a-tip-on-linux/step-26.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click “Run tool”",
+          "action": "2 s after click “Run tool”",
           "file": "02-a-tip-on-linux/step-27.png",
           "watched": true
         },
         {
-          "action": "type “Tip test sentence” into “Text”",
-          "file": "02-a-tip-on-linux/step-28.png"
+          "action": "2.5 s after click “Run tool”",
+          "file": "02-a-tip-on-linux/step-28.png",
+          "watched": true
         },
         {
-          "action": "click “Run tool”",
-          "file": "02-a-tip-on-linux/step-29.png"
+          "action": "3 s after click “Run tool”",
+          "file": "02-a-tip-on-linux/step-29.png",
+          "watched": true
         },
         {
-          "action": "0.5 s after click “Run tool”",
+          "action": "3.5 s after click “Run tool”",
           "file": "02-a-tip-on-linux/step-30.png",
           "watched": true
         },
         {
-          "action": "0.9 s after click “Run tool”",
+          "action": "4 s after click “Run tool”",
           "file": "02-a-tip-on-linux/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "1.3 s after click “Run tool”",
-          "file": "02-a-tip-on-linux/step-32.png",
-          "watched": true
-        },
-        {
-          "action": "1.7 s after click “Run tool”",
-          "file": "02-a-tip-on-linux/step-33.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Run tool”",
-          "file": "02-a-tip-on-linux/step-34.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after click “Run tool”",
-          "file": "02-a-tip-on-linux/step-35.png",
-          "watched": true
-        },
-        {
-          "action": "2.9 s after click “Run tool”",
-          "file": "02-a-tip-on-linux/step-36.png",
-          "watched": true
-        },
-        {
-          "action": "3.3 s after click “Run tool”",
-          "file": "02-a-tip-on-linux/step-37.png",
-          "watched": true
-        },
-        {
-          "action": "3.7 s after click “Run tool”",
-          "file": "02-a-tip-on-linux/step-38.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click “Run tool”",
-          "file": "02-a-tip-on-linux/step-39.png",
           "watched": true
         }
       ]

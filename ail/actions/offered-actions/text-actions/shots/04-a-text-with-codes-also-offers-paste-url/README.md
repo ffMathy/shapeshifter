@@ -1,6 +1,6 @@
 # TextActions · a text with %-codes also offers Paste URL-decoded
 
-✅ **Holds.** After copying "a%20b" and opening its actions (hold Ctrl+V, then →), the Actions list shows, in order: "Paste", "Paste as file", "Upload and paste link", "Paste URL-decoded", "Search the web", "Pin to clipboard", exactly as the scenario states.
+✅ **Holds.** I copied "a%20b" and held Ctrl+V to open the Shapeshifter history. The selected item "a%20b" shows its Actions panel, which lists exactly "Paste", "Paste as file", "Upload and paste link", "Paste URL-decoded", "Search the web", "Pin to clipboard", in that order. That matches the Then.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,12 +16,10 @@ Then they are "Paste", "Paste as file", "Upload and paste link", "Paste URL-deco
 **Test data**
 
 - typed “a%20b” into “Text”
-- chose “Start Shapeshifter again with a look, t…” in “Tool to run”
-- chose “Copy text” in “Tool to run”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- typed “right” into “Keys to hold, such as ctrl+v”
+- copied the text "a%20b" from the E2E target window with the Copy text tool
 
-**Steps** (26)
+**Steps** (16)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -37,72 +35,42 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click “Tray icon”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Tray icon”">
 
-5. after: click “Right-click the next click”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click “Right-click the next click”">
+5. after: click “Text field of Avalonia Application”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click “Text field of Avalonia Application”">
 
-6. after: go to /<br>
-   <img src="step-06.png" width="512" alt="step 6: after: go to /">
+6. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-7. after: type “a%20b” into “Text”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: type “a%20b” into “Text”">
+7. 👁 watched, 0.5 s after click “Hold down”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.5 s after click “Hold down”">
 
-8. after: click “Run tool”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
+8. 👁 watched, 1.1 s after click “Hold down”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click “Hold down”">
 
-9. after: click “Copied · 1 item in your history”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click “Copied · 1 item in your history”">
+9. 👁 watched, click “Let go”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, click “Let go”">
 
-10. after: wait 2 s<br>
-   <img src="step-10.png" width="512" alt="step 10: after: wait 2 s">
+10. after: click “Hold down”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click “Hold down”">
 
-11. after: choose “Start Shapeshifter again with a look, t…” in “Tool to run”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: choose “Start Shapeshifter again with a look, t…” in “Tool to run”">
+11. after: click “Text field of Avalonia Application”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click “Text field of Avalonia Application”">
 
-12. after: click “Run tool”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click “Run tool”">
+12. 👁 watched, 0.6 s after click “Hold down”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 0.6 s after click “Hold down”">
 
-13. after: wait 4 s<br>
-   <img src="step-13.png" width="512" alt="step 13: after: wait 4 s">
+13. 👁 watched, 1.1 s after click “Hold down”<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.1 s after click “Hold down”">
 
-14. after: choose “Copy text” in “Tool to run”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: choose “Copy text” in “Tool to run”">
+14. 👁 watched, 1.5 s after click “Hold down”<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.5 s after click “Hold down”">
 
-15. after: type “a%20b” into “Text”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: type “a%20b” into “Text”">
+15. 👁 watched, 2 s after click “Hold down”<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 2 s after click “Hold down”">
 
-16. after: click “Run tool”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: click “Run tool”">
+16. 👁 watched, 2.5 s after click “Hold down”<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 2.5 s after click “Hold down”">
 
-17. after: click “Tray icon”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: click “Tray icon”">
-
-18. after: click “Text field of Avalonia Application”<br>
-   <img src="step-18.png" width="512" alt="step 18: after: click “Text field of Avalonia Application”">
-
-19. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-19.png" width="512" alt="step 19: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
-
-20. after: click “Hold down”<br>
-   <img src="step-20.png" width="512" alt="step 20: after: click “Hold down”">
-
-21. after: wait 1 s<br>
-   <img src="step-21.png" width="512" alt="step 21: after: wait 1 s">
-
-22. after: wait 1 s<br>
-   <img src="step-22.png" width="512" alt="step 22: after: wait 1 s">
-
-23. after: click “Let go”<br>
-   <img src="step-23.png" width="512" alt="step 23: after: click “Let go”">
-
-24. after: click “Text field of Avalonia Application”<br>
-   <img src="step-24.png" width="512" alt="step 24: after: click “Text field of Avalonia Application”">
-
-25. after: click “Hold down”<br>
-   <img src="step-25.png" width="512" alt="step 25: after: click “Hold down”">
-
-26. after: type “right” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-26.png" width="512" alt="step 26: after: type “right” into “Keys to hold, such as ctrl+v”">
-
-**The screen it ended on**, after: click “Tap”
+**The screen it ended on**, after: click “Hold down”
 
 <img src="final.png" width="512" alt="a text with %-codes also offers Paste URL-decoded: the final screen">

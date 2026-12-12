@@ -1,6 +1,6 @@
 # TrayMenu · About Shapeshifter opens the settings
 
-✅ **Holds.** After I chose "About Shapeshifter 7.1.0" in the tray menu, the window "Shapeshifter Settings" is open. It shows the name "Shapeshifter" and "Version 7.1.0".
+✅ **Holds.** After choosing "About Shapeshifter 7.1.0" in the tray menu, the Shapeshifter Settings window is open and shows the name "Shapeshifter" and "Version 7.1.0".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

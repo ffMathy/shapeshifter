@@ -1,6 +1,6 @@
 # CoachingTips · with Tips off, copying something again shows nothing
 
-✅ **Holds.** With the "Tips" switch off (not pressed) and "Copy notifications" still on, I copied "a", then "b", then "a" again (Run 3 done OK). Across the 16 screens watched over 8 seconds after the third copy, neither a tip ("Already in your history") nor the "Copied" notification ever appeared; only the Settings window and the target window are on screen.
+✅ **Holds.** Tips was turned off in the settings (the "Tips" switch is not pressed). I copied "a", then "b", then "a" again (status "Run 3, Copy text: done (OK)"). In the 16 screens watched over 8 s after the last copy, no tip ("Already in your history") and no "Copied" notification appeared. Only the settings window and the target window were on screen.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,8 +18,7 @@ Then neither a tip nor the "Copied" notification appears
 
 - typed “a” into “Text”
 - typed “b” into “Text”
-- Tips switch turned off in Shapeshifter Settings
-- clipboard copies in order: "a", "b", "a"
+- clipboard history with "a" then "b" copied, with Tips turned off
 
 **Steps** (24)
 
@@ -49,23 +48,23 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: type “a” into “Text”<br>
    <img src="step-08.png" width="512" alt="step 8: after: type “a” into “Text”">
 
-9. 👁 watched, 0.6 s after click “Run tool”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.6 s after click “Run tool”">
+9. 👁 watched, 0.5 s after click “Run tool”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.5 s after click “Run tool”">
 
-10. 👁 watched, 1 s after click “Run tool”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1 s after click “Run tool”">
+10. 👁 watched, 1.1 s after click “Run tool”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.1 s after click “Run tool”">
 
 11. 👁 watched, 1.5 s after click “Run tool”<br>
    <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.5 s after click “Run tool”">
 
-12. 👁 watched, 2.1 s after click “Run tool”<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2.1 s after click “Run tool”">
+12. 👁 watched, 2 s after click “Run tool”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2 s after click “Run tool”">
 
-13. 👁 watched, 2.6 s after click “Run tool”<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2.6 s after click “Run tool”">
+13. 👁 watched, 2.5 s after click “Run tool”<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2.5 s after click “Run tool”">
 
-14. 👁 watched, 3.1 s after click “Run tool”<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 3.1 s after click “Run tool”">
+14. 👁 watched, 3 s after click “Run tool”<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 3 s after click “Run tool”">
 
 15. 👁 watched, 3.5 s after click “Run tool”<br>
    <img src="step-15.png" width="512" alt="step 15: 👁 watched, 3.5 s after click “Run tool”">
@@ -76,8 +75,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 17. 👁 watched, 4.5 s after click “Run tool”<br>
    <img src="step-17.png" width="512" alt="step 17: 👁 watched, 4.5 s after click “Run tool”">
 
-18. 👁 watched, 5.1 s after click “Run tool”<br>
-   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 5.1 s after click “Run tool”">
+18. 👁 watched, 5 s after click “Run tool”<br>
+   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 5 s after click “Run tool”">
 
 19. 👁 watched, 5.5 s after click “Run tool”<br>
    <img src="step-19.png" width="512" alt="step 19: 👁 watched, 5.5 s after click “Run tool”">
@@ -85,8 +84,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 20. 👁 watched, 6 s after click “Run tool”<br>
    <img src="step-20.png" width="512" alt="step 20: 👁 watched, 6 s after click “Run tool”">
 
-21. 👁 watched, 6.6 s after click “Run tool”<br>
-   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 6.6 s after click “Run tool”">
+21. 👁 watched, 6.5 s after click “Run tool”<br>
+   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 6.5 s after click “Run tool”">
 
 22. 👁 watched, 7 s after click “Run tool”<br>
    <img src="step-22.png" width="512" alt="step 22: 👁 watched, 7 s after click “Run tool”">

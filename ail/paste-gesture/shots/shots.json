@@ -7,12 +7,13 @@
       "file": "01-a-quick-ctrl-v-pastes-what-was-copied-la/final.png",
       "doc": "01-a-quick-ctrl-v-pastes-what-was-copied-la/README.md",
       "ok": true,
-      "why": "After pressing Ctrl, tapping V and letting go of Ctrl, the target app's text box shows \"alpha\" exactly once. The status reads \"Let go of ctrl\" / \"No keys held\", and no picker window appeared in any of the screens watched after the tap or after letting go of Ctrl.",
+      "why": "After pressing Ctrl, tapping V and letting go of Ctrl, the text editor's text box reads \"alpha\", pasted once. On every screen I watched, after the tap and after letting go, the only window was the Shapeshifter E2E Target editor, and no picker appeared. Letting go of Ctrl added nothing more.",
       "data": [
         "typed “alpha” into “Text”",
+        "chose “Click the text editor's text box” in “Tool to run”",
         "typed “ctrl” into “Keys to hold, such as ctrl+v”",
         "typed “v” into “Keys to hold, such as ctrl+v”",
-        "copied \"alpha\" to the clipboard with the desktop Copy text tool"
+        "\"alpha\" copied to the clipboard with the Copy text tool"
       ],
       "steps": [
         {
@@ -24,66 +25,75 @@
           "file": "01-a-quick-ctrl-v-pastes-what-was-copied-la/step-02.png"
         },
         {
-          "action": "click “Text field of Avalonia Application”",
+          "action": "choose “Click the text editor's text box” in “Tool to run”",
           "file": "01-a-quick-ctrl-v-pastes-what-was-copied-la/step-03.png"
         },
         {
-          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Run tool”",
           "file": "01-a-quick-ctrl-v-pastes-what-was-copied-la/step-04.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
           "file": "01-a-quick-ctrl-v-pastes-what-was-copied-la/step-05.png"
         },
         {
-          "action": "type “v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Hold down”",
           "file": "01-a-quick-ctrl-v-pastes-what-was-copied-la/step-06.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "type “v” into “Keys to hold, such as ctrl+v”",
           "file": "01-a-quick-ctrl-v-pastes-what-was-copied-la/step-07.png"
         },
         {
-          "action": "0.3 s after click “Tap”",
-          "file": "01-a-quick-ctrl-v-pastes-what-was-copied-la/step-08.png",
-          "watched": true
+          "action": "click “Tap”",
+          "file": "01-a-quick-ctrl-v-pastes-what-was-copied-la/step-08.png"
         },
         {
-          "action": "0.5 s after click “Tap”",
+          "action": "0.3 s after click “Tap”",
           "file": "01-a-quick-ctrl-v-pastes-what-was-copied-la/step-09.png",
           "watched": true
         },
         {
-          "action": "0.8 s after click “Tap”",
+          "action": "0.6 s after click “Tap”",
           "file": "01-a-quick-ctrl-v-pastes-what-was-copied-la/step-10.png",
           "watched": true
         },
         {
-          "action": "1 s after click “Tap”",
+          "action": "0.9 s after click “Tap”",
           "file": "01-a-quick-ctrl-v-pastes-what-was-copied-la/step-11.png",
           "watched": true
         },
         {
-          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
-          "file": "01-a-quick-ctrl-v-pastes-what-was-copied-la/step-12.png"
-        },
-        {
-          "action": "click “Let go”",
-          "file": "01-a-quick-ctrl-v-pastes-what-was-copied-la/step-13.png"
-        },
-        {
-          "action": "0.6 s after click “Let go”",
-          "file": "01-a-quick-ctrl-v-pastes-what-was-copied-la/step-14.png",
+          "action": "1.2 s after click “Tap”",
+          "file": "01-a-quick-ctrl-v-pastes-what-was-copied-la/step-12.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click “Let go”",
-          "file": "01-a-quick-ctrl-v-pastes-what-was-copied-la/step-15.png",
+          "action": "1.6 s after click “Tap”",
+          "file": "01-a-quick-ctrl-v-pastes-what-was-copied-la/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
+          "file": "01-a-quick-ctrl-v-pastes-what-was-copied-la/step-14.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "01-a-quick-ctrl-v-pastes-what-was-copied-la/step-15.png"
+        },
+        {
+          "action": "0.5 s after click “Let go”",
+          "file": "01-a-quick-ctrl-v-pastes-what-was-copied-la/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Let go”",
+          "file": "01-a-quick-ctrl-v-pastes-what-was-copied-la/step-17.png",
           "watched": true
         },
         {
           "action": "1.5 s after click “Let go”",
-          "file": "01-a-quick-ctrl-v-pastes-what-was-copied-la/step-16.png",
+          "file": "01-a-quick-ctrl-v-pastes-what-was-copied-la/step-18.png",
           "watched": true
         }
       ]
@@ -94,12 +104,12 @@
       "file": "02-keeping-ctrl-held-each-tap-of-v-pastes-a/final.png",
       "doc": "02-keeping-ctrl-held-each-tap-of-v-pastes-a/README.md",
       "ok": true,
-      "why": "With Ctrl held, the first tap of V pasted \"again\" and the second pasted it again, so the editor showed \"againagain\". No picker window appeared at any point. After letting go of Ctrl, the editor still shows \"againagain\" on every watched screen and the tools say \"No keys held\", so nothing more was pasted.",
+      "why": "While Ctrl was held, the first tap of V pasted \"again\" and the second made the text box show \"againagain\". No picker window appeared at any point. After letting go of Ctrl, the text box still shows \"againagain\", watched for 2 s, so nothing more was pasted.",
       "data": [
         "typed “again” into “Text”",
         "typed “ctrl” into “Keys to hold, such as ctrl+v”",
         "typed “v” into “Keys to hold, such as ctrl+v”",
-        "\"again\" copied with the Copy text tool"
+        "copied the text \"again\" with the Copy text tool"
       ],
       "steps": [
         {
@@ -141,42 +151,51 @@
           "watched": true
         },
         {
-          "action": "click “Tap”",
+          "action": "1.5 s after click “Tap”",
           "file": "02-keeping-ctrl-held-each-tap-of-v-pastes-a/step-10.png",
           "watched": true
         },
         {
-          "action": "0.5 s after click “Tap”",
-          "file": "02-keeping-ctrl-held-each-tap-of-v-pastes-a/step-11.png",
-          "watched": true
+          "action": "click “Tap”",
+          "file": "02-keeping-ctrl-held-each-tap-of-v-pastes-a/step-11.png"
         },
         {
-          "action": "1 s after click “Tap”",
+          "action": "0.5 s after click “Tap”",
           "file": "02-keeping-ctrl-held-each-tap-of-v-pastes-a/step-12.png",
           "watched": true
         },
         {
-          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
+          "action": "1 s after click “Tap”",
           "file": "02-keeping-ctrl-held-each-tap-of-v-pastes-a/step-13.png",
           "watched": true
         },
         {
-          "action": "click “Let go”",
-          "file": "02-keeping-ctrl-held-each-tap-of-v-pastes-a/step-14.png"
-        },
-        {
-          "action": "0.5 s after click “Let go”",
-          "file": "02-keeping-ctrl-held-each-tap-of-v-pastes-a/step-15.png",
+          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
+          "file": "02-keeping-ctrl-held-each-tap-of-v-pastes-a/step-14.png",
           "watched": true
         },
         {
-          "action": "1 s after click “Let go”",
+          "action": "click “Let go”",
+          "file": "02-keeping-ctrl-held-each-tap-of-v-pastes-a/step-15.png"
+        },
+        {
+          "action": "0.5 s after click “Let go”",
           "file": "02-keeping-ctrl-held-each-tap-of-v-pastes-a/step-16.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Let go”",
+          "action": "1 s after click “Let go”",
           "file": "02-keeping-ctrl-held-each-tap-of-v-pastes-a/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Let go”",
+          "file": "02-keeping-ctrl-held-each-tap-of-v-pastes-a/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Let go”",
+          "file": "02-keeping-ctrl-held-each-tap-of-v-pastes-a/step-19.png",
           "watched": true
         }
       ]
@@ -187,12 +206,12 @@
       "file": "03-letting-go-of-ctrl-a-moment-before-v-sti/final.png",
       "doc": "03-letting-go-of-ctrl-a-moment-before-v-sti/README.md",
       "ok": true,
-      "why": "I copied \"rolling\", focused the text editor, held Ctrl+V, let go of Ctrl and then of V. The text box now reads exactly \"rolling\": pasted once, with no stray \"v\". The tool controls are slow, so V was held longer than the show delay and the picker appeared before the release; the scenario's Then says nothing about the picker.",
+      "why": "After holding Ctrl+V and letting go of Ctrl first, the editor's text box shows exactly \"rolling\", pasted once, with no stray \"v\". The tools report \"No keys held\". Caveat: each step takes a turn, so the hold was longer than the 300 ms show delay and the picker likely appeared, which is not quite the \"moment before\" the scenario means.",
       "data": [
         "typed “rolling” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “ctrl” into “Keys to hold, such as ctrl+v”",
-        "typed “v” into “Keys to hold, such as ctrl+v”"
+        "copied the text \"rolling\" with the desktop tool \"Copy text\""
       ],
       "steps": [
         {
@@ -222,29 +241,6 @@
         {
           "action": "click “Let go”",
           "file": "03-letting-go-of-ctrl-a-moment-before-v-sti/step-07.png"
-        },
-        {
-          "action": "type “v” into “Keys to hold, such as ctrl+v”",
-          "file": "03-letting-go-of-ctrl-a-moment-before-v-sti/step-08.png"
-        },
-        {
-          "action": "click “Let go”",
-          "file": "03-letting-go-of-ctrl-a-moment-before-v-sti/step-09.png"
-        },
-        {
-          "action": "0.5 s after click “Let go”",
-          "file": "03-letting-go-of-ctrl-a-moment-before-v-sti/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Let go”",
-          "file": "03-letting-go-of-ctrl-a-moment-before-v-sti/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Let go”",
-          "file": "03-letting-go-of-ctrl-a-moment-before-v-sti/step-12.png",
-          "watched": true
         }
       ]
     },
@@ -254,7 +250,7 @@
       "file": "04-typing-v-without-ctrl-types-a-v/final.png",
       "doc": "04-typing-v-without-ctrl-types-a-v/README.md",
       "ok": true,
-      "why": "After tapping V twice with no Ctrl held, the target app's text box shows \"vv\".",
+      "why": "After two taps of V without Ctrl, the target app's text box shows \"vv\" and no picker appeared.",
       "data": [
         "typed “v” into “Keys to hold, such as ctrl+v”"
       ],
@@ -264,12 +260,16 @@
           "file": "04-typing-v-without-ctrl-types-a-v/step-01.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "click “Text field of Avalonia Application”",
           "file": "04-typing-v-without-ctrl-types-a-v/step-02.png"
         },
         {
           "action": "click “Tap”",
           "file": "04-typing-v-without-ctrl-types-a-v/step-03.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-typing-v-without-ctrl-types-a-v/step-04.png"
         }
       ]
     },
@@ -279,15 +279,15 @@
       "file": "05-ctrl-shift-v-is-left-to-the-app/final.png",
       "doc": "05-ctrl-shift-v-is-left-to-the-app/README.md",
       "ok": true,
-      "why": "With the target text box focused, Ctrl+Shift+V was held down for about 1.6 s, well past the 300 ms default show delay. No Shapeshifter picker window appeared on any watched screen during the hold, nor after \"Let go\". Only the Shapeshifter E2E Target window is on the desktop, and the status says \"No keys held\".",
+      "why": "I held Ctrl+Shift+V (the status said \"Holding ctrl+shift+v\") and watched for about 1.5 s, well past the 300 ms show delay. Only the \"Shapeshifter E2E Target\" window was on the desktop the whole time. I watched again after letting go (status \"Let go of ctrl+shift+v\", \"No keys held\") and still saw no picker. The picker never appears.",
       "data": [
-        "typed “alpha” into “Text”",
+        "typed “plain” into “Text”",
         "typed “ctrl+shift+v” into “Keys to hold, such as ctrl+v”",
-        "\"alpha\" copied to the clipboard through the Copy text tool"
+        "\"plain\" copied to the clipboard with the Copy text tool before the gesture"
       ],
       "steps": [
         {
-          "action": "type “alpha” into “Text”",
+          "action": "type “plain” into “Text”",
           "file": "05-ctrl-shift-v-is-left-to-the-app/step-01.png"
         },
         {
@@ -327,7 +327,7 @@
           "watched": true
         },
         {
-          "action": "1.6 s after click “Hold down”",
+          "action": "1.5 s after click “Hold down”",
           "file": "05-ctrl-shift-v-is-left-to-the-app/step-10.png",
           "watched": true
         },
@@ -336,18 +336,28 @@
           "file": "05-ctrl-shift-v-is-left-to-the-app/step-11.png"
         },
         {
-          "action": "0.5 s after click “Let go”",
+          "action": "0.3 s after click “Let go”",
           "file": "05-ctrl-shift-v-is-left-to-the-app/step-12.png",
           "watched": true
         },
         {
-          "action": "1 s after click “Let go”",
+          "action": "0.6 s after click “Let go”",
           "file": "05-ctrl-shift-v-is-left-to-the-app/step-13.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Let go”",
+          "action": "0.9 s after click “Let go”",
           "file": "05-ctrl-shift-v-is-left-to-the-app/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "1.2 s after click “Let go”",
+          "file": "05-ctrl-shift-v-is-left-to-the-app/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Let go”",
+          "file": "05-ctrl-shift-v-is-left-to-the-app/step-16.png",
           "watched": true
         }
       ]
@@ -358,14 +368,15 @@
       "file": "06-holding-ctrl-v-shows-the-history/final.png",
       "doc": "06-holding-ctrl-v-shows-the-history/README.md",
       "ok": true,
-      "why": "While Ctrl and V were held, the Shapeshifter picker appeared with \"newest\" chosen (highlighted at the top of History, \"first\" below it). Letting go of V kept the picker up. Letting go of Ctrl closed it within a second, and the target text box now reads \"newest\" exactly once.",
+      "why": "Holding Ctrl+V for the show delay brought up the picker with \"newest\" chosen. After letting go of V and then of Ctrl, the picker closed: no picker window shows on the screens watched over 2 s. The text editor's text box now reads \"newest\" once.",
       "data": [
         "typed “first” into “Text”",
         "typed “newest” into “Text”",
+        "chose “Click the text editor's text box” in “Tool to run”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “v” into “Keys to hold, such as ctrl+v”",
         "typed “ctrl” into “Keys to hold, such as ctrl+v”",
-        "copied \"first\" and then \"newest\" with the Copy text desktop tool"
+        "copied \"first\" and then \"newest\" with the Copy text tool"
       ],
       "steps": [
         {
@@ -385,91 +396,80 @@
           "file": "06-holding-ctrl-v-shows-the-history/step-04.png"
         },
         {
-          "action": "click “Text field of Avalonia Application”",
+          "action": "choose “Click the text editor's text box” in “Tool to run”",
           "file": "06-holding-ctrl-v-shows-the-history/step-05.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Run tool”",
           "file": "06-holding-ctrl-v-shows-the-history/step-06.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "06-holding-ctrl-v-shows-the-history/step-07.png"
         },
         {
-          "action": "0.3 s after click “Hold down”",
-          "file": "06-holding-ctrl-v-shows-the-history/step-08.png",
-          "watched": true
+          "action": "click “Hold down”",
+          "file": "06-holding-ctrl-v-shows-the-history/step-08.png"
         },
         {
-          "action": "0.6 s after click “Hold down”",
+          "action": "0.3 s after click “Hold down”",
           "file": "06-holding-ctrl-v-shows-the-history/step-09.png",
           "watched": true
         },
         {
-          "action": "0.9 s after click “Hold down”",
+          "action": "0.6 s after click “Hold down”",
           "file": "06-holding-ctrl-v-shows-the-history/step-10.png",
           "watched": true
         },
         {
-          "action": "1.2 s after click “Hold down”",
+          "action": "0.9 s after click “Hold down”",
           "file": "06-holding-ctrl-v-shows-the-history/step-11.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click “Hold down”",
+          "action": "1.2 s after click “Hold down”",
           "file": "06-holding-ctrl-v-shows-the-history/step-12.png",
           "watched": true
         },
         {
-          "action": "type “v” into “Keys to hold, such as ctrl+v”",
-          "file": "06-holding-ctrl-v-shows-the-history/step-13.png"
+          "action": "1.5 s after click “Hold down”",
+          "file": "06-holding-ctrl-v-shows-the-history/step-13.png",
+          "watched": true
         },
         {
-          "action": "click “Let go”",
+          "action": "type “v” into “Keys to hold, such as ctrl+v”",
           "file": "06-holding-ctrl-v-shows-the-history/step-14.png"
         },
         {
-          "action": "0.5 s after click “Let go”",
-          "file": "06-holding-ctrl-v-shows-the-history/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Let go”",
-          "file": "06-holding-ctrl-v-shows-the-history/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Let go”",
-          "file": "06-holding-ctrl-v-shows-the-history/step-17.png",
-          "watched": true
+          "action": "click “Let go”",
+          "file": "06-holding-ctrl-v-shows-the-history/step-15.png"
         },
         {
           "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
-          "file": "06-holding-ctrl-v-shows-the-history/step-18.png"
+          "file": "06-holding-ctrl-v-shows-the-history/step-16.png"
         },
         {
           "action": "click “Let go”",
-          "file": "06-holding-ctrl-v-shows-the-history/step-19.png"
+          "file": "06-holding-ctrl-v-shows-the-history/step-17.png"
         },
         {
-          "action": "0.6 s after click “Let go”",
-          "file": "06-holding-ctrl-v-shows-the-history/step-20.png",
+          "action": "0.5 s after click “Let go”",
+          "file": "06-holding-ctrl-v-shows-the-history/step-18.png",
           "watched": true
         },
         {
           "action": "1 s after click “Let go”",
-          "file": "06-holding-ctrl-v-shows-the-history/step-21.png",
+          "file": "06-holding-ctrl-v-shows-the-history/step-19.png",
           "watched": true
         },
         {
           "action": "1.5 s after click “Let go”",
-          "file": "06-holding-ctrl-v-shows-the-history/step-22.png",
+          "file": "06-holding-ctrl-v-shows-the-history/step-20.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click “Let go”",
-          "file": "06-holding-ctrl-v-shows-the-history/step-23.png",
+          "action": "2 s after click “Let go”",
+          "file": "06-holding-ctrl-v-shows-the-history/step-21.png",
           "watched": true
         }
       ]

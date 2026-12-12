@@ -1,6 +1,6 @@
 # Languages · the picker speaks the language SHAPESHIFTER_LANGUAGE names
 
-✅ **Holds.** After Shapeshifter was restarted with display language "de" and Ctrl+V was held, the picker appeared. Its heading says "Noch nichts kopiert", the footer's modifier key cap says "Strg" ("Strg Loslassen zum Einfügen"), and the Esc hint says "Abbrechen". "Nothing copied yet" is not on the screen or in the accessibility tree.
+✅ **Holds.** After holding Ctrl+V the picker appeared in German. It says "Noch nichts kopiert", the modifier's key cap reads "Strg" ("Strg — Loslassen zum Einfügen"), and the Esc key cap's hint is "Abbrechen". "Nothing copied yet" appears nowhere in the window or the accessibility tree.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

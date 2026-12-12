@@ -7,7 +7,7 @@
       "file": "01-space-keeps-the-history-open-and-enter-p/final.png",
       "doc": "01-space-keeps-the-history-open-and-enter-p/README.md",
       "ok": true,
-      "why": "After I held Ctrl+V, tapped Space and let go of V and then Ctrl, the picker stayed open; its footer showed \"Enter Paste\" and \"Esc Close\". Then I tapped Down, Down, 2 and Enter without Ctrl. The picker closed and the text box now reads exactly \"elm\": pasted once, with no space, digit or new line.",
+      "why": "Letting go of V and then Ctrl after Space left the picker open, waiting for a choice. After Down, Down, 2 and Enter without Ctrl, the picker window is gone and the text box reads exactly \"elm\": one copy, with no space, no digit and no new line (the caret stays at the end of that single line).",
       "data": [
         "typed “oak” into “Text”",
         "typed “elm” into “Text”",
@@ -20,7 +20,7 @@
         "typed “down” into “Keys to hold, such as ctrl+v”",
         "typed “2” into “Keys to hold, such as ctrl+v”",
         "typed “enter” into “Keys to hold, such as ctrl+v”",
-        "copied \"oak\", then \"elm\", then \"ash\" through the Copy text tool"
+        "clipboard history: \"oak\", then \"elm\", then \"ash\" copied in that order"
       ],
       "steps": [
         {
@@ -114,6 +114,26 @@
         {
           "action": "click “Tap”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-23.png"
+        },
+        {
+          "action": "0.5 s after click “Tap”",
+          "file": "01-space-keeps-the-history-open-and-enter-p/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Tap”",
+          "file": "01-space-keeps-the-history-open-and-enter-p/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Tap”",
+          "file": "01-space-keeps-the-history-open-and-enter-p/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Tap”",
+          "file": "01-space-keeps-the-history-open-and-enter-p/step-27.png",
+          "watched": true
         }
       ]
     },
@@ -123,7 +143,7 @@
       "file": "02-escape-closes-a-history-kept-open-withou/final.png",
       "doc": "02-escape-closes-a-history-kept-open-withou/README.md",
       "ok": true,
-      "why": "After Ctrl+V was held, Space tapped, and V then Ctrl let go, the picker stayed open. After tapping Escape it closed: no picker is on screen. The editor's text box is still empty, so neither \"newest\" nor \"stay\" was pasted.",
+      "why": "After holding Ctrl+V and tapping Space, the picker stayed open even after V and then Ctrl were let go. Tapping Escape closed it: no picker shows now, and the editor's text box is still empty, so neither \"newest\" nor \"stay\" was pasted.",
       "data": [
         "typed “stay” into “Text”",
         "typed “newest” into “Text”",
@@ -132,7 +152,7 @@
         "typed “v” into “Keys to hold, such as ctrl+v”",
         "typed “ctrl” into “Keys to hold, such as ctrl+v”",
         "typed “escape” into “Keys to hold, such as ctrl+v”",
-        "copied \"stay\" and then \"newest\" with the Copy text tool"
+        "copied \"stay\" and then \"newest\" with the Copy text desktop tool"
       ],
       "steps": [
         {
@@ -194,6 +214,10 @@
         {
           "action": "click “Tap”",
           "file": "02-escape-closes-a-history-kept-open-withou/step-15.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-escape-closes-a-history-kept-open-withou/step-16.png"
         }
       ]
     }

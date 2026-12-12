@@ -1,6 +1,6 @@
 # PreviewCard · one file, on Linux
 
-✅ **Holds.** With only notes.txt copied from /tmp/files, the picker's preview card shows a file icon and "notes.txt". The strip along the card's bottom shows a folder icon and "/tmp/files".
+✅ **Holds.** With the picker open, the preview card shows a file icon and "notes.txt", and its bottom strip shows a folder icon next to "/tmp/files".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,11 +22,11 @@ Then the card shows its icon and "notes.txt", and the strip shows a folder icon 
 - typed “/tmp/files/notes.txt” into “File names of the files folder, or full…”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - chose “Set the screen size” in “Tool to run”
-- typed “1280” into “Width in pixels, such as 1000”
-- typed “1024” into “Height in pixels, such as 1000”
-- a file /tmp/files/notes.txt containing "Some notes", copied alone as a file
+- typed “1920” into “Width in pixels, such as 1000”
+- typed “1080” into “Height in pixels, such as 1000”
+- a file /tmp/files/notes.txt containing "Some notes", copied as a file on its own
 
-**Steps** (33)
+**Steps** (29)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -69,65 +69,53 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 13. 👁 watched, 1.5 s after click “Hold down”<br>
    <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.5 s after click “Hold down”">
 
-14. 👁 watched, click “Let go”<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, click “Let go”">
+14. 👁 watched, 2 s after click “Hold down”<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 2 s after click “Hold down”">
 
 15. after: click “Hold down”<br>
    <img src="step-15.png" width="512" alt="step 15: after: click “Hold down”">
 
-16. after: choose “Set the screen size” in “Tool to run”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: choose “Set the screen size” in “Tool to run”">
+16. after: click “Let go”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click “Let go”">
 
-17. after: type “1280” into “Width in pixels, such as 1000”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: type “1280” into “Width in pixels, such as 1000”">
+17. after: choose “Set the screen size” in “Tool to run”<br>
+   <img src="step-17.png" width="512" alt="step 17: after: choose “Set the screen size” in “Tool to run”">
 
-18. after: type “1024” into “Height in pixels, such as 1000”<br>
-   <img src="step-18.png" width="512" alt="step 18: after: type “1024” into “Height in pixels, such as 1000”">
+18. after: type “1920” into “Width in pixels, such as 1000”<br>
+   <img src="step-18.png" width="512" alt="step 18: after: type “1920” into “Width in pixels, such as 1000”">
 
-19. after: click “Run tool”<br>
-   <img src="step-19.png" width="512" alt="step 19: after: click “Run tool”">
+19. after: type “1080” into “Height in pixels, such as 1000”<br>
+   <img src="step-19.png" width="512" alt="step 19: after: type “1080” into “Height in pixels, such as 1000”">
 
-20. after: wait 3 s<br>
-   <img src="step-20.png" width="512" alt="step 20: after: wait 3 s">
+20. after: click “Run tool”<br>
+   <img src="step-20.png" width="512" alt="step 20: after: click “Run tool”">
 
-21. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-21.png" width="512" alt="step 21: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+21. after: wait 3 s<br>
+   <img src="step-21.png" width="512" alt="step 21: after: wait 3 s">
 
-22. 👁 watched, 0.8 s after click “Hold down”<br>
-   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 0.8 s after click “Hold down”">
+22. after: choose “Copy files” in “Tool to run”<br>
+   <img src="step-22.png" width="512" alt="step 22: after: choose “Copy files” in “Tool to run”">
 
-23. 👁 watched, 1.6 s after click “Hold down”<br>
-   <img src="step-23.png" width="512" alt="step 23: 👁 watched, 1.6 s after click “Hold down”">
+23. after: type “/tmp/files/notes.txt” into “File names of the files folder, or full…”<br>
+   <img src="step-23.png" width="512" alt="step 23: after: type “/tmp/files/notes.txt” into “File names of the files folder, or full…”">
 
-24. 👁 watched, 2.3 s after click “Hold down”<br>
-   <img src="step-24.png" width="512" alt="step 24: 👁 watched, 2.3 s after click “Hold down”">
+24. after: click “Run tool”<br>
+   <img src="step-24.png" width="512" alt="step 24: after: click “Run tool”">
 
-25. 👁 watched, click “Let go”<br>
-   <img src="step-25.png" width="512" alt="step 25: 👁 watched, click “Let go”">
+25. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-25.png" width="512" alt="step 25: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-26. after: click “Hold down”<br>
-   <img src="step-26.png" width="512" alt="step 26: after: click “Hold down”">
+26. 👁 watched, 0.8 s after click “Hold down”<br>
+   <img src="step-26.png" width="512" alt="step 26: 👁 watched, 0.8 s after click “Hold down”">
 
-27. after: choose “Copy files” in “Tool to run”<br>
-   <img src="step-27.png" width="512" alt="step 27: after: choose “Copy files” in “Tool to run”">
+27. 👁 watched, 1.5 s after click “Hold down”<br>
+   <img src="step-27.png" width="512" alt="step 27: 👁 watched, 1.5 s after click “Hold down”">
 
-28. after: type “/tmp/files/notes.txt” into “File names of the files folder, or full…”<br>
-   <img src="step-28.png" width="512" alt="step 28: after: type “/tmp/files/notes.txt” into “File names of the files folder, or full…”">
+28. 👁 watched, 2.3 s after click “Hold down”<br>
+   <img src="step-28.png" width="512" alt="step 28: 👁 watched, 2.3 s after click “Hold down”">
 
-29. after: click “Run tool”<br>
-   <img src="step-29.png" width="512" alt="step 29: after: click “Run tool”">
-
-30. 👁 watched, 0.8 s after click “Hold down”<br>
-   <img src="step-30.png" width="512" alt="step 30: 👁 watched, 0.8 s after click “Hold down”">
-
-31. 👁 watched, 1.5 s after click “Hold down”<br>
-   <img src="step-31.png" width="512" alt="step 31: 👁 watched, 1.5 s after click “Hold down”">
-
-32. 👁 watched, 2.3 s after click “Hold down”<br>
-   <img src="step-32.png" width="512" alt="step 32: 👁 watched, 2.3 s after click “Hold down”">
-
-33. 👁 watched, 3 s after click “Hold down”<br>
-   <img src="step-33.png" width="512" alt="step 33: 👁 watched, 3 s after click “Hold down”">
+29. 👁 watched, 3 s after click “Hold down”<br>
+   <img src="step-29.png" width="512" alt="step 29: 👁 watched, 3 s after click “Hold down”">
 
 **The screen it ended on**, after: click “Hold down”
 

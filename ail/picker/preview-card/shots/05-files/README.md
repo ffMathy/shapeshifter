@@ -1,6 +1,6 @@
 # PreviewCard · files
 
-✅ **Holds.** With the copied files item chosen, the preview card lists "notes.txt" and "report.pdf", each with its file icon. The strip along the card's bottom shows a folder icon and "2 files".
+✅ **Holds.** Holding Ctrl+V opened the picker with the row "2 items · notes.txt, report.pdf" chosen. Its preview card lists "notes.txt" and "report.pdf", each with a file icon. The strip along the card's bottom says "2 files".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -21,9 +21,10 @@ Then the card lists "notes.txt" and "report.pdf" with their icons, and the strip
 - typed “Some notes” into “Contents”
 - typed “report.pdf” into “File name”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- the files notes.txt and report.pdf, saved in the files folder and copied together
+- two files saved in the files folder: notes.txt (contents "Some notes") and report.pdf
+- notes.txt and report.pdf copied together with the Copy files tool
 
-**Steps** (17)
+**Steps** (18)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -69,14 +70,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 14. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-14.png" width="512" alt="step 14: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-15. 👁 watched, 1.1 s after click “Hold down”<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 1.1 s after click “Hold down”">
+15. 👁 watched, 0.5 s after click “Hold down”<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 0.5 s after click “Hold down”">
 
-16. 👁 watched, 2.1 s after click “Hold down”<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 2.1 s after click “Hold down”">
+16. 👁 watched, 1 s after click “Hold down”<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 1 s after click “Hold down”">
 
-17. 👁 watched, 3.1 s after click “Hold down”<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 3.1 s after click “Hold down”">
+17. 👁 watched, 1.5 s after click “Hold down”<br>
+   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 1.5 s after click “Hold down”">
+
+18. 👁 watched, 2 s after click “Hold down”<br>
+   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 2 s after click “Hold down”">
 
 **The screen it ended on**, after: click “Hold down”
 

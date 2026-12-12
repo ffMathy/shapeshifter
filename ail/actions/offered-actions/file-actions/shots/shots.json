@@ -7,12 +7,13 @@
       "file": "01-a-large-image-also-offers-paste-smaller/final.png",
       "doc": "01-a-large-image-also-offers-paste-smaller/README.md",
       "ok": true,
-      "why": "With ctrl+v held after copying a 2400 × 1300 picture, Shapeshifter shows the history item \"Image · 2400 × 1300\". Its Actions panel lists exactly \"Paste\", \"Paste as file\", \"Upload and paste link\", \"Paste smaller image\" and \"Pin to clipboard\", in that order.",
+      "why": "After pressing → on the copied 2400 × 1300 image in the history, the actions list shows exactly \"Paste\", \"Paste as file\", \"Upload and paste link\", \"Paste smaller image\", \"Pin to clipboard\", in that order.",
       "data": [
         "chose “Copy a picture” in “Tool to run”",
         "typed “2400” into “Width in pixels (empty: 4)”",
         "typed “1300” into “Height in pixels (empty: 3)”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “right” into “Keys to hold, such as ctrl+v”",
         "a 2400 × 1300 picture copied with the desktop tool \"Copy a picture\""
       ],
       "steps": [
@@ -33,16 +34,76 @@
           "file": "01-a-large-image-also-offers-paste-smaller/step-04.png"
         },
         {
-          "action": "click “Text field of Avalonia Application”",
+          "action": "click “Tray icon”",
           "file": "01-a-large-image-also-offers-paste-smaller/step-05.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Text field of Avalonia Application”",
           "file": "01-a-large-image-also-offers-paste-smaller/step-06.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "01-a-large-image-also-offers-paste-smaller/step-07.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "01-a-large-image-also-offers-paste-smaller/step-08.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "01-a-large-image-also-offers-paste-smaller/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "01-a-large-image-also-offers-paste-smaller/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "01-a-large-image-also-offers-paste-smaller/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "click “Let go”",
+          "file": "01-a-large-image-also-offers-paste-smaller/step-12.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "01-a-large-image-also-offers-paste-smaller/step-13.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "01-a-large-image-also-offers-paste-smaller/step-14.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "01-a-large-image-also-offers-paste-smaller/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "01-a-large-image-also-offers-paste-smaller/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "01-a-large-image-also-offers-paste-smaller/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Hold down”",
+          "file": "01-a-large-image-also-offers-paste-smaller/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "type “right” into “Keys to hold, such as ctrl+v”",
+          "file": "01-a-large-image-also-offers-paste-smaller/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-a-large-image-also-offers-paste-smaller/step-20.png"
         }
       ]
     },
@@ -52,52 +113,51 @@
       "file": "02-a-text-file-offers-paste-paste-path-past/final.png",
       "doc": "02-a-text-file-offers-paste-paste-path-past/README.md",
       "ok": true,
-      "why": "With notes.txt (copied in Shapeshifter E2E Target) as the top history item and its actions opened with →, the Actions list reads \"Paste\", \"Paste path\", \"Paste file contents\", \"Paste as compressed file\", \"Upload and paste link\", \"Show in file manager\", \"Pin to clipboard\". That is exactly the seven the scenario names, in that order, with nothing else.",
+      "why": "Holding Ctrl+V opened the history with notes.txt selected (from Shapeshifter E2E Target). Its Actions panel lists exactly \"Paste\", \"Paste path\", \"Paste file contents\", \"Paste as compressed file\", \"Upload and paste link\", \"Show in file manager\", \"Pin to clipboard\", in that order, as the scenario says.",
       "data": [
-        "chose “Copy files” in “Tool to run”",
         "chose “Save a file” in “Tool to run”",
         "typed “notes.txt” into “File name”",
         "typed “Shopping list: milk, eggs” into “Contents”",
+        "chose “Copy files” in “Tool to run”",
         "typed “notes.txt” into “File names of the files folder, or full…”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "typed “right” into “Keys to hold, such as ctrl+v”",
-        "a text file notes.txt containing \"Shopping list: milk, eggs\", saved with the Save a file tool and then copied as a file with Copy files"
+        "a text file notes.txt containing \"Shopping list: milk, eggs\", copied as a file with the Copy files tool"
       ],
       "steps": [
         {
-          "action": "choose “Copy files” in “Tool to run”",
+          "action": "choose “Save a file” in “Tool to run”",
           "file": "02-a-text-file-offers-paste-paste-path-past/step-01.png"
         },
         {
-          "action": "choose “Save a file” in “Tool to run”",
+          "action": "type “notes.txt” into “File name”",
           "file": "02-a-text-file-offers-paste-paste-path-past/step-02.png"
         },
         {
-          "action": "type “notes.txt” into “File name”",
+          "action": "type “Shopping list: milk, eggs” into “Contents”",
           "file": "02-a-text-file-offers-paste-paste-path-past/step-03.png"
         },
         {
-          "action": "type “Shopping list: milk, eggs” into “Contents”",
+          "action": "click “Run tool”",
           "file": "02-a-text-file-offers-paste-paste-path-past/step-04.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "choose “Copy files” in “Tool to run”",
           "file": "02-a-text-file-offers-paste-paste-path-past/step-05.png"
         },
         {
-          "action": "choose “Copy files” in “Tool to run”",
+          "action": "type “notes.txt” into “File names of the files folder, or full…”",
           "file": "02-a-text-file-offers-paste-paste-path-past/step-06.png"
         },
         {
-          "action": "type “notes.txt” into “File names of the files folder, or full…”",
+          "action": "click “Run tool”",
           "file": "02-a-text-file-offers-paste-paste-path-past/step-07.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "click “Tray icon”",
           "file": "02-a-text-file-offers-paste-paste-path-past/step-08.png"
         },
         {
-          "action": "click “Tray icon”",
+          "action": "click “Text field of Avalonia Application”",
           "file": "02-a-text-file-offers-paste-paste-path-past/step-09.png"
         },
         {
@@ -109,27 +169,65 @@
           "file": "02-a-text-file-offers-paste-paste-path-past/step-11.png"
         },
         {
-          "action": "0.6 s after click “Hold down”",
+          "action": "0.5 s after click “Hold down”",
           "file": "02-a-text-file-offers-paste-paste-path-past/step-12.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click “Hold down”",
+          "action": "1 s after click “Hold down”",
           "file": "02-a-text-file-offers-paste-paste-path-past/step-13.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click “Hold down”",
+          "action": "1.5 s after click “Hold down”",
           "file": "02-a-text-file-offers-paste-paste-path-past/step-14.png",
           "watched": true
         },
         {
-          "action": "type “right” into “Keys to hold, such as ctrl+v”",
+          "action": "wait 1 s",
           "file": "02-a-text-file-offers-paste-paste-path-past/step-15.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "click “Let go”",
           "file": "02-a-text-file-offers-paste-paste-path-past/step-16.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "02-a-text-file-offers-paste-paste-path-past/step-17.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "02-a-text-file-offers-paste-paste-path-past/step-18.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "02-a-text-file-offers-paste-paste-path-past/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "02-a-text-file-offers-paste-paste-path-past/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "02-a-text-file-offers-paste-paste-path-past/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "02-a-text-file-offers-paste-paste-path-past/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after click “Hold down”",
+          "file": "02-a-text-file-offers-paste-paste-path-past/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Hold down”",
+          "file": "02-a-text-file-offers-paste-paste-path-past/step-24.png",
+          "watched": true
         }
       ]
     },
@@ -139,15 +237,16 @@
       "file": "03-an-image-file-offers-paste-as-image/final.png",
       "doc": "03-an-image-file-offers-paste-as-image/README.md",
       "ok": true,
-      "why": "With red.png (one PNG file copied via Copy files) selected in the history, the Actions column lists exactly \"Paste\", \"Paste path\", \"Paste as image\", \"Paste as compressed file\", \"Upload and paste link\", \"Show in file manager\", \"Pin to clipboard\", in that order.",
+      "why": "With the copied red.png selected in the history, the Actions panel lists exactly \"Paste\", \"Paste path\", \"Paste as image\", \"Paste as compressed file\", \"Upload and paste link\", \"Show in file manager\", \"Pin to clipboard\", in that order. Nothing is missing and nothing extra is shown.",
       "data": [
         "chose “Save a picture file” in “Tool to run”",
-        "typed “red.png” into “File name, such as red.png”",
+        "typed “red.png” into “File name, such as red.png, or a full p…”",
         "typed “red” into “Colour, such as red”",
         "chose “Copy files” in “Tool to run”",
         "typed “red.png” into “File names of the files folder, or full…”",
+        "chose “Click Shapeshifter's tray icon” in “Tool to run”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "a red PNG picture file saved as red.png, then copied as a file with the Copy files tool"
+        "a PNG file red.png filled with red, saved and then copied as a file with the Copy files tool"
       ],
       "steps": [
         {
@@ -155,7 +254,7 @@
           "file": "03-an-image-file-offers-paste-as-image/step-01.png"
         },
         {
-          "action": "type “red.png” into “File name, such as red.png”",
+          "action": "type “red.png” into “File name, such as red.png, or a full p…”",
           "file": "03-an-image-file-offers-paste-as-image/step-02.png"
         },
         {
@@ -179,39 +278,28 @@
           "file": "03-an-image-file-offers-paste-as-image/step-07.png"
         },
         {
-          "action": "click “Copied · 1 item in your history”",
+          "action": "click “Tray icon”",
           "file": "03-an-image-file-offers-paste-as-image/step-08.png"
         },
         {
-          "action": "click “Tray icon”",
+          "action": "choose “Click Shapeshifter's tray icon” in “Tool to run”",
           "file": "03-an-image-file-offers-paste-as-image/step-09.png"
         },
         {
-          "action": "click “Text field of Avalonia Application”",
+          "action": "click “Run tool”",
           "file": "03-an-image-file-offers-paste-as-image/step-10.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Text field of Avalonia Application”",
           "file": "03-an-image-file-offers-paste-as-image/step-11.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "03-an-image-file-offers-paste-as-image/step-12.png"
         },
         {
-          "action": "0.6 s after click “Hold down”",
-          "file": "03-an-image-file-offers-paste-as-image/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Hold down”",
-          "file": "03-an-image-file-offers-paste-as-image/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Hold down”",
-          "file": "03-an-image-file-offers-paste-as-image/step-15.png",
-          "watched": true
+          "action": "click “Hold down”",
+          "file": "03-an-image-file-offers-paste-as-image/step-13.png"
         }
       ]
     },
@@ -221,19 +309,21 @@
       "file": "04-a-zip-file-offers-paste-extracted/final.png",
       "doc": "04-a-zip-file-offers-paste-extracted/README.md",
       "ok": true,
-      "why": "Holding ctrl+v opened the Shapeshifter window for the copied archive.zip. Its Actions list shows \"Paste\", \"Paste path\", \"Paste as compressed file\", \"Paste extracted\", \"Upload and paste link\", \"Show in file manager\" and \"Pin to clipboard\". These are exactly the scenario's actions, in its order.",
+      "why": "With archive.zip open in the history and its actions opened with →, the Actions list shows exactly \"Paste\", \"Paste path\", \"Paste as compressed file\", \"Paste extracted\", \"Upload and paste link\", \"Show in file manager\", \"Pin to clipboard\", in that order, as the scenario states.",
       "data": [
         "chose “Zip files” in “Tool to run”",
         "typed “archive.zip” into “Zip file name”",
         "typed “notes.txt” into “File names, separated by spaces”",
         "chose “Save a file” in “Tool to run”",
         "typed “notes.txt” into “File name”",
-        "typed “Some notes for the archive.” into “Contents”",
+        "typed “Some notes for the zip test.” into “Contents”",
         "chose “Copy files” in “Tool to run”",
         "typed “archive.zip” into “File names of the files folder, or full…”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "a text file notes.txt containing \"Some notes for the archive.\"",
-        "archive.zip made from notes.txt, copied as a file with the Copy files tool"
+        "typed “right” into “Keys to hold, such as ctrl+v”",
+        "a text file notes.txt saved with the contents \"Some notes for the zip test.\"",
+        "archive.zip zipped from notes.txt",
+        "archive.zip copied as a file, so it shows in the history as \"archive.zip\" from Shapeshifter E2E Target"
       ],
       "steps": [
         {
@@ -261,7 +351,7 @@
           "file": "04-a-zip-file-offers-paste-extracted/step-06.png"
         },
         {
-          "action": "type “Some notes for the archive.” into “Contents”",
+          "action": "type “Some notes for the zip test.” into “Contents”",
           "file": "04-a-zip-file-offers-paste-extracted/step-07.png"
         },
         {
@@ -297,36 +387,43 @@
           "file": "04-a-zip-file-offers-paste-extracted/step-15.png"
         },
         {
-          "action": "click “Text field of Avalonia Application”",
+          "action": "click “Tray icon”",
           "file": "04-a-zip-file-offers-paste-extracted/step-16.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Text field of Avalonia Application”",
           "file": "04-a-zip-file-offers-paste-extracted/step-17.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "04-a-zip-file-offers-paste-extracted/step-18.png"
         },
         {
-          "action": "0.6 s after click “Hold down”",
-          "file": "04-a-zip-file-offers-paste-extracted/step-19.png",
-          "watched": true
+          "action": "click “Hold down”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-19.png"
         },
         {
-          "action": "1 s after click “Hold down”",
+          "action": "0.5 s after click “Hold down”",
           "file": "04-a-zip-file-offers-paste-extracted/step-20.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click “Hold down”",
+          "action": "1.1 s after click “Hold down”",
           "file": "04-a-zip-file-offers-paste-extracted/step-21.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click “Hold down”",
+          "action": "1.5 s after click “Hold down”",
           "file": "04-a-zip-file-offers-paste-extracted/step-22.png",
           "watched": true
+        },
+        {
+          "action": "type “right” into “Keys to hold, such as ctrl+v”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-23.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-24.png"
         }
       ]
     },
@@ -336,7 +433,7 @@
       "file": "05-several-files-offer-the-same-as-one-file/final.png",
       "doc": "05-several-files-offer-the-same-as-one-file/README.md",
       "ok": true,
-      "why": "With the \"2 items · notes.txt, report.txt\" history item open with →, the Actions list shows exactly \"Paste\", \"Paste paths\", \"Paste as compressed file\", \"Show in file manager\", \"Pin to clipboard\", in that order.",
+      "why": "With the history item \"2 items · notes.txt, report.txt\" open, the Actions list shows exactly \"Paste\", \"Paste paths\", \"Paste as compressed file\", \"Show in file manager\", \"Pin to clipboard\", in that order.",
       "data": [
         "chose “Copy files” in “Tool to run”",
         "typed “notes.txt report.txt” into “File names of the files folder, or full…”",
@@ -344,10 +441,9 @@
         "typed “notes.txt” into “File name”",
         "typed “Some notes” into “Contents”",
         "typed “report.txt” into “File name”",
-        "typed “A report” into “Contents”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “right” into “Keys to hold, such as ctrl+v”",
-        "two text files saved, notes.txt (\"Some notes\") and report.txt (\"A report\"), then copied together with Copy files"
+        "two text files, notes.txt (\"Some notes\") and report.txt, saved and then copied together"
       ],
       "steps": [
         {
@@ -383,63 +479,88 @@
           "file": "05-several-files-offer-the-same-as-one-file/step-08.png"
         },
         {
-          "action": "type “A report” into “Contents”",
+          "action": "click “Run tool”",
           "file": "05-several-files-offer-the-same-as-one-file/step-09.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "choose “Copy files” in “Tool to run”",
           "file": "05-several-files-offer-the-same-as-one-file/step-10.png"
         },
         {
-          "action": "choose “Copy files” in “Tool to run”",
+          "action": "type “notes.txt report.txt” into “File names of the files folder, or full…”",
           "file": "05-several-files-offer-the-same-as-one-file/step-11.png"
         },
         {
-          "action": "type “notes.txt report.txt” into “File names of the files folder, or full…”",
+          "action": "click “Run tool”",
           "file": "05-several-files-offer-the-same-as-one-file/step-12.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "click “Tray icon”",
           "file": "05-several-files-offer-the-same-as-one-file/step-13.png"
         },
         {
-          "action": "click “Tray icon”",
+          "action": "click “Text field of Avalonia Application”",
           "file": "05-several-files-offer-the-same-as-one-file/step-14.png"
         },
         {
-          "action": "click “Text field of Avalonia Application”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "05-several-files-offer-the-same-as-one-file/step-15.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Hold down”",
           "file": "05-several-files-offer-the-same-as-one-file/step-16.png"
         },
         {
-          "action": "click “Hold down”",
-          "file": "05-several-files-offer-the-same-as-one-file/step-17.png"
+          "action": "0.5 s after click “Hold down”",
+          "file": "05-several-files-offer-the-same-as-one-file/step-17.png",
+          "watched": true
         },
         {
-          "action": "0.5 s after click “Hold down”",
+          "action": "1 s after click “Hold down”",
           "file": "05-several-files-offer-the-same-as-one-file/step-18.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click “Hold down”",
+          "action": "click “Let go”",
           "file": "05-several-files-offer-the-same-as-one-file/step-19.png",
           "watched": true
         },
         {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "05-several-files-offer-the-same-as-one-file/step-20.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "05-several-files-offer-the-same-as-one-file/step-21.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "05-several-files-offer-the-same-as-one-file/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "05-several-files-offer-the-same-as-one-file/step-23.png",
+          "watched": true
+        },
+        {
           "action": "1.5 s after click “Hold down”",
-          "file": "05-several-files-offer-the-same-as-one-file/step-20.png",
+          "file": "05-several-files-offer-the-same-as-one-file/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Hold down”",
+          "file": "05-several-files-offer-the-same-as-one-file/step-25.png",
           "watched": true
         },
         {
           "action": "type “right” into “Keys to hold, such as ctrl+v”",
-          "file": "05-several-files-offer-the-same-as-one-file/step-21.png"
+          "file": "05-several-files-offer-the-same-as-one-file/step-26.png",
+          "watched": true
         },
         {
           "action": "click “Tap”",
-          "file": "05-several-files-offer-the-same-as-one-file/step-22.png"
+          "file": "05-several-files-offer-the-same-as-one-file/step-27.png"
         }
       ]
     }

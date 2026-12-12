@@ -7,17 +7,15 @@
       "file": "01-pressing-v-again-picks-the-next-older-it/final.png",
       "doc": "01-pressing-v-again-picks-the-next-older-it/README.md",
       "ok": true,
-      "why": "After letting go of Ctrl, no picker window is visible any more. The editor's text box (\"Text field of Avalonia Application\") contains exactly \"two\", once. It stayed that way across 3 s of watching.",
+      "why": "After letting go of Ctrl, no picker is shown any more. The target text field reads \"two\", exactly once, and it stayed that way across 3 s of watching. This matches \"the picker closes and 'two' is pasted, once\".",
       "data": [
         "typed “one” into “Text”",
         "typed “two” into “Text”",
         "typed “three” into “Text”",
-        "chose “Click the text editor's text box” in “Tool to run”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “v” into “Keys to hold, such as ctrl+v”",
         "typed “ctrl” into “Keys to hold, such as ctrl+v”",
-        "copied \"one\", then \"two\", then \"three\" with the desktop 'Copy text' tool",
-        "held Ctrl+V until the picker opened, let go of V, tapped V once, let go of Ctrl"
+        "copied \"one\", \"two\" and \"three\" in that order with the desktop Copy text tool"
       ],
       "steps": [
         {
@@ -45,40 +43,40 @@
           "file": "01-pressing-v-again-picks-the-next-older-it/step-06.png"
         },
         {
-          "action": "choose “Click the text editor's text box” in “Tool to run”",
+          "action": "click “Text field of Avalonia Application”",
           "file": "01-pressing-v-again-picks-the-next-older-it/step-07.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "01-pressing-v-again-picks-the-next-older-it/step-08.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Hold down”",
           "file": "01-pressing-v-again-picks-the-next-older-it/step-09.png"
         },
         {
-          "action": "click “Hold down”",
-          "file": "01-pressing-v-again-picks-the-next-older-it/step-10.png"
-        },
-        {
           "action": "0.5 s after click “Hold down”",
-          "file": "01-pressing-v-again-picks-the-next-older-it/step-11.png",
+          "file": "01-pressing-v-again-picks-the-next-older-it/step-10.png",
           "watched": true
         },
         {
           "action": "1 s after click “Hold down”",
+          "file": "01-pressing-v-again-picks-the-next-older-it/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
           "file": "01-pressing-v-again-picks-the-next-older-it/step-12.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click “Hold down”",
+          "action": "2.1 s after click “Hold down”",
           "file": "01-pressing-v-again-picks-the-next-older-it/step-13.png",
           "watched": true
         },
         {
           "action": "type “v” into “Keys to hold, such as ctrl+v”",
-          "file": "01-pressing-v-again-picks-the-next-older-it/step-14.png",
-          "watched": true
+          "file": "01-pressing-v-again-picks-the-next-older-it/step-14.png"
         },
         {
           "action": "click “Let go”",
@@ -89,41 +87,56 @@
           "file": "01-pressing-v-again-picks-the-next-older-it/step-16.png"
         },
         {
-          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
-          "file": "01-pressing-v-again-picks-the-next-older-it/step-17.png"
+          "action": "0.6 s after click “Tap”",
+          "file": "01-pressing-v-again-picks-the-next-older-it/step-17.png",
+          "watched": true
         },
         {
-          "action": "click “Let go”",
-          "file": "01-pressing-v-again-picks-the-next-older-it/step-18.png"
+          "action": "1.1 s after click “Tap”",
+          "file": "01-pressing-v-again-picks-the-next-older-it/step-18.png",
+          "watched": true
         },
         {
-          "action": "0.5 s after click “Let go”",
+          "action": "1.5 s after click “Tap”",
           "file": "01-pressing-v-again-picks-the-next-older-it/step-19.png",
           "watched": true
         },
         {
-          "action": "1 s after click “Let go”",
-          "file": "01-pressing-v-again-picks-the-next-older-it/step-20.png",
-          "watched": true
+          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
+          "file": "01-pressing-v-again-picks-the-next-older-it/step-20.png"
         },
         {
-          "action": "1.5 s after click “Let go”",
-          "file": "01-pressing-v-again-picks-the-next-older-it/step-21.png",
-          "watched": true
+          "action": "click “Let go”",
+          "file": "01-pressing-v-again-picks-the-next-older-it/step-21.png"
         },
         {
-          "action": "2 s after click “Let go”",
+          "action": "0.5 s after click “Let go”",
           "file": "01-pressing-v-again-picks-the-next-older-it/step-22.png",
           "watched": true
         },
         {
-          "action": "2.5 s after click “Let go”",
+          "action": "1 s after click “Let go”",
           "file": "01-pressing-v-again-picks-the-next-older-it/step-23.png",
           "watched": true
         },
         {
-          "action": "3 s after click “Let go”",
+          "action": "1.5 s after click “Let go”",
           "file": "01-pressing-v-again-picks-the-next-older-it/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Let go”",
+          "file": "01-pressing-v-again-picks-the-next-older-it/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Let go”",
+          "file": "01-pressing-v-again-picks-the-next-older-it/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Let go”",
+          "file": "01-pressing-v-again-picks-the-next-older-it/step-27.png",
           "watched": true
         }
       ]
@@ -134,17 +147,18 @@
       "file": "02-the-arrow-keys-move-the-choice/final.png",
       "doc": "02-the-arrow-keys-move-the-choice/README.md",
       "ok": true,
-      "why": "After Down, Down, Up and letting go of Ctrl, the target window's text field holds exactly \"green\", pasted once, and the picker has closed.",
+      "why": "I copied red, green and blue. In the editor I held Ctrl+V until the picker opened, let go of V, and tapped Down, Down, Up. After letting go of Ctrl the picker closed and the editor's text box reads \"green\", once.",
       "data": [
         "typed “red” into “Text”",
         "typed “green” into “Text”",
         "typed “blue” into “Text”",
+        "chose “Click the text editor's text box” in “Tool to run”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “v” into “Keys to hold, such as ctrl+v”",
         "typed “down” into “Keys to hold, such as ctrl+v”",
         "typed “up” into “Keys to hold, such as ctrl+v”",
         "typed “ctrl” into “Keys to hold, such as ctrl+v”",
-        "clipboard history: \"red\", then \"green\", then \"blue\", copied in that order with the Copy text tool"
+        "copied \"red\", then \"green\", then \"blue\" with the Copy text tool"
       ],
       "steps": [
         {
@@ -172,51 +186,51 @@
           "file": "02-the-arrow-keys-move-the-choice/step-06.png"
         },
         {
-          "action": "click “Text field of Avalonia Application”",
+          "action": "choose “Click the text editor's text box” in “Tool to run”",
           "file": "02-the-arrow-keys-move-the-choice/step-07.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Run tool”",
           "file": "02-the-arrow-keys-move-the-choice/step-08.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "02-the-arrow-keys-move-the-choice/step-09.png"
         },
         {
-          "action": "0.5 s after click “Hold down”",
-          "file": "02-the-arrow-keys-move-the-choice/step-10.png",
-          "watched": true
+          "action": "click “Hold down”",
+          "file": "02-the-arrow-keys-move-the-choice/step-10.png"
         },
         {
-          "action": "1 s after click “Hold down”",
+          "action": "0.5 s after click “Hold down”",
           "file": "02-the-arrow-keys-move-the-choice/step-11.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click “Hold down”",
+          "action": "1.1 s after click “Hold down”",
           "file": "02-the-arrow-keys-move-the-choice/step-12.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Hold down”",
+          "action": "1.6 s after click “Hold down”",
           "file": "02-the-arrow-keys-move-the-choice/step-13.png",
           "watched": true
         },
         {
-          "action": "type “v” into “Keys to hold, such as ctrl+v”",
-          "file": "02-the-arrow-keys-move-the-choice/step-14.png"
+          "action": "2 s after click “Hold down”",
+          "file": "02-the-arrow-keys-move-the-choice/step-14.png",
+          "watched": true
         },
         {
-          "action": "click “Let go”",
+          "action": "type “v” into “Keys to hold, such as ctrl+v”",
           "file": "02-the-arrow-keys-move-the-choice/step-15.png"
         },
         {
-          "action": "type “down” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Let go”",
           "file": "02-the-arrow-keys-move-the-choice/step-16.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "type “down” into “Keys to hold, such as ctrl+v”",
           "file": "02-the-arrow-keys-move-the-choice/step-17.png"
         },
         {
@@ -224,39 +238,43 @@
           "file": "02-the-arrow-keys-move-the-choice/step-18.png"
         },
         {
-          "action": "type “up” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Tap”",
           "file": "02-the-arrow-keys-move-the-choice/step-19.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "type “up” into “Keys to hold, such as ctrl+v”",
           "file": "02-the-arrow-keys-move-the-choice/step-20.png"
         },
         {
-          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Tap”",
           "file": "02-the-arrow-keys-move-the-choice/step-21.png"
         },
         {
-          "action": "click “Let go”",
+          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
           "file": "02-the-arrow-keys-move-the-choice/step-22.png"
         },
         {
-          "action": "0.5 s after click “Let go”",
-          "file": "02-the-arrow-keys-move-the-choice/step-23.png",
-          "watched": true
+          "action": "click “Let go”",
+          "file": "02-the-arrow-keys-move-the-choice/step-23.png"
         },
         {
-          "action": "1.1 s after click “Let go”",
+          "action": "0.5 s after click “Let go”",
           "file": "02-the-arrow-keys-move-the-choice/step-24.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Let go”",
+          "action": "1 s after click “Let go”",
           "file": "02-the-arrow-keys-move-the-choice/step-25.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Let go”",
+          "action": "1.5 s after click “Let go”",
           "file": "02-the-arrow-keys-move-the-choice/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Let go”",
+          "file": "02-the-arrow-keys-move-the-choice/step-27.png",
           "watched": true
         }
       ]
@@ -267,14 +285,16 @@
       "file": "03-a-number-jumps-to-that-item/final.png",
       "doc": "03-a-number-jumps-to-that-item/README.md",
       "ok": true,
-      "why": "I copied \"first\", \"second\" and \"third\", held Ctrl+V, tapped 3 and let go. The editor's text box now holds exactly \"first\", with no \"3\" typed, and no picker is left on screen.",
+      "why": "I copied \"first\", \"second\" and \"third\" in that order, held Ctrl+V, tapped 3, then let go of V and then Ctrl. The editor's text box now holds just \"first\", pasted once, and no \"3\" was typed into it.",
       "data": [
         "typed “first” into “Text”",
         "typed “second” into “Text”",
         "typed “third” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “3” into “Keys to hold, such as ctrl+v”",
-        "three clipboard copies, in order: \"first\", \"second\", \"third\""
+        "typed “v” into “Keys to hold, such as ctrl+v”",
+        "typed “ctrl” into “Keys to hold, such as ctrl+v”",
+        "clipboard history: \"first\", \"second\", \"third\" copied in that order with the desktop's Copy text tool"
       ],
       "steps": [
         {
@@ -314,100 +334,81 @@
           "file": "03-a-number-jumps-to-that-item/step-09.png"
         },
         {
-          "action": "0.6 s after click “Hold down”",
-          "file": "03-a-number-jumps-to-that-item/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Hold down”",
-          "file": "03-a-number-jumps-to-that-item/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Hold down”",
-          "file": "03-a-number-jumps-to-that-item/step-12.png",
-          "watched": true
-        },
-        {
           "action": "type “3” into “Keys to hold, such as ctrl+v”",
+          "file": "03-a-number-jumps-to-that-item/step-10.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "03-a-number-jumps-to-that-item/step-11.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "03-a-number-jumps-to-that-item/step-12.png"
+        },
+        {
+          "action": "0.5 s after click “Let go”",
           "file": "03-a-number-jumps-to-that-item/step-13.png",
           "watched": true
         },
         {
-          "action": "click “Tap”",
-          "file": "03-a-number-jumps-to-that-item/step-14.png"
-        },
-        {
-          "action": "0.6 s after click “Tap”",
-          "file": "03-a-number-jumps-to-that-item/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Tap”",
-          "file": "03-a-number-jumps-to-that-item/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "click “Let go”",
-          "file": "03-a-number-jumps-to-that-item/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click “Let go”",
-          "file": "03-a-number-jumps-to-that-item/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Let go”",
-          "file": "03-a-number-jumps-to-that-item/step-19.png",
+          "action": "1 s after click “Let go”",
+          "file": "03-a-number-jumps-to-that-item/step-14.png",
           "watched": true
         },
         {
           "action": "1.6 s after click “Let go”",
-          "file": "03-a-number-jumps-to-that-item/step-20.png",
+          "file": "03-a-number-jumps-to-that-item/step-15.png",
           "watched": true
         },
         {
           "action": "2 s after click “Let go”",
+          "file": "03-a-number-jumps-to-that-item/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "type “v” into “Keys to hold, such as ctrl+v”",
+          "file": "03-a-number-jumps-to-that-item/step-17.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "03-a-number-jumps-to-that-item/step-18.png"
+        },
+        {
+          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
+          "file": "03-a-number-jumps-to-that-item/step-19.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "03-a-number-jumps-to-that-item/step-20.png"
+        },
+        {
+          "action": "0.5 s after click “Let go”",
           "file": "03-a-number-jumps-to-that-item/step-21.png",
           "watched": true
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "03-a-number-jumps-to-that-item/step-22.png"
-        },
-        {
-          "action": "click “Let go”",
-          "file": "03-a-number-jumps-to-that-item/step-23.png"
-        },
-        {
-          "action": "0.5 s after click “Let go”",
-          "file": "03-a-number-jumps-to-that-item/step-24.png",
-          "watched": true
-        },
-        {
           "action": "1 s after click “Let go”",
-          "file": "03-a-number-jumps-to-that-item/step-25.png",
+          "file": "03-a-number-jumps-to-that-item/step-22.png",
           "watched": true
         },
         {
           "action": "1.5 s after click “Let go”",
-          "file": "03-a-number-jumps-to-that-item/step-26.png",
+          "file": "03-a-number-jumps-to-that-item/step-23.png",
           "watched": true
         },
         {
           "action": "2 s after click “Let go”",
-          "file": "03-a-number-jumps-to-that-item/step-27.png",
+          "file": "03-a-number-jumps-to-that-item/step-24.png",
           "watched": true
         },
         {
           "action": "2.5 s after click “Let go”",
-          "file": "03-a-number-jumps-to-that-item/step-28.png",
+          "file": "03-a-number-jumps-to-that-item/step-25.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click “Let go”",
-          "file": "03-a-number-jumps-to-that-item/step-29.png",
+          "action": "3 s after click “Let go”",
+          "file": "03-a-number-jumps-to-that-item/step-26.png",
           "watched": true
         }
       ]
@@ -417,15 +418,17 @@
       "dir": "04-enter-pastes-right-away",
       "file": "04-enter-pastes-right-away/final.png",
       "doc": "04-enter-pastes-right-away/README.md",
-      "ok": false,
-      "why": "After holding Ctrl+V, tapping Down and then Enter, the picker closed. Ctrl was still held (the tools show \"Held: ctrl+v\"). For the 3 s I watched, the target text box stayed empty with only the cursor blinking, and its tree entry has no text. The spec says \"early\" is pasted at once while Ctrl is still held, and nothing was pasted.",
+      "ok": true,
+      "why": "After Down then Enter with Ctrl still held, the picker closed and the editor showed \"early\" (the older item), with Ctrl still held. After letting go of Ctrl, the editor still reads just \"early\" over 2 s of watching, so nothing more was pasted.",
       "data": [
         "typed “early” into “Text”",
         "typed “late” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “v” into “Keys to hold, such as ctrl+v”",
         "typed “down” into “Keys to hold, such as ctrl+v”",
         "typed “enter” into “Keys to hold, such as ctrl+v”",
-        "copied \"early\" and then \"late\" with the Copy text tool"
+        "typed “ctrl” into “Keys to hold, such as ctrl+v”",
+        "copied \"early\" and then \"late\" with the Copy text tool, so the history holds those two items"
       ],
       "steps": [
         {
@@ -462,65 +465,91 @@
           "watched": true
         },
         {
-          "action": "1 s after click “Hold down”",
+          "action": "1.1 s after click “Hold down”",
           "file": "04-enter-pastes-right-away/step-09.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click “Hold down”",
+          "action": "1.5 s after click “Hold down”",
           "file": "04-enter-pastes-right-away/step-10.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click “Hold down”",
+          "action": "2 s after click “Hold down”",
           "file": "04-enter-pastes-right-away/step-11.png",
           "watched": true
         },
         {
-          "action": "type “down” into “Keys to hold, such as ctrl+v”",
+          "action": "2.5 s after click “Hold down”",
           "file": "04-enter-pastes-right-away/step-12.png",
           "watched": true
         },
         {
-          "action": "click “Tap”",
+          "action": "type “v” into “Keys to hold, such as ctrl+v”",
           "file": "04-enter-pastes-right-away/step-13.png"
         },
         {
-          "action": "type “enter” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Let go”",
           "file": "04-enter-pastes-right-away/step-14.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "type “down” into “Keys to hold, such as ctrl+v”",
           "file": "04-enter-pastes-right-away/step-15.png"
         },
         {
+          "action": "click “Tap”",
+          "file": "04-enter-pastes-right-away/step-16.png"
+        },
+        {
+          "action": "type “enter” into “Keys to hold, such as ctrl+v”",
+          "file": "04-enter-pastes-right-away/step-17.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-enter-pastes-right-away/step-18.png"
+        },
+        {
           "action": "0.5 s after click “Tap”",
-          "file": "04-enter-pastes-right-away/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Tap”",
-          "file": "04-enter-pastes-right-away/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Tap”",
-          "file": "04-enter-pastes-right-away/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Tap”",
           "file": "04-enter-pastes-right-away/step-19.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click “Tap”",
+          "action": "1 s after click “Tap”",
           "file": "04-enter-pastes-right-away/step-20.png",
           "watched": true
         },
         {
-          "action": "3 s after click “Tap”",
+          "action": "1.5 s after click “Tap”",
           "file": "04-enter-pastes-right-away/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
+          "file": "04-enter-pastes-right-away/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "click “Let go”",
+          "file": "04-enter-pastes-right-away/step-23.png"
+        },
+        {
+          "action": "0.5 s after click “Let go”",
+          "file": "04-enter-pastes-right-away/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Let go”",
+          "file": "04-enter-pastes-right-away/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Let go”",
+          "file": "04-enter-pastes-right-away/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Let go”",
+          "file": "04-enter-pastes-right-away/step-27.png",
           "watched": true
         }
       ]
@@ -531,16 +560,16 @@
       "file": "05-the-pasted-item-moves-to-the-top/final.png",
       "doc": "05-the-pasted-item-moves-to-the-top/README.md",
       "ok": true,
-      "why": "\"older\" and then \"newer\" were copied. Picking \"older\" from the history (hold Ctrl+V, let go of V, Down, let go of Ctrl) pasted \"older\" into the field. A quick Ctrl+V tap afterwards turned the field into \"olderolder\": \"older\" was pasted again, not \"newer\".",
+      "why": "After \"older\" was picked from the history and pasted, the editor read \"older\". A quick Ctrl+V tap then made it read \"olderolder\", so the quick paste pasted \"older\" again, as the scenario says.",
       "data": [
         "typed “older” into “Text”",
         "typed “newer” into “Text”",
+        "chose “Click the text editor's text box” in “Tool to run”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “v” into “Keys to hold, such as ctrl+v”",
-        "typed “down” into “Keys to hold, such as ctrl+v”",
         "typed “ctrl” into “Keys to hold, such as ctrl+v”",
-        "copied \"older\" then \"newer\" with the desktop Copy text tool",
-        "picked \"older\" from the paste history into the target window's text field"
+        "copied \"older\" and then \"newer\" with the Copy text tool",
+        "picked \"older\" from the history (held Ctrl+V, let go of V, tapped V, let go of Ctrl) and pasted it into the text editor"
       ],
       "steps": [
         {
@@ -560,83 +589,68 @@
           "file": "05-the-pasted-item-moves-to-the-top/step-04.png"
         },
         {
-          "action": "click “Text field of Avalonia Application”",
+          "action": "choose “Click the text editor's text box” in “Tool to run”",
           "file": "05-the-pasted-item-moves-to-the-top/step-05.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Run tool”",
           "file": "05-the-pasted-item-moves-to-the-top/step-06.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "05-the-pasted-item-moves-to-the-top/step-07.png"
         },
         {
-          "action": "0.5 s after click “Hold down”",
-          "file": "05-the-pasted-item-moves-to-the-top/step-08.png",
-          "watched": true
+          "action": "click “Hold down”",
+          "file": "05-the-pasted-item-moves-to-the-top/step-08.png"
         },
         {
-          "action": "1 s after click “Hold down”",
+          "action": "0.5 s after click “Hold down”",
           "file": "05-the-pasted-item-moves-to-the-top/step-09.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click “Hold down”",
+          "action": "1 s after click “Hold down”",
           "file": "05-the-pasted-item-moves-to-the-top/step-10.png",
           "watched": true
         },
         {
+          "action": "1.6 s after click “Hold down”",
+          "file": "05-the-pasted-item-moves-to-the-top/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "05-the-pasted-item-moves-to-the-top/step-12.png",
+          "watched": true
+        },
+        {
           "action": "type “v” into “Keys to hold, such as ctrl+v”",
-          "file": "05-the-pasted-item-moves-to-the-top/step-11.png"
-        },
-        {
-          "action": "click “Let go”",
-          "file": "05-the-pasted-item-moves-to-the-top/step-12.png"
-        },
-        {
-          "action": "type “down” into “Keys to hold, such as ctrl+v”",
           "file": "05-the-pasted-item-moves-to-the-top/step-13.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "click “Let go”",
           "file": "05-the-pasted-item-moves-to-the-top/step-14.png"
         },
         {
-          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Tap”",
           "file": "05-the-pasted-item-moves-to-the-top/step-15.png"
         },
         {
-          "action": "click “Let go”",
+          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
           "file": "05-the-pasted-item-moves-to-the-top/step-16.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Let go”",
           "file": "05-the-pasted-item-moves-to-the-top/step-17.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "05-the-pasted-item-moves-to-the-top/step-18.png"
         },
         {
-          "action": "0.5 s after click “Tap”",
-          "file": "05-the-pasted-item-moves-to-the-top/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Tap”",
-          "file": "05-the-pasted-item-moves-to-the-top/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Tap”",
-          "file": "05-the-pasted-item-moves-to-the-top/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Tap”",
-          "file": "05-the-pasted-item-moves-to-the-top/step-22.png",
-          "watched": true
+          "action": "click “Tap”",
+          "file": "05-the-pasted-item-moves-to-the-top/step-19.png"
         }
       ]
     },
@@ -646,7 +660,7 @@
       "file": "06-escape-cancels-without-pasting/final.png",
       "doc": "06-escape-cancels-without-pasting/README.md",
       "ok": true,
-      "why": "After tapping Escape with Ctrl still held, the picker closed and the text field stayed empty. After letting go of Ctrl (status \"Let go of ctrl\", \"No keys held\") the field showed only the caret for 2 seconds, with nothing pasted.",
+      "why": "Escape closed the picker, and the editor was still empty. After letting go of Ctrl, the status read \"Let go of ctrl\" and \"No keys held\". The text field stayed empty, with only the blinking cursor, across the 2 s of screens watched, so nothing was pasted.",
       "data": [
         "typed “keep” into “Text”",
         "typed “latest” into “Text”",
@@ -654,7 +668,7 @@
         "typed “v” into “Keys to hold, such as ctrl+v”",
         "typed “escape” into “Keys to hold, such as ctrl+v”",
         "typed “ctrl” into “Keys to hold, such as ctrl+v”",
-        "copied \"keep\" and then \"latest\" with the desktop Copy text tool, giving a history of 2 items"
+        "copied \"keep\" and then \"latest\" with the Copy text tool"
       ],
       "steps": [
         {
@@ -701,7 +715,7 @@
           "watched": true
         },
         {
-          "action": "2 s after click “Hold down”",
+          "action": "2.1 s after click “Hold down”",
           "file": "06-escape-cancels-without-pasting/step-11.png",
           "watched": true
         },

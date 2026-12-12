@@ -1,6 +1,6 @@
 # PreviewCard · an image
 
-✅ **Holds.** With the copied 320 × 200 picture as the chosen (and only) row, the preview card shows the red-to-blue image filling the card from edge to edge, and the strip below it says "Image · 320 × 200" (the accessibility tree reads exactly that).
+✅ **Holds.** With Ctrl+V held, the picker shows the copied image as its only row, and that row is chosen. The preview card shows the red-to-blue gradient image filling the card from edge to edge, and the strip below it reads "Image · 320 × 200".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,9 +19,9 @@ Then the image fills the card and the strip says "Image · 320 × 200"
 - typed “320” into “Width in pixels (empty: 4)”
 - typed “200” into “Height in pixels (empty: 3)”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- a 320 × 200 red-to-blue gradient picture copied with the desktop tool "Copy a picture"
+- a 320 × 200 picture copied with the desktop tool "Copy a picture"
 
-**Steps** (10)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -43,17 +43,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-06.png" width="512" alt="step 6: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-7. 👁 watched, 0.5 s after click “Hold down”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.5 s after click “Hold down”">
+7. 👁 watched, 1 s after click “Hold down”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1 s after click “Hold down”">
 
-8. 👁 watched, 1 s after click “Hold down”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1 s after click “Hold down”">
+8. 👁 watched, 2 s after click “Hold down”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2 s after click “Hold down”">
 
-9. 👁 watched, 1.6 s after click “Hold down”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.6 s after click “Hold down”">
-
-10. 👁 watched, 2 s after click “Hold down”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2 s after click “Hold down”">
+9. 👁 watched, 3 s after click “Hold down”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 3 s after click “Hold down”">
 
 **The screen it ended on**, after: click “Hold down”
 

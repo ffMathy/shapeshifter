@@ -1,0 +1,359 @@
+{
+  "node": "CopyNotification",
+  "shots": [
+    {
+      "test": "a copy shows the Copied notification at the bottom centre for a moment",
+      "dir": "01-a-copy-shows-the-copied-notification-at",
+      "file": "01-a-copy-shows-the-copied-notification-at/final.png",
+      "doc": "01-a-copy-shows-the-copied-notification-at/README.md",
+      "ok": true,
+      "why": "After copying \"notification check 7731\", a one-line notification reading \"Copied · 1 item in your history\" appeared within 0.9 s. It sat horizontally centred (about x 418–606 of 1024), just above the bottom panel at y≈614. It was still showing at 1.8 s and gone at 2.1 s, about 1.5 s on screen. The count of 1 matches the one item copied; no item was pinned, so the pinned part of the count was not exercised.",
+      "data": [
+        "typed “notification check 7731” into “Text”",
+        "one copied text item: \"notification check 7731\""
+      ],
+      "steps": [
+        {
+          "action": "type “notification check 7731” into “Text”",
+          "file": "01-a-copy-shows-the-copied-notification-at/step-01.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-a-copy-shows-the-copied-notification-at/step-02.png"
+        },
+        {
+          "action": "0.4 s after click “Run tool”",
+          "file": "01-a-copy-shows-the-copied-notification-at/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "0.7 s after click “Run tool”",
+          "file": "01-a-copy-shows-the-copied-notification-at/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "0.9 s after click “Run tool”",
+          "file": "01-a-copy-shows-the-copied-notification-at/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "1.2 s after click “Run tool”",
+          "file": "01-a-copy-shows-the-copied-notification-at/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Run tool”",
+          "file": "01-a-copy-shows-the-copied-notification-at/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "1.8 s after click “Run tool”",
+          "file": "01-a-copy-shows-the-copied-notification-at/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Run tool”",
+          "file": "01-a-copy-shows-the-copied-notification-at/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "2.4 s after click “Run tool”",
+          "file": "01-a-copy-shows-the-copied-notification-at/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "2.7 s after click “Run tool”",
+          "file": "01-a-copy-shows-the-copied-notification-at/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Run tool”",
+          "file": "01-a-copy-shows-the-copied-notification-at/step-12.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "copying the same thing twice in a row shows it only once",
+      "dir": "02-copying-the-same-thing-twice-in-a-row-sh",
+      "file": "02-copying-the-same-thing-twice-in-a-row-sh/final.png",
+      "doc": "02-copying-the-same-thing-twice-in-a-row-sh/README.md",
+      "ok": true,
+      "why": "After the first copy of \"twice\" its notification came and went. After the second copy (status \"Run 2, Copy text: done (OK)\"), no \"Copied · …\" notification appeared at the bottom centre in any screen watched over about 2.8 s; the screen shows only the target window and the panel.",
+      "data": [
+        "typed “twice” into “Text”",
+        "copied the text \"twice\" two times in a row with the Copy text tool"
+      ],
+      "steps": [
+        {
+          "action": "type “twice” into “Text”",
+          "file": "02-copying-the-same-thing-twice-in-a-row-sh/step-01.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-copying-the-same-thing-twice-in-a-row-sh/step-02.png"
+        },
+        {
+          "action": "0.5 s after click “Run tool”",
+          "file": "02-copying-the-same-thing-twice-in-a-row-sh/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "0.8 s after click “Run tool”",
+          "file": "02-copying-the-same-thing-twice-in-a-row-sh/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "1.2 s after click “Run tool”",
+          "file": "02-copying-the-same-thing-twice-in-a-row-sh/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Run tool”",
+          "file": "02-copying-the-same-thing-twice-in-a-row-sh/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Run tool”",
+          "file": "02-copying-the-same-thing-twice-in-a-row-sh/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "2.4 s after click “Run tool”",
+          "file": "02-copying-the-same-thing-twice-in-a-row-sh/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "2.8 s after click “Run tool”",
+          "file": "02-copying-the-same-thing-twice-in-a-row-sh/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-copying-the-same-thing-twice-in-a-row-sh/step-10.png"
+        },
+        {
+          "action": "0.5 s after click “Run tool”",
+          "file": "02-copying-the-same-thing-twice-in-a-row-sh/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "0.9 s after click “Run tool”",
+          "file": "02-copying-the-same-thing-twice-in-a-row-sh/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "1.2 s after click “Run tool”",
+          "file": "02-copying-the-same-thing-twice-in-a-row-sh/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Run tool”",
+          "file": "02-copying-the-same-thing-twice-in-a-row-sh/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Run tool”",
+          "file": "02-copying-the-same-thing-twice-in-a-row-sh/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "2.4 s after click “Run tool”",
+          "file": "02-copying-the-same-thing-twice-in-a-row-sh/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "2.8 s after click “Run tool”",
+          "file": "02-copying-the-same-thing-twice-in-a-row-sh/step-17.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "pointing at the notification makes it go away",
+      "dir": "03-pointing-at-the-notification-makes-it-go",
+      "file": "03-pointing-at-the-notification-makes-it-go/final.png",
+      "doc": "03-pointing-at-the-notification-makes-it-go/README.md",
+      "ok": false,
+      "why": "After Run tool the \"Copied · 1 item in your history\" notification appeared at the bottom centre (screen at 0.8 s). The tool's status says the pointer was then put on it (screen pixel 622,706) and that \"0.5 s later the notification is still there\". The watched screens agree: it stays visible at 1.0, 1.3, 1.5, 1.8 and 2.0 s and only disappears by 2.3 s, its normal ~1.5 s lifetime. The scenario says pointing at it makes it \"gone at once\".",
+      "data": [
+        "chose “Copy text and point at the notification” in “Tool to run”",
+        "typed “pointer-test-7341” into “Text”",
+        "copied the text \"pointer-test-7341\" in the target app, giving 1 item in the history"
+      ],
+      "steps": [
+        {
+          "action": "choose “Copy text and point at the notification” in “Tool to run”",
+          "file": "03-pointing-at-the-notification-makes-it-go/step-01.png"
+        },
+        {
+          "action": "type “pointer-test-7341” into “Text”",
+          "file": "03-pointing-at-the-notification-makes-it-go/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-pointing-at-the-notification-makes-it-go/step-03.png"
+        },
+        {
+          "action": "0.3 s after click “Run tool”",
+          "file": "03-pointing-at-the-notification-makes-it-go/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "0.5 s after click “Run tool”",
+          "file": "03-pointing-at-the-notification-makes-it-go/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "0.8 s after click “Run tool”",
+          "file": "03-pointing-at-the-notification-makes-it-go/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Run tool”",
+          "file": "03-pointing-at-the-notification-makes-it-go/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "1.3 s after click “Run tool”",
+          "file": "03-pointing-at-the-notification-makes-it-go/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Run tool”",
+          "file": "03-pointing-at-the-notification-makes-it-go/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "1.8 s after click “Run tool”",
+          "file": "03-pointing-at-the-notification-makes-it-go/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Run tool”",
+          "file": "03-pointing-at-the-notification-makes-it-go/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "2.3 s after click “Run tool”",
+          "file": "03-pointing-at-the-notification-makes-it-go/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Run tool”",
+          "file": "03-pointing-at-the-notification-makes-it-go/step-13.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "with Copy notifications off, a copy shows nothing",
+      "dir": "04-with-copy-notifications-off-a-copy-shows",
+      "file": "04-with-copy-notifications-off-a-copy-shows/final.png",
+      "doc": "04-with-copy-notifications-off-a-copy-shows/README.md",
+      "ok": true,
+      "why": "With \"Copy notifications\" off, copying \"quiet copy one\" showed no notification in the ~3 s watched. After turning it back on (button now pressed), copying \"loud copy two\" showed \"Copied · 2 items in your history\" at the bottom centre within 0.4 s, gone by ~2 s, so the notification appears again.",
+      "data": [
+        "typed “quiet copy one” into “Text”",
+        "typed “loud copy two” into “Text”",
+        "copied \"quiet copy one\" with Copy notifications off",
+        "copied \"loud copy two\" after turning Copy notifications back on"
+      ],
+      "steps": [
+        {
+          "action": "click “Tray icon”",
+          "file": "04-with-copy-notifications-off-a-copy-shows/step-01.png"
+        },
+        {
+          "action": "click “Copy notifications”",
+          "file": "04-with-copy-notifications-off-a-copy-shows/step-02.png"
+        },
+        {
+          "action": "type “quiet copy one” into “Text”",
+          "file": "04-with-copy-notifications-off-a-copy-shows/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-with-copy-notifications-off-a-copy-shows/step-04.png"
+        },
+        {
+          "action": "0.6 s after click “Run tool”",
+          "file": "04-with-copy-notifications-off-a-copy-shows/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Run tool”",
+          "file": "04-with-copy-notifications-off-a-copy-shows/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Run tool”",
+          "file": "04-with-copy-notifications-off-a-copy-shows/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Run tool”",
+          "file": "04-with-copy-notifications-off-a-copy-shows/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Run tool”",
+          "file": "04-with-copy-notifications-off-a-copy-shows/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Run tool”",
+          "file": "04-with-copy-notifications-off-a-copy-shows/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "click “Copy notifications”",
+          "file": "04-with-copy-notifications-off-a-copy-shows/step-11.png"
+        },
+        {
+          "action": "type “loud copy two” into “Text”",
+          "file": "04-with-copy-notifications-off-a-copy-shows/step-12.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-with-copy-notifications-off-a-copy-shows/step-13.png"
+        },
+        {
+          "action": "0.4 s after click “Run tool”",
+          "file": "04-with-copy-notifications-off-a-copy-shows/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "0.8 s after click “Run tool”",
+          "file": "04-with-copy-notifications-off-a-copy-shows/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "1.2 s after click “Run tool”",
+          "file": "04-with-copy-notifications-off-a-copy-shows/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Run tool”",
+          "file": "04-with-copy-notifications-off-a-copy-shows/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Run tool”",
+          "file": "04-with-copy-notifications-off-a-copy-shows/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "2.4 s after click “Run tool”",
+          "file": "04-with-copy-notifications-off-a-copy-shows/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "2.8 s after click “Run tool”",
+          "file": "04-with-copy-notifications-off-a-copy-shows/step-20.png",
+          "watched": true
+        }
+      ]
+    }
+  ]
+}

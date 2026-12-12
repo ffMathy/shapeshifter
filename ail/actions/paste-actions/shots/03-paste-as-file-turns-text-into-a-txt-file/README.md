@@ -1,6 +1,6 @@
 # PasteActions · Paste as file turns text into a .txt file
 
-✅ **Holds.** After choosing "Paste as file" and letting go of Ctrl, the text box in the target window stayed empty. Reading the clipboard shows formats "TARGETS MULTIPLE text/uri-list" and exactly one file, "Text 2026-12-11 22.15.51.txt" (the Text &lt;date&gt; &lt;time&gt;.txt pattern), whose contents read "first line · second line", the two lines that were copied. The file is 25 bytes against 22 for the text, most likely a UTF-8 byte-order mark; the text read back is exactly the copied text.
+✅ **Holds.** After choosing "Paste as file" and letting go of Ctrl, the target text box stays empty. Reading the clipboard shows only the text/uri-list format (plus TARGETS and MULTIPLE). It lists one file, "Text 2026-12-12 03.34.52.txt", in its own folder under temp/Text files. Its contents read "first line · second line", the two copied lines. The file is 25 bytes, while the two lines alone come to 22, so the extra bytes are probably an encoding mark or line endings; the shown contents match the copied text.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,12 +19,12 @@ And a text box, which takes no files, receives nothing
 - typed “first line
 second line” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- typed “Right” into “Keys to hold, such as ctrl+v”
-- typed “Down” into “Keys to hold, such as ctrl+v”
+- typed “right” into “Keys to hold, such as ctrl+v”
+- typed “down” into “Keys to hold, such as ctrl+v”
 - chose “Read the clipboard” in “Tool to run”
-- a two-line text, "first line" / "second line", copied with the desktop tool Copy text
+- a two-line text "first line" / "second line" copied with the Copy text tool
 
-**Steps** (24)
+**Steps** (21)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -39,11 +39,11 @@ second line” into “Text”">
 3. after: click “Run tool”<br>
    <img src="step-03.png" width="512" alt="step 3: after: click “Run tool”">
 
-4. after: click “Text field of Avalonia Application”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click “Text field of Avalonia Application”">
+4. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-5. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+5. after: click “Text field of Avalonia Application”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click “Text field of Avalonia Application”">
 
 6. 👁 watched, 0.5 s after click “Hold down”<br>
    <img src="step-06.png" width="512" alt="step 6: 👁 watched, 0.5 s after click “Hold down”">
@@ -60,47 +60,38 @@ second line” into “Text”">
 10. after: click “Hold down”<br>
    <img src="step-10.png" width="512" alt="step 10: after: click “Hold down”">
 
-11. after: type “Right” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: type “Right” into “Keys to hold, such as ctrl+v”">
+11. after: type “right” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: type “right” into “Keys to hold, such as ctrl+v”">
 
 12. after: click “Tap”<br>
    <img src="step-12.png" width="512" alt="step 12: after: click “Tap”">
 
-13. after: type “Down” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: type “Down” into “Keys to hold, such as ctrl+v”">
+13. after: type “down” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: type “down” into “Keys to hold, such as ctrl+v”">
 
 14. after: click “Tap”<br>
    <img src="step-14.png" width="512" alt="step 14: after: click “Tap”">
 
-15. 👁 watched, 0.5 s after click “Let go”<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 0.5 s after click “Let go”">
+15. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-16. 👁 watched, 1.1 s after click “Let go”<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 1.1 s after click “Let go”">
+16. 👁 watched, 0.5 s after click “Let go”<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 0.5 s after click “Let go”">
 
-17. 👁 watched, 1.5 s after click “Let go”<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 1.5 s after click “Let go”">
+17. 👁 watched, 1 s after click “Let go”<br>
+   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 1 s after click “Let go”">
 
-18. 👁 watched, type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-18.png" width="512" alt="step 18: 👁 watched, type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+18. 👁 watched, 1.5 s after click “Let go”<br>
+   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 1.5 s after click “Let go”">
 
-19. after: click “Let go”<br>
-   <img src="step-19.png" width="512" alt="step 19: after: click “Let go”">
+19. 👁 watched, 2 s after click “Let go”<br>
+   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 2 s after click “Let go”">
 
-20. 👁 watched, 0.8 s after click “Let go”<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 0.8 s after click “Let go”">
+20. after: click “Let go”<br>
+   <img src="step-20.png" width="512" alt="step 20: after: click “Let go”">
 
-21. 👁 watched, 1.5 s after click “Let go”<br>
-   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 1.5 s after click “Let go”">
-
-22. 👁 watched, 2.3 s after click “Let go”<br>
-   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 2.3 s after click “Let go”">
-
-23. 👁 watched, choose “Read the clipboard” in “Tool to run”<br>
-   <img src="step-23.png" width="512" alt="step 23: 👁 watched, choose “Read the clipboard” in “Tool to run”">
-
-24. after: click “Let go”<br>
-   <img src="step-24.png" width="512" alt="step 24: after: click “Let go”">
+21. after: choose “Read the clipboard” in “Tool to run”<br>
+   <img src="step-21.png" width="512" alt="step 21: after: choose “Read the clipboard” in “Tool to run”">
 
 **The screen it ended on**, after: click “Run tool”
 

@@ -7,10 +7,14 @@
       "file": "01-check-for-updates-opens-the-releases-pag/final.png",
       "doc": "01-check-for-updates-opens-the-releases-pag/README.md",
       "ok": true,
-      "why": "After choosing \"Check for updates…\" on a copy that cannot update itself (restarted as a non-store Linux copy, updates off), the desktop tools report \"Opened by the app: https://github.com/ffMathy/Shapeshifter/releases\", which is the project's releases page. Over 6 s of watching, the desktop shows only the E2E target window and the panel; no Shapeshifter Settings window opened.",
+      "why": "With updates off (SHAPESHIFTER_NO_UPDATE) and Settings closed after a restart, choosing \"Check for updates…\" from the tray menu added a second https://github.com/ffMathy/Shapeshifter/releases to the \"Opened by the app\" status. The status now lists it twice, so the browser was asked to open the project's releases page. In the 3 s watched after the click, and on the screen now, no Settings window appeared; only the text editor and the desktop show.",
       "data": [
+        "chose “Click Shapeshifter's tray icon” in “Tool to run”",
+        "typed “right” into “Button: left (empty) or right”",
         "typed “alt+f4” into “Keys to hold, such as ctrl+v”",
-        "chose “Start Shapeshifter again with a look, t…” in “Tool to run”"
+        "typed “escape” into “Keys to hold, such as ctrl+v”",
+        "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+        "Shapeshifter restarted as a normal (non-store) copy with automatic updates off via SHAPESHIFTER_NO_UPDATE, standing in for a copy that cannot update itself"
       ],
       "steps": [
         {
@@ -18,27 +22,27 @@
           "file": "01-check-for-updates-opens-the-releases-pag/step-01.png"
         },
         {
-          "action": "click “Right-click the next click”",
+          "action": "choose “Click Shapeshifter's tray icon” in “Tool to run”",
           "file": "01-check-for-updates-opens-the-releases-pag/step-02.png"
         },
         {
-          "action": "type “alt+f4” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Run tool”",
           "file": "01-check-for-updates-opens-the-releases-pag/step-03.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "type “right” into “Button: left (empty) or right”",
           "file": "01-check-for-updates-opens-the-releases-pag/step-04.png"
         },
         {
-          "action": "click “Right-click the next click”",
+          "action": "click “History”",
           "file": "01-check-for-updates-opens-the-releases-pag/step-05.png"
         },
         {
-          "action": "click “Version 7.1.0”",
+          "action": "click “Behaviour”",
           "file": "01-check-for-updates-opens-the-releases-pag/step-06.png"
         },
         {
-          "action": "click “Text field of Shapeshifter”",
+          "action": "type “alt+f4” into “Keys to hold, such as ctrl+v”",
           "file": "01-check-for-updates-opens-the-releases-pag/step-07.png"
         },
         {
@@ -46,57 +50,109 @@
           "file": "01-check-for-updates-opens-the-releases-pag/step-08.png"
         },
         {
-          "action": "click “Shapeshifter Settings”",
+          "action": "click “Behaviour”",
           "file": "01-check-for-updates-opens-the-releases-pag/step-09.png"
         },
         {
-          "action": "choose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+          "action": "click “Behaviour”",
           "file": "01-check-for-updates-opens-the-releases-pag/step-10.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "click “Tap”",
           "file": "01-check-for-updates-opens-the-releases-pag/step-11.png"
         },
         {
-          "action": "click “Right-click the next click”",
+          "action": "type “escape” into “Keys to hold, such as ctrl+v”",
           "file": "01-check-for-updates-opens-the-releases-pag/step-12.png"
         },
         {
-          "action": "click “Tray icon”",
+          "action": "click “Tips”",
           "file": "01-check-for-updates-opens-the-releases-pag/step-13.png"
         },
         {
-          "action": "click “Check for updates...”",
+          "action": "click “Suggest when the history could have sav…”",
           "file": "01-check-for-updates-opens-the-releases-pag/step-14.png"
         },
         {
+          "action": "click “Tap”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-15.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-16.png"
+        },
+        {
+          "action": "click “Check for updates...”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-17.png"
+        },
+        {
           "action": "1.1 s after click “Check for updates...”",
-          "file": "01-check-for-updates-opens-the-releases-pag/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Check for updates...”",
-          "file": "01-check-for-updates-opens-the-releases-pag/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after click “Check for updates...”",
-          "file": "01-check-for-updates-opens-the-releases-pag/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click “Check for updates...”",
           "file": "01-check-for-updates-opens-the-releases-pag/step-18.png",
           "watched": true
         },
         {
-          "action": "5 s after click “Check for updates...”",
+          "action": "2 s after click “Check for updates...”",
           "file": "01-check-for-updates-opens-the-releases-pag/step-19.png",
           "watched": true
         },
         {
-          "action": "6 s after click “Check for updates...”",
+          "action": "3.1 s after click “Check for updates...”",
           "file": "01-check-for-updates-opens-the-releases-pag/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "choose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-22.png"
+        },
+        {
+          "action": "choose “Click Shapeshifter's tray icon” in “Tool to run”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-23.png"
+        },
+        {
+          "action": "type “right” into “Button: left (empty) or right”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-24.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-25.png"
+        },
+        {
+          "action": "click “Check for updates...”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-26.png"
+        },
+        {
+          "action": "0.5 s after click “Check for updates...”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Check for updates...”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Check for updates...”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Check for updates...”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Check for updates...”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Check for updates...”",
+          "file": "01-check-for-updates-opens-the-releases-pag/step-32.png",
           "watched": true
         }
       ]
@@ -107,12 +163,14 @@
       "file": "02-a-copy-from-an-app-store-offers-no-updat/final.png",
       "doc": "02-a-copy-from-an-app-store-offers-no-updat/README.md",
       "ok": true,
-      "why": "Started as a store copy (SHAPESHIFTER_STORE_COPY=1, Windows look), the tray menu has no \"Check for updates…\" item. It shows Settings..., Open log folder, Clear history, a separator, Report a problem..., About Shapeshifter 7.1.0, a separator and Quit Shapeshifter. That is the same as any copy's menu, minus the update item.",
+      "why": "After restarting Shapeshifter as a store copy (Windows look, \"Installed from an app store: yes\") and right-clicking its tray icon, the menu lists Settings..., Open log folder, Clear history, a separator, Report a problem..., About Shapeshifter 7.1.0, Quit Shapeshifter. There is no \"Check for updates…\" item, and the other items are in the order any copy shows them.",
       "data": [
         "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
-        "typed “yes” into “Installed from an app store: yes or no …”",
         "typed “windows” into “Look: linux, windows or macos (empty: l…”",
-        "Shapeshifter restarted as an app-store copy with the Windows look, through the desktop tool"
+        "typed “yes” into “Installed from an app store: yes or no …”",
+        "chose “Click Shapeshifter's tray icon” in “Tool to run”",
+        "typed “right” into “Button: left (empty) or right”",
+        "Shapeshifter restarted as a Microsoft Store copy with the Windows look"
       ],
       "steps": [
         {
@@ -120,11 +178,11 @@
           "file": "02-a-copy-from-an-app-store-offers-no-updat/step-01.png"
         },
         {
-          "action": "type “yes” into “Installed from an app store: yes or no …”",
+          "action": "type “windows” into “Look: linux, windows or macos (empty: l…”",
           "file": "02-a-copy-from-an-app-store-offers-no-updat/step-02.png"
         },
         {
-          "action": "type “windows” into “Look: linux, windows or macos (empty: l…”",
+          "action": "type “yes” into “Installed from an app store: yes or no …”",
           "file": "02-a-copy-from-an-app-store-offers-no-updat/step-03.png"
         },
         {
@@ -132,20 +190,44 @@
           "file": "02-a-copy-from-an-app-store-offers-no-updat/step-04.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "choose “Click Shapeshifter's tray icon” in “Tool to run”",
           "file": "02-a-copy-from-an-app-store-offers-no-updat/step-05.png"
         },
         {
-          "action": "click “Tray icon”",
+          "action": "click “Run tool”",
           "file": "02-a-copy-from-an-app-store-offers-no-updat/step-06.png"
         },
         {
-          "action": "click “Right-click the next click”",
+          "action": "type “right” into “Button: left (empty) or right”",
           "file": "02-a-copy-from-an-app-store-offers-no-updat/step-07.png"
         },
         {
-          "action": "click “Tray icon”",
+          "action": "click “Run tool”",
           "file": "02-a-copy-from-an-app-store-offers-no-updat/step-08.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-a-copy-from-an-app-store-offers-no-updat/step-09.png"
+        },
+        {
+          "action": "0.5 s after click “Run tool”",
+          "file": "02-a-copy-from-an-app-store-offers-no-updat/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Run tool”",
+          "file": "02-a-copy-from-an-app-store-offers-no-updat/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Run tool”",
+          "file": "02-a-copy-from-an-app-store-offers-no-updat/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Run tool”",
+          "file": "02-a-copy-from-an-app-store-offers-no-updat/step-13.png",
+          "watched": true
         }
       ]
     }

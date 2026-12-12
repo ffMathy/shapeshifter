@@ -1,6 +1,6 @@
 # KeepHistoryOpen · Escape closes a history kept open, without pasting
 
-✅ **Holds.** After Ctrl+V was held, Space tapped, and V then Ctrl let go, the picker stayed open. After tapping Escape it closed: no picker is on screen. The editor's text box is still empty, so neither "newest" nor "stay" was pasted.
+✅ **Holds.** After holding Ctrl+V and tapping Space, the picker stayed open even after V and then Ctrl were let go. Tapping Escape closed it: no picker shows now, and the editor's text box is still empty, so neither "newest" nor "stay" was pasted.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -23,9 +23,9 @@ Then the picker closes and nothing is pasted
 - typed “v” into “Keys to hold, such as ctrl+v”
 - typed “ctrl” into “Keys to hold, such as ctrl+v”
 - typed “escape” into “Keys to hold, such as ctrl+v”
-- copied "stay" and then "newest" with the Copy text tool
+- copied "stay" and then "newest" with the Copy text desktop tool
 
-**Steps** (15)
+**Steps** (16)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -74,6 +74,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 15. after: type “escape” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-15.png" width="512" alt="step 15: after: type “escape” into “Keys to hold, such as ctrl+v”">
 
-**The screen it ended on**, after: click “Tap”
+16. after: click “Tap”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click “Tap”">
+
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="Escape closes a history kept open, without pasting: the final screen">

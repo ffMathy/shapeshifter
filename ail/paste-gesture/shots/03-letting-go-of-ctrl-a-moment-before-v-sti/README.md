@@ -1,6 +1,6 @@
 # PasteGesture · letting go of Ctrl a moment before V still pastes
 
-✅ **Holds.** I copied "rolling", focused the text editor, held Ctrl+V, let go of Ctrl and then of V. The text box now reads exactly "rolling": pasted once, with no stray "v". The tool controls are slow, so V was held longer than the show delay and the picker appeared before the release; the scenario's Then says nothing about the picker.
+✅ **Holds.** After holding Ctrl+V and letting go of Ctrl first, the editor's text box shows exactly "rolling", pasted once, with no stray "v". The tools report "No keys held". Caveat: each step takes a turn, so the hold was longer than the 300 ms show delay and the picker likely appeared, which is not quite the "moment before" the scenario means.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,9 +18,9 @@ Then "rolling" is pasted, once, and no stray "v" is typed
 - typed “rolling” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “ctrl” into “Keys to hold, such as ctrl+v”
-- typed “v” into “Keys to hold, such as ctrl+v”
+- copied the text "rolling" with the desktop tool "Copy text"
 
-**Steps** (12)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -44,21 +44,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 7. after: type “ctrl” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-07.png" width="512" alt="step 7: after: type “ctrl” into “Keys to hold, such as ctrl+v”">
-
-8. after: click “Let go”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click “Let go”">
-
-9. after: type “v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “v” into “Keys to hold, such as ctrl+v”">
-
-10. 👁 watched, 0.5 s after click “Let go”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 0.5 s after click “Let go”">
-
-11. 👁 watched, 1.1 s after click “Let go”<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.1 s after click “Let go”">
-
-12. 👁 watched, 1.6 s after click “Let go”<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.6 s after click “Let go”">
 
 **The screen it ended on**, after: click “Let go”
 

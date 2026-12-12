@@ -1,6 +1,6 @@
 # PickFromHistory · Escape cancels without pasting
 
-✅ **Holds.** After tapping Escape with Ctrl still held, the picker closed and the text field stayed empty. After letting go of Ctrl (status "Let go of ctrl", "No keys held") the field showed only the caret for 2 seconds, with nothing pasted.
+✅ **Holds.** Escape closed the picker, and the editor was still empty. After letting go of Ctrl, the status read "Let go of ctrl" and "No keys held". The text field stayed empty, with only the blinking cursor, across the 2 s of screens watched, so nothing was pasted.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,7 +22,7 @@ And letting go of Ctrl pastes nothing
 - typed “v” into “Keys to hold, such as ctrl+v”
 - typed “escape” into “Keys to hold, such as ctrl+v”
 - typed “ctrl” into “Keys to hold, such as ctrl+v”
-- copied "keep" and then "latest" with the desktop Copy text tool, giving a history of 2 items
+- copied "keep" and then "latest" with the Copy text tool
 
 **Steps** (26)
 
@@ -58,8 +58,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 10. 👁 watched, 1.6 s after click “Hold down”<br>
    <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.6 s after click “Hold down”">
 
-11. 👁 watched, 2 s after click “Hold down”<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 2 s after click “Hold down”">
+11. 👁 watched, 2.1 s after click “Hold down”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 2.1 s after click “Hold down”">
 
 12. after: click “Hold down”<br>
    <img src="step-12.png" width="512" alt="step 12: after: click “Hold down”">

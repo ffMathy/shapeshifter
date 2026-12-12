@@ -1,6 +1,6 @@
 # ActionsList · the actions of a text
 
-✅ **Holds.** With "dotnet run --project src/App" chosen, the Actions list shows, in this order: "Paste" ("Pastes clipboard contents as-is."), "Paste as file" ("Saves this text to a .txt file and pastes the file."), "Upload and paste link" ("Uploads this text to Catbox and pastes a public link to it."), "Search the web" ("Searches DuckDuckGo for this text in your browser.") and "Pin to clipboard" ("Keeps this item at the top, saved for next time."). "Paste" has a blue check mark at its end, and its title and clipboard icon are in the accent blue.
+✅ **Holds.** With "dotnet run --project src/App" chosen, the actions are, in order: "Paste" with "Pastes clipboard contents as-is.", "Paste as file" with "Saves this text to a .txt file and pastes the file.", "Upload and paste link" with "Uploads this text to Catbox and pastes a public link to it.", "Search the web" with "Searches DuckDuckGo for this text in your browser.", and "Pin to clipboard" with "Keeps this item at the top, saved for next time." "Paste" has a blue check mark at its end, and its title and clipboard icon are in the accent blue.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,9 +17,9 @@ And "Paste" is marked as the default with a check mark, its title and icon in th
 
 - typed “dotnet run --project src/App” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- a clipboard history item "dotnet run --project src/App" copied from the Shapeshifter E2E Target window
+- the text "dotnet run --project src/App" copied from the Shapeshifter E2E Target window, so it is the one history item
 
-**Steps** (8)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -34,18 +34,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 4. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-04.png" width="512" alt="step 4: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
-
-5. 👁 watched, 0.5 s after click “Hold down”<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 0.5 s after click “Hold down”">
-
-6. 👁 watched, 1.1 s after click “Hold down”<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.1 s after click “Hold down”">
-
-7. 👁 watched, 1.5 s after click “Hold down”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.5 s after click “Hold down”">
-
-8. 👁 watched, 2 s after click “Hold down”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2 s after click “Hold down”">
 
 **The screen it ended on**, after: click “Hold down”
 

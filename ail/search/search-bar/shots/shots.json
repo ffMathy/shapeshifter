@@ -7,17 +7,18 @@
       "file": "01-the-search-begins/final.png",
       "doc": "01-the-search-begins/README.md",
       "ok": true,
-      "why": "After tapping S while holding Ctrl+V, the picker shows a full-width rounded search box under the \"Shapeshifter\" title. It has a magnifier glyph on the left and the placeholder \"Search everything you copied\", with the text cursor in it. The footer now reads \"Enter Paste · ↑↓ Move · ←→ Actions · Esc Cancel\", with no V, 1–9, Space, S or Del keys.",
+      "why": "After tapping S during the held Ctrl+V gesture, a full-width search box appears under the \"Shapeshifter\" title, with a magnifier on its left and the placeholder \"Search everything you copied\". The footer reads \"Enter Paste · ↑↓ Move · ←→ Actions · Esc Cancel\" and nothing else.",
       "data": [
-        "typed “hello search” into “Text”",
+        "typed “Hello from the clipboard” into “Text”",
         "typed “ctrl+shift+v” into “Keys to hold, such as ctrl+v”",
+        "chose “Click Shapeshifter's tray icon” in “Tool to run”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “s” into “Keys to hold, such as ctrl+v”",
-        "one copied text item \"hello search\", copied from the Shapeshifter E2E Target window"
+        "one copied text item, \"Hello from the clipboard\", copied from the E2E Target window"
       ],
       "steps": [
         {
-          "action": "type “hello search” into “Text”",
+          "action": "type “Hello from the clipboard” into “Text”",
           "file": "01-the-search-begins/step-01.png"
         },
         {
@@ -33,78 +34,61 @@
           "file": "01-the-search-begins/step-04.png"
         },
         {
-          "action": "0.5 s after click “Hold down”",
-          "file": "01-the-search-begins/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Hold down”",
-          "file": "01-the-search-begins/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Hold down”",
-          "file": "01-the-search-begins/step-07.png",
-          "watched": true
-        },
-        {
           "action": "click “Let go”",
-          "file": "01-the-search-begins/step-08.png"
+          "file": "01-the-search-begins/step-05.png"
         },
         {
-          "action": "click “Text field of Avalonia Application”",
-          "file": "01-the-search-begins/step-09.png"
+          "action": "choose “Click Shapeshifter's tray icon” in “Tool to run”",
+          "file": "01-the-search-begins/step-06.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-search-begins/step-07.png"
         },
         {
           "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "01-the-search-begins/step-10.png"
+          "file": "01-the-search-begins/step-08.png"
         },
         {
           "action": "click “Hold down”",
-          "file": "01-the-search-begins/step-11.png"
+          "file": "01-the-search-begins/step-09.png"
         },
         {
           "action": "0.5 s after click “Hold down”",
-          "file": "01-the-search-begins/step-12.png",
+          "file": "01-the-search-begins/step-10.png",
           "watched": true
         },
         {
           "action": "1.1 s after click “Hold down”",
-          "file": "01-the-search-begins/step-13.png",
+          "file": "01-the-search-begins/step-11.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Hold down”",
-          "file": "01-the-search-begins/step-14.png",
+          "action": "1.6 s after click “Hold down”",
+          "file": "01-the-search-begins/step-12.png",
           "watched": true
         },
         {
           "action": "type “s” into “Keys to hold, such as ctrl+v”",
+          "file": "01-the-search-begins/step-13.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-the-search-begins/step-14.png"
+        },
+        {
+          "action": "0.5 s after click “Tap”",
           "file": "01-the-search-begins/step-15.png",
           "watched": true
         },
         {
-          "action": "click “Tap”",
-          "file": "01-the-search-begins/step-16.png"
-        },
-        {
-          "action": "0.6 s after click “Tap”",
-          "file": "01-the-search-begins/step-17.png",
-          "watched": true
-        },
-        {
           "action": "1.1 s after click “Tap”",
-          "file": "01-the-search-begins/step-18.png",
+          "file": "01-the-search-begins/step-16.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Tap”",
-          "file": "01-the-search-begins/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Tap”",
-          "file": "01-the-search-begins/step-20.png",
+          "action": "1.6 s after click “Tap”",
+          "file": "01-the-search-begins/step-17.png",
           "watched": true
         }
       ]
@@ -115,24 +99,26 @@
       "file": "02-the-results/final.png",
       "doc": "02-the-results/README.md",
       "ok": true,
-      "why": "With the query \"b\" in the search box, only one copied item matches. The history pane lists only \"banana smoothie recipe\", shown chosen with a blue highlighted border, and its count reads \"1 item\". The preview beside it shows \"banana smoothie recipe\" and \"22 characters\". The Actions are those of a text item: Paste (checked), Paste as file, Upload and paste link, Search the web, Pin to clipboard.",
+      "why": "With the query \"gr\" the history pane lists only \"grocery list monday\". It is chosen (highlighted with a blue border), and the count reads \"1 item\". The preview beside it shows \"grocery list monday\" with \"19 characters\", and the Actions list (Paste, Paste as file, Upload and paste link, Search the web, Pin to clipboard) is the one for that text item.",
       "data": [
-        "typed “banana smoothie recipe” into “Text”",
-        "typed “quarterly tax invoice” into “Text”",
-        "typed “garden hose repair” into “Text”",
+        "typed “apple pie recipe” into “Text”",
+        "typed “grocery list monday” into “Text”",
+        "typed “meeting notes” into “Text”",
         "typed “ctrl+shift+v” into “Keys to hold, such as ctrl+v”",
         "typed “ctrl+shift” into “Keys to hold, such as ctrl+v”",
         "typed “v” into “Keys to hold, such as ctrl+v”",
-        "chose “List Shapeshifter's data folder” in “Tool to run”",
+        "chose “Click Shapeshifter's tray icon” in “Tool to run”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “s” into “Keys to hold, such as ctrl+v”",
-        "typed “banana” into “Text field of Shapeshifter”",
-        "typed “b” into “Keys to hold, such as ctrl+v”",
-        "three copied texts: \"banana smoothie recipe\", \"quarterly tax invoice\", \"garden hose repair\"; search query \"b\" matches only the first"
+        "typed “g” into “Keys to hold, such as ctrl+v”",
+        "typed “grocery” into “Text field of Shapeshifter”",
+        "typed “space” into “Keys to hold, such as ctrl+v”",
+        "typed “r” into “Keys to hold, such as ctrl+v”",
+        "three copied texts in the history: \"apple pie recipe\", \"grocery list monday\", \"meeting notes\""
       ],
       "steps": [
         {
-          "action": "type “banana smoothie recipe” into “Text”",
+          "action": "type “apple pie recipe” into “Text”",
           "file": "02-the-results/step-01.png"
         },
         {
@@ -140,7 +126,7 @@
           "file": "02-the-results/step-02.png"
         },
         {
-          "action": "type “quarterly tax invoice” into “Text”",
+          "action": "type “grocery list monday” into “Text”",
           "file": "02-the-results/step-03.png"
         },
         {
@@ -148,7 +134,7 @@
           "file": "02-the-results/step-04.png"
         },
         {
-          "action": "type “garden hose repair” into “Text”",
+          "action": "type “meeting notes” into “Text”",
           "file": "02-the-results/step-05.png"
         },
         {
@@ -174,53 +160,53 @@
           "watched": true
         },
         {
-          "action": "1.5 s after click “Hold down”",
+          "action": "wait 1.5 s",
           "file": "02-the-results/step-11.png",
           "watched": true
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click “Let go”",
           "file": "02-the-results/step-12.png"
         },
         {
-          "action": "click “Let go”",
+          "action": "type “ctrl+shift” into “Keys to hold, such as ctrl+v”",
           "file": "02-the-results/step-13.png"
         },
         {
-          "action": "type “ctrl+shift” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Hold down”",
           "file": "02-the-results/step-14.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "type “v” into “Keys to hold, such as ctrl+v”",
           "file": "02-the-results/step-15.png"
         },
         {
-          "action": "type “v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Tap”",
           "file": "02-the-results/step-16.png"
         },
         {
-          "action": "click “Tap”",
-          "file": "02-the-results/step-17.png"
-        },
-        {
-          "action": "0.6 s after click “Tap”",
-          "file": "02-the-results/step-18.png",
+          "action": "0.5 s after click “Tap”",
+          "file": "02-the-results/step-17.png",
           "watched": true
         },
         {
           "action": "1 s after click “Tap”",
-          "file": "02-the-results/step-19.png",
+          "file": "02-the-results/step-18.png",
           "watched": true
         },
         {
           "action": "1.5 s after click “Tap”",
+          "file": "02-the-results/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Tap”",
           "file": "02-the-results/step-20.png",
           "watched": true
         },
         {
           "action": "click “Let go”",
-          "file": "02-the-results/step-21.png",
-          "watched": true
+          "file": "02-the-results/step-21.png"
         },
         {
           "action": "type “ctrl+shift” into “Keys to hold, such as ctrl+v”",
@@ -231,111 +217,112 @@
           "file": "02-the-results/step-23.png"
         },
         {
-          "action": "click “Text field of Avalonia Application”",
+          "action": "choose “Click Shapeshifter's tray icon” in “Tool to run”",
           "file": "02-the-results/step-24.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "click “Run tool”",
           "file": "02-the-results/step-25.png"
         },
         {
-          "action": "type “v” into “Keys to hold, such as ctrl+v”",
-          "file": "02-the-results/step-26.png"
+          "action": "0.5 s after click “Run tool”",
+          "file": "02-the-results/step-26.png",
+          "watched": true
         },
         {
-          "action": "click “Tap”",
-          "file": "02-the-results/step-27.png"
+          "action": "1.1 s after click “Run tool”",
+          "file": "02-the-results/step-27.png",
+          "watched": true
         },
         {
-          "action": "0.5 s after click “Tap”",
+          "action": "1.6 s after click “Run tool”",
           "file": "02-the-results/step-28.png",
           "watched": true
         },
         {
-          "action": "1 s after click “Tap”",
+          "action": "2.1 s after click “Run tool”",
           "file": "02-the-results/step-29.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Tap”",
-          "file": "02-the-results/step-30.png",
-          "watched": true
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "02-the-results/step-30.png"
         },
         {
-          "action": "2.1 s after click “Tap”",
-          "file": "02-the-results/step-31.png",
-          "watched": true
+          "action": "click “Hold down”",
+          "file": "02-the-results/step-31.png"
         },
         {
-          "action": "2.5 s after click “Tap”",
+          "action": "0.5 s after click “Hold down”",
           "file": "02-the-results/step-32.png",
           "watched": true
         },
         {
-          "action": "3 s after click “Tap”",
+          "action": "1.1 s after click “Hold down”",
           "file": "02-the-results/step-33.png",
           "watched": true
         },
         {
-          "action": "type “ctrl+shift” into “Keys to hold, such as ctrl+v”",
-          "file": "02-the-results/step-34.png"
-        },
-        {
-          "action": "click “Let go”",
-          "file": "02-the-results/step-35.png"
-        },
-        {
-          "action": "choose “List Shapeshifter's data folder” in “Tool to run”",
-          "file": "02-the-results/step-36.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "02-the-results/step-37.png"
-        },
-        {
-          "action": "click “Text field of Avalonia Application”",
-          "file": "02-the-results/step-38.png"
-        },
-        {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "02-the-results/step-39.png"
-        },
-        {
-          "action": "click “Hold down”",
-          "file": "02-the-results/step-40.png"
-        },
-        {
-          "action": "0.6 s after click “Hold down”",
-          "file": "02-the-results/step-41.png",
+          "action": "1.6 s after click “Hold down”",
+          "file": "02-the-results/step-34.png",
           "watched": true
         },
         {
-          "action": "1 s after click “Hold down”",
-          "file": "02-the-results/step-42.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Hold down”",
-          "file": "02-the-results/step-43.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Hold down”",
-          "file": "02-the-results/step-44.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after click “Hold down”",
-          "file": "02-the-results/step-45.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click “Hold down”",
-          "file": "02-the-results/step-46.png",
+          "action": "2 s after click “Hold down”",
+          "file": "02-the-results/step-35.png",
           "watched": true
         },
         {
           "action": "type “s” into “Keys to hold, such as ctrl+v”",
+          "file": "02-the-results/step-36.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-the-results/step-37.png"
+        },
+        {
+          "action": "0.5 s after click “Tap”",
+          "file": "02-the-results/step-38.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Tap”",
+          "file": "02-the-results/step-39.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Tap”",
+          "file": "02-the-results/step-40.png",
+          "watched": true
+        },
+        {
+          "action": "type “g” into “Keys to hold, such as ctrl+v”",
+          "file": "02-the-results/step-41.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-the-results/step-42.png"
+        },
+        {
+          "action": "0.6 s after click “Tap”",
+          "file": "02-the-results/step-43.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Tap”",
+          "file": "02-the-results/step-44.png",
+          "watched": true
+        },
+        {
+          "action": "type “grocery” into “Text field of Shapeshifter”",
+          "file": "02-the-results/step-45.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "02-the-results/step-46.png"
+        },
+        {
+          "action": "click “Text field of Shapeshifter”",
           "file": "02-the-results/step-47.png"
         },
         {
@@ -343,7 +330,7 @@
           "file": "02-the-results/step-48.png"
         },
         {
-          "action": "0.6 s after click “Tap”",
+          "action": "0.5 s after click “Tap”",
           "file": "02-the-results/step-49.png",
           "watched": true
         },
@@ -353,27 +340,27 @@
           "watched": true
         },
         {
-          "action": "type “banana” into “Text field of Shapeshifter”",
+          "action": "type “grocery” into “Text field of Shapeshifter”",
           "file": "02-the-results/step-51.png",
           "watched": true
         },
         {
-          "action": "0.6 s after type “banana” into “Text field of Shapeshifter”",
+          "action": "0.6 s after type “grocery” into “Text field of Shapeshifter”",
           "file": "02-the-results/step-52.png",
           "watched": true
         },
         {
-          "action": "1.1 s after type “banana” into “Text field of Shapeshifter”",
+          "action": "1 s after type “grocery” into “Text field of Shapeshifter”",
           "file": "02-the-results/step-53.png",
           "watched": true
         },
         {
-          "action": "1.6 s after type “banana” into “Text field of Shapeshifter”",
+          "action": "1.5 s after type “grocery” into “Text field of Shapeshifter”",
           "file": "02-the-results/step-54.png",
           "watched": true
         },
         {
-          "action": "type “b” into “Keys to hold, such as ctrl+v”",
+          "action": "type “space” into “Keys to hold, such as ctrl+v”",
           "file": "02-the-results/step-55.png"
         },
         {
@@ -381,78 +368,106 @@
           "file": "02-the-results/step-56.png"
         },
         {
-          "action": "click “Let go”",
-          "file": "02-the-results/step-57.png"
-        },
-        {
-          "action": "0.5 s after click “Let go”",
-          "file": "02-the-results/step-58.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Let go”",
-          "file": "02-the-results/step-59.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Let go”",
-          "file": "02-the-results/step-60.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Let go”",
-          "file": "02-the-results/step-61.png",
-          "watched": true
-        },
-        {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "02-the-results/step-62.png"
-        },
-        {
-          "action": "click “Let go”",
-          "file": "02-the-results/step-63.png"
-        },
-        {
-          "action": "0.6 s after click “Let go”",
-          "file": "02-the-results/step-64.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Let go”",
-          "file": "02-the-results/step-65.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Let go”",
-          "file": "02-the-results/step-66.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Let go”",
-          "file": "02-the-results/step-67.png",
-          "watched": true
-        },
-        {
-          "action": "type “b” into “Keys to hold, such as ctrl+v”",
-          "file": "02-the-results/step-68.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "02-the-results/step-69.png"
-        },
-        {
           "action": "0.6 s after click “Tap”",
-          "file": "02-the-results/step-70.png",
+          "file": "02-the-results/step-57.png",
           "watched": true
         },
         {
           "action": "1.1 s after click “Tap”",
-          "file": "02-the-results/step-71.png",
+          "file": "02-the-results/step-58.png",
           "watched": true
         },
         {
           "action": "1.5 s after click “Tap”",
-          "file": "02-the-results/step-72.png",
+          "file": "02-the-results/step-59.png",
+          "watched": true
+        },
+        {
+          "action": "click “Let go”",
+          "file": "02-the-results/step-60.png"
+        },
+        {
+          "action": "0.5 s after click “Let go”",
+          "file": "02-the-results/step-61.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Let go”",
+          "file": "02-the-results/step-62.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Let go”",
+          "file": "02-the-results/step-63.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Let go”",
+          "file": "02-the-results/step-64.png",
+          "watched": true
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "02-the-results/step-65.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "02-the-results/step-66.png"
+        },
+        {
+          "action": "0.6 s after click “Let go”",
+          "file": "02-the-results/step-67.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Let go”",
+          "file": "02-the-results/step-68.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Let go”",
+          "file": "02-the-results/step-69.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Let go”",
+          "file": "02-the-results/step-70.png",
+          "watched": true
+        },
+        {
+          "action": "type “g” into “Keys to hold, such as ctrl+v”",
+          "file": "02-the-results/step-71.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-the-results/step-72.png"
+        },
+        {
+          "action": "0.5 s after click “Tap”",
+          "file": "02-the-results/step-73.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Tap”",
+          "file": "02-the-results/step-74.png",
+          "watched": true
+        },
+        {
+          "action": "type “r” into “Keys to hold, such as ctrl+v”",
+          "file": "02-the-results/step-75.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-the-results/step-76.png"
+        },
+        {
+          "action": "0.5 s after click “Tap”",
+          "file": "02-the-results/step-77.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Tap”",
+          "file": "02-the-results/step-78.png",
           "watched": true
         }
       ]
@@ -463,20 +478,18 @@
       "file": "03-nothing-matches/final.png",
       "doc": "03-nothing-matches/README.md",
       "ok": true,
-      "why": "With the query \"z\", the history pane shows \"No matches\" and \"Nothing you copied contains “z”.\" in place of the list; the \"History\" heading and the \"1 item\" count are gone. The \"Actions\" heading (\"→ to choose\") stays in the right pane, and the picker keeps its width (same left and right edges as when it listed the one item). Above \"Actions\" the preview is an empty card with grey shading at its bottom and a small text icon in its lower left.",
+      "why": "With the query \"z\", the history pane shows \"No matches\" in bold and \"Nothing you copied contains “z”.\" in place of the list. There is no \"History\" heading and no count. The actions pane with \"Actions\" (→ to choose) keeps its place on the right, so the picker stays full width. Above \"Actions\" the preview is an empty card with grey shading at its bottom and a small text icon.",
       "data": [
-        "typed “Grocery list: apples, bread” into “Text”",
-        "typed “ctrl” into “Keys to hold, such as ctrl+v”",
-        "typed “v” into “Keys to hold, such as ctrl+v”",
-        "typed “s” into “Keys to hold, such as ctrl+v”",
-        "typed “zzqx” into “Text field of Shapeshifter”",
-        "typed “z” into “Keys to hold, such as ctrl+v”",
+        "typed “Hello from the clipboard” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "one copied text, \"Grocery list: apples, bread\", in the history"
+        "typed “s” into “Keys to hold, such as ctrl+v”",
+        "typed “zqxjk” into “Text field of Shapeshifter”",
+        "typed “z” into “Keys to hold, such as ctrl+v”",
+        "one copied text, \"Hello from the clipboard\", in the history"
       ],
       "steps": [
         {
-          "action": "type “Grocery list: apples, bread” into “Text”",
+          "action": "type “Hello from the clipboard” into “Text”",
           "file": "03-nothing-matches/step-01.png"
         },
         {
@@ -484,215 +497,60 @@
           "file": "03-nothing-matches/step-02.png"
         },
         {
-          "action": "click “Text field of Avalonia Application”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "03-nothing-matches/step-03.png"
         },
         {
-          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Hold down”",
           "file": "03-nothing-matches/step-04.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "type “s” into “Keys to hold, such as ctrl+v”",
           "file": "03-nothing-matches/step-05.png"
         },
         {
-          "action": "type “v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Tap”",
           "file": "03-nothing-matches/step-06.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "type “zqxjk” into “Text field of Shapeshifter”",
           "file": "03-nothing-matches/step-07.png"
         },
         {
-          "action": "0.5 s after click “Tap”",
-          "file": "03-nothing-matches/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Tap”",
-          "file": "03-nothing-matches/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Tap”",
-          "file": "03-nothing-matches/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "click “Tap”",
-          "file": "03-nothing-matches/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "0.5 s after click “Tap”",
-          "file": "03-nothing-matches/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Tap”",
-          "file": "03-nothing-matches/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Tap”",
-          "file": "03-nothing-matches/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "click “Hold down”",
-          "file": "03-nothing-matches/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "0.5 s after click “Hold down”",
-          "file": "03-nothing-matches/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Hold down”",
-          "file": "03-nothing-matches/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Hold down”",
-          "file": "03-nothing-matches/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "type “s” into “Keys to hold, such as ctrl+v”",
-          "file": "03-nothing-matches/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "click “Tap”",
-          "file": "03-nothing-matches/step-20.png"
-        },
-        {
-          "action": "0.6 s after click “Tap”",
-          "file": "03-nothing-matches/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Tap”",
-          "file": "03-nothing-matches/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Tap”",
-          "file": "03-nothing-matches/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Tap”",
-          "file": "03-nothing-matches/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "type “zzqx” into “Text field of Shapeshifter”",
-          "file": "03-nothing-matches/step-25.png"
-        },
-        {
-          "action": "0.5 s after type “zzqx” into “Text field of Shapeshifter”",
-          "file": "03-nothing-matches/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after type “zzqx” into “Text field of Shapeshifter”",
-          "file": "03-nothing-matches/step-27.png",
-          "watched": true
-        },
-        {
           "action": "type “z” into “Keys to hold, such as ctrl+v”",
-          "file": "03-nothing-matches/step-28.png",
-          "watched": true
+          "file": "03-nothing-matches/step-08.png"
         },
         {
           "action": "click “Tap”",
-          "file": "03-nothing-matches/step-29.png"
-        },
-        {
-          "action": "0.5 s after click “Tap”",
-          "file": "03-nothing-matches/step-30.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Tap”",
-          "file": "03-nothing-matches/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Tap”",
-          "file": "03-nothing-matches/step-32.png",
-          "watched": true
+          "file": "03-nothing-matches/step-09.png"
         },
         {
           "action": "click “Let go”",
-          "file": "03-nothing-matches/step-33.png"
+          "file": "03-nothing-matches/step-10.png"
         },
         {
           "action": "click “Tap”",
-          "file": "03-nothing-matches/step-34.png"
+          "file": "03-nothing-matches/step-11.png"
         },
         {
-          "action": "0.5 s after click “Tap”",
-          "file": "03-nothing-matches/step-35.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Tap”",
-          "file": "03-nothing-matches/step-36.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Tap”",
-          "file": "03-nothing-matches/step-37.png",
-          "watched": true
+          "action": "click “Let go”",
+          "file": "03-nothing-matches/step-12.png"
         },
         {
           "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "03-nothing-matches/step-38.png"
+          "file": "03-nothing-matches/step-13.png"
         },
         {
           "action": "click “Let go”",
-          "file": "03-nothing-matches/step-39.png"
-        },
-        {
-          "action": "0.6 s after click “Let go”",
-          "file": "03-nothing-matches/step-40.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Let go”",
-          "file": "03-nothing-matches/step-41.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Let go”",
-          "file": "03-nothing-matches/step-42.png",
-          "watched": true
+          "file": "03-nothing-matches/step-14.png"
         },
         {
           "action": "type “z” into “Keys to hold, such as ctrl+v”",
-          "file": "03-nothing-matches/step-43.png"
+          "file": "03-nothing-matches/step-15.png"
         },
         {
           "action": "click “Tap”",
-          "file": "03-nothing-matches/step-44.png"
-        },
-        {
-          "action": "0.6 s after click “Tap”",
-          "file": "03-nothing-matches/step-45.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Tap”",
-          "file": "03-nothing-matches/step-46.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Tap”",
-          "file": "03-nothing-matches/step-47.png",
-          "watched": true
+          "file": "03-nothing-matches/step-16.png"
         }
       ]
     }

@@ -1,6 +1,6 @@
 # PasteActions · Paste as plain text leaves the formatting out
 
-✅ **Holds.** After choosing "Paste as plain text" and letting go of Ctrl, the text box reads "styled". Reading the clipboard shows only the formats TARGETS, MULTIPLE, UTF16_STRING, UTF8_STRING, text/plain, text/plain;charset=utf-8 and STRING, with the text "styled". There is no text/html, so it is only the plain text "styled".
+✅ **Holds.** After choosing "Paste as plain text" and letting go of Ctrl, the text box shows "styled". Reading the clipboard gives only plain-text formats (UTF16_STRING, UTF8_STRING, text/plain, text/plain;charset=utf-8, STRING) with the text "styled". It has no text/html, so the formatting was left out.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -21,7 +21,7 @@ And the clipboard holds only the plain text "styled"
 - typed “&lt;b&gt;styled&lt;/b&gt;” into “HTML”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - chose “Read the clipboard” in “Tool to run”
-- "styled" copied as text plus the HTML "&lt;b&gt;styled&lt;/b&gt;"
+- "styled" copied as text plus the HTML &lt;b&gt;styled&lt;/b&gt;
 
 **Steps** (16)
 
@@ -54,26 +54,26 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. 👁 watched, 1.5 s after click “Hold down”<br>
    <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.5 s after click “Hold down”">
 
-10. 👁 watched, 2.1 s after click “Hold down”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.1 s after click “Hold down”">
+10. 👁 watched, click “Paste as plain text”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, click “Paste as plain text”">
 
 11. after: click “Hold down”<br>
    <img src="step-11.png" width="512" alt="step 11: after: click “Hold down”">
 
-12. after: press ArrowRight on “Release to paste”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: press ArrowRight on “Release to paste”">
+12. 👁 watched, 0.5 s after click “Let go”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 0.5 s after click “Let go”">
 
-13. after: press ArrowDown on “Text field of Avalonia Application”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: press ArrowDown on “Text field of Avalonia Application”">
+13. 👁 watched, 1 s after click “Let go”<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1 s after click “Let go”">
 
-14. after: press ArrowDown on “Text field of Avalonia Application”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: press ArrowDown on “Text field of Avalonia Application”">
+14. 👁 watched, 1.5 s after click “Let go”<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.5 s after click “Let go”">
 
-15. after: click “Let go”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: click “Let go”">
+15. 👁 watched, choose “Read the clipboard” in “Tool to run”<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, choose “Read the clipboard” in “Tool to run”">
 
-16. after: choose “Read the clipboard” in “Tool to run”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: choose “Read the clipboard” in “Tool to run”">
+16. after: click “Let go”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click “Let go”">
 
 **The screen it ended on**, after: click “Run tool”
 

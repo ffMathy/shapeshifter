@@ -1,6 +1,6 @@
 # PickFromHistory · the pasted item moves to the top
 
-✅ **Holds.** "older" and then "newer" were copied. Picking "older" from the history (hold Ctrl+V, let go of V, Down, let go of Ctrl) pasted "older" into the field. A quick Ctrl+V tap afterwards turned the field into "olderolder": "older" was pasted again, not "newer".
+✅ **Holds.** After "older" was picked from the history and pasted, the editor read "older". A quick Ctrl+V tap then made it read "olderolder", so the quick paste pasted "older" again, as the scenario says.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,14 +18,14 @@ Then "older" is pasted again
 
 - typed “older” into “Text”
 - typed “newer” into “Text”
+- chose “Click the text editor's text box” in “Tool to run”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “v” into “Keys to hold, such as ctrl+v”
-- typed “down” into “Keys to hold, such as ctrl+v”
 - typed “ctrl” into “Keys to hold, such as ctrl+v”
-- copied "older" then "newer" with the desktop Copy text tool
-- picked "older" from the paste history into the target window's text field
+- copied "older" and then "newer" with the Copy text tool
+- picked "older" from the history (held Ctrl+V, let go of V, tapped V, let go of Ctrl) and pasted it into the text editor
 
-**Steps** (22)
+**Steps** (19)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -44,56 +44,47 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click “Run tool”<br>
    <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. after: click “Text field of Avalonia Application”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click “Text field of Avalonia Application”">
+6. after: choose “Click the text editor's text box” in “Tool to run”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: choose “Click the text editor's text box” in “Tool to run”">
 
-7. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+7. after: click “Run tool”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. 👁 watched, 0.5 s after click “Hold down”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 0.5 s after click “Hold down”">
+8. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-9. 👁 watched, 1 s after click “Hold down”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1 s after click “Hold down”">
+9. 👁 watched, 0.5 s after click “Hold down”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.5 s after click “Hold down”">
 
-10. 👁 watched, 1.6 s after click “Hold down”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.6 s after click “Hold down”">
+10. 👁 watched, 1 s after click “Hold down”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1 s after click “Hold down”">
 
-11. after: click “Hold down”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click “Hold down”">
+11. 👁 watched, 1.6 s after click “Hold down”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.6 s after click “Hold down”">
 
-12. after: type “v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: type “v” into “Keys to hold, such as ctrl+v”">
+12. 👁 watched, 2 s after click “Hold down”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2 s after click “Hold down”">
 
-13. after: click “Let go”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click “Let go”">
+13. after: click “Hold down”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click “Hold down”">
 
-14. after: type “down” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: type “down” into “Keys to hold, such as ctrl+v”">
+14. after: type “v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: type “v” into “Keys to hold, such as ctrl+v”">
 
-15. after: click “Tap”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: click “Tap”">
+15. after: click “Let go”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click “Let go”">
 
-16. after: type “ctrl” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: type “ctrl” into “Keys to hold, such as ctrl+v”">
+16. after: click “Tap”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click “Tap”">
 
-17. after: click “Let go”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: click “Let go”">
+17. after: type “ctrl” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-17.png" width="512" alt="step 17: after: type “ctrl” into “Keys to hold, such as ctrl+v”">
 
-18. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-18.png" width="512" alt="step 18: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+18. after: click “Let go”<br>
+   <img src="step-18.png" width="512" alt="step 18: after: click “Let go”">
 
-19. 👁 watched, 0.5 s after click “Tap”<br>
-   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 0.5 s after click “Tap”">
-
-20. 👁 watched, 1 s after click “Tap”<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 1 s after click “Tap”">
-
-21. 👁 watched, 1.5 s after click “Tap”<br>
-   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 1.5 s after click “Tap”">
-
-22. 👁 watched, 2 s after click “Tap”<br>
-   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 2 s after click “Tap”">
+19. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-19.png" width="512" alt="step 19: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
 **The screen it ended on**, after: click “Tap”
 

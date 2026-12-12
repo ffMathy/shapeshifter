@@ -7,13 +7,13 @@
       "file": "01-the-parts-of-the-picker/final.png",
       "doc": "01-the-parts-of-the-picker/README.md",
       "ok": true,
-      "why": "With ctrl+v held, the picker's header says \"Shapeshifter\". The list is titled \"History\" with \"3 items\" beside it. The row \"dotnet run --project src/App\" is highlighted at the top. The preview shows the same text (28 characters), and Paste, Paste as file, Upload and paste link, Search the web and Pin to clipboard are listed under \"Actions\". The footer shows the key hints Ctrl Release to paste, Space Keep open, V/↑↓ Move, 1–9 Jump, ←→ Actions, S Search, Del Remove, Esc Cancel.",
+      "why": "While Ctrl+V is held the picker's header says \"Shapeshifter\". The history is titled \"History\" with \"3 items\" beside it. The top row \"dotnet run --project src/App\" is marked as chosen (highlighted with a blue outline). The preview card shows \"dotnet run --project src/App\" (28 characters), and the actions are listed under the \"Actions\" heading: Paste, Paste as file, Upload and paste link, Search the web, Pin to clipboard. The footer shows the key hints: Ctrl Release to paste, Space Keep open, V/↑↓ Move, 1–9 Jump, ←→ Actions, S Search, Del Remove, Esc Cancel.",
       "data": [
         "typed “alpha” into “Text”",
         "typed “bravo” into “Text”",
         "typed “dotnet run --project src/App” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "copied \"alpha\", then \"bravo\", then \"dotnet run --project src/App\" with the Copy text tool"
+        "copied \"alpha\", then \"bravo\", then \"dotnet run --project src/App\" with the Copy text desktop tool"
       ],
       "steps": [
         {
@@ -49,18 +49,33 @@
           "file": "01-the-parts-of-the-picker/step-08.png"
         },
         {
-          "action": "1.1 s after click “Hold down”",
+          "action": "0.5 s after click “Hold down”",
           "file": "01-the-parts-of-the-picker/step-09.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Hold down”",
+          "action": "1.1 s after click “Hold down”",
           "file": "01-the-parts-of-the-picker/step-10.png",
           "watched": true
         },
         {
-          "action": "3 s after click “Hold down”",
+          "action": "1.5 s after click “Hold down”",
           "file": "01-the-parts-of-the-picker/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "01-the-parts-of-the-picker/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Hold down”",
+          "file": "01-the-parts-of-the-picker/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Hold down”",
+          "file": "01-the-parts-of-the-picker/step-14.png",
           "watched": true
         }
       ]
@@ -71,11 +86,11 @@
       "file": "02-one-item-is-counted-as-such/final.png",
       "doc": "02-one-item-is-counted-as-such/README.md",
       "ok": true,
-      "why": "After holding Ctrl+V the Shapeshifter picker opened. Its history lists one row, \"solo\", and the count beside \"History\" says \"1 item\".",
+      "why": "After copying only \"solo\" and holding Ctrl+V, the picker appeared. Its history lists the single row \"solo\", and the count beside \"History\" reads \"1 item\", as the scenario requires.",
       "data": [
         "typed “solo” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "the text \"solo\" copied once, the only item in the history"
+        "one clipboard item, the text \"solo\", copied from the Shapeshifter E2E Target window"
       ],
       "steps": [
         {
@@ -95,7 +110,7 @@
           "file": "02-one-item-is-counted-as-such/step-04.png"
         },
         {
-          "action": "0.6 s after click “Hold down”",
+          "action": "0.5 s after click “Hold down”",
           "file": "02-one-item-is-counted-as-such/step-05.png",
           "watched": true
         },
@@ -105,22 +120,22 @@
           "watched": true
         },
         {
-          "action": "1.6 s after click “Hold down”",
+          "action": "1.5 s after click “Hold down”",
           "file": "02-one-item-is-counted-as-such/step-07.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click “Hold down”",
+          "action": "2 s after click “Hold down”",
           "file": "02-one-item-is-counted-as-such/step-08.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click “Hold down”",
+          "action": "2.5 s after click “Hold down”",
           "file": "02-one-item-is-counted-as-such/step-09.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click “Hold down”",
+          "action": "3 s after click “Hold down”",
           "file": "02-one-item-is-counted-as-such/step-10.png",
           "watched": true
         }
@@ -132,24 +147,23 @@
       "file": "03-a-long-history-scrolls/final.png",
       "doc": "03-a-long-history-scrolls/README.md",
       "ok": true,
-      "why": "With the picker open on an 800 px high screen, the history showed seven whole rows (eight … two) and the count said \"8 items\". After moving the choice to the eighth item (tapping 8 while Ctrl+V was held), the list scrolled: it now shows seven … one, with \"one\" highlighted at the bottom. The preview shows \"one\" in full.",
+      "why": "After holding Ctrl+V on a 1280x800 screen, the picker showed seven whole rows (item8 to item2) and the count \"8 items\". After jumping to the eighth row with 8, the list scrolled: item8 left the top, item7 to item1 show, and item1 is chosen and fully visible at the bottom, with its preview showing \"item1\".",
       "data": [
         "chose “Set the screen size” in “Tool to run”",
         "typed “1280” into “Width in pixels, such as 1000”",
         "typed “800” into “Height in pixels, such as 1000”",
         "chose “Copy text” in “Tool to run”",
-        "typed “one” into “Text”",
-        "typed “two” into “Text”",
-        "typed “three” into “Text”",
-        "typed “four” into “Text”",
-        "typed “five” into “Text”",
-        "typed “six” into “Text”",
-        "typed “seven” into “Text”",
-        "typed “eight” into “Text”",
+        "typed “item1” into “Text”",
+        "typed “item2” into “Text”",
+        "typed “item3” into “Text”",
+        "typed “item4” into “Text”",
+        "typed “item5” into “Text”",
+        "typed “item6” into “Text”",
+        "typed “item7” into “Text”",
+        "typed “item8” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “8” into “Keys to hold, such as ctrl+v”",
-        "eight texts copied in order: one, two, three, four, five, six, seven, eight",
-        "screen size set to 1280x800"
+        "eight copied texts, \"item1\" to \"item8\", in that order, on a screen set to 1280x800"
       ],
       "steps": [
         {
@@ -177,7 +191,7 @@
           "file": "03-a-long-history-scrolls/step-06.png"
         },
         {
-          "action": "type “one” into “Text”",
+          "action": "type “item1” into “Text”",
           "file": "03-a-long-history-scrolls/step-07.png"
         },
         {
@@ -185,7 +199,7 @@
           "file": "03-a-long-history-scrolls/step-08.png"
         },
         {
-          "action": "type “two” into “Text”",
+          "action": "type “item2” into “Text”",
           "file": "03-a-long-history-scrolls/step-09.png"
         },
         {
@@ -193,7 +207,7 @@
           "file": "03-a-long-history-scrolls/step-10.png"
         },
         {
-          "action": "type “three” into “Text”",
+          "action": "type “item3” into “Text”",
           "file": "03-a-long-history-scrolls/step-11.png"
         },
         {
@@ -201,7 +215,7 @@
           "file": "03-a-long-history-scrolls/step-12.png"
         },
         {
-          "action": "type “four” into “Text”",
+          "action": "type “item4” into “Text”",
           "file": "03-a-long-history-scrolls/step-13.png"
         },
         {
@@ -209,7 +223,7 @@
           "file": "03-a-long-history-scrolls/step-14.png"
         },
         {
-          "action": "type “five” into “Text”",
+          "action": "type “item5” into “Text”",
           "file": "03-a-long-history-scrolls/step-15.png"
         },
         {
@@ -217,15 +231,15 @@
           "file": "03-a-long-history-scrolls/step-16.png"
         },
         {
-          "action": "type “six” into “Text”",
+          "action": "type “item6” into “Text”",
           "file": "03-a-long-history-scrolls/step-17.png"
         },
         {
-          "action": "type “seven” into “Text”",
+          "action": "click “Run tool”",
           "file": "03-a-long-history-scrolls/step-18.png"
         },
         {
-          "action": "type “six” into “Text”",
+          "action": "type “item7” into “Text”",
           "file": "03-a-long-history-scrolls/step-19.png"
         },
         {
@@ -233,7 +247,7 @@
           "file": "03-a-long-history-scrolls/step-20.png"
         },
         {
-          "action": "type “seven” into “Text”",
+          "action": "type “item8” into “Text”",
           "file": "03-a-long-history-scrolls/step-21.png"
         },
         {
@@ -241,23 +255,25 @@
           "file": "03-a-long-history-scrolls/step-22.png"
         },
         {
-          "action": "type “eight” into “Text”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "03-a-long-history-scrolls/step-23.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "click “Hold down”",
           "file": "03-a-long-history-scrolls/step-24.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "03-a-long-history-scrolls/step-25.png"
-        },
-        {
-          "action": "click “Hold down”",
-          "file": "03-a-long-history-scrolls/step-26.png"
+          "action": "0.5 s after click “Hold down”",
+          "file": "03-a-long-history-scrolls/step-25.png",
+          "watched": true
         },
         {
           "action": "1 s after click “Hold down”",
+          "file": "03-a-long-history-scrolls/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
           "file": "03-a-long-history-scrolls/step-27.png",
           "watched": true
         },
@@ -267,31 +283,41 @@
           "watched": true
         },
         {
-          "action": "3.1 s after click “Hold down”",
+          "action": "2.5 s after click “Hold down”",
           "file": "03-a-long-history-scrolls/step-29.png",
           "watched": true
         },
         {
-          "action": "type “8” into “Keys to hold, such as ctrl+v”",
-          "file": "03-a-long-history-scrolls/step-30.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "03-a-long-history-scrolls/step-31.png"
-        },
-        {
-          "action": "0.5 s after click “Tap”",
-          "file": "03-a-long-history-scrolls/step-32.png",
+          "action": "3 s after click “Hold down”",
+          "file": "03-a-long-history-scrolls/step-30.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click “Tap”",
+          "action": "type “8” into “Keys to hold, such as ctrl+v”",
+          "file": "03-a-long-history-scrolls/step-31.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "03-a-long-history-scrolls/step-32.png"
+        },
+        {
+          "action": "0.6 s after click “Tap”",
           "file": "03-a-long-history-scrolls/step-33.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Tap”",
+          "action": "1 s after click “Tap”",
           "file": "03-a-long-history-scrolls/step-34.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Tap”",
+          "file": "03-a-long-history-scrolls/step-35.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Tap”",
+          "file": "03-a-long-history-scrolls/step-36.png",
           "watched": true
         }
       ]
