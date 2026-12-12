@@ -1,7 +1,7 @@
 # Mica Sheets, the Windows look
 
 ```ail
-node MicaSheets : view   level: experience
+node MicaSheets : view   level: 2-experience   @existing
   why   On Windows 11 the picker should read as one of the shell's own flyouts,
         like the emoji panel or Win+V's clipboard history, in light and dark
         (commits "Give Windows the Mica Sheets look", PR #625).   <- Looks

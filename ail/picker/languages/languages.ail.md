@@ -1,7 +1,7 @@
 # Languages
 
 ```ail
-node Languages : flow   level: experience
+node Languages : flow   level: 2-experience
   why   People should be able to use Shapeshifter in their own language; a
         French translation was the first offer of help (#49), and it now speaks
         the 20 most spoken languages and Danish (PR #633).   <- Picker

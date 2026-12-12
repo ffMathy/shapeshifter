@@ -3,19 +3,331 @@
   "shots": [
     {
       "test": "while Ctrl is held",
-      "file": "01-while-ctrl-is-held.png"
+      "dir": "01-while-ctrl-is-held",
+      "file": "01-while-ctrl-is-held/final.png",
+      "doc": "01-while-ctrl-is-held/README.md",
+      "ok": true,
+      "why": "With Ctrl+V held (status \"Held: ctrl+v\"), the picker is open and its footer reads, in order: \"Ctrl\" \"Release to paste\", \"Space\" \"Keep open\", \"V\" \"↑↓\" \"Move\", \"1–9\" \"Jump\", \"←→\" \"Actions\", \"S\" \"Search\", \"Del\" \"Remove\", \"Esc\" \"Cancel\". This is exactly what the scenario lists.",
+      "data": [
+        "typed “Hello from the test” into “Text”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "copied the text \"Hello from the test\" with the Copy text tool"
+      ],
+      "steps": [
+        {
+          "action": "type “Hello from the test” into “Text”",
+          "file": "01-while-ctrl-is-held/step-01.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-while-ctrl-is-held/step-02.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "01-while-ctrl-is-held/step-03.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "01-while-ctrl-is-held/step-04.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "01-while-ctrl-is-held/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "01-while-ctrl-is-held/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "01-while-ctrl-is-held/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "01-while-ctrl-is-held/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Hold down”",
+          "file": "01-while-ctrl-is-held/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Hold down”",
+          "file": "01-while-ctrl-is-held/step-10.png",
+          "watched": true
+        }
+      ]
     },
     {
       "test": "while it is kept open",
-      "file": "02-while-it-is-kept-open.png"
+      "dir": "02-while-it-is-kept-open",
+      "file": "02-while-it-is-kept-open/final.png",
+      "doc": "02-while-it-is-kept-open/README.md",
+      "ok": true,
+      "why": "After tapping Space, the picker's footer reads \"Enter\" \"Paste\", \"V\" \"↑↓\" \"Move\", \"1–9\" \"Jump\", \"←→\" \"Actions\", \"S\" \"Search\", \"Del\" \"Remove\", \"Esc\" \"Close\". That is exactly the kept-open hints, in that order.",
+      "data": [
+        "typed “Hello from the clipboard” into “Text”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “space” into “Keys to hold, such as ctrl+v”",
+        "copied the text \"Hello from the clipboard\" into the clipboard history, then held Ctrl+V until the picker appeared"
+      ],
+      "steps": [
+        {
+          "action": "type “Hello from the clipboard” into “Text”",
+          "file": "02-while-it-is-kept-open/step-01.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-while-it-is-kept-open/step-02.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "02-while-it-is-kept-open/step-03.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "02-while-it-is-kept-open/step-04.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "02-while-it-is-kept-open/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "02-while-it-is-kept-open/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "02-while-it-is-kept-open/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "type “space” into “Keys to hold, such as ctrl+v”",
+          "file": "02-while-it-is-kept-open/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-while-it-is-kept-open/step-09.png"
+        },
+        {
+          "action": "0.5 s after click “Tap”",
+          "file": "02-while-it-is-kept-open/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Tap”",
+          "file": "02-while-it-is-kept-open/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Tap”",
+          "file": "02-while-it-is-kept-open/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Tap”",
+          "file": "02-while-it-is-kept-open/step-13.png",
+          "watched": true
+        }
+      ]
     },
     {
       "test": "while searching",
-      "file": "03-while-searching.png"
+      "dir": "03-while-searching",
+      "file": "03-while-searching/final.png",
+      "doc": "03-while-searching/README.md",
+      "ok": true,
+      "why": "After tapping S with the picker open, the search box has the caret. The footer shows the key caps and labels \"Enter\" \"Paste\", \"↑↓\" \"Move\", \"←→\" \"Actions\", \"Esc\" \"Cancel\", in that order and nothing else.",
+      "data": [
+        "typed “Hello search” into “Text”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “s” into “Keys to hold, such as ctrl+v”",
+        "a copied text \"Hello search\" in the history, with the picker opened by holding Ctrl+V"
+      ],
+      "steps": [
+        {
+          "action": "type “Hello search” into “Text”",
+          "file": "03-while-searching/step-01.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-while-searching/step-02.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "03-while-searching/step-03.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "03-while-searching/step-04.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "03-while-searching/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "03-while-searching/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "03-while-searching/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "type “s” into “Keys to hold, such as ctrl+v”",
+          "file": "03-while-searching/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "click “Tap”",
+          "file": "03-while-searching/step-09.png"
+        },
+        {
+          "action": "0.5 s after click “Tap”",
+          "file": "03-while-searching/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Tap”",
+          "file": "03-while-searching/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Tap”",
+          "file": "03-while-searching/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Tap”",
+          "file": "03-while-searching/step-13.png",
+          "watched": true
+        }
+      ]
     },
     {
       "test": "the Mac look",
-      "file": "04-the-mac-look.png"
+      "dir": "04-the-mac-look",
+      "file": "04-the-mac-look/final.png",
+      "doc": "04-the-mac-look/README.md",
+      "ok": true,
+      "why": "With the Mac look and the paste shortcut on Cmd, holding Ctrl+V opened the picker. Its footer's first key cap was \"⌘\" and its header said \"Release ⌘ to paste\" (seen on the screens watched after Hold down). After tapping Space to keep it open, the header now says \"Press Enter to paste\" and the footer starts with \"Enter\" \"Paste\".",
+      "data": [
+        "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+        "typed “macos” into “Look: linux, windows or macos (empty: l…”",
+        "typed “cmd” into “Paste shortcut shown as: ctrl or cmd (e…”",
+        "chose “Copy text” in “Tool to run”",
+        "typed “Hello from the Mac look” into “Text”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “space” into “Keys to hold, such as ctrl+v”",
+        "Shapeshifter restarted with the macos look and the paste shortcut shown as cmd",
+        "the text \"Hello from the Mac look\" copied from the Shapeshifter E2E Target window"
+      ],
+      "steps": [
+        {
+          "action": "choose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+          "file": "04-the-mac-look/step-01.png"
+        },
+        {
+          "action": "type “macos” into “Look: linux, windows or macos (empty: l…”",
+          "file": "04-the-mac-look/step-02.png"
+        },
+        {
+          "action": "type “cmd” into “Paste shortcut shown as: ctrl or cmd (e…”",
+          "file": "04-the-mac-look/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-the-mac-look/step-04.png"
+        },
+        {
+          "action": "choose “Copy text” in “Tool to run”",
+          "file": "04-the-mac-look/step-05.png"
+        },
+        {
+          "action": "type “Hello from the Mac look” into “Text”",
+          "file": "04-the-mac-look/step-06.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-the-mac-look/step-07.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "04-the-mac-look/step-08.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "04-the-mac-look/step-09.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "04-the-mac-look/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "04-the-mac-look/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "04-the-mac-look/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "04-the-mac-look/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Hold down”",
+          "file": "04-the-mac-look/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Hold down”",
+          "file": "04-the-mac-look/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "type “space” into “Keys to hold, such as ctrl+v”",
+          "file": "04-the-mac-look/step-16.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-the-mac-look/step-17.png"
+        },
+        {
+          "action": "0.5 s after click “Tap”",
+          "file": "04-the-mac-look/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Tap”",
+          "file": "04-the-mac-look/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Tap”",
+          "file": "04-the-mac-look/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Tap”",
+          "file": "04-the-mac-look/step-21.png",
+          "watched": true
+        }
+      ]
     }
   ]
 }

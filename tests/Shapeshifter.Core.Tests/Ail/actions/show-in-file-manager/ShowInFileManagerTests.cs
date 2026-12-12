@@ -1,6 +1,5 @@
-// ail-derived-from: ShowInFileManager@1462a6a69280de42
+// ail-derived-from: ShowInFileManager@8ff22676c8d200e9
 using System.Globalization;
-using Shapeshifter.Core.Ail;
 using Shapeshifter.Core.Clipboard;
 using Shapeshifter.Core.Tests.Actions;
 using Xunit;
@@ -10,68 +9,41 @@ namespace Shapeshifter.Core.Ail.Tests;
 /// <summary>Derived checks for the ShowInFileManager node's examples.</summary>
 public sealed class ShowInFileManagerTests
 {
-    /// <summary>Checks that an existing file can be shown in the file manager.</summary>
     [Fact(DisplayName = "example 1: CanExecute(files [an existing file]) => true")]
-    public void Example1CanExecuteExistingFile()
+    public void Example1()
     {
-        var directory = Directory.CreateTempSubdirectory();
-        try
-        {
-            var file = Path.Combine(directory.FullName, "a.txt");
-            File.WriteAllText(file, "a");
-            using var harness = new ActionTestHarness();
-            var item = harness.AddToHistory(new ClipboardSnapshot { Files = [file] });
+        using var temp = new TempDirectory();
+        var file = temp.CreateFile("a.txt");
+        using var harness = new ActionTestHarness();
+        var item = harness.AddToHistory(new ClipboardSnapshot { Files = [file] });
 
-            Assert.True(new ShowInFileManagerAction().CanExecute(item));
-        }
-        finally
-        {
-            directory.Delete(recursive: true);
-        }
+        Assert.True(new ShowInFileManagerAction().CanExecute(item));
     }
 
-    /// <summary>Checks that an existing folder can be shown in the file manager.</summary>
     [Fact(DisplayName = "example 2: CanExecute(files [an existing folder]) => true")]
-    public void Example2CanExecuteExistingFolder()
+    public void Example2()
     {
-        var directory = Directory.CreateTempSubdirectory();
-        try
-        {
-            var folder = Path.Combine(directory.FullName, "folder");
-            Directory.CreateDirectory(folder);
-            using var harness = new ActionTestHarness();
-            var item = harness.AddToHistory(new ClipboardSnapshot { Files = [folder] });
+        using var temp = new TempDirectory();
+        var folder = temp.CreateFolder("photos");
+        using var harness = new ActionTestHarness();
+        var item = harness.AddToHistory(new ClipboardSnapshot { Files = [folder] });
 
-            Assert.True(new ShowInFileManagerAction().CanExecute(item));
-        }
-        finally
-        {
-            directory.Delete(recursive: true);
-        }
+        Assert.True(new ShowInFileManagerAction().CanExecute(item));
     }
 
-    /// <summary>Checks that a path naming nothing cannot be shown.</summary>
     [Fact(DisplayName = "example 3: CanExecute(files [the path of nothing]) => false; it was moved or deleted since it was copied")]
-    public void Example3CanExecuteMissingPath()
+    public void Example3()
     {
-        var directory = Directory.CreateTempSubdirectory();
-        try
-        {
-            var missing = Path.Combine(directory.FullName, "missing.txt");
-            using var harness = new ActionTestHarness();
-            var item = harness.AddToHistory(new ClipboardSnapshot { Files = [missing] });
+        using var temp = new TempDirectory();
+        var missing = Path.Combine(temp.Path, "gone.txt");
+        using var harness = new ActionTestHarness();
+        var item = harness.AddToHistory(new ClipboardSnapshot { Files = [missing] });
 
-            Assert.False(new ShowInFileManagerAction().CanExecute(item));
-        }
-        finally
-        {
-            directory.Delete(recursive: true);
-        }
+        Assert.False(new ShowInFileManagerAction().CanExecute(item));
     }
 
-    /// <summary>Checks that a network path is never shown.</summary>
     [Fact(DisplayName = "example 4: CanExecute(files [\"\\\\\\\\server\\\\share\\\\a.txt\"]) => false")]
-    public void Example4CanExecuteNetworkPath()
+    public void Example4()
     {
         using var harness = new ActionTestHarness();
         var item = harness.AddToHistory(new ClipboardSnapshot { Files = [@"\\server\share\a.txt"] });
@@ -79,9 +51,8 @@ public sealed class ShowInFileManagerTests
         Assert.False(new ShowInFileManagerAction().CanExecute(item));
     }
 
-    /// <summary>Checks that text cannot be shown in the file manager.</summary>
     [Fact(DisplayName = "example 5: CanExecute(text \"hello\") => false")]
-    public void Example5CanExecuteText()
+    public void Example5()
     {
         using var harness = new ActionTestHarness();
         var item = harness.AddToHistory(new ClipboardSnapshot { Text = "hello" });
@@ -89,59 +60,75 @@ public sealed class ShowInFileManagerTests
         Assert.False(new ShowInFileManagerAction().CanExecute(item));
     }
 
-    /// <summary>Checks the description for several files.</summary>
     [Fact(DisplayName = "example 6: GetDescription(files [an existing file, another]) => \"Opens the folder these files are in, with them selected.\"")]
-    public void Example6GetDescriptionSeveralFiles()
+    public void Example6()
     {
-        var previousCulture = CultureInfo.CurrentUICulture;
-        var directory = Directory.CreateTempSubdirectory();
+        using var temp = new TempDirectory();
+        var first = temp.CreateFile("a.txt");
+        var second = temp.CreateFile("b.txt");
+        using var harness = new ActionTestHarness();
+        var item = harness.AddToHistory(new ClipboardSnapshot { Files = [first, second] });
+
+        var previous = CultureInfo.CurrentUICulture;
+        CultureInfo.CurrentUICulture = CultureInfo.InvariantCulture;
         try
         {
-            CultureInfo.CurrentUICulture = CultureInfo.InvariantCulture;
-            var first = Path.Combine(directory.FullName, "a.txt");
-            var second = Path.Combine(directory.FullName, "b.txt");
-            File.WriteAllText(first, "a");
-            File.WriteAllText(second, "b");
-            using var harness = new ActionTestHarness();
-            var item = harness.AddToHistory(new ClipboardSnapshot { Files = [first, second] });
-
             Assert.Equal(
                 "Opens the folder these files are in, with them selected.",
                 new ShowInFileManagerAction().GetDescription(item));
         }
         finally
         {
-            CultureInfo.CurrentUICulture = previousCulture;
-            directory.Delete(recursive: true);
+            CultureInfo.CurrentUICulture = previous;
         }
     }
 
-    /// <summary>Checks that executing reveals the first file and pastes nothing.</summary>
     [Fact(DisplayName = "example 7: ExecuteAsync(files [\"/home/anna/a.txt\", \"/home/anna/b.txt\"], both existing) => the launcher reveals \"/home/anna/a.txt\"; nothing is pasted")]
-    public async Task Example7ExecuteRevealsFirstFile()
+    public async Task Example7()
     {
-        var directory = Directory.CreateTempSubdirectory();
-        try
+        using var temp = new TempDirectory();
+        var first = temp.CreateFile("a.txt");
+        var second = temp.CreateFile("b.txt");
+        using var harness = new ActionTestHarness();
+        var item = harness.AddToHistory(new ClipboardSnapshot { Files = [first, second] });
+
+        await new ShowInFileManagerAction().ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
+
+        var revealed = Assert.Single(harness.Launcher.RevealedPaths);
+        Assert.Equal(first, revealed);
+        Assert.Equal(0, harness.Paste.Calls);
+        Assert.Empty(harness.Backend.Writes);
+    }
+
+    private sealed class TempDirectory : IDisposable
+    {
+        private readonly DirectoryInfo _directory = Directory.CreateTempSubdirectory("shapeshifter-tests-");
+
+        public string Path => _directory.FullName;
+
+        public string CreateFile(string name)
         {
-            var first = Path.Combine(directory.FullName, "a.txt");
-            var second = Path.Combine(directory.FullName, "b.txt");
-            File.WriteAllText(first, "a");
-            File.WriteAllText(second, "b");
-            using var harness = new ActionTestHarness();
-            var item = harness.AddToHistory(new ClipboardSnapshot { Files = [first, second] });
-
-            await new ShowInFileManagerAction().ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
-
-            var revealed = Assert.Single(harness.Launcher.RevealedPaths);
-            Assert.Equal(first, revealed);
-            Assert.Equal(0, harness.Paste.Calls);
-            Assert.Empty(harness.Backend.Writes);
-            var remaining = Assert.Single(harness.History.Items);
-            Assert.Equal(item.Id, remaining.Id);
+            var path = System.IO.Path.Combine(Path, name);
+            File.WriteAllText(path, "content");
+            return path;
         }
-        finally
+
+        public string CreateFolder(string name)
         {
-            directory.Delete(recursive: true);
+            var path = System.IO.Path.Combine(Path, name);
+            Directory.CreateDirectory(path);
+            return path;
+        }
+
+        public void Dispose()
+        {
+            try
+            {
+                _directory.Delete(recursive: true);
+            }
+            catch (IOException)
+            {
+            }
         }
     }
 }

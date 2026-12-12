@@ -7,26 +7,20 @@ using System.Globalization;
 namespace Shapeshifter.Core.Ail;
 
 /// <summary>
-/// The action that uploads an image item to Catbox and pastes a public link to it.
+/// The action that uploads a copied image to Catbox and pastes a public link to it.
 /// </summary>
 public sealed class UploadImageAction : IClipboardAction
 {
-    private readonly ConcurrentDictionary<object, string> links = new();
+    private readonly ConcurrentDictionary<object, string> _links = new();
 
-    /// <summary>
-    /// The action's stable identifier.
-    /// </summary>
+    /// <summary>The action's stable identifier.</summary>
     public string Id => "upload-image";
 
-    /// <summary>
-    /// Where the action is placed among the actions.
-    /// </summary>
+    /// <summary>Where the action appears among the actions.</summary>
     public int Order => 30;
 
-    /// <summary>
-    /// Gets the action's title for the given item.
-    /// </summary>
-    /// <param name="item">The chosen item.</param>
+    /// <summary>Gives the action's title for the given item.</summary>
+    /// <param name="item">The item the action would apply to.</param>
     /// <returns>The localized title.</returns>
     public string GetTitle(ClipboardItem item)
     {
@@ -34,21 +28,17 @@ public sealed class UploadImageAction : IClipboardAction
         return Strings.ActionUploadImage;
     }
 
-    /// <summary>
-    /// Gets the action's description for the given item.
-    /// </summary>
-    /// <param name="item">The chosen item.</param>
-    /// <returns>The localized description naming the upload service.</returns>
+    /// <summary>Gives the action's description for the given item.</summary>
+    /// <param name="item">The item the action would apply to.</param>
+    /// <returns>The localized description, naming the upload service.</returns>
     public string GetDescription(ClipboardItem item)
     {
         ArgumentNullException.ThrowIfNull(item);
         return Localizer.Format(Strings.ActionUploadImageDescription, Catbox.Name);
     }
 
-    /// <summary>
-    /// Tells whether the item is an image that can be uploaded.
-    /// </summary>
-    /// <param name="item">The chosen item.</param>
+    /// <summary>Tells whether the item is an image that can be uploaded.</summary>
+    /// <param name="item">The item to check.</param>
     /// <returns>True when the item is a non-empty image.</returns>
     public bool CanExecute(ClipboardItem item)
     {
@@ -57,7 +47,7 @@ public sealed class UploadImageAction : IClipboardAction
     }
 
     /// <summary>
-    /// Uploads the item's image once, pastes the public link and adds it to the history.
+    /// Uploads the item's image to Catbox once, pastes the link, then adds it to the history.
     /// </summary>
     /// <param name="item">The image item to upload.</param>
     /// <param name="context">The services the action uses.</param>
@@ -68,18 +58,19 @@ public sealed class UploadImageAction : IClipboardAction
         ArgumentNullException.ThrowIfNull(item);
         ArgumentNullException.ThrowIfNull(context);
 
-        if (!links.TryGetValue(item.Id, out var link))
+        if (!_links.TryGetValue(item.Id, out var link))
         {
             var image = item.Snapshot.Image ?? [];
             var time = item.CapturedAt.ToLocalTime().ToString("yyyy-MM-dd HH.mm.ss", CultureInfo.InvariantCulture);
             var fileName = $"Image {time}.{ImageFormat.GetExtension(image)}";
-            link = await Catbox.UploadAsync(context.Http, image, fileName, ImageFormat.GetMediaType(image), cancellationToken).ConfigureAwait(false);
-            links[item.Id] = link;
-            context.Logger.Information("Uploaded an image to {Service}", Catbox.Name);
+            link = await Catbox.UploadAsync(context.Http, image, fileName, ImageFormat.GetMediaType(image), cancellationToken)
+                .ConfigureAwait(false);
+            _links[item.Id] = link;
         }
 
         var snapshot = new ClipboardSnapshot { Text = link };
         await context.WriteAndPasteAsync(snapshot, cancellationToken).ConfigureAwait(false);
         context.History.Add(snapshot);
+        context.Logger.Information("Uploaded an image to {Service}", Catbox.Name);
     }
 }

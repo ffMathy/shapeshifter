@@ -143,6 +143,7 @@ public partial class App : Application
                 PasteDelay = TimeSpan.FromMilliseconds(settings.Current.PasteDelayMilliseconds),
             };
 
+            picker.Chosen += engine.OnPickerChosen;
             settings.Changed += (_, current) =>
             {
                 engine.PasteDelay = TimeSpan.FromMilliseconds(current.PasteDelayMilliseconds);

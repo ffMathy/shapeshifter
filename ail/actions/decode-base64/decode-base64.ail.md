@@ -4,7 +4,7 @@
 It is offered only when the string decodes to readable text.
 
 ```ail
-node DecodeBase64 : fn   level: system
+node DecodeBase64 : fn   level: 3-system
   why   Tokens, configuration values, e-mail headers and API answers often
         carry text as Base64; reading it meant pasting it into a website or a
         terminal first, which also hands it to someone else.   <- Actions

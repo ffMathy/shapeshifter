@@ -4,7 +4,7 @@ The one time Shapeshifter takes the keyboard focus, and how it gives it back
 on each platform, so the paste lands in the window the user came from.
 
 ```ail
-node SearchFocus : fn   level: system
+node SearchFocus : fn   level: 3-system
   why   Typing a query needs the focus in the picker, yet the paste must land in
         the app the user was in; a focus left in the wrong place loses the paste.   <- SearchHistory
   what

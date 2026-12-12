@@ -3,11 +3,153 @@
   "shots": [
     {
       "test": "the Linux picker",
-      "file": "01-the-linux-picker.png"
+      "dir": "01-the-linux-picker",
+      "file": "01-the-linux-picker/final.png",
+      "doc": "01-the-linux-picker/README.md",
+      "ok": true,
+      "why": "While Ctrl+V is held the picker shows: a centred clipboard icon and \"Shapeshifter\" in the header; \"History\" above the history card with \"7 items\" at the card's end; the chosen row \"dotnet run --project src/App\" tinted pale blue and ringed in blue, its tile white with a blue icon; \"Actions\" with \"→ to choose\" heading the actions card; and \"Paste\" in blue with a blue check mark at its end.",
+      "data": [
+        "typed “Hello from Shapeshifter” into “Text”",
+        "typed “Second copied note” into “Text”",
+        "typed “Third copied note” into “Text”",
+        "typed “Fourth copied note” into “Text”",
+        "typed “Fifth copied note” into “Text”",
+        "typed “Sixth copied note” into “Text”",
+        "typed “dotnet run --project src/App” into “Text”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "six copied texts: \"Hello from Shapeshifter\", \"Second copied note\" … \"Sixth copied note\", then \"dotnet run --project src/App\" copied last"
+      ],
+      "steps": [
+        {
+          "action": "type “Hello from Shapeshifter” into “Text”",
+          "file": "01-the-linux-picker/step-01.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-linux-picker/step-02.png"
+        },
+        {
+          "action": "type “Second copied note” into “Text”",
+          "file": "01-the-linux-picker/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-linux-picker/step-04.png"
+        },
+        {
+          "action": "type “Third copied note” into “Text”",
+          "file": "01-the-linux-picker/step-05.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-linux-picker/step-06.png"
+        },
+        {
+          "action": "type “Fourth copied note” into “Text”",
+          "file": "01-the-linux-picker/step-07.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-linux-picker/step-08.png"
+        },
+        {
+          "action": "type “Fifth copied note” into “Text”",
+          "file": "01-the-linux-picker/step-09.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-linux-picker/step-10.png"
+        },
+        {
+          "action": "type “Sixth copied note” into “Text”",
+          "file": "01-the-linux-picker/step-11.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-linux-picker/step-12.png"
+        },
+        {
+          "action": "type “dotnet run --project src/App” into “Text”",
+          "file": "01-the-linux-picker/step-13.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-linux-picker/step-14.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "01-the-linux-picker/step-15.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "01-the-linux-picker/step-16.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "01-the-linux-picker/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "01-the-linux-picker/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "01-the-linux-picker/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "01-the-linux-picker/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after click “Hold down”",
+          "file": "01-the-linux-picker/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Hold down”",
+          "file": "01-the-linux-picker/step-22.png",
+          "watched": true
+        }
+      ]
     },
     {
       "test": "without a compositor",
-      "file": "02-without-a-compositor.png"
+      "dir": "02-without-a-compositor",
+      "file": "02-without-a-compositor/final.png",
+      "doc": "02-without-a-compositor/README.md",
+      "ok": true,
+      "why": "With Ctrl+V held, the Shapeshifter picker appears and its sheet fills its whole window. The corners are square, a thin light grey border (consistent with #C0BFBC) frames it, and there is no shadow or empty room around it on the bare X desktop.",
+      "data": [
+        "typed “dotnet run --project src/App” into “Text”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "copied \"dotnet run --project src/App\" with the Copy text tool"
+      ],
+      "steps": [
+        {
+          "action": "type “dotnet run --project src/App” into “Text”",
+          "file": "02-without-a-compositor/step-01.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-without-a-compositor/step-02.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "02-without-a-compositor/step-03.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "02-without-a-compositor/step-04.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "02-without-a-compositor/step-05.png"
+        }
+      ]
     }
   ]
 }

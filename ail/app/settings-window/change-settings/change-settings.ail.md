@@ -3,7 +3,7 @@
 What each control in the settings window does, the moment it is changed.
 
 ```ail
-node ChangeSettings : flow   level: experience
+node ChangeSettings : flow   level: 2-experience   @existing
   why   A setting is only worth having if changing it is felt straight away, without
         a restart or a Save button.   <- SettingsWindow
   what
@@ -40,7 +40,7 @@ node ChangeSettings : flow   level: experience
       When the user clicks "Project page"
       Then the browser opens the project's GitHub page
     Scenario: Check for updates opens the releases page when this copy cannot update itself
-      Given this copy cannot update itself, as a build from source cannot
+      Given this copy cannot update itself, as a build from source or a copy with updates turned off ("Updates are turned off") cannot
       When the user presses "Check for updates"
       Then the browser opens the project's releases page
     Scenario: Open log folder opens the folder of the logs

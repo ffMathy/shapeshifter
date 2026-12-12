@@ -4,7 +4,7 @@
 start and end. It is offered only when there is something to take away.
 
 ```ail
-node PasteTrimmed : fn   level: system
+node PasteTrimmed : fn   level: 3-system
   why   Text copied from a web page, a terminal or a document often brings a
         trailing line break or leading spaces along, which break a form field,
         a password box or a command line; removing them by hand means pasting

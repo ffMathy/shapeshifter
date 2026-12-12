@@ -1,7 +1,7 @@
 # Launcher
 
 ```ail
-node Launcher : data   level: system   @existing
+node Launcher : data   level: 3-system   @existing
   why   Some actions open something outside Shapeshifter: a link in the
         browser, a new e-mail.   <- Foundation
   what

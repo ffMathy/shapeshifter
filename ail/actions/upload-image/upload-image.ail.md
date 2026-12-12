@@ -5,7 +5,7 @@ and pastes a public link to it. It is the only action that sends anything off
 the computer, so it is described here from the code and never run by a check.
 
 ```ail
-node UploadImage : fn   level: system
+node UploadImage : fn   level: 3-system
   why   Sharing a screenshot in a chat, a ticket or a form that takes no
         images needs a link, and getting one used to mean a separate upload
         tool (#23 "Implement the Upload image action").   <- Actions

@@ -1,0 +1,464 @@
+{
+  "node": "FileActions",
+  "shots": [
+    {
+      "test": "a large image also offers Paste smaller image",
+      "dir": "01-a-large-image-also-offers-paste-smaller",
+      "file": "01-a-large-image-also-offers-paste-smaller/final.png",
+      "doc": "01-a-large-image-also-offers-paste-smaller/README.md",
+      "ok": true,
+      "why": "With the copied Image · 2400 × 1300 selected in the history, the Actions panel lists exactly \"Paste\", \"Paste as file\", \"Upload and paste link\", \"Paste smaller image\" (scaled down to 1920 × 1040) and \"Pin to clipboard\", in that order.",
+      "data": [
+        "chose “Copy a picture” in “Tool to run”",
+        "typed “2400” into “Width in pixels (empty: 4)”",
+        "typed “1300” into “Height in pixels (empty: 3)”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "a 2400 × 1300 picture copied with the desktop tool \"Copy a picture\""
+      ],
+      "steps": [
+        {
+          "action": "choose “Copy a picture” in “Tool to run”",
+          "file": "01-a-large-image-also-offers-paste-smaller/step-01.png"
+        },
+        {
+          "action": "type “2400” into “Width in pixels (empty: 4)”",
+          "file": "01-a-large-image-also-offers-paste-smaller/step-02.png"
+        },
+        {
+          "action": "type “1300” into “Height in pixels (empty: 3)”",
+          "file": "01-a-large-image-also-offers-paste-smaller/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-a-large-image-also-offers-paste-smaller/step-04.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "01-a-large-image-also-offers-paste-smaller/step-05.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "01-a-large-image-also-offers-paste-smaller/step-06.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "01-a-large-image-also-offers-paste-smaller/step-07.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "01-a-large-image-also-offers-paste-smaller/step-08.png"
+        }
+      ]
+    },
+    {
+      "test": "a text file offers Paste, Paste path, Paste file contents, Paste as compressed file and Pin",
+      "dir": "02-a-text-file-offers-paste-paste-path-past",
+      "file": "02-a-text-file-offers-paste-paste-path-past/final.png",
+      "doc": "02-a-text-file-offers-paste-paste-path-past/README.md",
+      "ok": true,
+      "why": "Holding Ctrl+V opened the history with notes.txt selected. Its Actions list shows exactly \"Paste\", \"Paste path\", \"Paste file contents\", \"Paste as compressed file\", \"Upload and paste link\", \"Show in file manager\", \"Pin to clipboard\", which matches the scenario.",
+      "data": [
+        "chose “Save a file” in “Tool to run”",
+        "typed “notes.txt” into “File name”",
+        "typed “Shopping list: milk, eggs” into “Contents”",
+        "chose “Copy files” in “Tool to run”",
+        "typed “notes.txt” into “File names of the files folder, or full…”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "a text file notes.txt with contents \"Shopping list: milk, eggs\", copied as a file with the Copy files desktop tool"
+      ],
+      "steps": [
+        {
+          "action": "choose “Save a file” in “Tool to run”",
+          "file": "02-a-text-file-offers-paste-paste-path-past/step-01.png"
+        },
+        {
+          "action": "type “notes.txt” into “File name”",
+          "file": "02-a-text-file-offers-paste-paste-path-past/step-02.png"
+        },
+        {
+          "action": "type “Shopping list: milk, eggs” into “Contents”",
+          "file": "02-a-text-file-offers-paste-paste-path-past/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-a-text-file-offers-paste-paste-path-past/step-04.png"
+        },
+        {
+          "action": "choose “Copy files” in “Tool to run”",
+          "file": "02-a-text-file-offers-paste-paste-path-past/step-05.png"
+        },
+        {
+          "action": "type “notes.txt” into “File names of the files folder, or full…”",
+          "file": "02-a-text-file-offers-paste-paste-path-past/step-06.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-a-text-file-offers-paste-paste-path-past/step-07.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "02-a-text-file-offers-paste-paste-path-past/step-08.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "02-a-text-file-offers-paste-paste-path-past/step-09.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "02-a-text-file-offers-paste-paste-path-past/step-10.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "02-a-text-file-offers-paste-paste-path-past/step-11.png"
+        },
+        {
+          "action": "0.6 s after click “Hold down”",
+          "file": "02-a-text-file-offers-paste-paste-path-past/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "02-a-text-file-offers-paste-paste-path-past/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "02-a-text-file-offers-paste-paste-path-past/step-14.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "an image file offers Paste as image",
+      "dir": "03-an-image-file-offers-paste-as-image",
+      "file": "03-an-image-file-offers-paste-as-image/final.png",
+      "doc": "03-an-image-file-offers-paste-as-image/README.md",
+      "ok": true,
+      "why": "With the copied shot.png selected in the history, the Actions list shows \"Paste\", \"Paste path\", \"Paste as image\", \"Paste as compressed file\", \"Upload and paste link\", \"Show in file manager\", \"Pin to clipboard\". These are exactly the actions the scenario names, in that order.",
+      "data": [
+        "chose “Save a picture file” in “Tool to run”",
+        "typed “shot.png” into “File name, such as red.png, or a full p…”",
+        "chose “Copy files” in “Tool to run”",
+        "typed “shot.png” into “File names of the files folder, or full…”",
+        "chose “Click Shapeshifter's tray icon” in “Tool to run”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "a PNG file shot.png saved with the desktop tool, then copied as a file with \"Copy files\""
+      ],
+      "steps": [
+        {
+          "action": "choose “Save a picture file” in “Tool to run”",
+          "file": "03-an-image-file-offers-paste-as-image/step-01.png"
+        },
+        {
+          "action": "type “shot.png” into “File name, such as red.png, or a full p…”",
+          "file": "03-an-image-file-offers-paste-as-image/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-an-image-file-offers-paste-as-image/step-03.png"
+        },
+        {
+          "action": "choose “Copy files” in “Tool to run”",
+          "file": "03-an-image-file-offers-paste-as-image/step-04.png"
+        },
+        {
+          "action": "type “shot.png” into “File names of the files folder, or full…”",
+          "file": "03-an-image-file-offers-paste-as-image/step-05.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-an-image-file-offers-paste-as-image/step-06.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "03-an-image-file-offers-paste-as-image/step-07.png"
+        },
+        {
+          "action": "choose “Click Shapeshifter's tray icon” in “Tool to run”",
+          "file": "03-an-image-file-offers-paste-as-image/step-08.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-an-image-file-offers-paste-as-image/step-09.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "03-an-image-file-offers-paste-as-image/step-10.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "03-an-image-file-offers-paste-as-image/step-11.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "03-an-image-file-offers-paste-as-image/step-12.png"
+        },
+        {
+          "action": "0.6 s after click “Hold down”",
+          "file": "03-an-image-file-offers-paste-as-image/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "03-an-image-file-offers-paste-as-image/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "03-an-image-file-offers-paste-as-image/step-15.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "a .zip file offers Paste extracted",
+      "dir": "04-a-zip-file-offers-paste-extracted",
+      "file": "04-a-zip-file-offers-paste-extracted/final.png",
+      "doc": "04-a-zip-file-offers-paste-extracted/README.md",
+      "ok": true,
+      "why": "With archive.zip copied in the file manager and its actions opened (→ while holding Ctrl+V), the Actions list shows \"Paste\", \"Paste path\", \"Paste as compressed file\", \"Paste extracted\", \"Upload and paste link\", \"Show in file manager\", \"Pin to clipboard\", which matches the scenario exactly.",
+      "data": [
+        "chose “Zip files” in “Tool to run”",
+        "typed “archive.zip” into “Zip file name”",
+        "typed “notes.txt” into “File names, separated by spaces”",
+        "chose “Save a file” in “Tool to run”",
+        "typed “notes.txt” into “File name”",
+        "typed “hello notes” into “Contents”",
+        "chose “Copy files” in “Tool to run”",
+        "typed “archive.zip” into “File names of the files folder, or full…”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “right” into “Keys to hold, such as ctrl+v”",
+        "a text file notes.txt with contents \"hello notes\"",
+        "archive.zip, a .zip holding notes.txt, copied as a file"
+      ],
+      "steps": [
+        {
+          "action": "choose “Zip files” in “Tool to run”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-01.png"
+        },
+        {
+          "action": "type “archive.zip” into “Zip file name”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-02.png"
+        },
+        {
+          "action": "type “notes.txt” into “File names, separated by spaces”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-04.png"
+        },
+        {
+          "action": "choose “Save a file” in “Tool to run”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-05.png"
+        },
+        {
+          "action": "type “notes.txt” into “File name”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-06.png"
+        },
+        {
+          "action": "type “hello notes” into “Contents”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-07.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-08.png"
+        },
+        {
+          "action": "choose “Zip files” in “Tool to run”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-09.png"
+        },
+        {
+          "action": "type “archive.zip” into “Zip file name”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-10.png"
+        },
+        {
+          "action": "type “notes.txt” into “File names, separated by spaces”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-11.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-12.png"
+        },
+        {
+          "action": "choose “Copy files” in “Tool to run”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-13.png"
+        },
+        {
+          "action": "type “archive.zip” into “File names of the files folder, or full…”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-14.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-15.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-16.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-17.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-18.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-19.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "click “Let go”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-23.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-24.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "type “right” into “Keys to hold, such as ctrl+v”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-a-zip-file-offers-paste-extracted/step-29.png"
+        }
+      ]
+    },
+    {
+      "test": "several files offer the same as one file, with Paste paths",
+      "dir": "05-several-files-offer-the-same-as-one-file",
+      "file": "05-several-files-offer-the-same-as-one-file/final.png",
+      "doc": "05-several-files-offer-the-same-as-one-file/README.md",
+      "ok": true,
+      "why": "For the history item \"2 items · notes.txt, report.txt\" the Actions list shows exactly \"Paste\", \"Paste paths\", \"Paste as compressed file\", \"Show in file manager\", \"Pin to clipboard\", in that order.",
+      "data": [
+        "chose “Copy files” in “Tool to run”",
+        "typed “notes.txt report.txt” into “File names of the files folder, or full…”",
+        "chose “Save a file” in “Tool to run”",
+        "typed “notes.txt” into “File name”",
+        "typed “Meeting notes” into “Contents”",
+        "typed “report.txt” into “File name”",
+        "typed “Quarterly report” into “Contents”",
+        "chose “Click Shapeshifter's tray icon” in “Tool to run”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “right” into “Keys to hold, such as ctrl+v”",
+        "two text files saved, notes.txt (\"Meeting notes\") and report.txt (\"Quarterly report\"), and copied together"
+      ],
+      "steps": [
+        {
+          "action": "choose “Copy files” in “Tool to run”",
+          "file": "05-several-files-offer-the-same-as-one-file/step-01.png"
+        },
+        {
+          "action": "type “notes.txt report.txt” into “File names of the files folder, or full…”",
+          "file": "05-several-files-offer-the-same-as-one-file/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "05-several-files-offer-the-same-as-one-file/step-03.png"
+        },
+        {
+          "action": "choose “Save a file” in “Tool to run”",
+          "file": "05-several-files-offer-the-same-as-one-file/step-04.png"
+        },
+        {
+          "action": "type “notes.txt” into “File name”",
+          "file": "05-several-files-offer-the-same-as-one-file/step-05.png"
+        },
+        {
+          "action": "type “Meeting notes” into “Contents”",
+          "file": "05-several-files-offer-the-same-as-one-file/step-06.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "05-several-files-offer-the-same-as-one-file/step-07.png"
+        },
+        {
+          "action": "type “report.txt” into “File name”",
+          "file": "05-several-files-offer-the-same-as-one-file/step-08.png"
+        },
+        {
+          "action": "type “Quarterly report” into “Contents”",
+          "file": "05-several-files-offer-the-same-as-one-file/step-09.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "05-several-files-offer-the-same-as-one-file/step-10.png"
+        },
+        {
+          "action": "choose “Copy files” in “Tool to run”",
+          "file": "05-several-files-offer-the-same-as-one-file/step-11.png"
+        },
+        {
+          "action": "type “notes.txt report.txt” into “File names of the files folder, or full…”",
+          "file": "05-several-files-offer-the-same-as-one-file/step-12.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "05-several-files-offer-the-same-as-one-file/step-13.png"
+        },
+        {
+          "action": "choose “Click Shapeshifter's tray icon” in “Tool to run”",
+          "file": "05-several-files-offer-the-same-as-one-file/step-14.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "05-several-files-offer-the-same-as-one-file/step-15.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "05-several-files-offer-the-same-as-one-file/step-16.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "05-several-files-offer-the-same-as-one-file/step-17.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "05-several-files-offer-the-same-as-one-file/step-18.png"
+        },
+        {
+          "action": "type “right” into “Keys to hold, such as ctrl+v”",
+          "file": "05-several-files-offer-the-same-as-one-file/step-19.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "05-several-files-offer-the-same-as-one-file/step-20.png"
+        }
+      ]
+    }
+  ]
+}

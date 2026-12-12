@@ -5,7 +5,7 @@ your history". It reminds the user that the history is there, and gets out of
 the way at once.
 
 ```ail
-node CopyNotification : flow   level: experience
+node CopyNotification : flow   level: 2-experience
   why   The history stays out of sight until Ctrl+V is held, so a glance at
         each copy reminds the user it is there and counting.   <- Capture
   what

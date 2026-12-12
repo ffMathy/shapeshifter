@@ -1,0 +1,248 @@
+{
+  "port": 4790,
+  "slots": 3,
+  "firstDisplay": 110,
+  "screen": {
+    "width": 1280,
+    "height": 800
+  },
+  "ocrWindows": [
+    "wrapper-2.0"
+  ],
+  "build": "export PATH=\"$HOME/.dotnet:$PATH\"; dotnet build src/Shapeshifter.Desktop -c Release -v quiet -nologo && dotnet build tests/Shapeshifter.EndToEnd.TargetApp -c Release -v quiet -nologo",
+  "app": {
+    "start": "scripts/ail/start-app.sh",
+    "ready": "grep -q SHAPESHIFTER_READY \"$AIL_STATE/shapeshifter.log\" && grep -q TARGET_READY \"$AIL_STATE/target.out\"",
+    "timeout": 120
+  },
+  "tools": [
+    {
+      "name": "Copy text",
+      "inputs": [
+        "Text"
+      ],
+      "run": "scripts/ail/target.sh copy-text \"$(printf '%s' \"$INPUT1\" | sed 's/\\\\n/\\n/g')\"",
+      "help": "The text editor copies the text, as any app does. Write \\n for a line break: \"milk\\nbread\\nsaffron\" copies three lines"
+    },
+    {
+      "name": "Copy text and HTML",
+      "inputs": [
+        "Text",
+        "HTML"
+      ],
+      "run": "scripts/ail/target.sh copy-html \"$INPUT1\" \"$INPUT2\"",
+      "help": "The text editor copies text with an HTML version, as a browser does"
+    },
+    {
+      "name": "Copy a password",
+      "inputs": [
+        "Password"
+      ],
+      "run": "scripts/ail/target.sh copy-secret \"$INPUT1\"",
+      "help": "The text editor copies text marked as a password manager's secret"
+    },
+    {
+      "name": "Copy text and point at the notification",
+      "inputs": [
+        "Text"
+      ],
+      "run": "scripts/ail/point-at-notification.sh \"$INPUT1\"",
+      "help": "The text editor copies the text, and the pointer moves onto the Copied notification as soon as it shows; says whether it was still there 0.5 s later"
+    },
+    {
+      "name": "Copy a picture",
+      "inputs": [
+        "Width in pixels (empty: 4)",
+        "Height in pixels (empty: 3)"
+      ],
+      "run": "if [ -z \"$INPUT1$INPUT2\" ]; then exec scripts/ail/target.sh copy-bitmap; fi; f=$(mktemp --suffix=.png) && convert -size \"${INPUT1:-4}x${INPUT2:-3}\" gradient:red-blue \"$f\" && echo \"copied a ${INPUT1:-4} x ${INPUT2:-3} picture\" && exec xclip -selection clipboard -t image/png -i \"$f\" </dev/null >/dev/null 2>&1",
+      "help": "Copies a picture of the size given, as an image editor does; with no size, the text editor copies a 4 x 3 picture"
+    },
+    {
+      "name": "Copy as a format",
+      "inputs": [
+        "Format, such as text/html",
+        "Contents"
+      ],
+      "run": "f=$(mktemp) && printf '%s' \"$INPUT2\" >\"$f\" && exec xclip -selection clipboard -t \"$INPUT1\" -i \"$f\" </dev/null >/dev/null 2>&1",
+      "help": "Another app owns the clipboard with these contents in one format"
+    },
+    {
+      "name": "Copy two texts quickly",
+      "inputs": [
+        "First text",
+        "Second text"
+      ],
+      "run": "f=$(mktemp) && g=$(mktemp) && printf '%s' \"$INPUT1\" >\"$f\" && printf '%s' \"$INPUT2\" >\"$g\" && (xclip -selection clipboard -i \"$f\" </dev/null >/dev/null 2>&1 &) && sleep 0.05 && (xclip -selection clipboard -i \"$g\" </dev/null >/dev/null 2>&1 &) && echo \"copied the two texts 50 ms apart\"",
+      "help": "An app writes the first text and then the second to the clipboard, 50 ms apart"
+    },
+    {
+      "name": "Copy, paste in the terminal and copy again",
+      "inputs": [
+        "First text",
+        "Second text"
+      ],
+      "run": "scripts/ail/copy-back-and-forth.sh \"$INPUT1\" \"$INPUT2\"",
+      "help": "Within a few seconds, as a person does: the text editor copies the first text, a quick Ctrl+V pastes it in the terminal (another app), and the text editor copies the second"
+    },
+    {
+      "name": "Copy text with no window active",
+      "inputs": [
+        "Text"
+      ],
+      "run": "w=$(xdotool search --name 'Shapeshifter E2E Target' | head -1); [ -n \"$w\" ] && xdotool windowminimize \"$w\"; f=$(mktemp) && printf '%s' \"$INPUT1\" >\"$f\" && (xclip -selection clipboard -i \"$f\" </dev/null >/dev/null 2>&1 &) && echo \"copied with no window active\"",
+      "help": "Minimises the text editor, then a program with no window of its own copies the text, so no window can be named as where it was copied"
+    },
+    {
+      "name": "Save a file",
+      "inputs": [
+        "File name",
+        "Contents"
+      ],
+      "run": "mkdir -p \"$AIL_STATE/files\" && printf '%s' \"$INPUT2\" >\"$AIL_STATE/files/$INPUT1\" && echo \"saved $AIL_STATE/files/$INPUT1\"",
+      "help": "Saves a text file in the files folder"
+    },
+    {
+      "name": "Save a file in a folder",
+      "inputs": [
+        "Folder, such as /tmp/files",
+        "File name",
+        "Contents"
+      ],
+      "run": "mkdir -p \"$INPUT1\" && printf '%s' \"$INPUT3\" >\"$INPUT1/$INPUT2\" && echo \"saved $INPUT1/$INPUT2\"",
+      "help": "Saves a text file in any folder; Copy files with a full path copies it from there"
+    },
+    {
+      "name": "Save a picture file",
+      "inputs": [
+        "File name, such as red.png, or a full path, such as /tmp/pictures/sunset.png",
+        "Colour, such as red"
+      ],
+      "run": "case \"$INPUT1\" in /*) f=$INPUT1 ;; *) f=$AIL_STATE/files/$INPUT1 ;; esac; mkdir -p \"$(dirname \"$f\")\" && convert -size 320x200 \"xc:${INPUT2:-red}\" \"$f\" && echo \"saved $f\"",
+      "help": "Saves a picture of one colour, in the format its extension names: in the files folder, or at a full path"
+    },
+    {
+      "name": "Zip files",
+      "inputs": [
+        "Zip file name",
+        "File names, separated by spaces"
+      ],
+      "run": "cd \"$AIL_STATE/files\" && zip -q \"$INPUT1\" $INPUT2 && echo \"saved $AIL_STATE/files/$INPUT1\"",
+      "help": "Zips files of the files folder into a zip file there"
+    },
+    {
+      "name": "Copy files",
+      "inputs": [
+        "File names of the files folder, or full paths, separated by spaces"
+      ],
+      "run": "cd \"$AIL_STATE/files\" && for f in $INPUT1; do [ -e \"$f\" ] || { echo \"there is no $f: save it first with a Save tool\" >&2; exit 1; }; done && l=$(for f in $INPUT1; do case $f in /*) p=$f ;; *) p=$PWD/$f ;; esac; printf 'file://%s\\r\\n' \"$p\"; done) && t=$(mktemp) && printf '%s' \"$l\" >\"$t\" && exec xclip -selection clipboard -t text/uri-list -i \"$t\" </dev/null >/dev/null 2>&1",
+      "help": "The file manager copies files: names in the files folder, or full paths"
+    },
+    {
+      "name": "Copy files with no window active",
+      "inputs": [
+        "File names of the files folder, or full paths, separated by spaces"
+      ],
+      "run": "w=$(xdotool search --name 'Shapeshifter E2E Target' | head -1); [ -n \"$w\" ] && xdotool windowminimize \"$w\"; cd \"$AIL_STATE/files\" && for f in $INPUT1; do [ -e \"$f\" ] || { echo \"there is no $f: save it first with a Save tool\" >&2; exit 1; }; done && l=$(for f in $INPUT1; do case $f in /*) p=$f ;; *) p=$PWD/$f ;; esac; printf 'file://%s\\r\\n' \"$p\"; done) && t=$(mktemp) && printf '%s' \"$l\" >\"$t\" && xclip -selection clipboard -t text/uri-list -i \"$t\" </dev/null >/dev/null 2>&1 && echo \"copied the files with no window active\"",
+      "help": "Minimises the text editor, then a program with no window of its own copies the files, so no window can be named as where they were copied"
+    },
+    {
+      "name": "Title the text editor's window",
+      "inputs": [
+        "Title, such as album"
+      ],
+      "run": "w=$(xdotool search --name 'Shapeshifter E2E Target' | head -1) && [ -n \"$w\" ] && xdotool set_window --name \"$INPUT1\" \"$w\" && echo \"the text editor's window is titled $INPUT1\"",
+      "help": "Gives the text editor's window another title, so what is copied from it seems copied in an app of that name"
+    },
+    {
+      "name": "Show the text editor",
+      "inputs": [],
+      "run": "scripts/ail/target.sh focus",
+      "help": "Brings the text editor to the front, its text box focused"
+    },
+    {
+      "name": "Close the text editor",
+      "inputs": [],
+      "run": "p=$(cat \"$AIL_STATE/target.pid\" 2>/dev/null) && case $(ps -o stat= -p \"$p\" 2>/dev/null) in ''|Z*) false ;; esac || { echo \"the text editor is not open\" >&2; exit 1; }; kill \"$p\" && for i in $(seq 50); do case $(ps -o stat= -p \"$p\" 2>/dev/null) in ''|Z*) break ;; esac; sleep 0.1; done; echo \"the text editor is closed: what it had copied is no longer offered; starting Shapeshifter again opens it again\"",
+      "help": "Closes the text editor, the app things are copied from, as a user quits an app"
+    },
+    {
+      "name": "Click the text editor's text box",
+      "inputs": [],
+      "run": "w=$(xdotool search --name 'Shapeshifter E2E Target' | head -1) && [ -n \"$w\" ] && eval $(xdotool getwindowgeometry --shell \"$w\") && xdotool mousemove --sync $((X + 15)) $((Y + HEIGHT / 2)) sleep 0.3 click 1 && echo \"clicked the text editor's text box at its left edge\"",
+      "help": "Clicks the text editor's text box near its left edge, which stays clear when Shapeshifter's picker covers the middle of it"
+    },
+    {
+      "name": "Open a terminal",
+      "inputs": [],
+      "run": "(xterm -T Terminal -xrm 'XTerm*allowTitleOps: false' -geometry 60x12+700+40 -e sh </dev/null >/dev/null 2>&1 &) && for i in $(seq 50); do w=$(xdotool search --onlyvisible --name '^Terminal$' | head -1); [ -n \"$w\" ] && break; sleep 0.1; done && [ -n \"$w\" ] && xdotool windowactivate --sync \"$w\" && echo \"a terminal (another app, XTerm) is open and focused\"",
+      "help": "Opens a terminal, a second app to copy in or paste into, and brings it to the front focused"
+    },
+    {
+      "name": "Empty the text editor",
+      "inputs": [],
+      "run": "scripts/ail/target.sh clear",
+      "help": "Empties the text editor's text box"
+    },
+    {
+      "name": "Read the clipboard",
+      "inputs": [],
+      "run": "scripts/ail/read-clipboard.sh",
+      "help": "Shows the clipboard's formats, its text, a picture's size, and each copied file's path, size and contents"
+    },
+    {
+      "name": "List Shapeshifter's data folder",
+      "inputs": [],
+      "run": "cd \"$AIL_STATE/home\" && find . -mindepth 1 | sort | head -80 | while read -r f; do if [ -f \"$f\" ]; then echo \"$f ($(stat -c %s \"$f\") bytes)\"; else echo \"$f/\"; fi; done; true",
+      "help": "Lists the folders and files in Shapeshifter's data folder (its settings and a saved history), as a file manager shows them"
+    },
+    {
+      "name": "Set the screen size",
+      "inputs": [
+        "Width in pixels, such as 1000",
+        "Height in pixels, such as 1000"
+      ],
+      "screen": true,
+      "run": "",
+      "help": "Starts this desktop again with a screen of that size, then Shapeshifter and the text editor, the history and settings kept (1280 x 800 unless set)"
+    },
+    {
+      "name": "Start Shapeshifter again with a look, theme, display language or as a store copy",
+      "inputs": [
+        "Look: linux, windows or macos (empty: linux)",
+        "Theme of the Windows look: light or dark (empty: follows the system)",
+        "Display language, such as de (empty: the system's)",
+        "Installed from an app store: yes or no (empty: no)",
+        "Paste shortcut shown as: ctrl or cmd (empty: ctrl)"
+      ],
+      "restart": true,
+      "run": "{ echo \"SHAPESHIFTER_LOOK=${INPUT1:-linux}\"; [ -n \"$INPUT2\" ] && echo \"SHAPESHIFTER_THEME=$INPUT2\"; [ -n \"$INPUT3\" ] && echo \"SHAPESHIFTER_LANGUAGE=$INPUT3\"; [ \"$INPUT4\" = yes ] && echo SHAPESHIFTER_STORE_COPY=1; [ \"$INPUT5\" = cmd ] && echo SHAPESHIFTER_PASTE_MODIFIER=cmd; true; } >\"$AIL_STATE/app.env\" && echo \"starting Shapeshifter again with $(tr '\\n' ' ' <\"$AIL_STATE/app.env\")\"",
+      "help": "Quits Shapeshifter if it runs and starts it again, its history and settings kept: in the Windows, Mac (macos) or Linux look, a light or dark theme, a display language such as de or ar, or acting as a copy an app store installed. The way to set up a Given that names a look, a language or a store install; also starts it after it was quit from its tray menu. With the paste shortcut shown as cmd, Shapeshifter names its modifier Cmd and shows the Mac key caps (⌘), as it does on a Mac with the shortcut on Cmd; this desktop has no Command key, so the gesture is still held with ctrl+v"
+    },
+    {
+      "name": "Click Shapeshifter's tray icon",
+      "inputs": [
+        "Button: left (empty) or right"
+      ],
+      "run": "g=$(xdotool search --onlyvisible --class wrapper-2.0 | tail -1) && [ -n \"$g\" ] && set -- $(xwininfo -id \"$g\" | awk '/Absolute upper-left X/{x=$4} /Absolute upper-left Y/{y=$4} /Width:/{w=$2} /Height:/{h=$2} END{print x + int(w / 2), y + int(h / 2)}') && b=1 && { [ \"$INPUT1\" = right ] && b=3 || true; } && xdotool mousemove --sync \"$1\" \"$2\" sleep 0.5 click $b && echo \"clicked the tray icon at $1,$2 with the ${INPUT1:-left} button\"",
+      "help": "Clicks Shapeshifter's icon in the panel's tray, its only icon: left opens the settings; right opens its menu (Settings…, Open log folder, Clear history, Check for updates…, Report a problem…, About, Quit). The settings window is taller than an 800-pixel screen: its bottom buttons are reached through this menu, or after Set the screen size. What the app opens (a link, a folder) is listed under \"Opened by the app\""
+    },
+    {
+      "name": "Play a timed key sequence",
+      "inputs": [
+        "Steps, such as: ctrl down, v down, wait 100, ctrl up, wait 50, v up"
+      ],
+      "run": "scripts/ail/key-sequence.sh \"$INPUT1\"",
+      "help": "Presses and lets go of keys in one go, with waits in milliseconds between them (at most 5000 each): for what must happen faster than one action a turn, such as letting go of Ctrl a moment before V within the show delay. Keys are named as xdotool names them: ctrl, shift, alt, super, v, Return, space. Every key held down should be let go by the end"
+    },
+    {
+      "name": "List what the app opened",
+      "inputs": [],
+      "run": "if [ -s \"$AIL_STATE/opened.txt\" ]; then tail -n 5 \"$AIL_STATE/opened.txt\" | sed 's/^/opened: /'; else echo 'the app has opened nothing yet'; fi",
+      "help": "The test desktop has no browser or file manager: a link or folder the app opens is recorded instead, and this lists the last five, newest last"
+    }
+  ],
+  "ocrOtherWindows": [
+    "XTerm"
+  ]
+}

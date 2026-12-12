@@ -1,7 +1,7 @@
 # The key hints
 
 ```ail
-node PickerFooter : view   level: experience
+node PickerFooter : view   level: 2-experience   @existing
   why   The picker is driven only with keys; the keys must be shown where the
         user is looking, since nobody reads a manual for a paste shortcut
         (README, "Hold Ctrl+V").   <- Picker

@@ -4,7 +4,7 @@ What a snapshot holds, what kind of item it is, what makes two copies "the
 same", and which formats are skipped, kept or written back.
 
 ```ail
-node ClipboardFormats : fn   level: system
+node ClipboardFormats : fn   level: 3-system
   why   Restoring a copy exactly, recognising duplicates and respecting
         password managers all hang on the same format rules.   <- CaptureRules
   what

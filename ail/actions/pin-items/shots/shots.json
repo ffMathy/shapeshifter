@@ -1,0 +1,954 @@
+{
+  "node": "PinItems",
+  "shots": [
+    {
+      "test": "pinning keeps an item at the top",
+      "dir": "01-pinning-keeps-an-item-at-the-top",
+      "file": "01-pinning-keeps-an-item-at-the-top/final.png",
+      "doc": "01-pinning-keeps-an-item-at-the-top/README.md",
+      "ok": true,
+      "why": "After Down, Right, Up and letting go of Ctrl, the picker closed and the editor stayed empty. After copying \"even later\", the picker listed the pinned \"keep\" above \"even later\". Letting go of Ctrl pasted \"even later\". With the editor emptied, tapping 1 and letting go pasted \"keep\", which the editor now shows.",
+      "data": [
+        "typed “keep” into “Text”",
+        "typed “later” into “Text”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “Down” into “Keys to hold, such as ctrl+v”",
+        "typed “Right” into “Keys to hold, such as ctrl+v”",
+        "typed “Up” into “Keys to hold, such as ctrl+v”",
+        "typed “even later” into “Text”",
+        "chose “Empty the text editor” in “Tool to run”",
+        "typed “1” into “Keys to hold, such as ctrl+v”",
+        "copied \"keep\", then \"later\"; pinned \"keep\" with Down, Right, Up in the picker",
+        "copied \"even later\" after the pin"
+      ],
+      "steps": [
+        {
+          "action": "type “keep” into “Text”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-01.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-02.png"
+        },
+        {
+          "action": "type “later” into “Text”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-04.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-05.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-06.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "type “Down” into “Keys to hold, such as ctrl+v”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-11.png"
+        },
+        {
+          "action": "type “Right” into “Keys to hold, such as ctrl+v”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-12.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-13.png"
+        },
+        {
+          "action": "type “Up” into “Keys to hold, such as ctrl+v”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-14.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-15.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-16.png"
+        },
+        {
+          "action": "0.5 s after click “Let go”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Let go”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Let go”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Let go”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-21.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-22.png"
+        },
+        {
+          "action": "0.5 s after click “Let go”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Let go”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Let go”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Let go”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "type “even later” into “Text”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-27.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-28.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-29.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-32.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-33.png",
+          "watched": true
+        },
+        {
+          "action": "click “Let go”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-34.png"
+        },
+        {
+          "action": "0.5 s after click “Let go”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-35.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Let go”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-36.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Let go”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-37.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Let go”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-38.png",
+          "watched": true
+        },
+        {
+          "action": "choose “Empty the text editor” in “Tool to run”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-39.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-40.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-41.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-42.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-43.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-44.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-45.png",
+          "watched": true
+        },
+        {
+          "action": "type “1” into “Keys to hold, such as ctrl+v”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-46.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-47.png"
+        },
+        {
+          "action": "0.5 s after click “Tap”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-48.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Tap”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-49.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Tap”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-50.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Tap”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-51.png",
+          "watched": true
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-52.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-53.png"
+        },
+        {
+          "action": "0.5 s after click “Let go”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-54.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Let go”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-55.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Let go”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-56.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Let go”",
+          "file": "01-pinning-keeps-an-item-at-the-top/step-57.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "a pinned item offers Unpin, and unpinning lets it move down again",
+      "dir": "02-a-pinned-item-offers-unpin-and-unpinning",
+      "file": "02-a-pinned-item-offers-unpin-and-unpinning/final.png",
+      "doc": "02-a-pinned-item-offers-unpin-and-unpinning/README.md",
+      "ok": true,
+      "why": "With \"sticky\" pinned and chosen, Right showed the actions \"Paste\", \"Paste as file\", \"Upload and paste link\", \"Search the web\", \"Unpin from clipboard\". Choosing Unpin (Up, then letting go of Ctrl) closed the picker. After \"newest\" was copied, the picker listed \"newest\" above \"sticky\" with no pin. Tapping 1 and letting go of Ctrl closed the picker and pasted \"newest\" into the target window's text field, which now reads \"newest\".",
+      "data": [
+        "typed “sticky” into “Text”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “right” into “Keys to hold, such as ctrl+v”",
+        "typed “up” into “Keys to hold, such as ctrl+v”",
+        "typed “next” into “Text”",
+        "typed “newest” into “Text”",
+        "typed “1” into “Keys to hold, such as ctrl+v”",
+        "the text \"sticky\" copied and pinned through the picker (Right, Up to \"Pin to clipboard\", let go)",
+        "the text \"next\" copied after it",
+        "the text \"newest\" copied after \"sticky\" was unpinned"
+      ],
+      "steps": [
+        {
+          "action": "type “sticky” into “Text”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-01.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-02.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-03.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-04.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "type “right” into “Keys to hold, such as ctrl+v”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-09.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-10.png"
+        },
+        {
+          "action": "type “up” into “Keys to hold, such as ctrl+v”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-11.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-12.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-13.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-14.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-15.png"
+        },
+        {
+          "action": "0.5 s after click “Let go”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Let go”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "type “next” into “Text”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-19.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-20.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "type “up” into “Keys to hold, such as ctrl+v”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-25.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-26.png"
+        },
+        {
+          "action": "type “right” into “Keys to hold, such as ctrl+v”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-27.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-28.png"
+        },
+        {
+          "action": "type “up” into “Keys to hold, such as ctrl+v”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-29.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-30.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-31.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-32.png"
+        },
+        {
+          "action": "0.5 s after click “Let go”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-33.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Let go”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-34.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Let go”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-35.png",
+          "watched": true
+        },
+        {
+          "action": "type “newest” into “Text”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-36.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-37.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-38.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-39.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-40.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-41.png",
+          "watched": true
+        },
+        {
+          "action": "type “1” into “Keys to hold, such as ctrl+v”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-42.png",
+          "watched": true
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-43.png"
+        },
+        {
+          "action": "0.5 s after click “Tap”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-44.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Tap”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-45.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Tap”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-46.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Tap”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-47.png",
+          "watched": true
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-48.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-49.png"
+        },
+        {
+          "action": "0.8 s after click “Let go”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-50.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Let go”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-51.png",
+          "watched": true
+        },
+        {
+          "action": "2.3 s after click “Let go”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-52.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Let go”",
+          "file": "02-a-pinned-item-offers-unpin-and-unpinning/step-53.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "pinned items come back after a restart, the rest does not",
+      "dir": "03-pinned-items-come-back-after-a-restart-t",
+      "file": "03-pinned-items-come-back-after-a-restart-t/final.png",
+      "doc": "03-pinned-items-come-back-after-a-restart-t/README.md",
+      "ok": true,
+      "why": "After quitting from the tray menu (\"Quit Shapeshifter\") and starting Shapeshifter again, holding Ctrl+V opened the picker. It listed \"pinned\" and \"current\" but not \"gone\". Tapping 1 and letting go of Ctrl+V left the picker closed, and the E2E Target editor now shows \"pinned\".",
+      "data": [
+        "typed “pinned” into “Text”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “right” into “Keys to hold, such as ctrl+v”",
+        "typed “up” into “Keys to hold, such as ctrl+v”",
+        "typed “gone” into “Text”",
+        "typed “current” into “Text”",
+        "chose “Click Shapeshifter's tray icon” in “Tool to run”",
+        "typed “right” into “Button: left (empty) or right”",
+        "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+        "typed “1” into “Keys to hold, such as ctrl+v”",
+        "\"pinned\" copied, then pinned through the picker (Right, Up to \"Pin to clipboard\", let go)",
+        "\"gone\" copied after it",
+        "\"current\" copied after that"
+      ],
+      "steps": [
+        {
+          "action": "type “pinned” into “Text”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-01.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-02.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-03.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-04.png"
+        },
+        {
+          "action": "type “right” into “Keys to hold, such as ctrl+v”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-05.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-06.png"
+        },
+        {
+          "action": "type “up” into “Keys to hold, such as ctrl+v”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-07.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-08.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-09.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-10.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-11.png"
+        },
+        {
+          "action": "type “gone” into “Text”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-12.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-13.png"
+        },
+        {
+          "action": "type “current” into “Text”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-14.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-15.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-16.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-17.png"
+        },
+        {
+          "action": "click “Right-click the next click”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-18.png"
+        },
+        {
+          "action": "choose “Click Shapeshifter's tray icon” in “Tool to run”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-19.png"
+        },
+        {
+          "action": "type “right” into “Button: left (empty) or right”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-20.png"
+        },
+        {
+          "action": "click “Right-click the next click”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-21.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-22.png"
+        },
+        {
+          "action": "click “Quit Shapeshifter”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-23.png"
+        },
+        {
+          "action": "choose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-24.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-25.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-26.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-27.png"
+        },
+        {
+          "action": "0.6 s after click “Hold down”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "type “1” into “Keys to hold, such as ctrl+v”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-32.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-33.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-34.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-35.png"
+        },
+        {
+          "action": "0.5 s after click “Let go”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-36.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Let go”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-37.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Let go”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-38.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Let go”",
+          "file": "03-pinned-items-come-back-after-a-restart-t/step-39.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "a deleted pinned item does not come back",
+      "dir": "04-a-deleted-pinned-item-does-not-come-back",
+      "file": "04-a-deleted-pinned-item-does-not-come-back/final.png",
+      "doc": "04-a-deleted-pinned-item-does-not-come-back/README.md",
+      "ok": true,
+      "why": "After deleting the pinned \"doomed\" in the picker, quitting Shapeshifter from its tray menu and starting it again, holding Ctrl+V opens the picker. It shows \"Nothing copied yet\" with no items, so \"doomed\" is not in the history.",
+      "data": [
+        "typed “doomed” into “Text”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “Right” into “Keys to hold, such as ctrl+v”",
+        "typed “Up” into “Keys to hold, such as ctrl+v”",
+        "typed “other” into “Text”",
+        "typed “Delete” into “Keys to hold, such as ctrl+v”",
+        "chose “Click Shapeshifter's tray icon” in “Tool to run”",
+        "typed “right” into “Button: left (empty) or right”",
+        "typed “End” into “Keys to hold, such as ctrl+v”",
+        "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+        "\"doomed\" copied and pinned through the picker's Pin to clipboard action",
+        "\"other\" copied after it",
+        "\"doomed\" removed with Delete in the picker, then Shapeshifter quit from the tray and started again"
+      ],
+      "steps": [
+        {
+          "action": "type “doomed” into “Text”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-01.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-02.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-03.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-04.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-05.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "type “Right” into “Keys to hold, such as ctrl+v”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-10.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-11.png"
+        },
+        {
+          "action": "type “Up” into “Keys to hold, such as ctrl+v”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-12.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-13.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-14.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-15.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-16.png"
+        },
+        {
+          "action": "type “other” into “Text”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-17.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-18.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-19.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-20.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "type “Up” into “Keys to hold, such as ctrl+v”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-25.png"
+        },
+        {
+          "action": "type “Delete” into “Keys to hold, such as ctrl+v”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-26.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-27.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-28.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-29.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-30.png"
+        },
+        {
+          "action": "choose “Click Shapeshifter's tray icon” in “Tool to run”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-31.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-32.png"
+        },
+        {
+          "action": "type “right” into “Button: left (empty) or right”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-33.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-34.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-35.png"
+        },
+        {
+          "action": "type “End” into “Keys to hold, such as ctrl+v”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-36.png"
+        },
+        {
+          "action": "click “Quit Shapeshifter”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-37.png"
+        },
+        {
+          "action": "choose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-38.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-39.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-40.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-41.png"
+        },
+        {
+          "action": "0.8 s after click “Hold down”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-42.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-43.png",
+          "watched": true
+        },
+        {
+          "action": "2.3 s after click “Hold down”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-44.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click “Hold down”",
+          "file": "04-a-deleted-pinned-item-does-not-come-back/step-45.png",
+          "watched": true
+        }
+      ]
+    }
+  ]
+}

@@ -12,3 +12,5 @@
 src/Shapeshifter.Core/Ail/** linguist-generated=true
 src/Shapeshifter.Desktop/Ail/** linguist-generated=true
 ail.lock.json linguist-generated=true
+ail/**/shots/** linguist-generated=true
+ail/**/shots/**/README.md -linguist-generated

@@ -4,7 +4,7 @@ Anonymous uploads to Catbox (catbox.moe), the free file host both upload
 actions use. It returns the public link of what it uploaded.
 
 ```ail
-node Catbox : fn   level: system
+node Catbox : fn   level: 3-system
   why   An image or a text is shared by pasting a public link to it, and
         getting one should not need an account or a separate tool
         (#23, #56).   <- Actions
@@ -13,7 +13,7 @@ node Catbox : fn   level: system
     Catbox.MaxBytes: integer = 200 × 1024 × 1024   — 200 MB
     Catbox.Endpoint: text = "https://catbox.moe/user/api.php"
     Catbox.Timeout: duration = 2 minutes   — how long an upload may take; a check may set it shorter, and sets it back after
-    Catbox.UploadAsync(http: HttpClient, data: bytes, fileName: text, mediaType: text, cancellation) -> later text   — the public link, an absolute https address
+    Catbox.UploadAsync(http: HttpClient, data: bytes, fileName: text, mediaType: text, cancellationToken) -> later text   — the public link, an absolute https address
     An upload is one POST to Endpoint, multipart/form-data: reqtype = "fileupload"; fileToUpload = data, named fileName, with mediaType as its content type
       mediaType may carry parameters, such as "text/plain; charset=utf-8", and is sent exactly as given
       the shared HttpClient sends User-Agent "Shapeshifter/<major.minor.patch>"; no account, no key

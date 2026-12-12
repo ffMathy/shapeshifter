@@ -1,0 +1,633 @@
+{
+  "node": "OpenPicker",
+  "shots": [
+    {
+      "test": "the picker opens centred near the top of the screen",
+      "dir": "01-the-picker-opens-centred-near-the-top-of",
+      "file": "01-the-picker-opens-centred-near-the-top-of/final.png",
+      "doc": "01-the-picker-opens-centred-near-the-top-of/README.md",
+      "ok": true,
+      "why": "On the second hold of Ctrl+V, with the history \"zephyr4790\" and \"centred\" already shown once, the picker spans x 210–814 on the 1024-wide screen, so its centre is at 512, the screen's centre. Its top edge is at about y 97–98. The working area ends at the xfce panel at about y 614, and 16 % of 614 is about 98.",
+      "data": [
+        "typed “centred” into “Text”",
+        "typed “zephyr4790” into “Text”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "clipboard history: \"centred\", then the unique word \"zephyr4790\"",
+        "the picker shown once before (Ctrl+V held, then let go) with the same history"
+      ],
+      "steps": [
+        {
+          "action": "type “centred” into “Text”",
+          "file": "01-the-picker-opens-centred-near-the-top-of/step-01.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-picker-opens-centred-near-the-top-of/step-02.png"
+        },
+        {
+          "action": "type “zephyr4790” into “Text”",
+          "file": "01-the-picker-opens-centred-near-the-top-of/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-picker-opens-centred-near-the-top-of/step-04.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "01-the-picker-opens-centred-near-the-top-of/step-05.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "01-the-picker-opens-centred-near-the-top-of/step-06.png"
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "01-the-picker-opens-centred-near-the-top-of/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "01-the-picker-opens-centred-near-the-top-of/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Hold down”",
+          "file": "01-the-picker-opens-centred-near-the-top-of/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "click “Let go”",
+          "file": "01-the-picker-opens-centred-near-the-top-of/step-10.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "01-the-picker-opens-centred-near-the-top-of/step-11.png"
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "01-the-picker-opens-centred-near-the-top-of/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "01-the-picker-opens-centred-near-the-top-of/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Hold down”",
+          "file": "01-the-picker-opens-centred-near-the-top-of/step-14.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "the picker never takes the keyboard focus",
+      "dir": "02-the-picker-never-takes-the-keyboard-focu",
+      "file": "02-the-picker-never-takes-the-keyboard-focu/final.png",
+      "doc": "02-the-picker-never-takes-the-keyboard-focu/README.md",
+      "ok": true,
+      "why": "While Ctrl+V was held and the picker was showing, the \"Shapeshifter E2E Target\" window stayed active: its title bar was blue and the caret was in its text field. After tapping Escape and letting go, the picker is gone and the target window is still active (blue title bar), so the other app kept the focus throughout.",
+      "data": [
+        "typed “focus check one” into “Text”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “escape” into “Keys to hold, such as ctrl+v”",
+        "copied the text \"focus check one\" so the picker had an item to show"
+      ],
+      "steps": [
+        {
+          "action": "type “focus check one” into “Text”",
+          "file": "02-the-picker-never-takes-the-keyboard-focu/step-01.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-the-picker-never-takes-the-keyboard-focu/step-02.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "02-the-picker-never-takes-the-keyboard-focu/step-03.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "02-the-picker-never-takes-the-keyboard-focu/step-04.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "02-the-picker-never-takes-the-keyboard-focu/step-05.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "02-the-picker-never-takes-the-keyboard-focu/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "02-the-picker-never-takes-the-keyboard-focu/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "02-the-picker-never-takes-the-keyboard-focu/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "02-the-picker-never-takes-the-keyboard-focu/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Hold down”",
+          "file": "02-the-picker-never-takes-the-keyboard-focu/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Hold down”",
+          "file": "02-the-picker-never-takes-the-keyboard-focu/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "type “escape” into “Keys to hold, such as ctrl+v”",
+          "file": "02-the-picker-never-takes-the-keyboard-focu/step-12.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-the-picker-never-takes-the-keyboard-focu/step-13.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "02-the-picker-never-takes-the-keyboard-focu/step-14.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "02-the-picker-never-takes-the-keyboard-focu/step-15.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "02-the-picker-never-takes-the-keyboard-focu/step-16.png"
+        }
+      ]
+    },
+    {
+      "test": "a picker too tall for its usual place moves up to end at the bottom of the screen",
+      "dir": "03-a-picker-too-tall-for-its-usual-place-mo",
+      "file": "03-a-picker-too-tall-for-its-usual-place-mo/final.png",
+      "doc": "03-a-picker-too-tall-for-its-usual-place-mo/README.md",
+      "ok": true,
+      "why": "On the second show the picker (header \"Shapeshifter\", 640 × 400 image preview, footer with \"Esc Cancel\") runs from x≈210 to x≈814 on the 1024-wide screen, so it is centred across it. Its bottom edge is at y≈613, exactly where the xfce panel at the bottom begins, the end of the working area. Its top is at y≈53, above the usual 16 % place, so the tall picker moved up to end at the screen's bottom.",
+      "data": [
+        "chose “Copy a picture” in “Tool to run”",
+        "typed “640” into “Width in pixels (empty: 4)”",
+        "typed “400” into “Height in pixels (empty: 3)”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "a 640 × 400 picture copied from the Shapeshifter E2E Target window; picker shown once with Ctrl+V held, then let go, then shown again"
+      ],
+      "steps": [
+        {
+          "action": "choose “Copy a picture” in “Tool to run”",
+          "file": "03-a-picker-too-tall-for-its-usual-place-mo/step-01.png"
+        },
+        {
+          "action": "type “640” into “Width in pixels (empty: 4)”",
+          "file": "03-a-picker-too-tall-for-its-usual-place-mo/step-02.png"
+        },
+        {
+          "action": "type “400” into “Height in pixels (empty: 3)”",
+          "file": "03-a-picker-too-tall-for-its-usual-place-mo/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-a-picker-too-tall-for-its-usual-place-mo/step-04.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "03-a-picker-too-tall-for-its-usual-place-mo/step-05.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "03-a-picker-too-tall-for-its-usual-place-mo/step-06.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "03-a-picker-too-tall-for-its-usual-place-mo/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "03-a-picker-too-tall-for-its-usual-place-mo/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "03-a-picker-too-tall-for-its-usual-place-mo/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "click “Let go”",
+          "file": "03-a-picker-too-tall-for-its-usual-place-mo/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "03-a-picker-too-tall-for-its-usual-place-mo/step-11.png"
+        },
+        {
+          "action": "0.8 s after click “Hold down”",
+          "file": "03-a-picker-too-tall-for-its-usual-place-mo/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "03-a-picker-too-tall-for-its-usual-place-mo/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "2.3 s after click “Hold down”",
+          "file": "03-a-picker-too-tall-for-its-usual-place-mo/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Hold down”",
+          "file": "03-a-picker-too-tall-for-its-usual-place-mo/step-15.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "the picker is placed for the size it had the time before",
+      "dir": "04-the-picker-is-placed-for-the-size-it-had",
+      "file": "04-the-picker-is-placed-for-the-size-it-had/final.png",
+      "doc": "04-the-picker-is-placed-for-the-size-it-had/README.md",
+      "ok": true,
+      "why": "Last time the picker was tall, with the 640 × 400 image chosen. Its top edge was at about y=52 and it ended at the bottom of the screen (about y=613). After copying \"short\" and holding Ctrl+V, the shorter picker (with \"short\" chosen, \"5 characters\") opens with its top edge at the same y≈52, and its bottom is at about y=568. That is higher than 16 % down the screen (about y=98).",
+      "data": [
+        "chose “Copy a picture” in “Tool to run”",
+        "typed “640” into “Width in pixels (empty: 4)”",
+        "typed “400” into “Height in pixels (empty: 3)”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "chose “Copy text” in “Tool to run”",
+        "typed “short” into “Text”",
+        "a 640 × 400 picture copied, then the picker shown tall with that image chosen",
+        "the text \"short\" copied afterwards"
+      ],
+      "steps": [
+        {
+          "action": "choose “Copy a picture” in “Tool to run”",
+          "file": "04-the-picker-is-placed-for-the-size-it-had/step-01.png"
+        },
+        {
+          "action": "type “640” into “Width in pixels (empty: 4)”",
+          "file": "04-the-picker-is-placed-for-the-size-it-had/step-02.png"
+        },
+        {
+          "action": "type “400” into “Height in pixels (empty: 3)”",
+          "file": "04-the-picker-is-placed-for-the-size-it-had/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-the-picker-is-placed-for-the-size-it-had/step-04.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "04-the-picker-is-placed-for-the-size-it-had/step-05.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "04-the-picker-is-placed-for-the-size-it-had/step-06.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "04-the-picker-is-placed-for-the-size-it-had/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "04-the-picker-is-placed-for-the-size-it-had/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "04-the-picker-is-placed-for-the-size-it-had/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "04-the-picker-is-placed-for-the-size-it-had/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Hold down”",
+          "file": "04-the-picker-is-placed-for-the-size-it-had/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "click “Let go”",
+          "file": "04-the-picker-is-placed-for-the-size-it-had/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "choose “Copy text” in “Tool to run”",
+          "file": "04-the-picker-is-placed-for-the-size-it-had/step-13.png"
+        },
+        {
+          "action": "type “short” into “Text”",
+          "file": "04-the-picker-is-placed-for-the-size-it-had/step-14.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-the-picker-is-placed-for-the-size-it-had/step-15.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "04-the-picker-is-placed-for-the-size-it-had/step-16.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "04-the-picker-is-placed-for-the-size-it-had/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "04-the-picker-is-placed-for-the-size-it-had/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "04-the-picker-is-placed-for-the-size-it-had/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "04-the-picker-is-placed-for-the-size-it-had/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Hold down”",
+          "file": "04-the-picker-is-placed-for-the-size-it-had/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Hold down”",
+          "file": "04-the-picker-is-placed-for-the-size-it-had/step-22.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "on a 1000 × 1000 screen the picker shows whole, with its preview",
+      "dir": "05-on-a-1000-1000-screen-the-picker-shows-w",
+      "file": "05-on-a-1000-1000-screen-the-picker-shows-w/final.png",
+      "doc": "05-on-a-1000-1000-screen-the-picker-shows-w/README.md",
+      "ok": true,
+      "why": "On the 1000 × 1000 screen, all four pickers opened whole. Both text pickers showed \"51 characters\" in the preview and the Esc hint in the footer. Both image pickers, including this last one, showed the \"Image · 640 × 400\" preview and the footer ending in \"Esc Cancel\", with no edge past the screen's edges. The first picker after the restart was for a text with literal \\n and it also opened whole.",
+      "data": [
+        "chose “Set the screen size” in “Tool to run”",
+        "typed “1000” into “Width in pixels, such as 1000”",
+        "typed “1000” into “Height in pixels, such as 1000”",
+        "typed “First line of text\\nSecond line here\\nT…” into “Text”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “First line of text\nSecond line here\nThi…” into “Text”",
+        "chose “Copy a picture” in “Tool to run”",
+        "typed “640” into “Width in pixels (empty: 4)”",
+        "typed “400” into “Height in pixels (empty: 3)”",
+        "screen set to 1000 × 1000 and Shapeshifter restarted on it",
+        "a first text copied with literal \\n characters (53 characters), then the three-line text \"First line of text / Second line here / Third line ends\" (51 characters)",
+        "a 640 × 400 picture copied"
+      ],
+      "steps": [
+        {
+          "action": "choose “Set the screen size” in “Tool to run”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-01.png"
+        },
+        {
+          "action": "type “1000” into “Width in pixels, such as 1000”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-02.png"
+        },
+        {
+          "action": "type “1000” into “Height in pixels, such as 1000”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-04.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-05.png"
+        },
+        {
+          "action": "type “First line of text\\nSecond line here\\nT…” into “Text”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-06.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-07.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-08.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-09.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "click “Let go”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-16.png"
+        },
+        {
+          "action": "type “First line of text\nSecond line here\nThi…” into “Text”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-17.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-18.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-19.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "click “Let go”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-26.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-27.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-32.png",
+          "watched": true
+        },
+        {
+          "action": "click “Let go”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-33.png",
+          "watched": true
+        },
+        {
+          "action": "choose “Copy a picture” in “Tool to run”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-34.png"
+        },
+        {
+          "action": "type “640” into “Width in pixels (empty: 4)”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-35.png"
+        },
+        {
+          "action": "type “400” into “Height in pixels (empty: 3)”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-36.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-37.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-38.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-39.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-40.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-41.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-42.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-43.png",
+          "watched": true
+        },
+        {
+          "action": "click “Let go”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-44.png",
+          "watched": true
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-45.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-46.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-47.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-48.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-49.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-50.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Hold down”",
+          "file": "05-on-a-1000-1000-screen-the-picker-shows-w/step-51.png",
+          "watched": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 # Placement rules
 
 ```ail
-node PlacementRules : fn   level: system
+node PlacementRules : fn   level: 3-system
   why   Where the picker goes and how much history it shows must be exact on
         every screen size, scaling and monitor layout.   <- OpenPicker
   what

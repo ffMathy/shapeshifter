@@ -6,7 +6,7 @@ C:\Users\anna\report.pdf or ~/Pictures, can be turned into the file itself
 manager").
 
 ```ail
-node FilePath : fn   level: system
+node FilePath : fn   level: 3-system
   why   Paths are copied from terminals, logs, chats and documents, and what
         the user wants is usually the file: to attach it, move it, or see it
         in its folder. Going there by hand means pasting the path into a file

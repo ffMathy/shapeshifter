@@ -4,7 +4,7 @@
 that take pictures but not files.
 
 ```ail
-node PasteFileAsImage : fn   level: system
+node PasteFileAsImage : fn   level: 3-system
   why   Chats, documents, slides and image editors often take a pasted picture
         but not a pasted file, and opening the image to copy it again takes
         an app and three steps.   <- Actions

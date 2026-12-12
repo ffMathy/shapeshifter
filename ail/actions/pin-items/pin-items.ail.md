@@ -4,7 +4,7 @@
 does not push it down, and it is still there after Shapeshifter restarts.
 
 ```ail
-node PinItems : flow   level: experience
+node PinItems : flow   level: 2-experience
   why   Some things are pasted again and again (an address, a signature, a
         snippet); they should not scroll away or be lost when the computer
         restarts, while the rest of the history stays private to this run.   <- Actions

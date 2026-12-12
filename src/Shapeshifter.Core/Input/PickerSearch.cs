@@ -47,6 +47,7 @@ public readonly record struct SearchableItem(GestureItem Item, string SearchText
 /// <list type="bullet">
 /// <item>Up/Down move through the results (wrapping around), or through the actions while they are active.</item>
 /// <item>Right switches to the actions of the selected result, Left switches back.</item>
+/// <item>A click on a result or an action selects it, as the keys would (<see cref="ChooseItem"/>, <see cref="ChooseAction"/>).</item>
 /// <item>Enter gives the focus back to the window the user came from and performs the action.</item>
 /// <item>Escape gives the focus back and does nothing; losing the focus to another window does nothing either.</item>
 /// </list>
@@ -122,6 +123,37 @@ public sealed class PickerSearch
             default:
                 return GestureResult.PassThrough;
         }
+    }
+
+    /// <summary>The user clicked result <paramref name="index"/>: it becomes the selected one.</summary>
+    public GestureResult ChooseItem(int index)
+    {
+        if (ended || index < 0 || index >= results.Count)
+        {
+            return GestureResult.PassThrough;
+        }
+
+        if (index != selectedIndex)
+        {
+            selectedActionIndex = 0;
+        }
+
+        selectedIndex = index;
+        pane = PickerPane.Items;
+        return Updated();
+    }
+
+    /// <summary>The user clicked action <paramref name="index"/> of the selected result: it becomes the selected one.</summary>
+    public GestureResult ChooseAction(int index)
+    {
+        if (ended || results.Count == 0 || index < 0 || index >= results[selectedIndex].ActionCount)
+        {
+            return GestureResult.PassThrough;
+        }
+
+        selectedActionIndex = index;
+        pane = PickerPane.Actions;
+        return Updated();
     }
 
     private GestureResult SetQuery(string query)

@@ -4,7 +4,7 @@ One window with every setting, how to use the gesture, the version, and links
 to report a problem.
 
 ```ail
-node SettingsWindow : view   level: experience
+node SettingsWindow : view   level: 2-experience
   why   People need one place that explains the gesture and holds every choice,
         and that names the version when something goes wrong.   <- App
   what
@@ -30,7 +30,7 @@ node SettingsWindow : view   level: experience
                 report a problem, project page
     usage       the usage text in dim text: centred in the Linux look, from the start edge in the Windows and Mac looks
     warning     only when the platform limits the app: a yellow card with each limit, a blank line between them
-    groups      a "History" heading over a card of rows: Shortcut (Windows and Mac only), the delay, items to remember,
+    groups      a "History" heading over a card of rows: Shortcut (when running on Windows or a Mac, whatever the look: never on Linux), the delay, items to remember,
                 remember history; a "Behaviour" heading over: copy notifications, tips, start at login, automatic updates
     row         a title, a smaller dim description under it, and its control on the right: a number box (with − and +
                 buttons in the Linux look, the platform's up and down arrows in the Windows and Mac looks), a switch or a

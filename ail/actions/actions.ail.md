@@ -5,7 +5,7 @@ with it: its actions, listed to the right of the history. Right moves the choice
 into them, Left back to the history, and letting go of Ctrl runs the chosen one.
 
 ```ail
-node Actions : flow   level: experience
+node Actions : flow   level: 2-experience
   why   A copied thing is often needed in another shape: without its
         formatting, as a file, or kept for later. Converting it should not need
         another app or a second trip to copy it again (#6, #23, #24, #56).   <- Shapeshifter

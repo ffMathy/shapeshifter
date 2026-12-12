@@ -21,7 +21,7 @@ data-locations/data-locations.ail.md                         DataLocations: wher
 ```
 
 ```ail
-node App : flow   level: experience
+node App : flow   level: 2-experience
   why   Shapeshifter lives out of sight until the gesture is held, so it needs a
         quiet home: a way to reach its settings, to start with the computer,
         to stay current, and to report a problem without digging.   <- Shapeshifter

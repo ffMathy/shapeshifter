@@ -4,7 +4,7 @@ The small window that shows the "Copied" notification and the tips, styled as
 each system's own notifications.
 
 ```ail
-node NotificationCard : view   level: experience
+node NotificationCard : view   level: 2-experience   @existing
   why   It should look like the system's own notifications, so it reads as
         part of the desktop rather than an interruption.   <- CopyNotification
   what
@@ -12,7 +12,9 @@ node NotificationCard : view   level: experience
       When something new is copied
       Then a dark, rounded pill with one line of white text appears at the bottom centre, 8 points above the usable screen's bottom edge
     Scenario: a tip on Linux
-      When a tip is shown
+      Given no tip was shown in the last five minutes
+      And "a", then "b" were copied
+      When "a" is copied again, which shows the "Already in your history" tip (CoachingTips)
       Then the same pill grows to a bold title over a wrapped sentence, at most 420 points wide
   look
     every look      a window of its own: no frame, always on top, never focused, not in the taskbar, sized to its content

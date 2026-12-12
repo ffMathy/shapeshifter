@@ -6,7 +6,7 @@ it sees the raw text, with nothing around it. Like UploadImage it sends what
 was copied off the computer, so no check runs it.
 
 ```ail
-node UploadText : fn   level: system
+node UploadText : fn   level: 3-system
   why   Sharing a log, a snippet of code or a long message in a chat, a ticket
         or a form that cuts long text needs a link to the text itself, and
         getting one meant opening a pastebin and pasting it there first
@@ -22,6 +22,8 @@ node UploadText : fn   level: system
       the file holds the UTF-8 byte order mark EF BB BF, then the text in UTF-8
       then pastes a snapshot holding only the link's text with context.WriteAndPasteAsync, then adds that snapshot with context.History.Add
       and logs "Uploaded a text to {Service}" with Catbox.Name
+    ExecuteAsync for an item it already uploaded (the same item.Id) uploads nothing: it pastes the remembered link, adds its snapshot to the history and logs, just as the first time
+      the links are remembered by the UploadTextAction instance, keyed by item.Id; the app keeps one instance while it runs
     examples
       ExecuteAsync(text "héllo wörld" captured 2026-11-20 13:05:09 local) => uploads "Text 2026-11-20 13.05.09.txt" as text/plain; charset=utf-8, holding EF BB BF then "héllo wörld" in UTF-8
       Catbox answers 200 "https://files.catbox.moe/abc123.txt" => pastes the text "https://files.catbox.moe/abc123.txt", and adds it to the history as its newest item
