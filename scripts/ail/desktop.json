@@ -152,6 +152,12 @@
       "help": "Brings the text editor to the front, its text box focused"
     },
     {
+      "name": "Close the text editor",
+      "inputs": [],
+      "run": "p=$(cat \"$AIL_STATE/target.pid\" 2>/dev/null) && case $(ps -o stat= -p \"$p\" 2>/dev/null) in ''|Z*) false ;; esac || { echo \"the text editor is not open\" >&2; exit 1; }; kill \"$p\" && for i in $(seq 50); do case $(ps -o stat= -p \"$p\" 2>/dev/null) in ''|Z*) break ;; esac; sleep 0.1; done; echo \"the text editor is closed: what it had copied is no longer offered; starting Shapeshifter again opens it again\"",
+      "help": "Closes the text editor, the app things are copied from, as a user quits an app"
+    },
+    {
       "name": "Click the text editor's text box",
       "inputs": [],
       "run": "w=$(xdotool search --name 'Shapeshifter E2E Target' | head -1) && [ -n \"$w\" ] && eval $(xdotool getwindowgeometry --shell \"$w\") && xdotool mousemove --sync $((X + 15)) $((Y + HEIGHT / 2)) sleep 0.3 click 1 && echo \"clicked the text editor's text box at its left edge\"",

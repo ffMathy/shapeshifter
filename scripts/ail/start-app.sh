@@ -10,12 +10,15 @@ state="${AIL_STATE:?}"
 mkdir -p "$state/home" "$state/files"
 # The text editor outlives a restart of Shapeshifter (the tool "Start Shapeshifter again"), in a session of its own: what it
 # copied stays on the clipboard, as on a desktop where only Shapeshifter is restarted. The bridge stops it for a new session.
-if ! { [[ -f "$state/target.pid" ]] && kill -0 "$(cat "$state/target.pid")" 2>/dev/null; }; then
+# A closed editor's process can linger as a zombie, which kill -0 still finds: it counts as gone.
+running() { local s; s=$(ps -o stat= -p "$1" 2>/dev/null) && [[ -n "$s" && "$s" != Z* ]]; }
+if ! { [[ -f "$state/target.pid" ]] && running "$(cat "$state/target.pid")"; }; then
   rm -f "$state/target.in" && mkfifo "$state/target.in"
-  # Opened read and write, the pipe never reaches its end between two commands.
-  setsid dotnet tests/Shapeshifter.EndToEnd.TargetApp/bin/Release/net11.0/Shapeshifter.EndToEnd.TargetApp.dll \
+  # Opened read and write, the pipe never reaches its end between two commands. Started from a subshell that ends at
+  # once, so the editor is not Shapeshifter's child (exec below), which would leave it a zombie once closed.
+  (setsid dotnet tests/Shapeshifter.EndToEnd.TargetApp/bin/Release/net11.0/Shapeshifter.EndToEnd.TargetApp.dll \
     <>"$state/target.in" >"$state/target.out" 2>"$state/target.log" &
-  echo $! >"$state/target.pid"
+  echo $! >"$state/target.pid")
 fi
 # The desktop tool "Start Shapeshifter again" writes the look, theme, language and store setting of the next start here.
 export SHAPESHIFTER_LOOK=linux
