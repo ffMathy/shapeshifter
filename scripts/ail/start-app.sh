@@ -8,10 +8,15 @@ cd "$(dirname "$0")/../.."
 export PATH="$HOME/.dotnet:$PATH" DOTNET_NOLOGO=1 DOTNET_CLI_TELEMETRY_OPTOUT=1
 state="${AIL_STATE:?}"
 mkdir -p "$state/home" "$state/files"
-rm -f "$state/target.in" && mkfifo "$state/target.in"
-# Opened read and write, the pipe never reaches its end between two commands.
-dotnet tests/Shapeshifter.EndToEnd.TargetApp/bin/Release/net11.0/Shapeshifter.EndToEnd.TargetApp.dll \
-  <>"$state/target.in" >"$state/target.out" 2>"$state/target.log" &
+# The text editor outlives a restart of Shapeshifter (the tool "Start Shapeshifter again"), in a session of its own: what it
+# copied stays on the clipboard, as on a desktop where only Shapeshifter is restarted. The bridge stops it for a new session.
+if ! { [[ -f "$state/target.pid" ]] && kill -0 "$(cat "$state/target.pid")" 2>/dev/null; }; then
+  rm -f "$state/target.in" && mkfifo "$state/target.in"
+  # Opened read and write, the pipe never reaches its end between two commands.
+  setsid dotnet tests/Shapeshifter.EndToEnd.TargetApp/bin/Release/net11.0/Shapeshifter.EndToEnd.TargetApp.dll \
+    <>"$state/target.in" >"$state/target.out" 2>"$state/target.log" &
+  echo $! >"$state/target.pid"
+fi
 # The desktop tool "Start Shapeshifter again" writes the look, theme, language and store setting of the next start here.
 export SHAPESHIFTER_LOOK=linux
 [[ -f "$state/app.env" ]] && set -a && . "$state/app.env" && set +a

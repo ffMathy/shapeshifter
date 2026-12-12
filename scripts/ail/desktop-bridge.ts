@@ -262,6 +262,9 @@ async function resetApp(slot: Slot, keep = false) {
   // Everything else the last session may have left on the desktop (an open menu of the panel, a tooltip) goes too.
   startTray(slot);
   const state = join(slot.dir, "state");
+  // The text editor outlives a restart of the app (start-app.sh), so what it copied stays on the clipboard; a new session
+  // stops it with the rest.
+  if (!keep) sh(`kill -9 $(cat ${JSON.stringify(join(state, "target.pid"))} 2>/dev/null) 2>/dev/null; true`, {});
   if (!keep) rmSync(state, { recursive: true, force: true });
   // A new session starts with an empty clipboard: what a tool's xclip still offers from the last session goes too.
   if (!keep) sh(`for p in $(pgrep -x xclip); do tr '\\0' '\\n' </proc/$p/environ 2>/dev/null | grep -qx "DISPLAY=${slot.display}" && kill $p; done; true`, {});
@@ -544,7 +547,7 @@ async function main() {
     const n = (config.firstDisplay ?? 110) + (ISOLATED ? 100 + (PORT % 100) : 0) + i;
     slots.push({ id: i, display: `:${n}`, dir: join(base, String(i)), env: {}, w: W, h: H, procs: [], app: null, atspi: null, atspiQueue: [], atspiBuffer: "", session: null, seen: 0, state: "starting", detail: "", held: new Set(), version: 0, shot: null, status: "", resetting: null });
   }
-  const stopAll = () => { for (const s of slots) { kill(s.app); kill(s.atspi); for (const p of s.procs) kill(p); sh(`kill $(cat ${JSON.stringify(join(s.dir, "tray", "panel.pid"))} ${JSON.stringify(join(s.dir, "tray", "dbus.pid"))} 2>/dev/null) 2>/dev/null; true`, {}); } process.exit(0); };
+  const stopAll = () => { for (const s of slots) { kill(s.app); kill(s.atspi); for (const p of s.procs) kill(p); sh(`kill $(cat ${JSON.stringify(join(s.dir, "tray", "panel.pid"))} ${JSON.stringify(join(s.dir, "tray", "dbus.pid"))} ${JSON.stringify(join(s.dir, "state", "target.pid"))} 2>/dev/null) 2>/dev/null; true`, {}); } process.exit(0); };
   process.on("SIGTERM", stopAll);
   process.on("SIGINT", stopAll);
   process.on("SIGHUP", stopAll);

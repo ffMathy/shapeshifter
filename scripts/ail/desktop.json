@@ -130,6 +130,14 @@
       "help": "The file manager copies files: names in the files folder, or full paths"
     },
     {
+      "name": "Copy files with no window active",
+      "inputs": [
+        "File names of the files folder, or full paths, separated by spaces"
+      ],
+      "run": "w=$(xdotool search --name 'Shapeshifter E2E Target' | head -1); [ -n \"$w\" ] && xdotool windowminimize \"$w\"; cd \"$AIL_STATE/files\" && for f in $INPUT1; do [ -e \"$f\" ] || { echo \"there is no $f: save it first with a Save tool\" >&2; exit 1; }; done && l=$(for f in $INPUT1; do case $f in /*) p=$f ;; *) p=$PWD/$f ;; esac; printf 'file://%s\\r\\n' \"$p\"; done) && t=$(mktemp) && printf '%s' \"$l\" >\"$t\" && xclip -selection clipboard -t text/uri-list -i \"$t\" </dev/null >/dev/null 2>&1 && echo \"copied the files with no window active\"",
+      "help": "Minimises the text editor, then a program with no window of its own copies the files, so no window can be named as where they were copied"
+    },
+    {
       "name": "Title the text editor's window",
       "inputs": [
         "Title, such as album"
@@ -195,6 +203,14 @@
       "restart": true,
       "run": "{ echo \"SHAPESHIFTER_LOOK=${INPUT1:-linux}\"; [ -n \"$INPUT2\" ] && echo \"SHAPESHIFTER_THEME=$INPUT2\"; [ -n \"$INPUT3\" ] && echo \"SHAPESHIFTER_LANGUAGE=$INPUT3\"; [ \"$INPUT4\" = yes ] && echo SHAPESHIFTER_STORE_COPY=1; [ \"$INPUT5\" = cmd ] && echo SHAPESHIFTER_PASTE_MODIFIER=cmd; true; } >\"$AIL_STATE/app.env\" && echo \"starting Shapeshifter again with $(tr '\\n' ' ' <\"$AIL_STATE/app.env\")\"",
       "help": "Quits Shapeshifter if it runs and starts it again, its history and settings kept: in the Windows, Mac (macos) or Linux look, a light or dark theme, a display language such as de or ar, or acting as a copy an app store installed. The way to set up a Given that names a look, a language or a store install; also starts it after it was quit from its tray menu. With the paste shortcut shown as cmd, Shapeshifter names its modifier Cmd and shows the Mac key caps (⌘), as it does on a Mac with the shortcut on Cmd; this desktop has no Command key, so the gesture is still held with ctrl+v"
+    },
+    {
+      "name": "Click Shapeshifter's tray icon",
+      "inputs": [
+        "Button: left (empty) or right"
+      ],
+      "run": "g=$(xdotool search --onlyvisible --class wrapper-2.0 | tail -1) && [ -n \"$g\" ] && set -- $(xwininfo -id \"$g\" | awk '/Absolute upper-left X/{x=$4} /Absolute upper-left Y/{y=$4} /Width:/{w=$2} /Height:/{h=$2} END{print x + int(w / 2), y + int(h / 2)}') && b=1 && { [ \"$INPUT1\" = right ] && b=3 || true; } && xdotool mousemove --sync \"$1\" \"$2\" sleep 0.5 click $b && echo \"clicked the tray icon at $1,$2 with the ${INPUT1:-left} button\"",
+      "help": "Clicks Shapeshifter's icon in the panel's tray, its only icon: left opens the settings, right its menu"
     }
   ],
   "ocrOtherWindows": [
