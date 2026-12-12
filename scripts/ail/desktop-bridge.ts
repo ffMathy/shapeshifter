@@ -486,7 +486,12 @@ async function serve(req: Request): Promise<Response> {
         if (body.type === "down" && typeof body.key === "string" && body.key.length === 1) xdo(slot, ["type", "--delay", "0", body.key]);
         return json({ ok: true });
       }
-      if (body.type === "down") { if (/^(Return|KP_Enter)$/.test(k)) releaseHeldLetters(slot); xdo(slot, ["keydown", k]); }
+      if (body.type === "down") {
+        if (/^(Return|KP_Enter)$/.test(k)) releaseHeldLetters(slot);
+        // A key held down by the hold tools is let go first: the X server drops a press of a key it holds already.
+        if (!MODIFIER_KEYS.has(k) && slot.held.has(k)) { xdo(slot, ["keyup", k]); slot.held.delete(k); }
+        xdo(slot, ["keydown", k]);
+      }
       else xdo(slot, ["keyup", k]);
       return json({ ok: true });
     }
@@ -517,7 +522,13 @@ async function serve(req: Request): Promise<Response> {
         const first = keys.some((k) => MODIFIER_KEYS.has(k)) ? [...slot.held].filter((k) => !MODIFIER_KEYS.has(k) && !keys.includes(k)) : [];
         for (const k of [...first, ...[...keys].reverse()]) { xdo(slot, ["keyup", k]); slot.held.delete(k); }
       }
-      else { if (keys.some((k) => /^(Return|KP_Enter)$/.test(k))) releaseHeldLetters(slot); xdo(slot, ["key", keys.join("+")]); }
+      else {
+        if (keys.some((k) => /^(Return|KP_Enter)$/.test(k))) releaseHeldLetters(slot);
+        // Tapping a key that is held down lets go of it first, as a finger must: the X server drops a press of a key
+        // it holds already, so holding ctrl+v and tapping v would otherwise never reach the app.
+        for (const k of keys.filter((k) => !MODIFIER_KEYS.has(k) && slot.held.has(k))) { xdo(slot, ["keyup", k]); slot.held.delete(k); }
+        xdo(slot, ["key", keys.join("+")]);
+      }
       slot.status = body.action === "down" ? `Holding ${keys.join("+")}` : body.action === "up" ? `Let go of ${keys.join("+")}` : `Tapped ${keys.join("+")}`;
       return json({ ok: true });
     }
