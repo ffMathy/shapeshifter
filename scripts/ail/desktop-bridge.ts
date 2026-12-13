@@ -265,6 +265,9 @@ async function resetApp(slot: Slot, keep = false) {
   slot.detail = "starting the app";
   for (const k of slot.held) sh(`xdotool keyup ${k}`, slot.env);
   slot.held.clear();
+  // A tool may have left a key down that the bridge never held (a timed key sequence that stopped early): let go of the
+  // modifiers and the letters a gesture uses, so the next scenario starts with nothing held.
+  sh("xdotool keyup ctrl keyup shift keyup alt keyup super keyup v keyup s; true", { DISPLAY: slot.display });
   sh("xdotool mouseup 1 mouseup 3 key Escape mousemove 512 300; true", { DISPLAY: slot.display });
   // Other apps' windows a tool opened go with the session.
   for (const cls of config.ocrOtherWindows ?? []) sh(`for w in $(xdotool search --class ${JSON.stringify(cls)}); do xdotool windowkill $w; done; true`, { DISPLAY: slot.display });
