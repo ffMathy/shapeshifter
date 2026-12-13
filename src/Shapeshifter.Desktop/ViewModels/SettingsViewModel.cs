@@ -202,7 +202,7 @@ public sealed partial class SettingsViewModel : ObservableObject
     }
 
     [RelayCommand]
-    private void ClearHistory() => history.Clear(includePinned: false);
+    private void ClearHistory() => history.ClearOlder();
 
     /// <summary>Checks GitHub now; builds that cannot update themselves open the releases page instead.</summary>
     [RelayCommand]

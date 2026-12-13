@@ -533,6 +533,35 @@ public sealed class ClipboardHistoryTests
     }
 
     [Fact]
+    public void ClearOlder_KeepsPinnedAndTheNewest_WhichMirrorsTheClipboard()
+    {
+        var history = new ClipboardHistory();
+        var p = history.Add(Text("p"));
+        history.SetPinned(p.Id, true);
+        history.Add(Text("before"));
+        var current = history.Add(Text("current"));
+        var events = Record(history);
+
+        history.ClearOlder();
+
+        Assert.Equal([p, current], history.Items);
+        Assert.Equal(HistoryChangeKind.Reset, Assert.Single(events).Kind);
+    }
+
+    [Fact]
+    public void ClearOlder_WithNothingOlder_ChangesNothing()
+    {
+        var history = new ClipboardHistory();
+        history.Add(Text("only"));
+        var events = Record(history);
+
+        history.ClearOlder();
+
+        Assert.Single(history.Items);
+        Assert.Empty(events);
+    }
+
+    [Fact]
     public void Clear_IncludePinned_RemovesEverything()
     {
         var history = new ClipboardHistory();
