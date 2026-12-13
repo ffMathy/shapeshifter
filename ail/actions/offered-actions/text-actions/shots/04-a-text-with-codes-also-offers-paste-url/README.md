@@ -1,6 +1,6 @@
 # TextActions · a text with %-codes also offers Paste URL-decoded
 
-✅ **Holds.** After copying "a%20b" and holding Ctrl+V, Shapeshifter's history shows the item "a%20b". Its Actions list is "Paste", "Paste as file", "Upload and paste link", "Paste URL-decoded", "Search the web", "Pin to clipboard", matching the scenario in content and order.
+✅ **Holds.** With "a%20b" copied and selected in the history, the Actions list shows "Paste", "Paste as file", "Upload and paste link", "Paste URL-decoded", "Search the web", "Pin to clipboard": exactly the six the scenario names, in that order.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,8 +17,9 @@ Then they are "Paste", "Paste as file", "Upload and paste link", "Paste URL-deco
 
 - typed “a%20b” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
+- copied the text "a%20b" into the clipboard history
 
-**Steps** (9)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -39,15 +40,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 6. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-06.png" width="512" alt="step 6: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
-
-7. 👁 watched, 0.6 s after click “Hold down”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.6 s after click “Hold down”">
-
-8. 👁 watched, 1 s after click “Hold down”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1 s after click “Hold down”">
-
-9. 👁 watched, 1.5 s after click “Hold down”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.5 s after click “Hold down”">
 
 **The screen it ended on**, after: click “Hold down”
 

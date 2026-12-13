@@ -1,0 +1,1064 @@
+{
+  "node": "ChangeSettings",
+  "shots": [
+    {
+      "test": "a longer delay keeps the history hidden for longer",
+      "dir": "01-a-longer-delay-keeps-the-history-hidden",
+      "file": "01-a-longer-delay-keeps-the-history-hidden/final.png",
+      "doc": "01-a-longer-delay-keeps-the-history-hidden/README.md",
+      "ok": false,
+      "why": "not decided after 60 actions",
+      "data": [
+        "chose “Click Shapeshifter's tray icon” in “Tool to run”",
+        "typed “1500” into “Text field of Shapeshifter”",
+        "typed “1500” into “Delay before the history appears, in mi…”",
+        "typed “1500”",
+        "typed “ctrl+a” into “Keys to hold, such as ctrl+v”",
+        "typed “1” into “Keys to hold, such as ctrl+v”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "chose “Play a timed key sequence” in “Tool to run”",
+        "typed “ctrl down, v down, wait 2200, v up, ctr…” into “Steps, such as: ctrl down, v down, wait…”"
+      ],
+      "steps": [
+        {
+          "action": "choose “Click Shapeshifter's tray icon” in “Tool to run”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-01.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-02.png"
+        },
+        {
+          "action": "click “300”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-03.png"
+        },
+        {
+          "action": "type “1500” into “Text field of Shapeshifter”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-04.png"
+        },
+        {
+          "action": "press Tab on “Text field of Shapeshifter”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-05.png"
+        },
+        {
+          "action": "press Tab on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-06.png"
+        },
+        {
+          "action": "type “1500” into “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-07.png"
+        },
+        {
+          "action": "type “1500”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-08.png"
+        },
+        {
+          "action": "press Tab on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-09.png"
+        },
+        {
+          "action": "press Control+a on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-10.png"
+        },
+        {
+          "action": "type “1500”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-11.png"
+        },
+        {
+          "action": "type “1500”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-12.png"
+        },
+        {
+          "action": "press Tab on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-13.png"
+        },
+        {
+          "action": "click",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-14.png"
+        },
+        {
+          "action": "type “1500”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-15.png"
+        },
+        {
+          "action": "press Tab on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-16.png"
+        },
+        {
+          "action": "press ArrowUp on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-17.png"
+        },
+        {
+          "action": "click “+”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-18.png"
+        },
+        {
+          "action": "click",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-19.png"
+        },
+        {
+          "action": "click",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-20.png"
+        },
+        {
+          "action": "type “ctrl+a” into “Keys to hold, such as ctrl+v”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-21.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-22.png"
+        },
+        {
+          "action": "type “1” into “Keys to hold, such as ctrl+v”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-23.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-24.png"
+        },
+        {
+          "action": "press Home on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-25.png"
+        },
+        {
+          "action": "press Delete on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-26.png"
+        },
+        {
+          "action": "press ArrowUp on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-27.png"
+        },
+        {
+          "action": "press ArrowUp on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-28.png"
+        },
+        {
+          "action": "press ArrowUp on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-29.png"
+        },
+        {
+          "action": "press ArrowUp on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-30.png"
+        },
+        {
+          "action": "press ArrowUp on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-31.png"
+        },
+        {
+          "action": "press ArrowUp on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-32.png"
+        },
+        {
+          "action": "press ArrowUp on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-33.png"
+        },
+        {
+          "action": "press ArrowUp on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-34.png"
+        },
+        {
+          "action": "press ArrowUp on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-35.png"
+        },
+        {
+          "action": "press ArrowUp on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-36.png"
+        },
+        {
+          "action": "press ArrowUp on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-37.png"
+        },
+        {
+          "action": "press ArrowUp on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-38.png"
+        },
+        {
+          "action": "press ArrowUp on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-39.png"
+        },
+        {
+          "action": "press ArrowUp on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-40.png"
+        },
+        {
+          "action": "press ArrowUp on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-41.png"
+        },
+        {
+          "action": "press ArrowUp on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-42.png"
+        },
+        {
+          "action": "press ArrowUp on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-43.png"
+        },
+        {
+          "action": "press ArrowUp on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-44.png"
+        },
+        {
+          "action": "press ArrowUp on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-45.png"
+        },
+        {
+          "action": "press ArrowUp on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-46.png"
+        },
+        {
+          "action": "press ArrowUp on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-47.png"
+        },
+        {
+          "action": "press ArrowUp on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-48.png"
+        },
+        {
+          "action": "press ArrowUp on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-49.png"
+        },
+        {
+          "action": "press ArrowUp on “Delay before the history appears, in mi…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-50.png"
+        },
+        {
+          "action": "click",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-51.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-52.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-53.png"
+        },
+        {
+          "action": "0.3 s after click “Hold down”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-54.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click “Hold down”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-55.png",
+          "watched": true
+        },
+        {
+          "action": "0.8 s after click “Hold down”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-56.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-57.png",
+          "watched": true
+        },
+        {
+          "action": "1.3 s after click “Hold down”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-58.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-59.png",
+          "watched": true
+        },
+        {
+          "action": "1.8 s after click “Hold down”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-60.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Hold down”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-61.png",
+          "watched": true
+        },
+        {
+          "action": "click “Let go”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-62.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-63.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-64.png"
+        },
+        {
+          "action": "0.3 s after click “Hold down”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-65.png",
+          "watched": true
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-66.png",
+          "watched": true
+        },
+        {
+          "action": "0.8 s after click “Hold down”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-67.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-68.png",
+          "watched": true
+        },
+        {
+          "action": "1.3 s after click “Hold down”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-69.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-70.png",
+          "watched": true
+        },
+        {
+          "action": "1.8 s after click “Hold down”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-71.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Hold down”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-72.png",
+          "watched": true
+        },
+        {
+          "action": "2.3 s after click “Hold down”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-73.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Hold down”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-74.png",
+          "watched": true
+        },
+        {
+          "action": "2.8 s after click “Hold down”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-75.png",
+          "watched": true
+        },
+        {
+          "action": "click “Let go”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-76.png",
+          "watched": true
+        },
+        {
+          "action": "choose “Play a timed key sequence” in “Tool to run”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-77.png"
+        },
+        {
+          "action": "type “ctrl down, v down, wait 2200, v up, ctr…” into “Steps, such as: ctrl down, v down, wait…”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-78.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "01-a-longer-delay-keeps-the-history-hidden/step-79.png"
+        }
+      ]
+    },
+    {
+      "test": "turning off copy notifications hides the Copied notification",
+      "dir": "02-turning-off-copy-notifications-hides-the",
+      "file": "02-turning-off-copy-notifications-hides-the/final.png",
+      "doc": "02-turning-off-copy-notifications-hides-the/README.md",
+      "ok": true,
+      "why": "With \"Copy notifications\" off, copying \"quiet copy\" showed no notification on any of the 6 watched screens. After turning it back on (the switch shows pressed), copying \"loud copy\" showed the notification \"Copied · 2 items in your history\" on watched screen 2.",
+      "data": [
+        "typed “quiet copy” into “Text”",
+        "typed “loud copy” into “Text”",
+        "copied \"quiet copy\" with Copy notifications off",
+        "copied \"loud copy\" after turning Copy notifications back on"
+      ],
+      "steps": [
+        {
+          "action": "click “Tray icon”",
+          "file": "02-turning-off-copy-notifications-hides-the/step-01.png"
+        },
+        {
+          "action": "click “Copy notifications”",
+          "file": "02-turning-off-copy-notifications-hides-the/step-02.png"
+        },
+        {
+          "action": "type “quiet copy” into “Text”",
+          "file": "02-turning-off-copy-notifications-hides-the/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-turning-off-copy-notifications-hides-the/step-04.png"
+        },
+        {
+          "action": "0.6 s after click “Run tool”",
+          "file": "02-turning-off-copy-notifications-hides-the/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Run tool”",
+          "file": "02-turning-off-copy-notifications-hides-the/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Run tool”",
+          "file": "02-turning-off-copy-notifications-hides-the/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Run tool”",
+          "file": "02-turning-off-copy-notifications-hides-the/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after click “Run tool”",
+          "file": "02-turning-off-copy-notifications-hides-the/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click “Run tool”",
+          "file": "02-turning-off-copy-notifications-hides-the/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "click “Copy notifications”",
+          "file": "02-turning-off-copy-notifications-hides-the/step-11.png"
+        },
+        {
+          "action": "type “loud copy” into “Text”",
+          "file": "02-turning-off-copy-notifications-hides-the/step-12.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-turning-off-copy-notifications-hides-the/step-13.png"
+        },
+        {
+          "action": "0.6 s after click “Run tool”",
+          "file": "02-turning-off-copy-notifications-hides-the/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Run tool”",
+          "file": "02-turning-off-copy-notifications-hides-the/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Run tool”",
+          "file": "02-turning-off-copy-notifications-hides-the/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Run tool”",
+          "file": "02-turning-off-copy-notifications-hides-the/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after click “Run tool”",
+          "file": "02-turning-off-copy-notifications-hides-the/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click “Run tool”",
+          "file": "02-turning-off-copy-notifications-hides-the/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "3.6 s after click “Run tool”",
+          "file": "02-turning-off-copy-notifications-hides-the/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click “Run tool”",
+          "file": "02-turning-off-copy-notifications-hides-the/step-21.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "Items to remember limits how much is kept",
+      "dir": "03-items-to-remember-limits-how-much-is-kep",
+      "file": "03-items-to-remember-limits-how-much-is-kep/final.png",
+      "doc": "03-items-to-remember-limits-how-much-is-kep/README.md",
+      "ok": false,
+      "why": "not decided after 60 actions",
+      "data": [
+        "typed “1” into “Text field of Shapeshifter”",
+        "typed “1” into “Items to remember”",
+        "typed “5” into “Text field of Shapeshifter”",
+        "typed “1” into “Keys to hold, such as ctrl+v”",
+        "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+        "chose “Copy text” in “Tool to run”",
+        "typed “dropped” into “Text”",
+        "typed “kept” into “Text”",
+        "chose “Click the text editor's text box” in “Tool to run”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “v” into “Keys to hold, such as ctrl+v”"
+      ],
+      "steps": [
+        {
+          "action": "click “Tray icon”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-01.png"
+        },
+        {
+          "action": "type “1” into “Text field of Shapeshifter”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-02.png"
+        },
+        {
+          "action": "press Tab on “Text field of Shapeshifter”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-03.png"
+        },
+        {
+          "action": "press Tab on “Items to remember”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-04.png"
+        },
+        {
+          "action": "type “1” into “Items to remember”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-05.png"
+        },
+        {
+          "action": "press 1 on “Items to remember”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-06.png"
+        },
+        {
+          "action": "click “50”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-07.png"
+        },
+        {
+          "action": "click “Items to remember”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-08.png"
+        },
+        {
+          "action": "press 1 on “Items to remember”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-09.png"
+        },
+        {
+          "action": "press Backspace on “Items to remember”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-10.png"
+        },
+        {
+          "action": "type “1” into “Text field of Shapeshifter”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-11.png"
+        },
+        {
+          "action": "type “5” into “Text field of Shapeshifter”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-12.png"
+        },
+        {
+          "action": "press Tab on “Items to remember”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-13.png"
+        },
+        {
+          "action": "type “5” into “Text field of Shapeshifter”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-14.png"
+        },
+        {
+          "action": "press Backspace on “Text field of Shapeshifter”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-15.png"
+        },
+        {
+          "action": "press Tab on “Items to remember”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-16.png"
+        },
+        {
+          "action": "click “+”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-17.png"
+        },
+        {
+          "action": "press Digit1 on “Items to remember”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-18.png"
+        },
+        {
+          "action": "type “1” into “Keys to hold, such as ctrl+v”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-19.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-20.png"
+        },
+        {
+          "action": "press Shift+Digit1 on “Items to remember”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-21.png"
+        },
+        {
+          "action": "press ArrowUp on “Items to remember”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-22.png"
+        },
+        {
+          "action": "click “+”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-23.png"
+        },
+        {
+          "action": "press Numpad1 on “Items to remember”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-24.png"
+        },
+        {
+          "action": "click",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-25.png"
+        },
+        {
+          "action": "click “Items to remember”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-26.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-27.png"
+        },
+        {
+          "action": "choose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-28.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-29.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-30.png"
+        },
+        {
+          "action": "press ArrowDown on “Items to remember”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-31.png"
+        },
+        {
+          "action": "click",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-32.png"
+        },
+        {
+          "action": "click",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-33.png"
+        },
+        {
+          "action": "click",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-34.png"
+        },
+        {
+          "action": "click",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-35.png"
+        },
+        {
+          "action": "click",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-36.png"
+        },
+        {
+          "action": "click",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-37.png"
+        },
+        {
+          "action": "click",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-38.png"
+        },
+        {
+          "action": "click",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-39.png"
+        },
+        {
+          "action": "click",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-40.png"
+        },
+        {
+          "action": "click",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-41.png"
+        },
+        {
+          "action": "click",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-42.png"
+        },
+        {
+          "action": "click",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-43.png"
+        },
+        {
+          "action": "click",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-44.png"
+        },
+        {
+          "action": "click",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-45.png"
+        },
+        {
+          "action": "click",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-46.png"
+        },
+        {
+          "action": "choose “Copy text” in “Tool to run”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-47.png"
+        },
+        {
+          "action": "type “dropped” into “Text”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-48.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-49.png"
+        },
+        {
+          "action": "type “kept” into “Text”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-50.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-51.png"
+        },
+        {
+          "action": "click “Shapeshifter E2E Target”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-52.png"
+        },
+        {
+          "action": "choose “Click the text editor's text box” in “Tool to run”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-53.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-54.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-55.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-56.png"
+        },
+        {
+          "action": "0.3 s after click “Hold down”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-57.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click “Hold down”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-58.png",
+          "watched": true
+        },
+        {
+          "action": "0.8 s after click “Hold down”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-59.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-60.png",
+          "watched": true
+        },
+        {
+          "action": "type “v” into “Keys to hold, such as ctrl+v”",
+          "file": "03-items-to-remember-limits-how-much-is-kep/step-61.png"
+        }
+      ]
+    },
+    {
+      "test": "Clear history forgets older copies but keeps the clipboard",
+      "dir": "04-clear-history-forgets-older-copies-but-k",
+      "file": "04-clear-history-forgets-older-copies-but-k/final.png",
+      "doc": "04-clear-history-forgets-older-copies-but-k/README.md",
+      "ok": false,
+      "why": "After pressing \"Clear history\" in the settings, holding Ctrl+V still showed a history with \"current\" and \"before\". Pressing V again and letting go of Ctrl pasted \"before\": the E2E Target editor now reads \"before\". The spec says \"current\", still on the clipboard, is pasted, not \"before\", because Clear history removes every unpinned item.",
+      "data": [
+        "typed “before” into “Text”",
+        "typed “current” into “Text”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “v” into “Keys to hold, such as ctrl+v”",
+        "typed “ctrl” into “Keys to hold, such as ctrl+v”",
+        "\"before\" and then \"current\" copied with the Copy text desktop tool, neither pinned"
+      ],
+      "steps": [
+        {
+          "action": "type “before” into “Text”",
+          "file": "04-clear-history-forgets-older-copies-but-k/step-01.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-clear-history-forgets-older-copies-but-k/step-02.png"
+        },
+        {
+          "action": "type “current” into “Text”",
+          "file": "04-clear-history-forgets-older-copies-but-k/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-clear-history-forgets-older-copies-but-k/step-04.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "04-clear-history-forgets-older-copies-but-k/step-05.png"
+        },
+        {
+          "action": "click “Clear history”",
+          "file": "04-clear-history-forgets-older-copies-but-k/step-06.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "04-clear-history-forgets-older-copies-but-k/step-07.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "04-clear-history-forgets-older-copies-but-k/step-08.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "04-clear-history-forgets-older-copies-but-k/step-09.png"
+        },
+        {
+          "action": "0.6 s after click “Hold down”",
+          "file": "04-clear-history-forgets-older-copies-but-k/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "04-clear-history-forgets-older-copies-but-k/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "04-clear-history-forgets-older-copies-but-k/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "type “v” into “Keys to hold, such as ctrl+v”",
+          "file": "04-clear-history-forgets-older-copies-but-k/step-13.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-clear-history-forgets-older-copies-but-k/step-14.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "04-clear-history-forgets-older-copies-but-k/step-15.png"
+        },
+        {
+          "action": "0.6 s after click “Let go”",
+          "file": "04-clear-history-forgets-older-copies-but-k/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Let go”",
+          "file": "04-clear-history-forgets-older-copies-but-k/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Let go”",
+          "file": "04-clear-history-forgets-older-copies-but-k/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
+          "file": "04-clear-history-forgets-older-copies-but-k/step-19.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "04-clear-history-forgets-older-copies-but-k/step-20.png"
+        },
+        {
+          "action": "0.5 s after click “Let go”",
+          "file": "04-clear-history-forgets-older-copies-but-k/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Let go”",
+          "file": "04-clear-history-forgets-older-copies-but-k/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Let go”",
+          "file": "04-clear-history-forgets-older-copies-but-k/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Let go”",
+          "file": "04-clear-history-forgets-older-copies-but-k/step-24.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "Copy version puts the version and the system on the clipboard",
+      "dir": "05-copy-version-puts-the-version-and-the-sy",
+      "file": "05-copy-version-puts-the-version-and-the-sy/final.png",
+      "doc": "05-copy-version-puts-the-version-and-the-sy/README.md",
+      "ok": true,
+      "why": "After clicking \"Copy version\", the Read the clipboard tool reports the text \"Shapeshifter 7.1.0 · Ubuntu 24.04.5 LTS · X64 · X11\": name, version, system, processor and X11, joined by \" · \", matching the spec's example.",
+      "data": [
+        "chose “Read the clipboard” in “Tool to run”"
+      ],
+      "steps": [
+        {
+          "action": "click “Tray icon”",
+          "file": "05-copy-version-puts-the-version-and-the-sy/step-01.png"
+        },
+        {
+          "action": "click “Copy version”",
+          "file": "05-copy-version-puts-the-version-and-the-sy/step-02.png"
+        },
+        {
+          "action": "choose “Read the clipboard” in “Tool to run”",
+          "file": "05-copy-version-puts-the-version-and-the-sy/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "05-copy-version-puts-the-version-and-the-sy/step-04.png"
+        }
+      ]
+    },
+    {
+      "test": "Report a problem opens a new GitHub issue",
+      "dir": "06-report-a-problem-opens-a-new-github-issu",
+      "file": "06-report-a-problem-opens-a-new-github-issu/final.png",
+      "doc": "06-report-a-problem-opens-a-new-github-issu/README.md",
+      "ok": true,
+      "why": "The settings window's \"Report a problem\" opened https://github.com/ffMathy/Shapeshifter/issues/new?labels=bug&body=… with the environment line \"Shapeshifter 7.1.0 · Ubuntu 24.04.5 LTS · X64 · X11\". The tray menu's \"Report a problem…\" opened the identical URL. Both are listed in \"Opened by the app\".",
+      "steps": [
+        {
+          "action": "click “Tray icon”",
+          "file": "06-report-a-problem-opens-a-new-github-issu/step-01.png"
+        },
+        {
+          "action": "click “Report a problem”",
+          "file": "06-report-a-problem-opens-a-new-github-issu/step-02.png"
+        },
+        {
+          "action": "click “Right-click the next click”",
+          "file": "06-report-a-problem-opens-a-new-github-issu/step-03.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "06-report-a-problem-opens-a-new-github-issu/step-04.png"
+        },
+        {
+          "action": "click “Report a problem...”",
+          "file": "06-report-a-problem-opens-a-new-github-issu/step-05.png"
+        }
+      ]
+    },
+    {
+      "test": "Project page opens the project on GitHub",
+      "dir": "07-project-page-opens-the-project-on-github",
+      "file": "07-project-page-opens-the-project-on-github/final.png",
+      "doc": "07-project-page-opens-the-project-on-github/README.md",
+      "ok": true,
+      "why": "After clicking \"Project page\" in the settings window, the desktop tools report \"Opened by the app: https://github.com/ffMathy/Shapeshifter\". That is the project's GitHub page.",
+      "steps": [
+        {
+          "action": "click “Tray icon”",
+          "file": "07-project-page-opens-the-project-on-github/step-01.png"
+        },
+        {
+          "action": "click “Project page”",
+          "file": "07-project-page-opens-the-project-on-github/step-02.png"
+        }
+      ]
+    },
+    {
+      "test": "Check for updates opens the releases page when this copy cannot update itself",
+      "dir": "08-check-for-updates-opens-the-releases-pag",
+      "file": "08-check-for-updates-opens-the-releases-pag/final.png",
+      "doc": "08-check-for-updates-opens-the-releases-pag/README.md",
+      "ok": false,
+      "why": "This copy cannot update itself: \"Automatic updates\" is disabled and the window says \"Updates are turned off (SHAPESHIFTER_NO_UPDATE)\". I pressed \"Check for updates\" twice, the second time after scrolling it into view. Each time, \"List what the app opened\" then reported \"the app has opened nothing yet\". The scenario says the browser opens the project's releases page.",
+      "data": [
+        "chose “List what the app opened” in “Tool to run”"
+      ],
+      "steps": [
+        {
+          "action": "click “Tray icon”",
+          "file": "08-check-for-updates-opens-the-releases-pag/step-01.png"
+        },
+        {
+          "action": "click “Check for updates”",
+          "file": "08-check-for-updates-opens-the-releases-pag/step-02.png"
+        },
+        {
+          "action": "choose “List what the app opened” in “Tool to run”",
+          "file": "08-check-for-updates-opens-the-releases-pag/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "08-check-for-updates-opens-the-releases-pag/step-04.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "08-check-for-updates-opens-the-releases-pag/step-05.png"
+        },
+        {
+          "action": "1 s after click “Run tool”",
+          "file": "08-check-for-updates-opens-the-releases-pag/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Run tool”",
+          "file": "08-check-for-updates-opens-the-releases-pag/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "scroll to “Check for updates”",
+          "file": "08-check-for-updates-opens-the-releases-pag/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "click “Check for updates”",
+          "file": "08-check-for-updates-opens-the-releases-pag/step-09.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "08-check-for-updates-opens-the-releases-pag/step-10.png"
+        },
+        {
+          "action": "1.1 s after click “Run tool”",
+          "file": "08-check-for-updates-opens-the-releases-pag/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Run tool”",
+          "file": "08-check-for-updates-opens-the-releases-pag/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Run tool”",
+          "file": "08-check-for-updates-opens-the-releases-pag/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "08-check-for-updates-opens-the-releases-pag/step-14.png"
+        },
+        {
+          "action": "1 s after click “Run tool”",
+          "file": "08-check-for-updates-opens-the-releases-pag/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Run tool”",
+          "file": "08-check-for-updates-opens-the-releases-pag/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click “Run tool”",
+          "file": "08-check-for-updates-opens-the-releases-pag/step-17.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "Open log folder opens the folder of the logs",
+      "dir": "09-open-log-folder-opens-the-folder-of-the",
+      "file": "09-open-log-folder-opens-the-folder-of-the/final.png",
+      "doc": "09-open-log-folder-opens-the-folder-of-the/README.md",
+      "ok": true,
+      "why": "After pressing \"Open log folder\" in the tray menu, the desktop's status reads \"Opened by the app: /home/user/shapeshifter/.ail/desktop/0/state/home/logs\": the app had the file manager open the folder that holds the logs.",
+      "steps": [
+        {
+          "action": "click “Tray icon”",
+          "file": "09-open-log-folder-opens-the-folder-of-the/step-01.png"
+        },
+        {
+          "action": "click “Right-click the next click”",
+          "file": "09-open-log-folder-opens-the-folder-of-the/step-02.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "09-open-log-folder-opens-the-folder-of-the/step-03.png"
+        },
+        {
+          "action": "click “Open log folder”",
+          "file": "09-open-log-folder-opens-the-folder-of-the/step-04.png"
+        }
+      ]
+    }
+  ]
+}

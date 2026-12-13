@@ -1,6 +1,6 @@
 # SearchHistory · the arrows move through the results, wrapping around
 
-✅ **Holds.** After searching "kiwi", tapping Up and Enter, the picker closed and the target app's text box shows "kiwi red" exactly once. Up wrapped to the last result, the oldest copy, and that is what was pasted.
+✅ **Holds.** After searching "kiwi", tapping Up and Enter, the picker closed and the target window's text box shows "kiwi red" once. Up from the first result wrapped to the last result, kiwi red.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -21,11 +21,9 @@ Then "kiwi red", the last result, is pasted
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “s” into “Keys to hold, such as ctrl+v”
 - typed “kiwi” into “Text field of Shapeshifter”
-- typed “up” into “Keys to hold, such as ctrl+v”
-- typed “enter” into “Keys to hold, such as ctrl+v”
 - copied "kiwi red", then "kiwi green", then "kiwi blue" with the Copy text tool
 
-**Steps** (18)
+**Steps** (17)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -74,15 +72,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 15. after: type “kiwi” into “Text field of Shapeshifter”<br>
    <img src="step-15.png" width="512" alt="step 15: after: type “kiwi” into “Text field of Shapeshifter”">
 
-16. after: type “up” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: type “up” into “Keys to hold, such as ctrl+v”">
+16. after: press ArrowUp on “Text field of Shapeshifter”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: press ArrowUp on “Text field of Shapeshifter”">
 
-17. after: click “Tap”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: click “Tap”">
+17. after: press Enter on “Text field of Shapeshifter”<br>
+   <img src="step-17.png" width="512" alt="step 17: after: press Enter on “Text field of Shapeshifter”">
 
-18. after: type “enter” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-18.png" width="512" alt="step 18: after: type “enter” into “Keys to hold, such as ctrl+v”">
-
-**The screen it ended on**, after: click “Tap”
+**The screen it ended on**, after: press Enter
 
 <img src="final.png" width="512" alt="the arrows move through the results, wrapping around: the final screen">

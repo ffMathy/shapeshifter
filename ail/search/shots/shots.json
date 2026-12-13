@@ -7,12 +7,17 @@
       "file": "01-s-starts-a-search-even-before-the-histor/final.png",
       "doc": "01-s-starts-a-search-even-before-the-histor/README.md",
       "ok": true,
-      "why": "After holding Ctrl+V, tapping S and letting go, the Shapeshifter picker is shown. Its search box is empty, shows the placeholder \"Search everything you copied\" and has the text caret, so the picker has the keyboard focus. The target app's text box is still empty: no \"s\" reached it.",
+      "why": "After holding Ctrl+V and tapping S at once, the Shapeshifter picker appeared with an empty search box showing the placeholder \"Search everything you copied\". The picker has the keyboard focus: a tapped \"x\" went into the search box, not the editor, and Backspace cleared it again. The other app's text box shows no \"s\".",
       "data": [
         "typed “pear” into “Text”",
+        "chose “Click the text editor's text box” in “Tool to run”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "typed “s” into “Keys to hold, such as ctrl+v”",
-        "copied \"pear\" from the Shapeshifter E2E Target window"
+        "typed “escape” into “Keys to hold, such as ctrl+v”",
+        "chose “Play a timed key sequence” in “Tool to run”",
+        "typed “ctrl down, v down, s down, wait 50, s u…” into “Steps, such as: ctrl down, v down, wait…”",
+        "typed “x” into “Keys to hold, such as ctrl+v”",
+        "typed “backspace” into “Keys to hold, such as ctrl+v”",
+        "the text \"pear\" copied from the Shapeshifter E2E Target window"
       ],
       "steps": [
         {
@@ -24,27 +29,27 @@
           "file": "01-s-starts-a-search-even-before-the-histor/step-02.png"
         },
         {
-          "action": "click “Text field of Avalonia Application”",
+          "action": "choose “Click the text editor's text box” in “Tool to run”",
           "file": "01-s-starts-a-search-even-before-the-histor/step-03.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Run tool”",
           "file": "01-s-starts-a-search-even-before-the-histor/step-04.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "01-s-starts-a-search-even-before-the-histor/step-05.png"
         },
         {
-          "action": "type “s” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Hold down”",
           "file": "01-s-starts-a-search-even-before-the-histor/step-06.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "type “escape” into “Keys to hold, such as ctrl+v”",
           "file": "01-s-starts-a-search-even-before-the-histor/step-07.png"
         },
         {
-          "action": "click “Let go”",
+          "action": "click “Tap”",
           "file": "01-s-starts-a-search-even-before-the-histor/step-08.png"
         },
         {
@@ -54,6 +59,98 @@
         {
           "action": "click “Let go”",
           "file": "01-s-starts-a-search-even-before-the-histor/step-10.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-s-starts-a-search-even-before-the-histor/step-11.png"
+        },
+        {
+          "action": "choose “Play a timed key sequence” in “Tool to run”",
+          "file": "01-s-starts-a-search-even-before-the-histor/step-12.png"
+        },
+        {
+          "action": "type “ctrl down, v down, s down, wait 50, s u…” into “Steps, such as: ctrl down, v down, wait…”",
+          "file": "01-s-starts-a-search-even-before-the-histor/step-13.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-s-starts-a-search-even-before-the-histor/step-14.png"
+        },
+        {
+          "action": "0.6 s after click “Run tool”",
+          "file": "01-s-starts-a-search-even-before-the-histor/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Run tool”",
+          "file": "01-s-starts-a-search-even-before-the-histor/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Run tool”",
+          "file": "01-s-starts-a-search-even-before-the-histor/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Run tool”",
+          "file": "01-s-starts-a-search-even-before-the-histor/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after click “Run tool”",
+          "file": "01-s-starts-a-search-even-before-the-histor/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click “Run tool”",
+          "file": "01-s-starts-a-search-even-before-the-histor/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "type “x” into “Keys to hold, such as ctrl+v”",
+          "file": "01-s-starts-a-search-even-before-the-histor/step-21.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-s-starts-a-search-even-before-the-histor/step-22.png"
+        },
+        {
+          "action": "0.6 s after click “Tap”",
+          "file": "01-s-starts-a-search-even-before-the-histor/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Tap”",
+          "file": "01-s-starts-a-search-even-before-the-histor/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Tap”",
+          "file": "01-s-starts-a-search-even-before-the-histor/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "type “backspace” into “Keys to hold, such as ctrl+v”",
+          "file": "01-s-starts-a-search-even-before-the-histor/step-26.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-s-starts-a-search-even-before-the-histor/step-27.png"
+        },
+        {
+          "action": "0.6 s after click “Tap”",
+          "file": "01-s-starts-a-search-even-before-the-histor/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Tap”",
+          "file": "01-s-starts-a-search-even-before-the-histor/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Tap”",
+          "file": "01-s-starts-a-search-even-before-the-histor/step-30.png",
+          "watched": true
         }
       ]
     },
@@ -63,7 +160,7 @@
       "file": "02-typing-narrows-the-history-and-enter-pas/final.png",
       "doc": "02-typing-narrows-the-history-and-enter-pas/README.md",
       "ok": true,
-      "why": "The picker is gone: the tree shows no Shapeshifter window, only the target window. Its text box was still empty after typing \"fig\" into the search (checked before Enter). After tapping Enter it reads \"fig\", exactly once, and its caret blinks after the text, so the target window has the focus again.",
+      "why": "After the query \"fig\" was typed into Shapeshifter's search box, the editor's text box stayed empty. After the Enter tap, the picker window is gone from the desktop. The Shapeshifter E2E Target window is active again, with its frame highlighted and the caret in its text box. The text box holds \"fig\" exactly once, and it stayed that way over 2 s of watching.",
       "data": [
         "typed “plum” into “Text”",
         "typed “fig” into “Text”",
@@ -73,8 +170,7 @@
         "typed “s” into “Keys to hold, such as ctrl+v”",
         "typed “fig” into “Text field of Shapeshifter”",
         "typed “enter” into “Keys to hold, such as ctrl+v”",
-        "three copied texts in order: \"plum\", \"fig\", \"lime\"",
-        "a search started with Ctrl+V held and S tapped, with the query \"fig\""
+        "\"plum\", \"fig\" and \"lime\" copied in that order with the Copy text tool"
       ],
       "steps": [
         {
@@ -126,43 +222,47 @@
           "file": "02-typing-narrows-the-history-and-enter-pas/step-12.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Let go”",
           "file": "02-typing-narrows-the-history-and-enter-pas/step-13.png"
         },
         {
-          "action": "click “Let go”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "02-typing-narrows-the-history-and-enter-pas/step-14.png"
         },
         {
-          "action": "type “fig” into “Text field of Shapeshifter”",
+          "action": "click “Let go”",
           "file": "02-typing-narrows-the-history-and-enter-pas/step-15.png"
         },
         {
-          "action": "type “enter” into “Keys to hold, such as ctrl+v”",
+          "action": "type “fig” into “Text field of Shapeshifter”",
           "file": "02-typing-narrows-the-history-and-enter-pas/step-16.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "type “enter” into “Keys to hold, such as ctrl+v”",
           "file": "02-typing-narrows-the-history-and-enter-pas/step-17.png"
         },
         {
-          "action": "0.5 s after click “Tap”",
-          "file": "02-typing-narrows-the-history-and-enter-pas/step-18.png",
-          "watched": true
+          "action": "click “Tap”",
+          "file": "02-typing-narrows-the-history-and-enter-pas/step-18.png"
         },
         {
-          "action": "1 s after click “Tap”",
+          "action": "0.6 s after click “Tap”",
           "file": "02-typing-narrows-the-history-and-enter-pas/step-19.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Tap”",
+          "action": "1 s after click “Tap”",
           "file": "02-typing-narrows-the-history-and-enter-pas/step-20.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Tap”",
+          "action": "1.5 s after click “Tap”",
           "file": "02-typing-narrows-the-history-and-enter-pas/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Tap”",
+          "file": "02-typing-narrows-the-history-and-enter-pas/step-22.png",
           "watched": true
         }
       ]
@@ -173,7 +273,7 @@
       "file": "03-the-arrows-move-through-the-results-wrap/final.png",
       "doc": "03-the-arrows-move-through-the-results-wrap/README.md",
       "ok": true,
-      "why": "After searching \"kiwi\", tapping Up and Enter, the picker closed and the target app's text box shows \"kiwi red\" exactly once. Up wrapped to the last result, the oldest copy, and that is what was pasted.",
+      "why": "After searching \"kiwi\", tapping Up and Enter, the picker closed and the target window's text box shows \"kiwi red\" once. Up from the first result wrapped to the last result, kiwi red.",
       "data": [
         "typed “kiwi red” into “Text”",
         "typed “kiwi green” into “Text”",
@@ -181,8 +281,6 @@
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “s” into “Keys to hold, such as ctrl+v”",
         "typed “kiwi” into “Text field of Shapeshifter”",
-        "typed “up” into “Keys to hold, such as ctrl+v”",
-        "typed “enter” into “Keys to hold, such as ctrl+v”",
         "copied \"kiwi red\", then \"kiwi green\", then \"kiwi blue\" with the Copy text tool"
       ],
       "steps": [
@@ -243,20 +341,16 @@
           "file": "03-the-arrows-move-through-the-results-wrap/step-14.png"
         },
         {
-          "action": "type “up” into “Keys to hold, such as ctrl+v”",
+          "action": "press ArrowUp on “Text field of Shapeshifter”",
           "file": "03-the-arrows-move-through-the-results-wrap/step-15.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "press Enter on “Text field of Shapeshifter”",
           "file": "03-the-arrows-move-through-the-results-wrap/step-16.png"
         },
         {
-          "action": "type “enter” into “Keys to hold, such as ctrl+v”",
+          "action": "press Enter",
           "file": "03-the-arrows-move-through-the-results-wrap/step-17.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "03-the-arrows-move-through-the-results-wrap/step-18.png"
         }
       ]
     },
@@ -266,17 +360,14 @@
       "file": "04-right-at-the-end-of-the-query-opens-the/final.png",
       "doc": "04-right-at-the-end-of-the-query-opens-the/README.md",
       "ok": true,
-      "why": "I searched \"memo\" in the picker, then tapped Right, which opened the actions with \"Paste\" chosen, and Down, which chose \"Paste as file\". After Enter the picker closed. Reading the clipboard shows formats \"TARGETS MULTIPLE text/uri-list\", a file \"Text 2026-12-12 06.08.56.txt\" (7 bytes, likely \"memo\" plus a UTF-8 byte-order mark) and \"Contents: memo\". So the clipboard holds a .txt file containing \"memo\".",
+      "why": "After searching \"memo\", Right opened the actions, Down chose the second action and Enter closed the picker. Reading the clipboard shows the text/uri-list format with a file \"Text 2026-12-13 16.59.25.txt\" (7 bytes) whose contents are \"memo\". The \"Paste as file\" action ran and the clipboard holds a .txt file containing \"memo\".",
       "data": [
         "typed “memo” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “s” into “Keys to hold, such as ctrl+v”",
         "typed “memo” into “Text field of Shapeshifter”",
-        "typed “Right” into “Keys to hold, such as ctrl+v”",
-        "typed “Down” into “Keys to hold, such as ctrl+v”",
-        "typed “Enter” into “Keys to hold, such as ctrl+v”",
         "chose “Read the clipboard” in “Tool to run”",
-        "\"memo\" copied as text through the desktop tools before the search"
+        "\"memo\" copied as text into the clipboard history"
       ],
       "steps": [
         {
@@ -308,56 +399,36 @@
           "file": "04-right-at-the-end-of-the-query-opens-the/step-07.png"
         },
         {
-          "action": "click “Let go”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "04-right-at-the-end-of-the-query-opens-the/step-08.png"
         },
         {
-          "action": "type “memo” into “Text field of Shapeshifter”",
+          "action": "click “Let go”",
           "file": "04-right-at-the-end-of-the-query-opens-the/step-09.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "type “memo” into “Text field of Shapeshifter”",
           "file": "04-right-at-the-end-of-the-query-opens-the/step-10.png"
         },
         {
-          "action": "click “Let go”",
+          "action": "press ArrowRight on “Text field of Shapeshifter”",
           "file": "04-right-at-the-end-of-the-query-opens-the/step-11.png"
         },
         {
-          "action": "type “memo” into “Text field of Shapeshifter”",
+          "action": "press ArrowDown on “Text field of Shapeshifter”",
           "file": "04-right-at-the-end-of-the-query-opens-the/step-12.png"
         },
         {
-          "action": "type “Right” into “Keys to hold, such as ctrl+v”",
+          "action": "press Enter on “Text field of Shapeshifter”",
           "file": "04-right-at-the-end-of-the-query-opens-the/step-13.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "choose “Read the clipboard” in “Tool to run”",
           "file": "04-right-at-the-end-of-the-query-opens-the/step-14.png"
         },
         {
-          "action": "type “Down” into “Keys to hold, such as ctrl+v”",
-          "file": "04-right-at-the-end-of-the-query-opens-the/step-15.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "04-right-at-the-end-of-the-query-opens-the/step-16.png"
-        },
-        {
-          "action": "type “Enter” into “Keys to hold, such as ctrl+v”",
-          "file": "04-right-at-the-end-of-the-query-opens-the/step-17.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "04-right-at-the-end-of-the-query-opens-the/step-18.png"
-        },
-        {
-          "action": "choose “Read the clipboard” in “Tool to run”",
-          "file": "04-right-at-the-end-of-the-query-opens-the/step-19.png"
-        },
-        {
           "action": "click “Run tool”",
-          "file": "04-right-at-the-end-of-the-query-opens-the/step-20.png"
+          "file": "04-right-at-the-end-of-the-query-opens-the/step-15.png"
         }
       ]
     },
@@ -367,19 +438,16 @@
       "file": "05-right-inside-the-query-moves-the-caret-i/final.png",
       "doc": "05-right-inside-the-query-moves-the-caret-i/README.md",
       "ok": true,
-      "why": "After searching \"note\" and tapping Left then Right, the picker was still open with the caret at the end of the query (watched screen 1, status \"Tapped Right\"). Right did not run an action such as \"Paste as file\". After Enter the picker closed and the target's text box shows \"note\" once, as text.",
+      "why": "After searching 'note' and tapping Left, Right and Enter, the picker closed and the target app's text field ('Text field of Avalonia Application') shows \"note\". It was pasted as text, so Right moved the caret and did not open the actions.",
       "data": [
         "typed “note” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “s” into “Keys to hold, such as ctrl+v”",
-        "typed “n” into “Keys to hold, such as ctrl+v”",
-        "typed “o” into “Keys to hold, such as ctrl+v”",
-        "typed “t” into “Keys to hold, such as ctrl+v”",
-        "typed “e” into “Keys to hold, such as ctrl+v”",
+        "typed “note” into “Text field of Shapeshifter”",
         "typed “left” into “Keys to hold, such as ctrl+v”",
         "typed “right” into “Keys to hold, such as ctrl+v”",
         "typed “enter” into “Keys to hold, such as ctrl+v”",
-        "copied the text \"note\" with the Copy text tool"
+        "copied the text \"note\" with the desktop tool 'Copy text'"
       ],
       "steps": [
         {
@@ -411,19 +479,19 @@
           "file": "05-right-inside-the-query-moves-the-caret-i/step-07.png"
         },
         {
-          "action": "click “Let go”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "05-right-inside-the-query-moves-the-caret-i/step-08.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Let go”",
           "file": "05-right-inside-the-query-moves-the-caret-i/step-09.png"
         },
         {
-          "action": "click “Let go”",
+          "action": "type “note” into “Text field of Shapeshifter”",
           "file": "05-right-inside-the-query-moves-the-caret-i/step-10.png"
         },
         {
-          "action": "type “n” into “Keys to hold, such as ctrl+v”",
+          "action": "type “left” into “Keys to hold, such as ctrl+v”",
           "file": "05-right-inside-the-query-moves-the-caret-i/step-11.png"
         },
         {
@@ -431,7 +499,7 @@
           "file": "05-right-inside-the-query-moves-the-caret-i/step-12.png"
         },
         {
-          "action": "type “o” into “Keys to hold, such as ctrl+v”",
+          "action": "type “right” into “Keys to hold, such as ctrl+v”",
           "file": "05-right-inside-the-query-moves-the-caret-i/step-13.png"
         },
         {
@@ -439,7 +507,7 @@
           "file": "05-right-inside-the-query-moves-the-caret-i/step-14.png"
         },
         {
-          "action": "type “t” into “Keys to hold, such as ctrl+v”",
+          "action": "type “enter” into “Keys to hold, such as ctrl+v”",
           "file": "05-right-inside-the-query-moves-the-caret-i/step-15.png"
         },
         {
@@ -447,55 +515,23 @@
           "file": "05-right-inside-the-query-moves-the-caret-i/step-16.png"
         },
         {
-          "action": "type “e” into “Keys to hold, such as ctrl+v”",
-          "file": "05-right-inside-the-query-moves-the-caret-i/step-17.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "05-right-inside-the-query-moves-the-caret-i/step-18.png"
-        },
-        {
-          "action": "type “left” into “Keys to hold, such as ctrl+v”",
-          "file": "05-right-inside-the-query-moves-the-caret-i/step-19.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "05-right-inside-the-query-moves-the-caret-i/step-20.png"
-        },
-        {
-          "action": "type “right” into “Keys to hold, such as ctrl+v”",
-          "file": "05-right-inside-the-query-moves-the-caret-i/step-21.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "05-right-inside-the-query-moves-the-caret-i/step-22.png"
-        },
-        {
-          "action": "type “enter” into “Keys to hold, such as ctrl+v”",
-          "file": "05-right-inside-the-query-moves-the-caret-i/step-23.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "05-right-inside-the-query-moves-the-caret-i/step-24.png"
-        },
-        {
-          "action": "0.5 s after click “Tap”",
-          "file": "05-right-inside-the-query-moves-the-caret-i/step-25.png",
+          "action": "0.6 s after click “Tap”",
+          "file": "05-right-inside-the-query-moves-the-caret-i/step-17.png",
           "watched": true
         },
         {
           "action": "1 s after click “Tap”",
-          "file": "05-right-inside-the-query-moves-the-caret-i/step-26.png",
+          "file": "05-right-inside-the-query-moves-the-caret-i/step-18.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Tap”",
-          "file": "05-right-inside-the-query-moves-the-caret-i/step-27.png",
+          "action": "1.6 s after click “Tap”",
+          "file": "05-right-inside-the-query-moves-the-caret-i/step-19.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Tap”",
-          "file": "05-right-inside-the-query-moves-the-caret-i/step-28.png",
+          "action": "2.1 s after click “Tap”",
+          "file": "05-right-inside-the-query-moves-the-caret-i/step-20.png",
           "watched": true
         }
       ]
@@ -506,7 +542,7 @@
       "file": "06-escape-gives-the-focus-back-without-past/final.png",
       "doc": "06-escape-gives-the-focus-back-without-past/README.md",
       "ok": true,
-      "why": "After typing \"first\" in the search box and tapping Escape, the picker closed and the target app's text box stayed empty, so nothing was pasted. The next key tapped, x, landed in the target's text box, which now shows just \"x\": the focus went back to the other app.",
+      "why": "After Escape the Shapeshifter picker window is gone and only \"Shapeshifter E2E Target\" remains. Its text box holds just \"z\": no \"first\" or \"second\" was pasted, and the \"z\" tapped next reached the other app.",
       "data": [
         "typed “first” into “Text”",
         "typed “second” into “Text”",
@@ -514,8 +550,9 @@
         "typed “s” into “Keys to hold, such as ctrl+v”",
         "typed “first” into “Text field of Shapeshifter”",
         "typed “escape” into “Keys to hold, such as ctrl+v”",
-        "typed “x” into “Keys to hold, such as ctrl+v”",
-        "copied \"first\", then \"second\", with the Copy text tool"
+        "typed “z” into “Keys to hold, such as ctrl+v”",
+        "copied \"first\" then \"second\" with the desktop Copy text tool",
+        "started a search with Ctrl+V held and S tapped in the E2E Target's text box"
       ],
       "steps": [
         {
@@ -579,7 +616,7 @@
           "file": "06-escape-gives-the-focus-back-without-past/step-15.png"
         },
         {
-          "action": "type “x” into “Keys to hold, such as ctrl+v”",
+          "action": "type “z” into “Keys to hold, such as ctrl+v”",
           "file": "06-escape-gives-the-focus-back-without-past/step-16.png"
         },
         {
@@ -594,19 +631,19 @@
       "file": "07-clicking-another-window-cancels-the-sear/final.png",
       "doc": "07-clicking-another-window-cancels-the-sear/README.md",
       "ok": true,
-      "why": "After typing \"apricot\" in the search and clicking the other app's text box, the Shapeshifter picker is gone: only the target editor window is on the desktop. The editor's text box holds only \"x\", the key tapped afterwards. So nothing was pasted (the copied \"apricot jam\" never appeared) and the clicked window kept the focus.",
+      "why": "After starting a search (Ctrl+V held, S tapped), typing \"apricot\" and clicking the editor's text box (with the 'Click the text editor's text box' tool), the picker is gone. The editor holds only \"x\", the key tapped afterwards, so nothing (no \"banana\") was pasted and the clicked window kept the focus. Caveat: an earlier click on the editor (step 11) did not close the picker, likely because the picker covered that spot.",
       "data": [
-        "typed “apricot jam” into “Text”",
+        "typed “banana” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “s” into “Keys to hold, such as ctrl+v”",
         "typed “apricot” into “Text field of Shapeshifter”",
         "chose “Click the text editor's text box” in “Tool to run”",
         "typed “x” into “Keys to hold, such as ctrl+v”",
-        "copied \"apricot jam\" with the desktop tool before starting the search"
+        "copied \"banana\" so the history was not empty"
       ],
       "steps": [
         {
-          "action": "type “apricot jam” into “Text”",
+          "action": "type “banana” into “Text”",
           "file": "07-clicking-another-window-cancels-the-sear/step-01.png"
         },
         {
@@ -634,48 +671,36 @@
           "file": "07-clicking-another-window-cancels-the-sear/step-07.png"
         },
         {
-          "action": "click “Let go”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "07-clicking-another-window-cancels-the-sear/step-08.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Let go”",
           "file": "07-clicking-another-window-cancels-the-sear/step-09.png"
         },
         {
-          "action": "click “Let go”",
+          "action": "type “apricot” into “Text field of Shapeshifter”",
           "file": "07-clicking-another-window-cancels-the-sear/step-10.png"
         },
         {
-          "action": "type “apricot” into “Text field of Shapeshifter”",
+          "action": "click “Text field of Avalonia Application”",
           "file": "07-clicking-another-window-cancels-the-sear/step-11.png"
         },
         {
-          "action": "click “Text field of Avalonia Application”",
+          "action": "choose “Click the text editor's text box” in “Tool to run”",
           "file": "07-clicking-another-window-cancels-the-sear/step-12.png"
         },
         {
-          "action": "click",
+          "action": "click “Run tool”",
           "file": "07-clicking-another-window-cancels-the-sear/step-13.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "type “x” into “Keys to hold, such as ctrl+v”",
           "file": "07-clicking-another-window-cancels-the-sear/step-14.png"
         },
         {
-          "action": "choose “Click the text editor's text box” in “Tool to run”",
-          "file": "07-clicking-another-window-cancels-the-sear/step-15.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "07-clicking-another-window-cancels-the-sear/step-16.png"
-        },
-        {
-          "action": "type “x” into “Keys to hold, such as ctrl+v”",
-          "file": "07-clicking-another-window-cancels-the-sear/step-17.png"
-        },
-        {
           "action": "click “Tap”",
-          "file": "07-clicking-another-window-cancels-the-sear/step-18.png"
+          "file": "07-clicking-another-window-cancels-the-sear/step-15.png"
         }
       ]
     },
@@ -685,12 +710,12 @@
       "file": "08-ctrl-v-in-the-search-box-pastes-nothing/final.png",
       "doc": "08-ctrl-v-in-the-search-box-pastes-nothing/README.md",
       "ok": true,
-      "why": "After pressing Ctrl+V in the open search, the picker's search box is still empty and still shows \"Search everything you copied\". The history still lists \"clip\" unfiltered.",
+      "why": "After starting a search with Ctrl+V+S and then tapping Ctrl+V in it, the picker is still open and the search box is empty, still showing the placeholder \"Search everything you copied\"; the history still lists \"clip\".",
       "data": [
         "typed “clip” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “s” into “Keys to hold, such as ctrl+v”",
-        "\"clip\" copied from the Shapeshifter E2E Target window"
+        "\"clip\" copied with the Copy text tool while the text editor's window was active"
       ],
       "steps": [
         {

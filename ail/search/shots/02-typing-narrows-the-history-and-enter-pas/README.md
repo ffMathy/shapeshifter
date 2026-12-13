@@ -1,6 +1,6 @@
 # SearchHistory · typing narrows the history, and Enter pastes into the app the user came from
 
-✅ **Holds.** The picker is gone: the tree shows no Shapeshifter window, only the target window. Its text box was still empty after typing "fig" into the search (checked before Enter). After tapping Enter it reads "fig", exactly once, and its caret blinks after the text, so the target window has the focus again.
+✅ **Holds.** After the query "fig" was typed into Shapeshifter's search box, the editor's text box stayed empty. After the Enter tap, the picker window is gone from the desktop. The Shapeshifter E2E Target window is active again, with its frame highlighted and the caret in its text box. The text box holds "fig" exactly once, and it stayed that way over 2 s of watching.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -25,10 +25,9 @@ Then the picker closes, the other app has the focus again, and "fig" is pasted, 
 - typed “s” into “Keys to hold, such as ctrl+v”
 - typed “fig” into “Text field of Shapeshifter”
 - typed “enter” into “Keys to hold, such as ctrl+v”
-- three copied texts in order: "plum", "fig", "lime"
-- a search started with Ctrl+V held and S tapped, with the query "fig"
+- "plum", "fig" and "lime" copied in that order with the Copy text tool
 
-**Steps** (21)
+**Steps** (22)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -71,29 +70,32 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 13. after: click “Tap”<br>
    <img src="step-13.png" width="512" alt="step 13: after: click “Tap”">
 
-14. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+14. after: click “Let go”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click “Let go”">
 
-15. after: click “Let go”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: click “Let go”">
+15. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-16. after: type “fig” into “Text field of Shapeshifter”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: type “fig” into “Text field of Shapeshifter”">
+16. after: click “Let go”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click “Let go”">
 
-17. after: type “enter” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: type “enter” into “Keys to hold, such as ctrl+v”">
+17. after: type “fig” into “Text field of Shapeshifter”<br>
+   <img src="step-17.png" width="512" alt="step 17: after: type “fig” into “Text field of Shapeshifter”">
 
-18. 👁 watched, 0.5 s after click “Tap”<br>
-   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 0.5 s after click “Tap”">
+18. after: type “enter” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-18.png" width="512" alt="step 18: after: type “enter” into “Keys to hold, such as ctrl+v”">
 
-19. 👁 watched, 1 s after click “Tap”<br>
-   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 1 s after click “Tap”">
+19. 👁 watched, 0.6 s after click “Tap”<br>
+   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 0.6 s after click “Tap”">
 
-20. 👁 watched, 1.5 s after click “Tap”<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 1.5 s after click “Tap”">
+20. 👁 watched, 1 s after click “Tap”<br>
+   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 1 s after click “Tap”">
 
-21. 👁 watched, 2 s after click “Tap”<br>
-   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 2 s after click “Tap”">
+21. 👁 watched, 1.5 s after click “Tap”<br>
+   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 1.5 s after click “Tap”">
+
+22. 👁 watched, 2.1 s after click “Tap”<br>
+   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 2.1 s after click “Tap”">
 
 **The screen it ended on**, after: click “Tap”
 

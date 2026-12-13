@@ -1,6 +1,6 @@
 # RememberHistory · with the setting off, only pinned items come back
 
-✅ **Holds.** After the restart, holding Ctrl+V opened a picker that listed only "current", not "lost". The data folder listing shows only ./config/, ./data/instance.json, ./data/instance.lock, ./logs/ and ./temp/, so no saved history (History folder or order.json) is there.
+✅ **Holds.** After quitting through the tray menu and restarting, holding Ctrl+V opened a picker that listed "current" but not "lost" (step 11). The data folder listing shows only ./config/, ./data/instance.json, ./data/instance.lock, ./logs/… and ./temp/. It has no History folder and no order.json, so no history was saved.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -21,7 +21,7 @@ And no saved history is in Shapeshifter's data folder
 - chose “Start Shapeshifter again with a look, t…” in “Tool to run”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - chose “List Shapeshifter's data folder” in “Tool to run”
-- copied "lost" and then "current" with the setting never turned on
+- copied "lost" and then "current" with the Copy text tool; the remember-history setting was left off
 
 **Steps** (14)
 

@@ -1,6 +1,6 @@
 # SearchHistory · Right at the end of the query opens the actions
 
-✅ **Holds.** I searched "memo" in the picker, then tapped Right, which opened the actions with "Paste" chosen, and Down, which chose "Paste as file". After Enter the picker closed. Reading the clipboard shows formats "TARGETS MULTIPLE text/uri-list", a file "Text 2026-12-12 06.08.56.txt" (7 bytes, likely "memo" plus a UTF-8 byte-order mark) and "Contents: memo". So the clipboard holds a .txt file containing "memo".
+✅ **Holds.** After searching "memo", Right opened the actions, Down chose the second action and Enter closed the picker. Reading the clipboard shows the text/uri-list format with a file "Text 2026-12-13 16.59.25.txt" (7 bytes) whose contents are "memo". The "Paste as file" action ran and the clipboard holds a .txt file containing "memo".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,13 +19,10 @@ Then the second action, "Paste as file", runs: the clipboard holds a .txt file c
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “s” into “Keys to hold, such as ctrl+v”
 - typed “memo” into “Text field of Shapeshifter”
-- typed “Right” into “Keys to hold, such as ctrl+v”
-- typed “Down” into “Keys to hold, such as ctrl+v”
-- typed “Enter” into “Keys to hold, such as ctrl+v”
 - chose “Read the clipboard” in “Tool to run”
-- "memo" copied as text through the desktop tools before the search
+- "memo" copied as text into the clipboard history
 
-**Steps** (20)
+**Steps** (15)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -53,41 +50,26 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: click “Tap”<br>
    <img src="step-08.png" width="512" alt="step 8: after: click “Tap”">
 
-9. after: click “Let go”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click “Let go”">
+9. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-10. after: type “memo” into “Text field of Shapeshifter”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: type “memo” into “Text field of Shapeshifter”">
+10. after: click “Let go”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click “Let go”">
 
-11. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+11. after: type “memo” into “Text field of Shapeshifter”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: type “memo” into “Text field of Shapeshifter”">
 
-12. after: click “Let go”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click “Let go”">
+12. after: press ArrowRight on “Text field of Shapeshifter”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: press ArrowRight on “Text field of Shapeshifter”">
 
-13. after: type “memo” into “Text field of Shapeshifter”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: type “memo” into “Text field of Shapeshifter”">
+13. after: press ArrowDown on “Text field of Shapeshifter”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: press ArrowDown on “Text field of Shapeshifter”">
 
-14. after: type “Right” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: type “Right” into “Keys to hold, such as ctrl+v”">
+14. after: press Enter on “Text field of Shapeshifter”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: press Enter on “Text field of Shapeshifter”">
 
-15. after: click “Tap”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: click “Tap”">
-
-16. after: type “Down” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: type “Down” into “Keys to hold, such as ctrl+v”">
-
-17. after: click “Tap”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: click “Tap”">
-
-18. after: type “Enter” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-18.png" width="512" alt="step 18: after: type “Enter” into “Keys to hold, such as ctrl+v”">
-
-19. after: click “Tap”<br>
-   <img src="step-19.png" width="512" alt="step 19: after: click “Tap”">
-
-20. after: choose “Read the clipboard” in “Tool to run”<br>
-   <img src="step-20.png" width="512" alt="step 20: after: choose “Read the clipboard” in “Tool to run”">
+15. after: choose “Read the clipboard” in “Tool to run”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: choose “Read the clipboard” in “Tool to run”">
 
 **The screen it ended on**, after: click “Run tool”
 

@@ -1,6 +1,6 @@
 # PasteActions · Paste puts back every format
 
-✅ **Holds.** After letting go of Ctrl the text box shows "rich". Reading the clipboard reports "Text: rich · HTML: &lt;b&gt;rich&lt;/b&gt;" with formats text/plain and text/html, so "rich" is back as plain text and with its formatting.
+✅ **Holds.** After holding Ctrl+V until the picker opened, tapping Down and letting go, the text box shows "rich". Reading the clipboard gives Text: rich and HTML: &lt;b&gt;rich&lt;/b&gt; (formats include text/plain and text/html), the same as when it was copied.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -23,11 +23,10 @@ And the clipboard holds "rich" both as plain text and with its formatting, as wh
 - typed “plain” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “down” into “Keys to hold, such as ctrl+v”
-- typed “ctrl” into “Keys to hold, such as ctrl+v”
 - chose “Read the clipboard” in “Tool to run”
-- "rich" copied as text with HTML &lt;b&gt;rich&lt;/b&gt;, then "plain" copied as text
+- copied "rich" as text with HTML "&lt;b&gt;rich&lt;/b&gt;", then copied the plain text "plain"
 
-**Steps** (24)
+**Steps** (20)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -61,8 +60,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 10. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-10.png" width="512" alt="step 10: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-11. 👁 watched, 0.5 s after click “Hold down”<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 0.5 s after click “Hold down”">
+11. 👁 watched, 0.6 s after click “Hold down”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 0.6 s after click “Hold down”">
 
 12. 👁 watched, 1 s after click “Hold down”<br>
    <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1 s after click “Hold down”">
@@ -73,35 +72,23 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 14. 👁 watched, 2 s after click “Hold down”<br>
    <img src="step-14.png" width="512" alt="step 14: 👁 watched, 2 s after click “Hold down”">
 
-15. 👁 watched, 2.5 s after click “Hold down”<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 2.5 s after click “Hold down”">
+15. after: click “Hold down”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click “Hold down”">
 
-16. after: click “Hold down”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: click “Hold down”">
+16. after: type “down” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: type “down” into “Keys to hold, such as ctrl+v”">
 
-17. after: type “down” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: type “down” into “Keys to hold, such as ctrl+v”">
+17. after: click “Tap”<br>
+   <img src="step-17.png" width="512" alt="step 17: after: click “Tap”">
 
-18. after: click “Tap”<br>
-   <img src="step-18.png" width="512" alt="step 18: after: click “Tap”">
+18. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-18.png" width="512" alt="step 18: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-19. after: type “ctrl” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-19.png" width="512" alt="step 19: after: type “ctrl” into “Keys to hold, such as ctrl+v”">
+19. after: click “Let go”<br>
+   <img src="step-19.png" width="512" alt="step 19: after: click “Let go”">
 
-20. 👁 watched, 0.5 s after click “Let go”<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 0.5 s after click “Let go”">
-
-21. 👁 watched, 1 s after click “Let go”<br>
-   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 1 s after click “Let go”">
-
-22. 👁 watched, 1.5 s after click “Let go”<br>
-   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 1.5 s after click “Let go”">
-
-23. 👁 watched, choose “Read the clipboard” in “Tool to run”<br>
-   <img src="step-23.png" width="512" alt="step 23: 👁 watched, choose “Read the clipboard” in “Tool to run”">
-
-24. after: click “Let go”<br>
-   <img src="step-24.png" width="512" alt="step 24: after: click “Let go”">
+20. after: choose “Read the clipboard” in “Tool to run”<br>
+   <img src="step-20.png" width="512" alt="step 20: after: choose “Read the clipboard” in “Tool to run”">
 
 **The screen it ended on**, after: click “Run tool”
 

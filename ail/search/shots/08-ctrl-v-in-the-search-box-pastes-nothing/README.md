@@ -1,6 +1,6 @@
 # SearchHistory · Ctrl+V in the search box pastes nothing on Linux
 
-✅ **Holds.** After pressing Ctrl+V in the open search, the picker's search box is still empty and still shows "Search everything you copied". The history still lists "clip" unfiltered.
+✅ **Holds.** After starting a search with Ctrl+V+S and then tapping Ctrl+V in it, the picker is still open and the search box is empty, still showing the placeholder "Search everything you copied"; the history still lists "clip".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ Then the search box stays empty and still shows "Search everything you copied"
 - typed “clip” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “s” into “Keys to hold, such as ctrl+v”
-- "clip" copied from the Shapeshifter E2E Target window
+- "clip" copied with the Copy text tool while the text editor's window was active
 
 **Steps** (11)
 

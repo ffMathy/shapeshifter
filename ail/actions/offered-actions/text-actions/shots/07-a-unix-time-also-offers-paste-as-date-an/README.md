@@ -1,6 +1,6 @@
 # TextActions · a Unix time also offers Paste as date and time, and a date and time Paste as Unix time
 
-✅ **Holds.** With "1795703400" selected, the actions are Paste, Paste as file, Upload and paste link, Paste as date and time ("Pastes 2026-11-26T14:30:00Z."), Search the web, Pin to clipboard. Earlier, with "2026-11-26T14:30:00Z" selected, they were Paste, Paste as file, Upload and paste link, Paste as Unix time, Search the web, Pin to clipboard. Both match the spec.
+✅ **Holds.** With 1795703400 selected, its actions are "Paste", "Paste as file", "Upload and paste link", "Paste as date and time" (Pastes 2026-11-26T14:30:00Z), "Search the web", "Pin to clipboard", matching the first Then. When I opened the actions of 2026-11-26T14:30:00Z earlier (watched after Hold down), they were "Paste", "Paste as file", "Upload and paste link", "Paste as Unix time", "Search the web", "Pin to clipboard", matching the second.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -21,10 +21,10 @@ And the second's are "Paste", "Paste as file", "Upload and paste link", "Paste a
 - chose “Copy text” in “Tool to run”
 - typed “2026-11-26T14:30:00Z” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- typed “Down” into “Keys to hold, such as ctrl+v”
-- copied the text "1795703400", then "2026-11-26T14:30:00Z", into the clipboard history
+- typed “down” into “Keys to hold, such as ctrl+v”
+- copied the text "1795703400", then "2026-11-26T14:30:00Z", so both are in Shapeshifter's history
 
-**Steps** (14)
+**Steps** (15)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -61,14 +61,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 11. 👁 watched, 0.6 s after click “Hold down”<br>
    <img src="step-11.png" width="512" alt="step 11: 👁 watched, 0.6 s after click “Hold down”">
 
-12. 👁 watched, 1 s after click “Hold down”<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1 s after click “Hold down”">
+12. 👁 watched, 1.1 s after click “Hold down”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.1 s after click “Hold down”">
 
-13. 👁 watched, type “Down” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, type “Down” into “Keys to hold, such as ctrl+v”">
+13. 👁 watched, 1.6 s after click “Hold down”<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.6 s after click “Hold down”">
 
 14. after: click “Hold down”<br>
    <img src="step-14.png" width="512" alt="step 14: after: click “Hold down”">
+
+15. after: type “down” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: type “down” into “Keys to hold, such as ctrl+v”">
 
 **The screen it ended on**, after: click “Tap”
 

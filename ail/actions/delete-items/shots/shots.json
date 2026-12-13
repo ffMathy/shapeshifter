@@ -7,7 +7,7 @@
       "file": "01-delete-removes-the-chosen-item/final.png",
       "doc": "01-delete-removes-the-chosen-item/README.md",
       "ok": true,
-      "why": "After Down and Delete, \"drop\" was gone and the picker went from 3 items to 2. When it reopened it listed only \"top\" and \"keep\". After Escape, letting go, holding Ctrl+V, Down and letting go, the picker closed and the text box, which was empty, now reads \"keep\".",
+      "why": "After Down then Delete, the picker went from 3 items to 2 and \"drop\" was gone (top, keep left). After Escape, letting go, holding Ctrl+V again, tapping Down (keep chosen) and letting go, the picker closed and the editor's text box shows \"keep\".",
       "data": [
         "typed “keep” into “Text”",
         "typed “drop” into “Text”",
@@ -56,7 +56,7 @@
           "file": "01-delete-removes-the-chosen-item/step-09.png"
         },
         {
-          "action": "0.5 s after click “Hold down”",
+          "action": "0.6 s after click “Hold down”",
           "file": "01-delete-removes-the-chosen-item/step-10.png",
           "watched": true
         },
@@ -66,12 +66,12 @@
           "watched": true
         },
         {
-          "action": "1.5 s after click “Hold down”",
+          "action": "1.6 s after click “Hold down”",
           "file": "01-delete-removes-the-chosen-item/step-12.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Hold down”",
+          "action": "2.1 s after click “Hold down”",
           "file": "01-delete-removes-the-chosen-item/step-13.png",
           "watched": true
         },
@@ -121,7 +121,7 @@
           "watched": true
         },
         {
-          "action": "1 s after click “Hold down”",
+          "action": "1.1 s after click “Hold down”",
           "file": "01-delete-removes-the-chosen-item/step-25.png",
           "watched": true
         },
@@ -131,21 +131,45 @@
           "watched": true
         },
         {
-          "action": "type “down” into “Keys to hold, such as ctrl+v”",
+          "action": "2 s after click “Hold down”",
           "file": "01-delete-removes-the-chosen-item/step-27.png",
           "watched": true
         },
         {
-          "action": "click “Tap”",
+          "action": "type “down” into “Keys to hold, such as ctrl+v”",
           "file": "01-delete-removes-the-chosen-item/step-28.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Tap”",
           "file": "01-delete-removes-the-chosen-item/step-29.png"
         },
         {
-          "action": "click “Let go”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "01-delete-removes-the-chosen-item/step-30.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "01-delete-removes-the-chosen-item/step-31.png"
+        },
+        {
+          "action": "0.6 s after click “Let go”",
+          "file": "01-delete-removes-the-chosen-item/step-32.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Let go”",
+          "file": "01-delete-removes-the-chosen-item/step-33.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Let go”",
+          "file": "01-delete-removes-the-chosen-item/step-34.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Let go”",
+          "file": "01-delete-removes-the-chosen-item/step-35.png",
+          "watched": true
         }
       ]
     },
@@ -155,7 +179,7 @@
       "file": "02-after-delete-the-next-item-is-chosen-and/final.png",
       "doc": "02-after-delete-the-next-item-is-chosen-and/README.md",
       "ok": true,
-      "why": "After letting go of Ctrl the picker is no longer shown. The target window's text field, which was empty before the paste, now shows \"first\", the item chosen after deleting \"second\".",
+      "why": "After Delete the history showed 2 items (\"third\", \"first\") with \"first\" chosen. After letting go of Ctrl the picker closed (watched screen 2 onward), and the editor's text field now reads \"first\". So \"first\" was pasted.",
       "data": [
         "typed “first” into “Text”",
         "typed “second” into “Text”",
@@ -163,8 +187,8 @@
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “down” into “Keys to hold, such as ctrl+v”",
         "typed “delete” into “Keys to hold, such as ctrl+v”",
-        "copied \"first\", \"second\" and \"third\" in that order with the Copy text tool",
-        "deleted \"second\" from the history in the picker"
+        "typed “ctrl” into “Keys to hold, such as ctrl+v”",
+        "copied \"first\", \"second\" and \"third\" in that order with the Copy text tool"
       ],
       "steps": [
         {
@@ -204,73 +228,77 @@
           "file": "02-after-delete-the-next-item-is-chosen-and/step-09.png"
         },
         {
-          "action": "0.5 s after click “Hold down”",
+          "action": "0.6 s after click “Hold down”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-10.png",
           "watched": true
         },
         {
-          "action": "1 s after click “Hold down”",
+          "action": "1.1 s after click “Hold down”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-11.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Hold down”",
+          "action": "1.6 s after click “Hold down”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-12.png",
           "watched": true
         },
         {
-          "action": "type “down” into “Keys to hold, such as ctrl+v”",
+          "action": "2.1 s after click “Hold down”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-13.png",
           "watched": true
         },
         {
-          "action": "click “Tap”",
+          "action": "type “down” into “Keys to hold, such as ctrl+v”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-14.png"
         },
         {
-          "action": "type “delete” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Tap”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-15.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "type “delete” into “Keys to hold, such as ctrl+v”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-16.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Tap”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-17.png"
         },
         {
-          "action": "click “Let go”",
+          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-18.png"
         },
         {
-          "action": "0.5 s after click “Let go”",
-          "file": "02-after-delete-the-next-item-is-chosen-and/step-19.png",
-          "watched": true
+          "action": "click “Let go”",
+          "file": "02-after-delete-the-next-item-is-chosen-and/step-19.png"
         },
         {
-          "action": "1 s after click “Let go”",
+          "action": "0.6 s after click “Let go”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-20.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Let go”",
+          "action": "1 s after click “Let go”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-21.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Let go”",
+          "action": "1.5 s after click “Let go”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-22.png",
           "watched": true
         },
         {
-          "action": "2.5 s after click “Let go”",
+          "action": "2.1 s after click “Let go”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-23.png",
           "watched": true
         },
         {
-          "action": "3 s after click “Let go”",
+          "action": "2.6 s after click “Let go”",
           "file": "02-after-delete-the-next-item-is-chosen-and/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Let go”",
+          "file": "02-after-delete-the-next-item-is-chosen-and/step-25.png",
           "watched": true
         }
       ]

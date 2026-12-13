@@ -1,6 +1,6 @@
 # TrayMenu · Settings… opens the settings, and only once
 
-✅ **Holds.** The first "Settings…" opened the Shapeshifter Settings window. After choosing "Settings…" from the tray menu again, the tree still holds exactly one 'Window: Shapeshifter Settings' region. The screenshot shows that window in front, over the E2E target window, so no second window opened.
+✅ **Holds.** The first "Settings…" opened the "Shapeshifter Settings" window. After choosing "Settings…" again, the tree still has exactly one 'Window: Shapeshifter Settings' region, listed first and drawn on top of the E2E Target window. So the same window came forward and no second one opened.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,10 @@ Then the same window comes forward and no second one opens
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- chose “Click Shapeshifter's tray icon” in “Tool to run”
+- typed “right” into “Button: left (empty) or right”
 
-**Steps** (6)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -39,6 +40,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 6. after: click “Tray icon”<br>
    <img src="step-06.png" width="512" alt="step 6: after: click “Tray icon”">
+
+7. after: choose “Click Shapeshifter's tray icon” in “Tool to run”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: choose “Click Shapeshifter's tray icon” in “Tool to run”">
+
+8. after: type “right” into “Button: left (empty) or right”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: type “right” into “Button: left (empty) or right”">
+
+9. after: click “Run tool”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click “Run tool”">
 
 **The screen it ended on**, after: click “Settings...”
 

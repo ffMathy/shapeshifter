@@ -510,7 +510,7 @@
       "key": "ee09c015b86cb2ccc68c9bae506af7fde11628dab1a003b999de9d28483f7319"
     },
     "DeleteItems": {
-      "key": "afa0c62902399a896c3acf69e0d9d7e35577fbb7e567bb5c681e4219be276600",
+      "key": "f0fe9c8636fb2325220696559232d7254bbf5bf82f52f363e244513817536c22",
       "tests": [
         "Delete removes the chosen item",
         "after Delete the next item is chosen, and letting go of Ctrl pastes it"
@@ -527,7 +527,7 @@
       "key": "0f0f2fefaf12ae8c5862ba013168ed7d5044ecf0203b862bcb8d6c2bf0c3f2da"
     },
     "FileActions": {
-      "key": "1c9065f8e85d051db74e3c3ec22f152f3f5d0980c9b3a392f52d58f1bd852358",
+      "key": "7fb27db923002295afa3d71d1e4b6c2f820eef1ab71a6694ed56d784c58b0d02",
       "tests": [
         "a large image also offers Paste smaller image",
         "a text file offers Paste, Paste path, Paste file contents, Paste as compressed file and Pin",
@@ -642,7 +642,7 @@
       "key": "c8b92b503ad4914e3a4c3d28a8b544780757cab344a7ffafdc39dac775bd5ff0"
     },
     "PasteActions": {
-      "key": "04a2a10242dc61c65b1215da6d3cdc23172750612bb6764dd62135af0aa8a3c2",
+      "key": "c3efc0159420987418898497e0520efed393062e8de1fd508844c78238d59aa9",
       "tests": [
         "Paste puts back every format",
         "Paste as plain text leaves the formatting out",
@@ -714,7 +714,7 @@
       ]
     },
     "PinItems": {
-      "key": "e6a6e182264449c04705f9cbb83345a600dfc901f3149a1a54b87a6a1048c1e5",
+      "key": "5ff2117418cf82d22ef682121a580ae2c7f773ebcc3cdfa6f953cc25638f230f",
       "tests": [
         "pinning keeps an item at the top",
         "a pinned item offers Unpin, and unpinning lets it move down again",
@@ -765,7 +765,7 @@
       "key": "bd216d8b099cda92485b7bbbcb4f2894f918a362127b487b49cd76036ddd96f5"
     },
     "RememberHistory": {
-      "key": "c47e24d226d20cd9cd192e32b5eda7c688c24f872c0bb93c5aa5786529055dfb",
+      "key": "278a8c559a8c67b7c4cfff710e15c5ae57e3bf31a48080ab1621002e80315c49",
       "tests": [
         "with the setting on, the whole history comes back in its order",
         "with the setting off, only pinned items come back",
@@ -790,7 +790,7 @@
       "key": "a3fe53901b5eff1d069d76321f19d04dd07c67a95213cc884cab3d30090ab70d"
     },
     "SearchHistory": {
-      "key": "a2d851307ed7c76007f58ea0a70ae22d83580269ec11357d7c79b80116fcfbdf",
+      "key": "0ee2d0f2aefde25fa89db1d3329ba3d226d194743efda647f8aed2cda424365b",
       "tests": [
         "S starts a search, even before the history appears",
         "typing narrows the history, and Enter pastes into the app the user came from",
@@ -812,7 +812,7 @@
       "key": "92b779a31d9b229814732cfb4b7e49152121e4bc5fc57b420ea9d9e87f7dda3c"
     },
     "SettingsWindow": {
-      "key": "4f4c9224c1458f29b2270de6f22de1c9ac2a236c8280caa17324d8536dc756c0",
+      "key": "1445e4adaf8764e5c2adc32c5e3d20fb55809e223ede40414ab2e3ff132943a9",
       "tests": [
         "the settings window shows every setting with its current value",
         "a copy from an app store leaves out updating"
@@ -837,7 +837,7 @@
       "key": "bf955b23abbd3189fdb096818150225db2ca9f7b03c312d72d6acffa9533e2c3"
     },
     "TextActions": {
-      "key": "26d670ec7133de4cd017c94e232820599e383bc33f79401c2b7ffe054315c722",
+      "key": "950caf8be3ae1ad7ab77dd1e673c5c0b71cfa909075a83bdbbc6766099114aaa",
       "tests": [
         "formatted text also offers Paste as plain text and Paste as Markdown",
         "text with spaces or blank lines around it also offers Paste trimmed",
@@ -864,7 +864,7 @@
       ]
     },
     "TrayUpdateCheck": {
-      "key": "74e95b7301be32b216453259373795f8d0b37945d5b97c24fcd3361a8f8253b9",
+      "key": "37516238040bb665768dde56a158859eb8d5f5402bad956ddc578b53d7f759fa",
       "tests": [
         "Check for updates… opens the releases page when this copy cannot update itself",
         "a copy from an app store offers no update check"
@@ -883,7 +883,7 @@
       "key": "05bab9d909a343d8170dcad756362dfec3f41eb2ee58939c7f97a62336441f33"
     },
     "WhatSearchFinds": {
-      "key": "98ebd805cb4def26a0f16a0ef8880b2f1d58ef06a14bd54cba98c73da2100899",
+      "key": "fdaf7915953233f6d4099f062f436a627cbe5cf22b894b61ed3807f955af2f0b",
       "tests": [
         "every word must occur, in any order, ignoring case and accents",
         "a search that finds nothing says so",
