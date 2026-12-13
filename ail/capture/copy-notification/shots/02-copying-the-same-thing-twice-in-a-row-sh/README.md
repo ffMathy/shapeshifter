@@ -1,6 +1,6 @@
 # CopyNotification · copying the same thing twice in a row shows it only once
 
-✅ **Holds.** After copying "twice" a second time (status "Run 2, Copy text: done (OK)"), none of the screens watched over 3 seconds shows a notification. The desktop shows only the target window, the panel and the tools bar, so no "Copied · N items in your history" notification appeared.
+✅ **Holds.** "twice" was copied and its notification had gone. Then "twice" was copied again (Run 2, Copy text: done (OK)). In the six screens watched over the 3 s after that copy, no "Copied · …" notification appeared at the bottom centre or anywhere else.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ Then no notification appears
 **Test data**
 
 - typed “twice” into “Text”
-- the text "twice" copied twice in a row from the desktop tools, the first time letting its notification go before the second
+- copied "twice" with the Copy text tool, waited for its notification to go, then copied "twice" again
 
 **Steps** (15)
 

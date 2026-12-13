@@ -1,6 +1,6 @@
 # PickerFooter · while it is kept open
 
-✅ **Holds.** After tapping Space, the picker's footer reads "Enter" "Paste", "V" "↑↓" "Move", "1–9" "Jump", "←→" "Actions", "S" "Search", "Del" "Remove", "Esc" "Close". That is exactly the kept-open hints, in that order.
+✅ **Holds.** After tapping Space the picker stayed open, and its footer shows, in order: "Enter" "Paste", "V" "↑↓" "Move", "1–9" "Jump", "←→" "Actions", "S" "Search", "Del" "Remove", "Esc" "Close". That is what the scenario lists.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ Then the footer shows "Enter" "Paste", "V" "↑↓" "Move", "1–9" "Jump", "←
 - typed “Hello from the clipboard” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “space” into “Keys to hold, such as ctrl+v”
-- copied the text "Hello from the clipboard" into the clipboard history, then held Ctrl+V until the picker appeared
+- the text "Hello from the clipboard" copied from the Shapeshifter E2E Target window, then Ctrl+V held to open the picker
 
 **Steps** (13)
 

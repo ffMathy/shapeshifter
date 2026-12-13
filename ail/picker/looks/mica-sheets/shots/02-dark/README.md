@@ -1,6 +1,6 @@
 # MicaSheets · dark
 
-✅ **Holds.** With SHAPESHIFTER_THEME=dark and the Windows look, the picker that opened on holding Ctrl+V is an opaque, square flyout in near-black #202020 with no shadow (no compositor). The text ("Clipboard history", "Hello from the dark theme") is white. The chosen row has a faint white fill, and the short pill at its start edge is a light blue, a lighter shade of the accent.
+✅ **Holds.** With SHAPESHIFTER_THEME=dark and the Windows look, the picker that opened on holding Ctrl+V is an opaque, square, shadowless window in dark grey (#202020) without a compositor. Its text ('Clipboard history', 'First copied text', 'Paste') is white. The chosen row 'First copied text' has a faint white fill, and the pill at its start edge is a light blue, a lighter shade of the blue accent.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,12 +18,12 @@ Then the flyout is #202020 without a compositor, the text white, the chosen row 
 - typed “windows” into “Look: linux, windows or macos (empty: l…”
 - typed “dark” into “Theme of the Windows look: light or dar…”
 - chose “Copy text” in “Tool to run”
-- typed “Hello from the dark theme” into “Text”
+- typed “First copied text” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- Shapeshifter restarted with look "windows" and theme "dark"
-- one text copied: "Hello from the dark theme"
+- Shapeshifter restarted with look windows, theme dark
+- one text copied: "First copied text"
 
-**Steps** (13)
+**Steps** (12)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -42,29 +42,26 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click “Run tool”<br>
    <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. after: wait 3 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 3 s">
+6. after: choose “Copy text” in “Tool to run”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: choose “Copy text” in “Tool to run”">
 
-7. after: choose “Copy text” in “Tool to run”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: choose “Copy text” in “Tool to run”">
+7. after: type “First copied text” into “Text”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “First copied text” into “Text”">
 
-8. after: type “Hello from the dark theme” into “Text”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “Hello from the dark theme” into “Text”">
+8. after: click “Run tool”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
 
-9. after: click “Run tool”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click “Run tool”">
+9. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-10. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+10. 👁 watched, 1 s after click “Hold down”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1 s after click “Hold down”">
 
-11. 👁 watched, 1.1 s after click “Hold down”<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.1 s after click “Hold down”">
+11. 👁 watched, 2 s after click “Hold down”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 2 s after click “Hold down”">
 
-12. 👁 watched, 2 s after click “Hold down”<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2 s after click “Hold down”">
-
-13. 👁 watched, 3 s after click “Hold down”<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 3 s after click “Hold down”">
+12. 👁 watched, 3 s after click “Hold down”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 3 s after click “Hold down”">
 
 **The screen it ended on**, after: click “Hold down”
 

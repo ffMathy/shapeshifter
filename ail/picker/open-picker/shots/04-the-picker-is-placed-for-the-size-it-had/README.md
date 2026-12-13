@@ -1,6 +1,6 @@
 # OpenPicker · the picker is placed for the size it had the time before
 
-✅ **Holds.** Last time the picker was tall, with the 640 × 400 image chosen. Its top edge was at about y=52 and it ended at the bottom of the screen (about y=613). After copying "short" and holding Ctrl+V, the shorter picker (with "short" chosen, "5 characters") opens with its top edge at the same y≈52, and its bottom is at about y=568. That is higher than 16 % down the screen (about y=98).
+✅ **Holds.** The tall picker (640 × 400 image chosen) had its top edge at about y≈52 and its bottom at the screen's bottom (~613). After copying "short" and holding Ctrl+V, the picker shows "short" chosen with "5 characters". It is shorter, with its bottom at about y≈568, and its top edge is again at about y≈52. That is where the tall one was placed, and higher than 16 % down (≈98 px of a ~613 px working area).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,7 +22,7 @@ Then the shorter picker opens where the tall one was placed, higher than 16 % do
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - chose “Copy text” in “Tool to run”
 - typed “short” into “Text”
-- a 640 × 400 picture copied, then the picker shown tall with that image chosen
+- a 640 × 400 picture copied, then the picker shown for it by holding Ctrl+V
 - the text "short" copied afterwards
 
 **Steps** (22)
@@ -50,14 +50,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. 👁 watched, 0.5 s after click “Hold down”<br>
    <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.5 s after click “Hold down”">
 
-8. 👁 watched, 1.1 s after click “Hold down”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click “Hold down”">
+8. 👁 watched, 1 s after click “Hold down”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1 s after click “Hold down”">
 
-9. 👁 watched, 1.5 s after click “Hold down”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.5 s after click “Hold down”">
+9. 👁 watched, 1.6 s after click “Hold down”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.6 s after click “Hold down”">
 
-10. 👁 watched, 2 s after click “Hold down”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2 s after click “Hold down”">
+10. 👁 watched, 2.1 s after click “Hold down”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.1 s after click “Hold down”">
 
 11. 👁 watched, 2.5 s after click “Hold down”<br>
    <img src="step-11.png" width="512" alt="step 11: 👁 watched, 2.5 s after click “Hold down”">
@@ -77,17 +77,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 16. after: click “Run tool”<br>
    <img src="step-16.png" width="512" alt="step 16: after: click “Run tool”">
 
-17. 👁 watched, 0.5 s after click “Hold down”<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 0.5 s after click “Hold down”">
+17. 👁 watched, 0.6 s after click “Hold down”<br>
+   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 0.6 s after click “Hold down”">
 
 18. 👁 watched, 1 s after click “Hold down”<br>
    <img src="step-18.png" width="512" alt="step 18: 👁 watched, 1 s after click “Hold down”">
 
-19. 👁 watched, 1.5 s after click “Hold down”<br>
-   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 1.5 s after click “Hold down”">
+19. 👁 watched, 1.6 s after click “Hold down”<br>
+   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 1.6 s after click “Hold down”">
 
-20. 👁 watched, 2 s after click “Hold down”<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 2 s after click “Hold down”">
+20. 👁 watched, 2.1 s after click “Hold down”<br>
+   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 2.1 s after click “Hold down”">
 
 21. 👁 watched, 2.5 s after click “Hold down”<br>
    <img src="step-21.png" width="512" alt="step 21: 👁 watched, 2.5 s after click “Hold down”">

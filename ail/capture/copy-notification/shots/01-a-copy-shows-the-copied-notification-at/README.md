@@ -1,6 +1,6 @@
 # CopyNotification · a copy shows the Copied notification at the bottom centre for a moment
 
-✅ **Holds.** After the copy, by 0.6 s a one-line notification reading "Copied · 1 item in your history" appeared. It is centred horizontally (it spans about x 418–606 on a 1024-wide screen) and sits just above the bottom panel. It was still showing at 1.8 s and was gone by 2.1 s, about 1.5 s on screen. The count of 1 fits this being the only item copied so far, but I did not open the history to confirm it, and there were no pinned items to check the 'pinned ones too' part.
+✅ **Holds.** After copying 'bottom centre toast check 7319', a one-line notification appeared 0.9 s after the copy (watched screen 3). It is centred across the screen, just above the bottom panel, and reads "Copied · 1 item in your history". It was still showing at 2.2 s and gone at 2.4 s, about 1.5 s on screen. Only a one-item count was checked; pinned items were not set up.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ And about a second and a half later it is gone
 
 **Test data**
 
-- typed “toast-check 7319 unique” into “Text”
-- copied the text "toast-check 7319 unique" from the target app via the desktop Copy text tool
+- typed “bottom centre toast check 7319” into “Text”
+- copied the text 'bottom centre toast check 7319' from outside the app
 
 **Steps** (12)
 
@@ -26,8 +26,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “toast-check 7319 unique” into “Text”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “toast-check 7319 unique” into “Text”">
+2. after: type “bottom centre toast check 7319” into “Text”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “bottom centre toast check 7319” into “Text”">
 
 3. 👁 watched, 0.3 s after click “Run tool”<br>
    <img src="step-03.png" width="512" alt="step 3: 👁 watched, 0.3 s after click “Run tool”">
@@ -47,8 +47,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. 👁 watched, 1.8 s after click “Run tool”<br>
    <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.8 s after click “Run tool”">
 
-9. 👁 watched, 2.1 s after click “Run tool”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.1 s after click “Run tool”">
+9. 👁 watched, 2.2 s after click “Run tool”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.2 s after click “Run tool”">
 
 10. 👁 watched, 2.4 s after click “Run tool”<br>
    <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.4 s after click “Run tool”">

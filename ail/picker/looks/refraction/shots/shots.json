@@ -7,20 +7,21 @@
       "file": "01-the-mac-picker/final.png",
       "doc": "01-the-mac-picker/README.md",
       "ok": true,
-      "why": "With the keys held, the picker shows the Mac look. The header reads \"Clipboard\", then \"5 items\" in a small rounded pill, then \"Release ⌘ to paste\" at its right end. The chosen row \"Fifth item\" is a capsule filled with the blue accent, with white text and a white chevron at its end. The desktop is Linux, so ctrl+v was held; Shapeshifter was restarted showing the paste shortcut as Cmd.",
+      "why": "With the macos look and the paste shortcut shown as cmd, holding the paste keys opened the picker. Its header reads \"Clipboard\", a \"5 items\" pill, and \"Release ⌘ to paste\" at its end. The chosen row \"Fifth copied item\" is a filled accent-blue capsule with white text and a white chevron at its end. This desktop is Linux, where holding super+v only typed v's, so the picker opened on ctrl+v.",
       "data": [
         "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
         "typed “macos” into “Look: linux, windows or macos (empty: l…”",
         "typed “cmd” into “Paste shortcut shown as: ctrl or cmd (e…”",
         "chose “Copy text” in “Tool to run”",
-        "typed “First item” into “Text”",
-        "typed “Second item” into “Text”",
-        "typed “Third item” into “Text”",
-        "typed “Fourth item” into “Text”",
-        "typed “Fifth item” into “Text”",
+        "typed “First copied item” into “Text”",
+        "typed “Second copied item” into “Text”",
+        "typed “Third copied item” into “Text”",
+        "typed “Fourth copied item” into “Text”",
+        "typed “Fifth copied item” into “Text”",
+        "typed “cmd+v” into “Keys to hold, such as ctrl+v”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "Shapeshifter restarted with the macos look and the paste shortcut shown as cmd",
-        "five texts copied in order: First item, Second item, Third item, Fourth item, Fifth item"
+        "five copied texts: \"First copied item\" through \"Fifth copied item\", copied into the Shapeshifter E2E Target editor",
+        "Shapeshifter restarted with the macos look and the paste shortcut shown as cmd"
       ],
       "steps": [
         {
@@ -44,7 +45,7 @@
           "file": "01-the-mac-picker/step-05.png"
         },
         {
-          "action": "type “First item” into “Text”",
+          "action": "type “First copied item” into “Text”",
           "file": "01-the-mac-picker/step-06.png"
         },
         {
@@ -52,7 +53,7 @@
           "file": "01-the-mac-picker/step-07.png"
         },
         {
-          "action": "type “Second item” into “Text”",
+          "action": "type “Second copied item” into “Text”",
           "file": "01-the-mac-picker/step-08.png"
         },
         {
@@ -60,7 +61,7 @@
           "file": "01-the-mac-picker/step-09.png"
         },
         {
-          "action": "type “Third item” into “Text”",
+          "action": "type “Third copied item” into “Text”",
           "file": "01-the-mac-picker/step-10.png"
         },
         {
@@ -68,7 +69,7 @@
           "file": "01-the-mac-picker/step-11.png"
         },
         {
-          "action": "type “Fourth item” into “Text”",
+          "action": "type “Fourth copied item” into “Text”",
           "file": "01-the-mac-picker/step-12.png"
         },
         {
@@ -76,7 +77,7 @@
           "file": "01-the-mac-picker/step-13.png"
         },
         {
-          "action": "type “Fifth item” into “Text”",
+          "action": "type “Fifth copied item” into “Text”",
           "file": "01-the-mac-picker/step-14.png"
         },
         {
@@ -84,7 +85,7 @@
           "file": "01-the-mac-picker/step-15.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "type “cmd+v” into “Keys to hold, such as ctrl+v”",
           "file": "01-the-mac-picker/step-16.png"
         },
         {
@@ -97,12 +98,12 @@
           "watched": true
         },
         {
-          "action": "1 s after click “Hold down”",
+          "action": "1.1 s after click “Hold down”",
           "file": "01-the-mac-picker/step-19.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Hold down”",
+          "action": "1.6 s after click “Hold down”",
           "file": "01-the-mac-picker/step-20.png",
           "watched": true
         },
@@ -120,6 +121,48 @@
           "action": "3 s after click “Hold down”",
           "file": "01-the-mac-picker/step-23.png",
           "watched": true
+        },
+        {
+          "action": "click “Let go”",
+          "file": "01-the-mac-picker/step-24.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "01-the-mac-picker/step-25.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "01-the-mac-picker/step-26.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "01-the-mac-picker/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "01-the-mac-picker/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "01-the-mac-picker/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "01-the-mac-picker/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Hold down”",
+          "file": "01-the-mac-picker/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click “Hold down”",
+          "file": "01-the-mac-picker/step-32.png",
+          "watched": true
         }
       ]
     },
@@ -129,7 +172,7 @@
       "file": "02-kept-open/final.png",
       "doc": "02-kept-open/README.md",
       "ok": true,
-      "why": "After tapping Space with the picker open (Mac look), the header shows \"Clipboard\", \"5 items\" and at its end the hint \"Press Enter to paste\"; the picker stays open.",
+      "why": "After tapping Space once while the picker was open, the header's hint at its end reads \"Press Enter to paste\", next to \"Clipboard\" and the \"5 items\" pill.",
       "data": [
         "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
         "typed “macos” into “Look: linux, windows or macos (empty: l…”",
@@ -140,13 +183,11 @@
         "typed “Third item” into “Text”",
         "typed “Fourth item” into “Text”",
         "typed “Fifth item” into “Text”",
-        "typed “Sixth item” into “Text”",
-        "typed “cmd+v” into “Keys to hold, such as ctrl+v”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “space” into “Keys to hold, such as ctrl+v”",
         "Shapeshifter restarted with the macos look and the paste shortcut shown as cmd",
-        "five texts copied: \"First item\", \"Second item\", \"Fourth item\", \"Fifth item\", \"Sixth item\"",
-        "picker opened by holding ctrl+v (super+v typed v's instead of opening it)"
+        "five texts copied: \"First item\" through \"Fifth item\"",
+        "ctrl+v held until the picker appeared"
       ],
       "steps": [
         {
@@ -166,31 +207,31 @@
           "file": "02-kept-open/step-04.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "choose “Copy text” in “Tool to run”",
           "file": "02-kept-open/step-05.png"
         },
         {
-          "action": "choose “Copy text” in “Tool to run”",
+          "action": "type “First item” into “Text”",
           "file": "02-kept-open/step-06.png"
         },
         {
-          "action": "type “First item” into “Text”",
+          "action": "click “Run tool”",
           "file": "02-kept-open/step-07.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “Second item” into “Text”",
           "file": "02-kept-open/step-08.png"
         },
         {
-          "action": "type “Second item” into “Text”",
+          "action": "click “Run tool”",
           "file": "02-kept-open/step-09.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “Third item” into “Text”",
           "file": "02-kept-open/step-10.png"
         },
         {
-          "action": "type “Third item” into “Text”",
+          "action": "click “Run tool”",
           "file": "02-kept-open/step-11.png"
         },
         {
@@ -210,99 +251,54 @@
           "file": "02-kept-open/step-15.png"
         },
         {
-          "action": "type “Sixth item” into “Text”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "02-kept-open/step-16.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "click “Hold down”",
           "file": "02-kept-open/step-17.png"
         },
         {
-          "action": "type “cmd+v” into “Keys to hold, such as ctrl+v”",
-          "file": "02-kept-open/step-18.png"
-        },
-        {
-          "action": "click “Hold down”",
-          "file": "02-kept-open/step-19.png"
-        },
-        {
           "action": "0.5 s after click “Hold down”",
-          "file": "02-kept-open/step-20.png",
+          "file": "02-kept-open/step-18.png",
           "watched": true
         },
         {
           "action": "1 s after click “Hold down”",
+          "file": "02-kept-open/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "02-kept-open/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Hold down”",
           "file": "02-kept-open/step-21.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Hold down”",
-          "file": "02-kept-open/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Hold down”",
-          "file": "02-kept-open/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "click “Let go”",
-          "file": "02-kept-open/step-24.png"
-        },
-        {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "02-kept-open/step-25.png"
-        },
-        {
-          "action": "click “Hold down”",
-          "file": "02-kept-open/step-26.png"
-        },
-        {
-          "action": "0.8 s after click “Hold down”",
-          "file": "02-kept-open/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Hold down”",
-          "file": "02-kept-open/step-28.png",
-          "watched": true
-        },
-        {
-          "action": "2.3 s after click “Hold down”",
-          "file": "02-kept-open/step-29.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click “Hold down”",
-          "file": "02-kept-open/step-30.png",
-          "watched": true
-        },
-        {
           "action": "type “space” into “Keys to hold, such as ctrl+v”",
-          "file": "02-kept-open/step-31.png"
+          "file": "02-kept-open/step-22.png"
         },
         {
           "action": "click “Tap”",
-          "file": "02-kept-open/step-32.png"
+          "file": "02-kept-open/step-23.png"
         },
         {
           "action": "0.5 s after click “Tap”",
-          "file": "02-kept-open/step-33.png",
+          "file": "02-kept-open/step-24.png",
           "watched": true
         },
         {
           "action": "1 s after click “Tap”",
-          "file": "02-kept-open/step-34.png",
+          "file": "02-kept-open/step-25.png",
           "watched": true
         },
         {
           "action": "1.5 s after click “Tap”",
-          "file": "02-kept-open/step-35.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Tap”",
-          "file": "02-kept-open/step-36.png",
+          "file": "02-kept-open/step-26.png",
           "watched": true
         }
       ]
@@ -313,15 +309,15 @@
       "file": "03-without-the-system-s-material/final.png",
       "doc": "03-without-the-system-s-material/README.md",
       "ok": true,
-      "why": "With the macos look started on this desktop, which has no compositor, holding Ctrl+V opened the picker. Its sheet has square corners, no rounded glass and no drawn shadow. The fill is an opaque light grey matching #F5F5F8, and it runs edge to edge of its window with no transparent room around it; the black desktop shows nowhere inside the window.",
+      "why": "With the Mac look started and Ctrl+V held, the picker's sheet is a plain rectangle with square corners and no drawn shadow. Its fill is opaque light grey (about #F5F5F8) with no desktop showing through, and it fills its window to the edges. That is the no-compositor fallback the scenario describes. I judged the colour by eye.",
       "data": [
         "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
         "typed “macos” into “Look: linux, windows or macos (empty: l…”",
         "chose “Copy text” in “Tool to run”",
-        "typed “First copied item” into “Text”",
+        "typed “first item” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "one copied text item, \"First copied item\", from the Shapeshifter E2E Target window",
-        "Shapeshifter restarted with the macos look"
+        "Shapeshifter restarted with the macos look",
+        "one copied text, \"first item\""
       ],
       "steps": [
         {
@@ -341,7 +337,7 @@
           "file": "03-without-the-system-s-material/step-04.png"
         },
         {
-          "action": "type “First copied item” into “Text”",
+          "action": "type “first item” into “Text”",
           "file": "03-without-the-system-s-material/step-05.png"
         },
         {
@@ -355,26 +351,6 @@
         {
           "action": "click “Hold down”",
           "file": "03-without-the-system-s-material/step-08.png"
-        },
-        {
-          "action": "0.5 s after click “Hold down”",
-          "file": "03-without-the-system-s-material/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Hold down”",
-          "file": "03-without-the-system-s-material/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Hold down”",
-          "file": "03-without-the-system-s-material/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Hold down”",
-          "file": "03-without-the-system-s-material/step-12.png",
-          "watched": true
         }
       ]
     }

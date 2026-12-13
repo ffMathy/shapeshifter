@@ -1,6 +1,6 @@
 # OpenPicker · the picker never takes the keyboard focus
 
-✅ **Holds.** While Ctrl+V was held and the picker was showing, the "Shapeshifter E2E Target" window stayed active: its title bar was blue and the caret was in its text field. After tapping Escape and letting go, the picker is gone and the target window is still active (blue title bar), so the other app kept the focus throughout.
+✅ **Holds.** Holding Ctrl+V in the target app's text box opened the picker, and the target kept the focus: its title bar stayed active and the caret kept blinking. After tapping Escape the picker closed, the status says "Tapped Escape", and the target window is still active with the caret blinking in its text box (watched screens 2 and 4).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,20 +16,20 @@ And it still has it after Escape closes the picker
 
 **Test data**
 
-- typed “focus check one” into “Text”
+- typed “focus check” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “escape” into “Keys to hold, such as ctrl+v”
-- copied the text "focus check one" so the picker had an item to show
+- the text "focus check" copied to the clipboard, with the target app's text box focused
 
-**Steps** (16)
+**Steps** (17)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “focus check one” into “Text”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “focus check one” into “Text”">
+2. after: type “focus check” into “Text”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “focus check” into “Text”">
 
 3. after: click “Run tool”<br>
    <img src="step-03.png" width="512" alt="step 3: after: click “Run tool”">
@@ -40,8 +40,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-05.png" width="512" alt="step 5: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-6. 👁 watched, 0.5 s after click “Hold down”<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 0.5 s after click “Hold down”">
+6. 👁 watched, 0.6 s after click “Hold down”<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 0.6 s after click “Hold down”">
 
 7. 👁 watched, 1 s after click “Hold down”<br>
    <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1 s after click “Hold down”">
@@ -49,8 +49,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. 👁 watched, 1.5 s after click “Hold down”<br>
    <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.5 s after click “Hold down”">
 
-9. 👁 watched, 2 s after click “Hold down”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2 s after click “Hold down”">
+9. 👁 watched, 2.1 s after click “Hold down”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.1 s after click “Hold down”">
 
 10. 👁 watched, 2.5 s after click “Hold down”<br>
    <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.5 s after click “Hold down”">
@@ -64,15 +64,18 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 13. after: type “escape” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-13.png" width="512" alt="step 13: after: type “escape” into “Keys to hold, such as ctrl+v”">
 
-14. after: click “Tap”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: click “Tap”">
+14. 👁 watched, 0.5 s after click “Tap”<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 0.5 s after click “Tap”">
 
-15. after: click “Let go”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: click “Let go”">
+15. 👁 watched, 1 s after click “Tap”<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 1 s after click “Tap”">
 
-16. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+16. 👁 watched, 1.5 s after click “Tap”<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 1.5 s after click “Tap”">
 
-**The screen it ended on**, after: click “Let go”
+17. 👁 watched, 2 s after click “Tap”<br>
+   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 2 s after click “Tap”">
+
+**The screen it ended on**, after: click “Tap”
 
 <img src="final.png" width="512" alt="the picker never takes the keyboard focus: the final screen">

@@ -7,21 +7,21 @@
       "file": "01-the-linux-picker/final.png",
       "doc": "01-the-linux-picker/README.md",
       "ok": true,
-      "why": "While Ctrl+V is held the picker shows: a centred clipboard icon and \"Shapeshifter\" in the header; \"History\" above the history card with \"7 items\" at the card's end; the chosen row \"dotnet run --project src/App\" tinted pale blue and ringed in blue, its tile white with a blue icon; \"Actions\" with \"→ to choose\" heading the actions card; and \"Paste\" in blue with a blue check mark at its end.",
+      "why": "While Ctrl+V is held the picker shows a header with the clipboard icon and \"Shapeshifter\" centred. \"History\" sits above the history card with \"7 items\" at its right end. The chosen row \"dotnet run --project src/App\" is tinted pale blue and ringed in blue, and its tile is white with a blue document icon. \"Actions\" and \"→ to choose\" head the actions card, and \"Paste\" is blue with a blue check mark at the row's end.",
       "data": [
-        "typed “Hello from Shapeshifter” into “Text”",
-        "typed “Second copied note” into “Text”",
-        "typed “Third copied note” into “Text”",
-        "typed “Fourth copied note” into “Text”",
-        "typed “Fifth copied note” into “Text”",
-        "typed “Sixth copied note” into “Text”",
+        "typed “Meeting notes for Monday” into “Text”",
+        "typed “Buy milk and eggs” into “Text”",
+        "typed “Call the dentist at 3pm” into “Text”",
+        "typed “Pick up the parcel” into “Text”",
+        "typed “Water the plants” into “Text”",
+        "typed “Book train tickets” into “Text”",
         "typed “dotnet run --project src/App” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "six copied texts: \"Hello from Shapeshifter\", \"Second copied note\" … \"Sixth copied note\", then \"dotnet run --project src/App\" copied last"
+        "seven copied texts via the Copy text tool: \"Meeting notes for Monday\", \"Buy milk and eggs\", \"Call the dentist at 3pm\", \"Pick up the parcel\", \"Water the plants\", \"Book train tickets\", then \"dotnet run --project src/App\" last"
       ],
       "steps": [
         {
-          "action": "type “Hello from Shapeshifter” into “Text”",
+          "action": "type “Meeting notes for Monday” into “Text”",
           "file": "01-the-linux-picker/step-01.png"
         },
         {
@@ -29,7 +29,7 @@
           "file": "01-the-linux-picker/step-02.png"
         },
         {
-          "action": "type “Second copied note” into “Text”",
+          "action": "type “Buy milk and eggs” into “Text”",
           "file": "01-the-linux-picker/step-03.png"
         },
         {
@@ -37,7 +37,7 @@
           "file": "01-the-linux-picker/step-04.png"
         },
         {
-          "action": "type “Third copied note” into “Text”",
+          "action": "type “Call the dentist at 3pm” into “Text”",
           "file": "01-the-linux-picker/step-05.png"
         },
         {
@@ -45,7 +45,7 @@
           "file": "01-the-linux-picker/step-06.png"
         },
         {
-          "action": "type “Fourth copied note” into “Text”",
+          "action": "type “Pick up the parcel” into “Text”",
           "file": "01-the-linux-picker/step-07.png"
         },
         {
@@ -53,7 +53,7 @@
           "file": "01-the-linux-picker/step-08.png"
         },
         {
-          "action": "type “Fifth copied note” into “Text”",
+          "action": "type “Water the plants” into “Text”",
           "file": "01-the-linux-picker/step-09.png"
         },
         {
@@ -61,7 +61,7 @@
           "file": "01-the-linux-picker/step-10.png"
         },
         {
-          "action": "type “Sixth copied note” into “Text”",
+          "action": "type “Book train tickets” into “Text”",
           "file": "01-the-linux-picker/step-11.png"
         },
         {
@@ -100,12 +100,12 @@
           "watched": true
         },
         {
-          "action": "2 s after click “Hold down”",
+          "action": "2.1 s after click “Hold down”",
           "file": "01-the-linux-picker/step-20.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click “Hold down”",
+          "action": "2.5 s after click “Hold down”",
           "file": "01-the-linux-picker/step-21.png",
           "watched": true
         },
@@ -122,11 +122,11 @@
       "file": "02-without-a-compositor/final.png",
       "doc": "02-without-a-compositor/README.md",
       "ok": true,
-      "why": "With Ctrl+V held, the Shapeshifter picker appears and its sheet fills its whole window. The corners are square, a thin light grey border (consistent with #C0BFBC) frames it, and there is no shadow or empty room around it on the bare X desktop.",
+      "why": "On the bare X server the picker's sheet fills its window: the corners at the window's edges are square, a thin light grey border (consistent with #C0BFBC) outlines it, and there is no shadow on the black desktop around it.",
       "data": [
         "typed “dotnet run --project src/App” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "copied \"dotnet run --project src/App\" with the Copy text tool"
+        "copied the text \"dotnet run --project src/App\" from the E2E target window"
       ],
       "steps": [
         {
@@ -138,16 +138,27 @@
           "file": "02-without-a-compositor/step-02.png"
         },
         {
-          "action": "click “Text field of Avalonia Application”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "02-without-a-compositor/step-03.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Hold down”",
           "file": "02-without-a-compositor/step-04.png"
         },
         {
-          "action": "click “Hold down”",
-          "file": "02-without-a-compositor/step-05.png"
+          "action": "1.1 s after click “Hold down”",
+          "file": "02-without-a-compositor/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "02-without-a-compositor/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Hold down”",
+          "file": "02-without-a-compositor/step-07.png",
+          "watched": true
         }
       ]
     }

@@ -1,6 +1,6 @@
 # BoxedSheet · the Linux picker
 
-✅ **Holds.** While Ctrl+V is held the picker shows: a centred clipboard icon and "Shapeshifter" in the header; "History" above the history card with "7 items" at the card's end; the chosen row "dotnet run --project src/App" tinted pale blue and ringed in blue, its tile white with a blue icon; "Actions" with "→ to choose" heading the actions card; and "Paste" in blue with a blue check mark at its end.
+✅ **Holds.** While Ctrl+V is held the picker shows a header with the clipboard icon and "Shapeshifter" centred. "History" sits above the history card with "7 items" at its right end. The chosen row "dotnet run --project src/App" is tinted pale blue and ringed in blue, and its tile is white with a blue document icon. "Actions" and "→ to choose" head the actions card, and "Paste" is blue with a blue check mark at the row's end.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,15 +18,15 @@ And "Actions" and "→ to choose" head the actions' card, and "Paste" is blue wi
 
 **Test data**
 
-- typed “Hello from Shapeshifter” into “Text”
-- typed “Second copied note” into “Text”
-- typed “Third copied note” into “Text”
-- typed “Fourth copied note” into “Text”
-- typed “Fifth copied note” into “Text”
-- typed “Sixth copied note” into “Text”
+- typed “Meeting notes for Monday” into “Text”
+- typed “Buy milk and eggs” into “Text”
+- typed “Call the dentist at 3pm” into “Text”
+- typed “Pick up the parcel” into “Text”
+- typed “Water the plants” into “Text”
+- typed “Book train tickets” into “Text”
 - typed “dotnet run --project src/App” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- six copied texts: "Hello from Shapeshifter", "Second copied note" … "Sixth copied note", then "dotnet run --project src/App" copied last
+- seven copied texts via the Copy text tool: "Meeting notes for Monday", "Buy milk and eggs", "Call the dentist at 3pm", "Pick up the parcel", "Water the plants", "Book train tickets", then "dotnet run --project src/App" last
 
 **Steps** (22)
 
@@ -35,38 +35,38 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “Hello from Shapeshifter” into “Text”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “Hello from Shapeshifter” into “Text”">
+2. after: type “Meeting notes for Monday” into “Text”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Meeting notes for Monday” into “Text”">
 
 3. after: click “Run tool”<br>
    <img src="step-03.png" width="512" alt="step 3: after: click “Run tool”">
 
-4. after: type “Second copied note” into “Text”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “Second copied note” into “Text”">
+4. after: type “Buy milk and eggs” into “Text”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “Buy milk and eggs” into “Text”">
 
 5. after: click “Run tool”<br>
    <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. after: type “Third copied note” into “Text”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “Third copied note” into “Text”">
+6. after: type “Call the dentist at 3pm” into “Text”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “Call the dentist at 3pm” into “Text”">
 
 7. after: click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. after: type “Fourth copied note” into “Text”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “Fourth copied note” into “Text”">
+8. after: type “Pick up the parcel” into “Text”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: type “Pick up the parcel” into “Text”">
 
 9. after: click “Run tool”<br>
    <img src="step-09.png" width="512" alt="step 9: after: click “Run tool”">
 
-10. after: type “Fifth copied note” into “Text”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: type “Fifth copied note” into “Text”">
+10. after: type “Water the plants” into “Text”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “Water the plants” into “Text”">
 
 11. after: click “Run tool”<br>
    <img src="step-11.png" width="512" alt="step 11: after: click “Run tool”">
 
-12. after: type “Sixth copied note” into “Text”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: type “Sixth copied note” into “Text”">
+12. after: type “Book train tickets” into “Text”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: type “Book train tickets” into “Text”">
 
 13. after: click “Run tool”<br>
    <img src="step-13.png" width="512" alt="step 13: after: click “Run tool”">
@@ -89,11 +89,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 19. 👁 watched, 1.5 s after click “Hold down”<br>
    <img src="step-19.png" width="512" alt="step 19: 👁 watched, 1.5 s after click “Hold down”">
 
-20. 👁 watched, 2 s after click “Hold down”<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 2 s after click “Hold down”">
+20. 👁 watched, 2.1 s after click “Hold down”<br>
+   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 2.1 s after click “Hold down”">
 
-21. 👁 watched, 2.6 s after click “Hold down”<br>
-   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 2.6 s after click “Hold down”">
+21. 👁 watched, 2.5 s after click “Hold down”<br>
+   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 2.5 s after click “Hold down”">
 
 22. 👁 watched, 3 s after click “Hold down”<br>
    <img src="step-22.png" width="512" alt="step 22: 👁 watched, 3 s after click “Hold down”">

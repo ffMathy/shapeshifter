@@ -1,6 +1,6 @@
 # KeepHistoryOpen · Space keeps the history open, and Enter pastes
 
-✅ **Holds.** After Ctrl+V, Space, and letting go of V then Ctrl, the picker stayed open (checked at step 16). After Down, Down, 2 and Enter, the picker window is gone. The app's text box reads exactly "elm": it was pasted once, with no space, digit or new line typed into it.
+✅ **Holds.** The picker stayed open after letting go of V and then Ctrl. After Down, Down, 2 and Enter without Ctrl, the picker is gone. The text box reads exactly "elm", pasted once, with no space, digit or new line, and the cursor sits right after it on the first line.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -28,7 +28,7 @@ And no space, digit or new line reaches the text box
 - typed “down” into “Keys to hold, such as ctrl+v”
 - typed “2” into “Keys to hold, such as ctrl+v”
 - typed “enter” into “Keys to hold, such as ctrl+v”
-- copied "oak", then "elm", then "ash" with the Copy text tool
+- clipboard history: "oak", then "elm", then "ash" copied with the Copy text tool
 
 **Steps** (26)
 

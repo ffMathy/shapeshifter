@@ -1,6 +1,6 @@
 # Picker · one item is counted as such
 
-✅ **Holds.** After holding Ctrl+V with only "solo" copied, the picker shows the History heading with "1 item" beside it, and one row reads "solo".
+✅ **Holds.** With only "solo" copied, the picker opened while Ctrl+V was held. Its history is titled "History" and the count beside it says "1 item", with the single row "solo" chosen.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ Then the count says "1 item"
 
 - typed “solo” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- copied the text "solo" once, so it is the only item in the history
+- one clipboard item, the text "solo", copied from the Shapeshifter E2E Target window
 
 **Steps** (10)
 
@@ -41,8 +41,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. 👁 watched, 1 s after click “Hold down”<br>
    <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1 s after click “Hold down”">
 
-7. 👁 watched, 1.5 s after click “Hold down”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.5 s after click “Hold down”">
+7. 👁 watched, 1.6 s after click “Hold down”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.6 s after click “Hold down”">
 
 8. 👁 watched, 2 s after click “Hold down”<br>
    <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2 s after click “Hold down”">
@@ -50,8 +50,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. 👁 watched, 2.5 s after click “Hold down”<br>
    <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.5 s after click “Hold down”">
 
-10. 👁 watched, 3 s after click “Hold down”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 3 s after click “Hold down”">
+10. 👁 watched, 3.1 s after click “Hold down”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 3.1 s after click “Hold down”">
 
 **The screen it ended on**, after: click “Hold down”
 

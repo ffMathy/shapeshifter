@@ -1,6 +1,6 @@
 # PickerFooter · while searching
 
-✅ **Holds.** After tapping S with the picker open, the search box has the caret. The footer shows the key caps and labels "Enter" "Paste", "↑↓" "Move", "←→" "Actions", "Esc" "Cancel", in that order and nothing else.
+✅ **Holds.** After tapping S with Ctrl+V held, the picker opened its search field ("Search everything you copied"). The footer now shows exactly "Enter" "Paste", "↑↓" "Move", "←→" "Actions", "Esc" "Cancel". These replace the earlier Ctrl-held hints (Ctrl Release to paste, Space Keep open, V, 1–9 Jump, S Search, Del Remove).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -14,10 +14,10 @@ Then the footer shows "Enter" "Paste", "↑↓" "Move", "←→" "Actions", "Esc
 
 **Test data**
 
-- typed “Hello search” into “Text”
+- typed “hello picker” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “s” into “Keys to hold, such as ctrl+v”
-- a copied text "Hello search" in the history, with the picker opened by holding Ctrl+V
+- one copied text item, "hello picker", copied with the Copy text tool
 
 **Steps** (13)
 
@@ -26,8 +26,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “Hello search” into “Text”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “Hello search” into “Text”">
+2. after: type “hello picker” into “Text”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “hello picker” into “Text”">
 
 3. after: click “Run tool”<br>
    <img src="step-03.png" width="512" alt="step 3: after: click “Run tool”">
@@ -41,8 +41,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. 👁 watched, 1 s after click “Hold down”<br>
    <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1 s after click “Hold down”">
 
-7. 👁 watched, 1.5 s after click “Hold down”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.5 s after click “Hold down”">
+7. 👁 watched, 1.6 s after click “Hold down”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.6 s after click “Hold down”">
 
 8. 👁 watched, type “s” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-08.png" width="512" alt="step 8: 👁 watched, type “s” into “Keys to hold, such as ctrl+v”">
@@ -50,11 +50,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. after: click “Hold down”<br>
    <img src="step-09.png" width="512" alt="step 9: after: click “Hold down”">
 
-10. 👁 watched, 0.5 s after click “Tap”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 0.5 s after click “Tap”">
+10. 👁 watched, 0.6 s after click “Tap”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 0.6 s after click “Tap”">
 
-11. 👁 watched, 1 s after click “Tap”<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1 s after click “Tap”">
+11. 👁 watched, 1.1 s after click “Tap”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.1 s after click “Tap”">
 
 12. 👁 watched, 1.5 s after click “Tap”<br>
    <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.5 s after click “Tap”">

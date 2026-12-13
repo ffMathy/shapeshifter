@@ -1,6 +1,6 @@
 # Languages · the Linux look's list headings stay in English
 
-✅ **Holds.** With the picker open under German (Strg, Abbrechen, Einfügen), the row for "ein kurzer Text" says "Gerade eben". The list headings stay in English: "History" above the history, "Actions" above the actions, and "→ to choose" beside it.
+✅ **Holds.** The picker opened in German (Strg, Einfügen, Abbrechen); the row for "ein kurzer Text" says "Gerade eben", while the headings read "History", "Actions" and "→ to choose" in English.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -21,9 +21,9 @@ Then the row says "Gerade eben", yet the headings say "History", "Actions" and "
 - typed “ein kurzer Text” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - Shapeshifter restarted with display language "de"
-- copied "ein kurzer Text" in the Shapeshifter E2E Target window
+- copied the text "ein kurzer Text"
 
-**Steps** (15)
+**Steps** (14)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -39,38 +39,35 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. after: wait 2 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 2 s">
+5. after: choose “Copy text” in “Tool to run”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: choose “Copy text” in “Tool to run”">
 
-6. after: choose “Copy text” in “Tool to run”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: choose “Copy text” in “Tool to run”">
+6. after: type “ein kurzer Text” into “Text”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “ein kurzer Text” into “Text”">
 
-7. after: type “ein kurzer Text” into “Text”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: type “ein kurzer Text” into “Text”">
+7. after: click “Run tool”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. after: click “Run tool”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
+8. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-9. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+9. 👁 watched, 0.5 s after click “Hold down”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.5 s after click “Hold down”">
 
-10. 👁 watched, 0.5 s after click “Hold down”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 0.5 s after click “Hold down”">
+10. 👁 watched, 1.1 s after click “Hold down”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.1 s after click “Hold down”">
 
-11. 👁 watched, 1 s after click “Hold down”<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1 s after click “Hold down”">
+11. 👁 watched, 1.6 s after click “Hold down”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.6 s after click “Hold down”">
 
-12. 👁 watched, 1.6 s after click “Hold down”<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.6 s after click “Hold down”">
+12. 👁 watched, 2 s after click “Hold down”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2 s after click “Hold down”">
 
-13. 👁 watched, 2 s after click “Hold down”<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2 s after click “Hold down”">
+13. 👁 watched, 2.6 s after click “Hold down”<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2.6 s after click “Hold down”">
 
-14. 👁 watched, 2.5 s after click “Hold down”<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 2.5 s after click “Hold down”">
-
-15. 👁 watched, 3 s after click “Hold down”<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 3 s after click “Hold down”">
+14. 👁 watched, 3 s after click “Hold down”<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 3 s after click “Hold down”">
 
 **The screen it ended on**, after: click “Hold down”
 

@@ -7,7 +7,7 @@
       "file": "01-code/final.png",
       "doc": "01-code/README.md",
       "ok": true,
-      "why": "While Ctrl+V is held the picker is open. Its preview card shows \"dotnet run --project src/App\" in a monospaced font, unlike the proportional font of the history row. The strip along the card's bottom has a small line icon and the caption \"28 characters\".",
+      "why": "With Ctrl+V held, the picker is open. Its preview card shows \"dotnet run --project src/App\" in a monospaced font. The strip below it, beside a small line icon, says \"28 characters\".",
       "data": [
         "typed “dotnet run --project src/App” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
@@ -46,7 +46,7 @@
           "watched": true
         },
         {
-          "action": "2 s after click “Hold down”",
+          "action": "2.1 s after click “Hold down”",
           "file": "01-code/step-08.png",
           "watched": true
         },
@@ -56,7 +56,7 @@
           "watched": true
         },
         {
-          "action": "3 s after click “Hold down”",
+          "action": "3.1 s after click “Hold down”",
           "file": "01-code/step-10.png",
           "watched": true
         }
@@ -68,17 +68,18 @@
       "file": "02-text-of-several-lines/final.png",
       "doc": "02-text-of-several-lines/README.md",
       "ok": true,
-      "why": "With the picker open on the newest item, the preview card shows \"line one of three\", \"line two of three\" and \"line three of three\" on three separate lines, and the strip says \"3 lines · 55 characters\".",
+      "why": "With the picker open, the preview card shows \"line one of three\", \"line two of three\" and \"line three of three\" as three separate lines, and its bottom strip says \"3 lines · 55 characters\".",
       "data": [
         "typed “line one of three\nline two of three\nlin…” into “Text field of Avalonia Application”",
-        "typed “ctrl+a” into “Keys to hold, such as ctrl+v”",
-        "typed “ctrl+c” into “Keys to hold, such as ctrl+v”",
-        "chose “Read the clipboard” in “Tool to run”",
-        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "chose “Empty the text editor” in “Tool to run”",
+        "typed “line one of three” into “Text field of Avalonia Application”",
+        "typed “Return” into “Keys to hold, such as ctrl+v”",
+        "typed “line two of three” into “Text field of Avalonia Application”",
+        "typed “line two of three”",
         "chose “Copy text” in “Tool to run”",
         "typed “line one of three\nline two of three\nlin…” into “Text”",
-        "a three-line text \"line one of three\\nline two of three\\nline three of three\" copied with the desktop 'Copy text' tool",
-        "an earlier one-line copy of the same words (spaces instead of line breaks), left as the second history item"
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "the text \"line one of three\\nline two of three\\nline three of three\" copied with the desktop tool \"Copy text\""
       ],
       "steps": [
         {
@@ -86,101 +87,67 @@
           "file": "02-text-of-several-lines/step-01.png"
         },
         {
-          "action": "type “ctrl+a” into “Keys to hold, such as ctrl+v”",
+          "action": "choose “Empty the text editor” in “Tool to run”",
           "file": "02-text-of-several-lines/step-02.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "click “Run tool”",
           "file": "02-text-of-several-lines/step-03.png"
         },
         {
-          "action": "type “ctrl+c” into “Keys to hold, such as ctrl+v”",
+          "action": "type “line one of three” into “Text field of Avalonia Application”",
           "file": "02-text-of-several-lines/step-04.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "type “Return” into “Keys to hold, such as ctrl+v”",
           "file": "02-text-of-several-lines/step-05.png"
         },
         {
-          "action": "choose “Read the clipboard” in “Tool to run”",
+          "action": "click “Tap”",
           "file": "02-text-of-several-lines/step-06.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “line two of three”",
           "file": "02-text-of-several-lines/step-07.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "choose “Copy text” in “Tool to run”",
           "file": "02-text-of-several-lines/step-08.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "type “line one of three\nline two of three\nlin…” into “Text”",
           "file": "02-text-of-several-lines/step-09.png"
         },
         {
+          "action": "click “Run tool”",
+          "file": "02-text-of-several-lines/step-10.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "02-text-of-several-lines/step-11.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "02-text-of-several-lines/step-12.png"
+        },
+        {
           "action": "0.5 s after click “Hold down”",
-          "file": "02-text-of-several-lines/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Hold down”",
-          "file": "02-text-of-several-lines/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Hold down”",
-          "file": "02-text-of-several-lines/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "click “Let go”",
           "file": "02-text-of-several-lines/step-13.png",
           "watched": true
         },
         {
-          "action": "choose “Copy text” in “Tool to run”",
-          "file": "02-text-of-several-lines/step-14.png"
-        },
-        {
-          "action": "type “line one of three\nline two of three\nlin…” into “Text”",
-          "file": "02-text-of-several-lines/step-15.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "02-text-of-several-lines/step-16.png"
-        },
-        {
-          "action": "click “Hold down”",
-          "file": "02-text-of-several-lines/step-17.png"
-        },
-        {
-          "action": "0.5 s after click “Hold down”",
-          "file": "02-text-of-several-lines/step-18.png",
-          "watched": true
-        },
-        {
           "action": "1.1 s after click “Hold down”",
-          "file": "02-text-of-several-lines/step-19.png",
+          "file": "02-text-of-several-lines/step-14.png",
           "watched": true
         },
         {
           "action": "1.5 s after click “Hold down”",
-          "file": "02-text-of-several-lines/step-20.png",
+          "file": "02-text-of-several-lines/step-15.png",
           "watched": true
         },
         {
           "action": "2 s after click “Hold down”",
-          "file": "02-text-of-several-lines/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after click “Hold down”",
-          "file": "02-text-of-several-lines/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click “Hold down”",
-          "file": "02-text-of-several-lines/step-23.png",
+          "file": "02-text-of-several-lines/step-16.png",
           "watched": true
         }
       ]
@@ -191,14 +158,14 @@
       "file": "03-a-colour/final.png",
       "doc": "03-a-colour/README.md",
       "ok": true,
-      "why": "With the copied \"#2c5497\" row chosen (it is the only row, so the choice is already on it), the preview card shows a large blue square next to \"#2C5497\" in capitals, and the strip below says \"rgb(44, 84, 151)\".",
+      "why": "With \"#2c5497\" copied and the picker held open, that row is the chosen one. It is the only item, so the choice is already on it. The preview card shows a blue square swatch next to \"#2C5497\", and the strip along its bottom says \"rgb(44, 84, 151)\".",
       "data": [
         "typed “#2c5497” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "chose “Set the screen size” in “Tool to run”",
-        "typed “1920” into “Width in pixels, such as 1000”",
-        "typed “1080” into “Height in pixels, such as 1000”",
-        "the text \"#2c5497\" copied with the desktop Copy text tool, after Shapeshifter restarted at 1920 × 1080"
+        "typed “1280” into “Width in pixels, such as 1000”",
+        "typed “1024” into “Height in pixels, such as 1000”",
+        "the copied text \"#2c5497\" as the only history item; the screen was set to 1280 × 1024 so the picker fits with its card"
       ],
       "steps": [
         {
@@ -210,115 +177,104 @@
           "file": "03-a-colour/step-02.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Text field of Avalonia Application”",
           "file": "03-a-colour/step-03.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "03-a-colour/step-04.png"
         },
         {
-          "action": "0.5 s after click “Hold down”",
-          "file": "03-a-colour/step-05.png",
-          "watched": true
+          "action": "click “Hold down”",
+          "file": "03-a-colour/step-05.png"
         },
         {
-          "action": "1.1 s after click “Hold down”",
+          "action": "0.5 s after click “Hold down”",
           "file": "03-a-colour/step-06.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Hold down”",
+          "action": "1.1 s after click “Hold down”",
           "file": "03-a-colour/step-07.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Hold down”",
+          "action": "1.6 s after click “Hold down”",
           "file": "03-a-colour/step-08.png",
           "watched": true
         },
         {
-          "action": "click “Let go”",
-          "file": "03-a-colour/step-09.png"
+          "action": "2.1 s after click “Hold down”",
+          "file": "03-a-colour/step-09.png",
+          "watched": true
         },
         {
-          "action": "choose “Set the screen size” in “Tool to run”",
+          "action": "click “Let go”",
           "file": "03-a-colour/step-10.png"
         },
         {
-          "action": "type “1920” into “Width in pixels, such as 1000”",
+          "action": "choose “Set the screen size” in “Tool to run”",
           "file": "03-a-colour/step-11.png"
         },
         {
-          "action": "type “1080” into “Height in pixels, such as 1000”",
+          "action": "type “1280” into “Width in pixels, such as 1000”",
           "file": "03-a-colour/step-12.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “1024” into “Height in pixels, such as 1000”",
           "file": "03-a-colour/step-13.png"
         },
         {
-          "action": "wait 3 s",
+          "action": "click “Run tool”",
           "file": "03-a-colour/step-14.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "wait 3 s",
           "file": "03-a-colour/step-15.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "type “#2c5497” into “Text”",
           "file": "03-a-colour/step-16.png"
         },
         {
-          "action": "0.8 s after click “Hold down”",
-          "file": "03-a-colour/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Hold down”",
-          "file": "03-a-colour/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "2.3 s after click “Hold down”",
-          "file": "03-a-colour/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "click “Let go”",
-          "file": "03-a-colour/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "type “#2c5497” into “Text”",
-          "file": "03-a-colour/step-21.png"
-        },
-        {
           "action": "click “Run tool”",
-          "file": "03-a-colour/step-22.png"
+          "file": "03-a-colour/step-17.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "03-a-colour/step-18.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "03-a-colour/step-19.png"
         },
         {
           "action": "click “Hold down”",
-          "file": "03-a-colour/step-23.png"
+          "file": "03-a-colour/step-20.png"
         },
         {
           "action": "0.8 s after click “Hold down”",
+          "file": "03-a-colour/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "03-a-colour/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "2.4 s after click “Hold down”",
+          "file": "03-a-colour/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "3.2 s after click “Hold down”",
           "file": "03-a-colour/step-24.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Hold down”",
+          "action": "4.1 s after click “Hold down”",
           "file": "03-a-colour/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "2.3 s after click “Hold down”",
-          "file": "03-a-colour/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after click “Hold down”",
-          "file": "03-a-colour/step-27.png",
           "watched": true
         }
       ]
@@ -329,14 +285,13 @@
       "file": "04-an-image/final.png",
       "doc": "04-an-image/README.md",
       "ok": true,
-      "why": "With Ctrl+V held, the picker shows its only row, \"Image · 320 × 200\", as chosen. The preview card shows the red-to-blue 320 × 200 picture filling the card's full width with no padding. The strip below it has an image icon and the caption \"Image · 320 × 200\". The choice was already on the image because it is the only item, so no move was needed.",
+      "why": "With Ctrl+V held the picker opened. Its only row, \"Image · 320 × 200\", is chosen, so the choice was already on the image and moving it was not needed. The card shows the red-to-blue 320 × 200 picture edge to edge across its full width. Below it the strip shows an image icon and the caption \"Image · 320 × 200\".",
       "data": [
         "chose “Copy a picture” in “Tool to run”",
         "typed “320” into “Width in pixels (empty: 4)”",
         "typed “200” into “Height in pixels (empty: 3)”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "chose “List Shapeshifter's data folder” in “Tool to run”",
-        "a 320 × 200 red-to-blue gradient picture copied with the desktop tool \"Copy a picture\""
+        "a 320 × 200 image (red-to-blue picture) copied with the \"Copy a picture\" desktop tool"
       ],
       "steps": [
         {
@@ -374,212 +329,13 @@
           "watched": true
         },
         {
-          "action": "1.5 s after click “Hold down”",
+          "action": "1.6 s after click “Hold down”",
           "file": "04-an-image/step-09.png",
           "watched": true
         },
         {
-          "action": "wait 1.5 s",
+          "action": "2.1 s after click “Hold down”",
           "file": "04-an-image/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "0.5 s after wait 1.5 s",
-          "file": "04-an-image/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after wait 1.5 s",
-          "file": "04-an-image/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after wait 1.5 s",
-          "file": "04-an-image/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after wait 1.5 s",
-          "file": "04-an-image/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after wait 1.5 s",
-          "file": "04-an-image/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after wait 1.5 s",
-          "file": "04-an-image/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "wait 2 s",
-          "file": "04-an-image/step-17.png"
-        },
-        {
-          "action": "0.5 s after wait 2 s",
-          "file": "04-an-image/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after wait 2 s",
-          "file": "04-an-image/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after wait 2 s",
-          "file": "04-an-image/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after wait 2 s",
-          "file": "04-an-image/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after wait 2 s",
-          "file": "04-an-image/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after wait 2 s",
-          "file": "04-an-image/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "click “Let go”",
-          "file": "04-an-image/step-24.png"
-        },
-        {
-          "action": "0.5 s after click “Let go”",
-          "file": "04-an-image/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Let go”",
-          "file": "04-an-image/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "choose “List Shapeshifter's data folder” in “Tool to run”",
-          "file": "04-an-image/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "04-an-image/step-28.png"
-        },
-        {
-          "action": "click “Tray icon”",
-          "file": "04-an-image/step-29.png"
-        },
-        {
-          "action": "0.5 s after click “Tray icon”",
-          "file": "04-an-image/step-30.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Tray icon”",
-          "file": "04-an-image/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Tray icon”",
-          "file": "04-an-image/step-32.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Tray icon”",
-          "file": "04-an-image/step-33.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after click “Tray icon”",
-          "file": "04-an-image/step-34.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after click “Tray icon”",
-          "file": "04-an-image/step-35.png",
-          "watched": true
-        },
-        {
-          "action": "click “Text field of Avalonia Application”",
-          "file": "04-an-image/step-36.png"
-        },
-        {
-          "action": "choose “Copy a picture” in “Tool to run”",
-          "file": "04-an-image/step-37.png"
-        },
-        {
-          "action": "type “320” into “Width in pixels (empty: 4)”",
-          "file": "04-an-image/step-38.png"
-        },
-        {
-          "action": "type “200” into “Height in pixels (empty: 3)”",
-          "file": "04-an-image/step-39.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "04-an-image/step-40.png"
-        },
-        {
-          "action": "0.8 s after click “Run tool”",
-          "file": "04-an-image/step-41.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Run tool”",
-          "file": "04-an-image/step-42.png",
-          "watched": true
-        },
-        {
-          "action": "2.3 s after click “Run tool”",
-          "file": "04-an-image/step-43.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after click “Run tool”",
-          "file": "04-an-image/step-44.png",
-          "watched": true
-        },
-        {
-          "action": "click",
-          "file": "04-an-image/step-45.png"
-        },
-        {
-          "action": "click “Hold down”",
-          "file": "04-an-image/step-46.png"
-        },
-        {
-          "action": "0.5 s after click “Hold down”",
-          "file": "04-an-image/step-47.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Hold down”",
-          "file": "04-an-image/step-48.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Hold down”",
-          "file": "04-an-image/step-49.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Hold down”",
-          "file": "04-an-image/step-50.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after click “Hold down”",
-          "file": "04-an-image/step-51.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after click “Hold down”",
-          "file": "04-an-image/step-52.png",
           "watched": true
         }
       ]
@@ -590,16 +346,16 @@
       "file": "05-files/final.png",
       "doc": "05-files/README.md",
       "ok": true,
-      "why": "With the picker open on the copied files, the preview card lists \"notes.txt\" and \"report.pdf\", each with its file icon. The strip along the card's bottom says \"2 files\" next to a folder icon.",
+      "why": "With the picker open on the copied files, the preview card lists \"notes.txt\" and \"report.pdf\", each with a file icon, and the strip along its bottom says \"2 files\".",
       "data": [
         "chose “Copy files” in “Tool to run”",
         "typed “notes.txt report.pdf” into “File names of the files folder, or full…”",
         "chose “Save a file” in “Tool to run”",
         "typed “notes.txt” into “File name”",
+        "typed “some notes” into “Contents”",
         "typed “report.pdf” into “File name”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "two files saved in the files folder: \"notes.txt\" and \"report.pdf\"",
-        "both files copied together with the Copy files tool"
+        "saved files notes.txt (\"some notes\") and report.pdf in the files folder, then copied them together"
       ],
       "steps": [
         {
@@ -623,55 +379,59 @@
           "file": "05-files/step-05.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “some notes” into “Contents”",
           "file": "05-files/step-06.png"
         },
         {
-          "action": "type “report.pdf” into “File name”",
+          "action": "click “Run tool”",
           "file": "05-files/step-07.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “report.pdf” into “File name”",
           "file": "05-files/step-08.png"
         },
         {
-          "action": "choose “Copy files” in “Tool to run”",
+          "action": "click “Run tool”",
           "file": "05-files/step-09.png"
         },
         {
-          "action": "type “notes.txt report.pdf” into “File names of the files folder, or full…”",
+          "action": "choose “Copy files” in “Tool to run”",
           "file": "05-files/step-10.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “notes.txt report.pdf” into “File names of the files folder, or full…”",
           "file": "05-files/step-11.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Run tool”",
           "file": "05-files/step-12.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "05-files/step-13.png"
         },
         {
-          "action": "0.5 s after click “Hold down”",
-          "file": "05-files/step-14.png",
-          "watched": true
+          "action": "click “Hold down”",
+          "file": "05-files/step-14.png"
         },
         {
-          "action": "1 s after click “Hold down”",
+          "action": "0.5 s after click “Hold down”",
           "file": "05-files/step-15.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Hold down”",
+          "action": "1.1 s after click “Hold down”",
           "file": "05-files/step-16.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Hold down”",
+          "action": "1.6 s after click “Hold down”",
           "file": "05-files/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Hold down”",
+          "file": "05-files/step-18.png",
           "watched": true
         }
       ]
@@ -682,87 +442,91 @@
       "file": "06-one-file-on-linux/final.png",
       "doc": "06-one-file-on-linux/README.md",
       "ok": true,
-      "why": "With the picker open after holding Ctrl+V, the preview card shows a file icon next to \"notes.txt\". The strip along its bottom shows a folder icon next to \"/tmp/files\".",
+      "why": "With the picker open and the copied file chosen, the card shows a file icon next to \"notes.txt\". The strip along its bottom shows a small folder icon and \"/tmp/files\".",
       "data": [
+        "chose “Save a file in a folder” in “Tool to run”",
+        "typed “/tmp/files” into “Folder, such as /tmp/files”",
+        "typed “notes.txt” into “File name”",
+        "typed “some notes” into “Contents”",
         "chose “Copy files” in “Tool to run”",
         "typed “/tmp/files/notes.txt” into “File names of the files folder, or full…”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "chose “Set the screen size” in “Tool to run”",
         "typed “1920” into “Width in pixels, such as 1000”",
         "typed “1080” into “Height in pixels, such as 1000”",
-        "the single file /tmp/files/notes.txt copied as a file, with the screen set to 1920 × 1080"
+        "a file /tmp/files/notes.txt containing \"some notes\", copied alone as a file",
+        "screen size set to 1920 × 1080 so the picker fits with its card"
       ],
       "steps": [
         {
-          "action": "choose “Copy files” in “Tool to run”",
+          "action": "choose “Save a file in a folder” in “Tool to run”",
           "file": "06-one-file-on-linux/step-01.png"
         },
         {
-          "action": "type “/tmp/files/notes.txt” into “File names of the files folder, or full…”",
+          "action": "type “/tmp/files” into “Folder, such as /tmp/files”",
           "file": "06-one-file-on-linux/step-02.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “notes.txt” into “File name”",
           "file": "06-one-file-on-linux/step-03.png"
         },
         {
-          "action": "click “Text field of Avalonia Application”",
+          "action": "type “some notes” into “Contents”",
           "file": "06-one-file-on-linux/step-04.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Run tool”",
           "file": "06-one-file-on-linux/step-05.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "choose “Copy files” in “Tool to run”",
           "file": "06-one-file-on-linux/step-06.png"
         },
         {
-          "action": "0.5 s after click “Hold down”",
-          "file": "06-one-file-on-linux/step-07.png",
-          "watched": true
+          "action": "type “/tmp/files/notes.txt” into “File names of the files folder, or full…”",
+          "file": "06-one-file-on-linux/step-07.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "06-one-file-on-linux/step-08.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "06-one-file-on-linux/step-09.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "06-one-file-on-linux/step-10.png"
         },
         {
           "action": "1 s after click “Hold down”",
-          "file": "06-one-file-on-linux/step-08.png",
+          "file": "06-one-file-on-linux/step-11.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Hold down”",
-          "file": "06-one-file-on-linux/step-09.png",
+          "action": "2 s after click “Hold down”",
+          "file": "06-one-file-on-linux/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Hold down”",
+          "file": "06-one-file-on-linux/step-13.png",
           "watched": true
         },
         {
           "action": "click “Let go”",
-          "file": "06-one-file-on-linux/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "choose “Set the screen size” in “Tool to run”",
-          "file": "06-one-file-on-linux/step-11.png"
-        },
-        {
-          "action": "type “1920” into “Width in pixels, such as 1000”",
-          "file": "06-one-file-on-linux/step-12.png"
-        },
-        {
-          "action": "type “1080” into “Height in pixels, such as 1000”",
-          "file": "06-one-file-on-linux/step-13.png"
-        },
-        {
-          "action": "click “Run tool”",
           "file": "06-one-file-on-linux/step-14.png"
         },
         {
-          "action": "wait 3 s",
+          "action": "choose “Set the screen size” in “Tool to run”",
           "file": "06-one-file-on-linux/step-15.png"
         },
         {
-          "action": "choose “Copy files” in “Tool to run”",
+          "action": "type “1920” into “Width in pixels, such as 1000”",
           "file": "06-one-file-on-linux/step-16.png"
         },
         {
-          "action": "type “/tmp/files/notes.txt” into “File names of the files folder, or full…”",
+          "action": "type “1080” into “Height in pixels, such as 1000”",
           "file": "06-one-file-on-linux/step-17.png"
         },
         {
@@ -770,35 +534,47 @@
           "file": "06-one-file-on-linux/step-18.png"
         },
         {
-          "action": "click “Text field of Avalonia Application”",
+          "action": "wait 3 s",
           "file": "06-one-file-on-linux/step-19.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "choose “Copy files” in “Tool to run”",
           "file": "06-one-file-on-linux/step-20.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "type “/tmp/files/notes.txt” into “File names of the files folder, or full…”",
           "file": "06-one-file-on-linux/step-21.png"
         },
         {
+          "action": "click “Run tool”",
+          "file": "06-one-file-on-linux/step-22.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "06-one-file-on-linux/step-23.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "06-one-file-on-linux/step-24.png"
+        },
+        {
           "action": "1 s after click “Hold down”",
-          "file": "06-one-file-on-linux/step-22.png",
+          "file": "06-one-file-on-linux/step-25.png",
           "watched": true
         },
         {
           "action": "2 s after click “Hold down”",
-          "file": "06-one-file-on-linux/step-23.png",
+          "file": "06-one-file-on-linux/step-26.png",
           "watched": true
         },
         {
           "action": "3 s after click “Hold down”",
-          "file": "06-one-file-on-linux/step-24.png",
+          "file": "06-one-file-on-linux/step-27.png",
           "watched": true
         },
         {
           "action": "4 s after click “Hold down”",
-          "file": "06-one-file-on-linux/step-25.png",
+          "file": "06-one-file-on-linux/step-28.png",
           "watched": true
         }
       ]
@@ -809,19 +585,19 @@
       "file": "07-the-path-of-an-image-on-linux/final.png",
       "doc": "07-the-path-of-an-image-on-linux/README.md",
       "ok": true,
-      "why": "The path row \"/tmp/pictures/sunset.png\" is the chosen row. The card shows the orange picture filling it edge to edge, darkened towards the bottom. Over that dark bottom are a text icon and the path \"/tmp/pictures/sunset.png\" in white. The strip below shows a folder icon and \"/tmp/pictures\".",
+      "why": "With the path row chosen, the card shows the sunset.png picture (red, darkening to black at the bottom) with a text icon and \"/tmp/pictures/sunset.png\" written over the dark bottom. The strip below shows a folder icon and \"/tmp/pictures\". The choice was not moved: the path is the only row and was already chosen when the picker opened.",
       "data": [
         "chose “Save a picture file” in “Tool to run”",
         "typed “/tmp/pictures/sunset.png” into “File name, such as red.png, or a full p…”",
-        "typed “orange” into “Colour, such as red”",
         "chose “Copy text” in “Tool to run”",
         "typed “/tmp/pictures/sunset.png” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "chose “Set the screen size” in “Tool to run”",
-        "typed “1280” into “Width in pixels, such as 1000”",
-        "typed “1024” into “Height in pixels, such as 1000”",
-        "an orange picture file saved at /tmp/pictures/sunset.png",
-        "the text \"/tmp/pictures/sunset.png\" copied, the only item in the history"
+        "typed “1920” into “Width in pixels, such as 1000”",
+        "typed “1080” into “Height in pixels, such as 1000”",
+        "a picture file saved at /tmp/pictures/sunset.png",
+        "the text \"/tmp/pictures/sunset.png\" copied from the Shapeshifter E2E Target window",
+        "the screen size set to 1920 × 1080 for the picker"
       ],
       "steps": [
         {
@@ -833,155 +609,151 @@
           "file": "07-the-path-of-an-image-on-linux/step-02.png"
         },
         {
-          "action": "type “orange” into “Colour, such as red”",
+          "action": "click “Run tool”",
           "file": "07-the-path-of-an-image-on-linux/step-03.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "choose “Copy text” in “Tool to run”",
           "file": "07-the-path-of-an-image-on-linux/step-04.png"
         },
         {
-          "action": "choose “Copy text” in “Tool to run”",
+          "action": "type “/tmp/pictures/sunset.png” into “Text”",
           "file": "07-the-path-of-an-image-on-linux/step-05.png"
         },
         {
-          "action": "type “/tmp/pictures/sunset.png” into “Text”",
+          "action": "click “Run tool”",
           "file": "07-the-path-of-an-image-on-linux/step-06.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "07-the-path-of-an-image-on-linux/step-07.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Hold down”",
           "file": "07-the-path-of-an-image-on-linux/step-08.png"
         },
         {
-          "action": "click “Hold down”",
-          "file": "07-the-path-of-an-image-on-linux/step-09.png"
-        },
-        {
-          "action": "0.5 s after click “Hold down”",
-          "file": "07-the-path-of-an-image-on-linux/step-10.png",
+          "action": "0.6 s after click “Hold down”",
+          "file": "07-the-path-of-an-image-on-linux/step-09.png",
           "watched": true
         },
         {
           "action": "1 s after click “Hold down”",
+          "file": "07-the-path-of-an-image-on-linux/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
           "file": "07-the-path-of-an-image-on-linux/step-11.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click “Hold down”",
+          "action": "2 s after click “Hold down”",
           "file": "07-the-path-of-an-image-on-linux/step-12.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Hold down”",
-          "file": "07-the-path-of-an-image-on-linux/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after click “Hold down”",
-          "file": "07-the-path-of-an-image-on-linux/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after click “Hold down”",
-          "file": "07-the-path-of-an-image-on-linux/step-15.png",
-          "watched": true
-        },
-        {
           "action": "click “Let go”",
-          "file": "07-the-path-of-an-image-on-linux/step-16.png"
+          "file": "07-the-path-of-an-image-on-linux/step-13.png"
         },
         {
           "action": "choose “Set the screen size” in “Tool to run”",
-          "file": "07-the-path-of-an-image-on-linux/step-17.png"
+          "file": "07-the-path-of-an-image-on-linux/step-14.png"
         },
         {
-          "action": "type “1280” into “Width in pixels, such as 1000”",
-          "file": "07-the-path-of-an-image-on-linux/step-18.png"
+          "action": "type “1920” into “Width in pixels, such as 1000”",
+          "file": "07-the-path-of-an-image-on-linux/step-15.png"
         },
         {
-          "action": "type “1024” into “Height in pixels, such as 1000”",
-          "file": "07-the-path-of-an-image-on-linux/step-19.png"
+          "action": "type “1080” into “Height in pixels, such as 1000”",
+          "file": "07-the-path-of-an-image-on-linux/step-16.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "07-the-path-of-an-image-on-linux/step-20.png"
+          "file": "07-the-path-of-an-image-on-linux/step-17.png"
         },
         {
           "action": "wait 3 s",
-          "file": "07-the-path-of-an-image-on-linux/step-21.png"
+          "file": "07-the-path-of-an-image-on-linux/step-18.png"
         },
         {
           "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "07-the-path-of-an-image-on-linux/step-22.png"
+          "file": "07-the-path-of-an-image-on-linux/step-19.png"
         },
         {
           "action": "click “Hold down”",
-          "file": "07-the-path-of-an-image-on-linux/step-23.png"
+          "file": "07-the-path-of-an-image-on-linux/step-20.png"
         },
         {
-          "action": "0.8 s after click “Hold down”",
+          "action": "0.6 s after click “Hold down”",
+          "file": "07-the-path-of-an-image-on-linux/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "07-the-path-of-an-image-on-linux/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "07-the-path-of-an-image-on-linux/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Hold down”",
           "file": "07-the-path-of-an-image-on-linux/step-24.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click “Hold down”",
+          "action": "2.6 s after click “Hold down”",
           "file": "07-the-path-of-an-image-on-linux/step-25.png",
           "watched": true
         },
         {
-          "action": "2.5 s after click “Hold down”",
+          "action": "click “Let go”",
           "file": "07-the-path-of-an-image-on-linux/step-26.png",
           "watched": true
         },
         {
-          "action": "3.3 s after click “Hold down”",
-          "file": "07-the-path-of-an-image-on-linux/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "click “Let go”",
-          "file": "07-the-path-of-an-image-on-linux/step-28.png",
-          "watched": true
-        },
-        {
           "action": "type “/tmp/pictures/sunset.png” into “Text”",
-          "file": "07-the-path-of-an-image-on-linux/step-29.png"
+          "file": "07-the-path-of-an-image-on-linux/step-27.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "07-the-path-of-an-image-on-linux/step-30.png"
+          "file": "07-the-path-of-an-image-on-linux/step-28.png"
         },
         {
           "action": "click “Hold down”",
-          "file": "07-the-path-of-an-image-on-linux/step-31.png"
+          "file": "07-the-path-of-an-image-on-linux/step-29.png"
         },
         {
-          "action": "0.8 s after click “Hold down”",
+          "action": "0.5 s after click “Hold down”",
+          "file": "07-the-path-of-an-image-on-linux/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "07-the-path-of-an-image-on-linux/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
           "file": "07-the-path-of-an-image-on-linux/step-32.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click “Hold down”",
+          "action": "2 s after click “Hold down”",
           "file": "07-the-path-of-an-image-on-linux/step-33.png",
           "watched": true
         },
         {
-          "action": "2.4 s after click “Hold down”",
+          "action": "2.5 s after click “Hold down”",
           "file": "07-the-path-of-an-image-on-linux/step-34.png",
           "watched": true
         },
         {
-          "action": "3.2 s after click “Hold down”",
+          "action": "3 s after click “Hold down”",
           "file": "07-the-path-of-an-image-on-linux/step-35.png",
-          "watched": true
-        },
-        {
-          "action": "4 s after click “Hold down”",
-          "file": "07-the-path-of-an-image-on-linux/step-36.png",
           "watched": true
         }
       ]
@@ -992,7 +764,7 @@
       "file": "08-a-search-that-finds-nothing/final.png",
       "doc": "08-a-search-that-finds-nothing/README.md",
       "ok": true,
-      "why": "The search \"zzqq\" shows \"No matches\" and \"Nothing you copied contains “zzqq”\". The preview card stays: it is empty, with a band darkening towards black over its lower half, a text icon on glass at its bottom left with no text, and a blank strip below it.",
+      "why": "With the search \"zzqq\" the list shows \"No matches\" / \"Nothing you copied contains “zzqq”.\" The preview card is still beside it, with no item. Its lower half darkens to a dark band with an empty text (page) icon at its bottom left, and the strip along its bottom has no caption or icon.",
       "data": [
         "typed “hello world” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
@@ -1000,7 +772,7 @@
         "typed “s” into “Keys to hold, such as ctrl+v”",
         "typed “zzqq” into “Text field of Shapeshifter”",
         "typed “z” into “Keys to hold, such as ctrl+v”",
-        "copied \"hello world\" so the history has one item that doesn't match \"zzqq\""
+        "copied \"hello world\" so the history had an item, then searched for \"zzqq\""
       ],
       "steps": [
         {
@@ -1012,76 +784,96 @@
           "file": "08-a-search-that-finds-nothing/step-02.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Text field of Avalonia Application”",
           "file": "08-a-search-that-finds-nothing/step-03.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "08-a-search-that-finds-nothing/step-04.png"
         },
         {
-          "action": "0.5 s after click “Hold down”",
-          "file": "08-a-search-that-finds-nothing/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Hold down”",
-          "file": "08-a-search-that-finds-nothing/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Hold down”",
-          "file": "08-a-search-that-finds-nothing/step-07.png",
-          "watched": true
+          "action": "click “Hold down”",
+          "file": "08-a-search-that-finds-nothing/step-05.png"
         },
         {
           "action": "type “space” into “Keys to hold, such as ctrl+v”",
-          "file": "08-a-search-that-finds-nothing/step-08.png",
-          "watched": true
+          "file": "08-a-search-that-finds-nothing/step-06.png"
         },
         {
           "action": "click “Tap”",
-          "file": "08-a-search-that-finds-nothing/step-09.png"
+          "file": "08-a-search-that-finds-nothing/step-07.png"
         },
         {
           "action": "click “Let go”",
-          "file": "08-a-search-that-finds-nothing/step-10.png"
+          "file": "08-a-search-that-finds-nothing/step-08.png"
         },
         {
           "action": "type “s” into “Keys to hold, such as ctrl+v”",
-          "file": "08-a-search-that-finds-nothing/step-11.png"
+          "file": "08-a-search-that-finds-nothing/step-09.png"
         },
         {
           "action": "click “Tap”",
-          "file": "08-a-search-that-finds-nothing/step-12.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "08-a-search-that-finds-nothing/step-13.png"
-        },
-        {
-          "action": "type “z” into “Keys to hold, such as ctrl+v”",
-          "file": "08-a-search-that-finds-nothing/step-14.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "08-a-search-that-finds-nothing/step-15.png"
-        },
-        {
-          "action": "click “Let go”",
-          "file": "08-a-search-that-finds-nothing/step-16.png"
-        },
-        {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "08-a-search-that-finds-nothing/step-17.png"
-        },
-        {
-          "action": "click “Let go”",
-          "file": "08-a-search-that-finds-nothing/step-18.png"
+          "file": "08-a-search-that-finds-nothing/step-10.png"
         },
         {
           "action": "type “zzqq” into “Text field of Shapeshifter”",
+          "file": "08-a-search-that-finds-nothing/step-11.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "08-a-search-that-finds-nothing/step-12.png"
+        },
+        {
+          "action": "type “z” into “Keys to hold, such as ctrl+v”",
+          "file": "08-a-search-that-finds-nothing/step-13.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "08-a-search-that-finds-nothing/step-14.png"
+        },
+        {
+          "action": "click “Text field of Shapeshifter”",
+          "file": "08-a-search-that-finds-nothing/step-15.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "08-a-search-that-finds-nothing/step-16.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "08-a-search-that-finds-nothing/step-17.png"
+        },
+        {
+          "action": "press z on “Text field of Shapeshifter”",
+          "file": "08-a-search-that-finds-nothing/step-18.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "08-a-search-that-finds-nothing/step-19.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "08-a-search-that-finds-nothing/step-20.png"
+        },
+        {
+          "action": "click “Text field of Shapeshifter”",
+          "file": "08-a-search-that-finds-nothing/step-21.png"
+        },
+        {
+          "action": "press z on “Text field of Shapeshifter”",
+          "file": "08-a-search-that-finds-nothing/step-22.png"
+        },
+        {
+          "action": "press z on “Text field of Shapeshifter”",
+          "file": "08-a-search-that-finds-nothing/step-23.png"
+        },
+        {
+          "action": "press q on “Text field of Shapeshifter”",
+          "file": "08-a-search-that-finds-nothing/step-24.png"
+        },
+        {
+          "action": "press q on “Text field of Shapeshifter”",
+          "file": "08-a-search-that-finds-nothing/step-25.png"
         }
       ]
     }

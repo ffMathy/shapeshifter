@@ -1,6 +1,6 @@
 # CoachingTips · copying something from the history again shows a tip
 
-✅ **Holds.** After copying "a", then "b", then "a" again, a tip appeared in the notification's place: "Already in your history" / "No need to copy it again: hold Ctrl+V to pick it from your history." It was visible from the 1 s through the 7 s watched screens and gone at 8 s, so it stayed about seven seconds. No "Copied" notification showed instead.
+✅ **Holds.** After copying "a", then "b", then "a" again, a tip appeared at the bottom where the notification shows: "Already in your history" / "No need to copy it again: hold Ctrl+V to pick it from your history." It was there on the watched screens from 1.1 s to 7 s after the copy and gone at 8 s, so it stayed about seven seconds. No "Copied" notification showed in its place.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,7 +19,7 @@ And it stays for about seven seconds
 
 - typed “a” into “Text”
 - typed “b” into “Text”
-- copied "a", then "b", then "a" again with the desktop Copy text tool
+- copied the texts "a", then "b", then "a" again with the Copy text tool; no tip had shown earlier in this session
 
 **Steps** (15)
 
@@ -43,8 +43,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: type “a” into “Text”<br>
    <img src="step-06.png" width="512" alt="step 6: after: type “a” into “Text”">
 
-7. 👁 watched, 1 s after click “Run tool”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1 s after click “Run tool”">
+7. 👁 watched, 1.1 s after click “Run tool”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.1 s after click “Run tool”">
 
 8. 👁 watched, 2 s after click “Run tool”<br>
    <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2 s after click “Run tool”">
