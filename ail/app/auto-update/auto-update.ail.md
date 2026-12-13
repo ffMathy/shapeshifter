@@ -3,7 +3,7 @@
 Described from the code and PR #627; no real release was downloaded.
 
 ```ail
-node AutoUpdate : fn   level: system
+node AutoUpdate : fn   level: 3-system
   why   Most people never look for a new version; fixes only reach them if the app
         fetches them itself, safely and without interrupting their work.   <- App
   what

@@ -4,7 +4,7 @@ One copied item in the picker's list: a tile that shows what kind of thing it
 is, the content, where it came from, when, and a pin when it is pinned.
 
 ```ail
-node HistoryRow : view   level: experience
+node HistoryRow : view   level: 2-experience
   why   Copies from the same place look alike in words, so each row shows the
         thing itself where it can (a thumbnail, a colour, a file's icon), where it
         came from and when (#296, #299, #435, #444, PR #618).   <- Picker

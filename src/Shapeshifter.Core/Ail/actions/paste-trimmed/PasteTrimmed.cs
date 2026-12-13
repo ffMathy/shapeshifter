@@ -5,18 +5,19 @@ using Shapeshifter.Core.Localization;
 namespace Shapeshifter.Core.Ail;
 
 /// <summary>
-/// Pastes a text item without the white space at its start and end, keeping its inner layout.
+/// An action that pastes a text item without the white space at its start and end,
+/// so a trailing line break or leading spaces do not break a form field, a password box or a command line.
 /// </summary>
 public sealed class PasteTrimmedAction : IClipboardAction
 {
-    /// <summary>The action's unique id.</summary>
+    /// <summary>The unique id of this action.</summary>
     public string Id => "paste-trimmed";
 
-    /// <summary>Where the action appears among the actions.</summary>
+    /// <summary>The position of this action in the list of offered actions.</summary>
     public int Order => 24;
 
-    /// <summary>Gets the action's title.</summary>
-    /// <param name="item">The item the action is for.</param>
+    /// <summary>Gets the title shown for this action.</summary>
+    /// <param name="item">The item the action would apply to.</param>
     /// <returns>The localized title.</returns>
     public string GetTitle(ClipboardItem item)
     {
@@ -24,8 +25,8 @@ public sealed class PasteTrimmedAction : IClipboardAction
         return Strings.ActionPasteTrimmed;
     }
 
-    /// <summary>Gets the action's description.</summary>
-    /// <param name="item">The item the action is for.</param>
+    /// <summary>Gets the description shown for this action.</summary>
+    /// <param name="item">The item the action would apply to.</param>
     /// <returns>The localized description.</returns>
     public string GetDescription(ClipboardItem item)
     {
@@ -34,11 +35,11 @@ public sealed class PasteTrimmedAction : IClipboardAction
     }
 
     /// <summary>
-    /// Tells whether the item is text that holds something other than white space
-    /// and starts or ends with white space.
+    /// Tells whether this action is offered for the item: a text item that holds something other than
+    /// white space and starts or ends with white space.
     /// </summary>
     /// <param name="item">The item to check.</param>
-    /// <returns>True when trimming would change the item's text.</returns>
+    /// <returns><see langword="true"/> when trimming would change the item's text.</returns>
     public bool CanExecute(ClipboardItem item)
     {
         ArgumentNullException.ThrowIfNull(item);
@@ -53,22 +54,21 @@ public sealed class PasteTrimmedAction : IClipboardAction
             return false;
         }
 
-        return text.Trim().Length != text.Length;
+        return char.IsWhiteSpace(text[0]) || char.IsWhiteSpace(text[^1]);
     }
 
     /// <summary>
-    /// Pastes the item's plain text with the white space at its start and end removed,
-    /// without adding it to the history.
+    /// Pastes a new snapshot holding only the item's text trimmed at its start and end; nothing is added to the history.
     /// </summary>
-    /// <param name="item">The item to paste.</param>
-    /// <param name="context">The context to paste with.</param>
+    /// <param name="item">The item whose text is pasted trimmed.</param>
+    /// <param name="context">The context used to write the clipboard and paste.</param>
     /// <param name="cancellationToken">Cancels the paste.</param>
     /// <returns>A task that completes when the text has been pasted.</returns>
-    public Task ExecuteAsync(ClipboardItem item, ActionContext context, CancellationToken cancellationToken = default)
+    public async Task ExecuteAsync(ClipboardItem item, ActionContext context, CancellationToken cancellationToken = default)
     {
         ArgumentNullException.ThrowIfNull(item);
         ArgumentNullException.ThrowIfNull(context);
         var trimmed = (item.Snapshot.Text ?? string.Empty).Trim();
-        return context.WriteAndPasteAsync(new ClipboardSnapshot { Text = trimmed }, cancellationToken);
+        await context.WriteAndPasteAsync(new ClipboardSnapshot { Text = trimmed }, cancellationToken).ConfigureAwait(false);
     }
 }

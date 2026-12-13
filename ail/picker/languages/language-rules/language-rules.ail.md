@@ -1,7 +1,7 @@
 # Language rules
 
 ```ail
-node LanguageRules : fn   level: system
+node LanguageRules : fn   level: 3-system
   why   Which language is spoken, and which way the windows read, must be decided
         once, before any window exists, the same way for every window.   <- Languages
   what

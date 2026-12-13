@@ -1,22 +1,21 @@
 using Shapeshifter.Core.Actions;
 using Shapeshifter.Core.Clipboard;
 using Shapeshifter.Core.Localization;
-using System.Buffers;
 using System.Globalization;
 using System.Text.RegularExpressions;
 
 namespace Shapeshifter.Core.Ail;
 
-/// <summary>The notation a colour is written in.</summary>
+/// <summary>The notations a copied colour can be read from and written in.</summary>
 public enum ColorNotation
 {
-    /// <summary>A hexadecimal colour, such as #3584e4.</summary>
+    /// <summary>Hexadecimal, such as #3584e4.</summary>
     Hex,
 
-    /// <summary>An rgb() or rgba() colour.</summary>
+    /// <summary>The CSS rgb() function, such as rgb(53, 132, 228).</summary>
     Rgb,
 
-    /// <summary>An hsl() or hsla() colour.</summary>
+    /// <summary>The CSS hsl() function, such as hsl(213, 76%, 55%).</summary>
     Hsl,
 }
 
@@ -24,32 +23,16 @@ public enum ColorNotation
 /// <param name="Red">The red channel, 0 to 255.</param>
 /// <param name="Green">The green channel, 0 to 255.</param>
 /// <param name="Blue">The blue channel, 0 to 255.</param>
-/// <param name="Alpha">The opacity, 0 to 1; 1 when the colour gives none.</param>
+/// <param name="Alpha">The opacity, 0 to 1 (1 when the colour gives none).</param>
 /// <param name="Notation">The notation the colour was written in.</param>
 public sealed record ParsedColor(int Red, int Green, int Blue, double Alpha, ColorNotation Notation);
 
-/// <summary>Reads colours written as hex, rgb() or hsl() and writes them in any of those notations.</summary>
-public static class ConvertColor
+/// <summary>Reads a copied colour and writes it in another notation.</summary>
+public static partial class ConvertColor
 {
-    private static readonly Regex HexPattern = new(
-        "^#([0-9a-f]{3}|[0-9a-f]{4}|[0-9a-f]{6}|[0-9a-f]{8})$",
-        RegexOptions.CultureInvariant);
-
-    private static readonly Regex NumberPattern = new(
-        "^([0-9]+(\\.[0-9]+)?|\\.[0-9]+)$",
-        RegexOptions.CultureInvariant);
-
-    private static readonly Regex HuePattern = new(
-        "^(-?([0-9]+(\\.[0-9]+)?|\\.[0-9]+))(deg)?$",
-        RegexOptions.CultureInvariant);
-
-    private static readonly char[] Spaces = [' ', '\t', '\n', '\r', '\f', '\v'];
-
-    private static readonly SearchValues<char> SpaceValues = SearchValues.Create(" \t\n\r\f\v");
-
-    /// <summary>Reads text that is exactly one colour, or gives null when it is none.</summary>
-    /// <param name="text">The text to read; may be null.</param>
-    /// <returns>The colour, or null when the text is not exactly one valid colour.</returns>
+    /// <summary>Reads text that is exactly one colour, ignoring white space at its start and end; gives null when it is not.</summary>
+    /// <param name="text">The text to read, or null.</param>
+    /// <returns>The colour, or null when the text is not exactly one colour.</returns>
     public static ParsedColor? Parse(string? text)
     {
         if (text is null)
@@ -57,23 +40,34 @@ public static class ConvertColor
             return null;
         }
 
-        var value = text.Trim().ToLowerInvariant();
-        if (value.StartsWith('#'))
+        var trimmed = text.Trim();
+        var hex = HexRegex().Match(trimmed);
+        if (hex.Success)
         {
-            return ParseHex(value);
+            return ParseHex(hex.Groups["digits"].Value);
         }
 
-        if (TryFunction(value, "rgba(", out var inner) || TryFunction(value, "rgb(", out inner))
+        var function = FunctionRegex().Match(trimmed);
+        if (!function.Success)
         {
-            return ParseRgb(inner);
+            return null;
         }
 
-        if (TryFunction(value, "hsla(", out inner) || TryFunction(value, "hsl(", out inner))
+        var tokens = SplitArguments(function.Groups["arguments"].Value);
+        if (tokens is null)
         {
-            return ParseHsl(inner);
+            return null;
         }
 
-        return null;
+        double alpha = 1;
+        if (tokens.Length == 4 && !TryReadAlpha(tokens[3], out alpha))
+        {
+            return null;
+        }
+
+        return function.Groups["name"].Value.StartsWith("rgb", StringComparison.OrdinalIgnoreCase)
+            ? ParseRgb(tokens, alpha)
+            : ParseHsl(tokens, alpha);
     }
 
     /// <summary>Writes a colour in the given notation.</summary>
@@ -84,109 +78,120 @@ public static class ConvertColor
     {
         ArgumentNullException.ThrowIfNull(color);
 
-        var hasAlpha = color.Alpha < 1;
-        switch (notation)
+        var translucent = color.Alpha < 1;
+        return notation switch
         {
-            case ColorNotation.Hex:
-                var hex = string.Create(
-                    CultureInfo.InvariantCulture,
-                    $"#{color.Red:x2}{color.Green:x2}{color.Blue:x2}");
-                return hasAlpha
-                    ? hex + RoundHalfUp(color.Alpha * 255).ToString("x2", CultureInfo.InvariantCulture)
-                    : hex;
-            case ColorNotation.Rgb:
-                return hasAlpha
-                    ? string.Create(CultureInfo.InvariantCulture, $"rgba({color.Red}, {color.Green}, {color.Blue}, {FormatAlpha(color.Alpha)})")
-                    : string.Create(CultureInfo.InvariantCulture, $"rgb({color.Red}, {color.Green}, {color.Blue})");
-            default:
-                var (hue, saturation, lightness) = ToHsl(color);
-                return hasAlpha
-                    ? string.Create(CultureInfo.InvariantCulture, $"hsla({hue}, {saturation}%, {lightness}%, {FormatAlpha(color.Alpha)})")
-                    : string.Create(CultureInfo.InvariantCulture, $"hsl({hue}, {saturation}%, {lightness}%)");
-        }
+            ColorNotation.Hex => FormatHex(color, translucent),
+            ColorNotation.Rgb => translucent
+                ? string.Create(CultureInfo.InvariantCulture, $"rgba({color.Red}, {color.Green}, {color.Blue}, {FormatAlpha(color.Alpha)})")
+                : string.Create(CultureInfo.InvariantCulture, $"rgb({color.Red}, {color.Green}, {color.Blue})"),
+            ColorNotation.Hsl => FormatHsl(color, translucent),
+            _ => throw new ArgumentOutOfRangeException(nameof(notation)),
+        };
     }
 
-    private static ParsedColor? ParseHex(string value)
+    internal static bool CanConvert(ClipboardItem item, ColorNotation notation)
     {
-        if (!HexPattern.IsMatch(value))
-        {
-            return null;
-        }
+        ArgumentNullException.ThrowIfNull(item);
 
-        var digits = value[1..];
-        if (digits.Length <= 4)
-        {
-            digits = string.Concat(digits.Select(digit => new string(digit, 2)));
-        }
-
-        var red = int.Parse(digits[0..2], NumberStyles.HexNumber, CultureInfo.InvariantCulture);
-        var green = int.Parse(digits[2..4], NumberStyles.HexNumber, CultureInfo.InvariantCulture);
-        var blue = int.Parse(digits[4..6], NumberStyles.HexNumber, CultureInfo.InvariantCulture);
-        var alpha = digits.Length == 8
-            ? int.Parse(digits[6..8], NumberStyles.HexNumber, CultureInfo.InvariantCulture) / 255.0
-            : 1.0;
-        return new ParsedColor(red, green, blue, alpha, ColorNotation.Hex);
+        return item.Kind == ClipboardContentKind.Text
+            && Parse(item.Snapshot.Text) is { } color
+            && color.Notation != notation;
     }
 
-    private static ParsedColor? ParseRgb(string inner)
+    internal static string Describe(ClipboardItem item, ColorNotation notation)
     {
-        if (!TrySplit(inner, out var values, out var alphaText))
+        ArgumentNullException.ThrowIfNull(item);
+
+        var color = Parse(item.Snapshot.Text);
+        return color is null
+            ? Strings.ActionColorDescription
+            : Localizer.Format(Strings.ActionColorDescription, Format(color, notation));
+    }
+
+    internal static Task PasteAsync(ClipboardItem item, ActionContext context, ColorNotation notation, CancellationToken cancellationToken)
+    {
+        ArgumentNullException.ThrowIfNull(item);
+        ArgumentNullException.ThrowIfNull(context);
+
+        return PasteCoreAsync(item, context, notation, cancellationToken);
+    }
+
+    private static async Task PasteCoreAsync(ClipboardItem item, ActionContext context, ColorNotation notation, CancellationToken cancellationToken)
+    {
+        var color = Parse(item.Snapshot.Text) ?? throw new InvalidOperationException();
+        await context.WriteAndPasteAsync(new ClipboardSnapshot { Text = Format(color, notation) }, cancellationToken).ConfigureAwait(false);
+    }
+
+    private static ParsedColor ParseHex(string digits)
+    {
+        var size = digits.Length <= 4 ? 1 : 2;
+
+        int Read(int index)
         {
-            return null;
+            var value = int.Parse(digits.AsSpan(index * size, size), NumberStyles.AllowHexSpecifier, CultureInfo.InvariantCulture);
+            return size == 1 ? value * 17 : value;
         }
 
-        var channels = new int[3];
-        for (var index = 0; index < 3; index++)
+        var alpha = digits.Length is 4 or 8 ? Read(3) / 255.0 : 1;
+        return new ParsedColor(Read(0), Read(1), Read(2), alpha, ColorNotation.Hex);
+    }
+
+    private static string[]? SplitArguments(string arguments)
+    {
+        if (arguments.Contains(',', StringComparison.Ordinal))
         {
-            var part = values[index];
-            if (part.EndsWith('%'))
+            var parts = arguments.Split(',');
+            if (parts.Length is not (3 or 4))
             {
-                if (!TryNumber(part[..^1], out var percent) || percent > 100)
-                {
-                    return null;
-                }
-
-                channels[index] = RoundHalfUp(percent * 255 / 100);
+                return null;
             }
-            else
+
+            for (var i = 0; i < parts.Length; i++)
             {
-                if (!TryNumber(part, out var number) || number > 255)
-                {
-                    return null;
-                }
-
-                channels[index] = RoundHalfUp(number);
+                parts[i] = parts[i].Trim();
             }
+
+            return parts;
         }
 
-        if (!TryAlpha(alphaText, out var alpha))
+        var halves = arguments.Split('/');
+        if (halves.Length > 2)
         {
             return null;
         }
 
-        return new ParsedColor(channels[0], channels[1], channels[2], alpha, ColorNotation.Rgb);
+        var values = halves[0].Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries);
+        if (values.Length != 3)
+        {
+            return null;
+        }
+
+        if (halves.Length == 1)
+        {
+            return values;
+        }
+
+        return [values[0], values[1], values[2], halves[1].Trim()];
     }
 
-    private static ParsedColor? ParseHsl(string inner)
+    private static ParsedColor? ParseRgb(string[] tokens, double alpha)
     {
-        if (!TrySplit(inner, out var values, out var alphaText))
+        if (!TryReadChannel(tokens[0], out var red)
+            || !TryReadChannel(tokens[1], out var green)
+            || !TryReadChannel(tokens[2], out var blue))
         {
             return null;
         }
 
-        var hueMatch = HuePattern.Match(values[0]);
-        if (!hueMatch.Success)
-        {
-            return null;
-        }
+        return new ParsedColor(Round(red), Round(green), Round(blue), alpha, ColorNotation.Rgb);
+    }
 
-        var hue = double.Parse(hueMatch.Groups[1].Value, NumberStyles.Float, CultureInfo.InvariantCulture);
-        if (!TryPercent(values[1], out var saturation) || !TryPercent(values[2], out var lightness))
-        {
-            return null;
-        }
-
-        if (!TryAlpha(alphaText, out var alpha))
+    private static ParsedColor? ParseHsl(string[] tokens, double alpha)
+    {
+        if (!TryReadHue(tokens[0], out var hue)
+            || !TryReadPercentage(tokens[1], out var saturation)
+            || !TryReadPercentage(tokens[2], out var lightness))
         {
             return null;
         }
@@ -199,220 +204,185 @@ public static class ConvertColor
 
         var s = saturation / 100;
         var l = lightness / 100;
-        var a = s * Math.Min(l, 1 - l);
+
         double Channel(double n)
         {
             var k = (n + (hue / 30)) % 12;
+            var a = s * Math.Min(l, 1 - l);
             return l - (a * Math.Max(-1, Math.Min(Math.Min(k - 3, 9 - k), 1)));
         }
 
         return new ParsedColor(
-            RoundHalfUp(Channel(0) * 255),
-            RoundHalfUp(Channel(8) * 255),
-            RoundHalfUp(Channel(4) * 255),
+            Round(Channel(0) * 255),
+            Round(Channel(8) * 255),
+            Round(Channel(4) * 255),
             alpha,
             ColorNotation.Hsl);
     }
 
-    private static bool TryFunction(string value, string prefix, out string inner)
+    private static bool TryReadNumber(string token, bool allowSign, out double value, out string unit)
     {
-        if (value.StartsWith(prefix, StringComparison.Ordinal) && value.EndsWith(')'))
-        {
-            inner = value[prefix.Length..^1];
-            return true;
-        }
+        value = 0;
+        unit = string.Empty;
 
-        inner = string.Empty;
-        return false;
-    }
-
-    private static bool HasSpace(string text) => text.AsSpan().ContainsAny(SpaceValues);
-
-    private static bool TrySplit(string inner, out string[] values, out string? alphaText)
-    {
-        values = [];
-        alphaText = null;
-
-        if (inner.Contains(','))
-        {
-            if (inner.Contains('/'))
-            {
-                return false;
-            }
-
-            var parts = inner.Split(',').Select(part => part.Trim()).ToArray();
-            if (parts.Length is not (3 or 4) || parts.Any(part => part.Length == 0 || HasSpace(part)))
-            {
-                return false;
-            }
-
-            values = parts[..3];
-            alphaText = parts.Length == 4 ? parts[3] : null;
-            return true;
-        }
-
-        var halves = inner.Split('/');
-        if (halves.Length > 2)
+        var match = NumberRegex().Match(token);
+        if (!match.Success || (!allowSign && match.Groups["sign"].Success))
         {
             return false;
         }
 
-        var spaced = halves[0].Split(Spaces, StringSplitOptions.RemoveEmptyEntries);
-        if (spaced.Length != 3)
-        {
-            return false;
-        }
-
-        if (halves.Length == 2)
-        {
-            var alpha = halves[1].Trim();
-            if (alpha.Length == 0 || HasSpace(alpha))
-            {
-                return false;
-            }
-
-            alphaText = alpha;
-        }
-
-        values = spaced;
+        value = double.Parse(
+            match.Groups["number"].Value,
+            NumberStyles.AllowLeadingSign | NumberStyles.AllowDecimalPoint,
+            CultureInfo.InvariantCulture);
+        unit = match.Groups["unit"].Value;
         return true;
     }
 
-    private static bool TryNumber(string text, out double number)
+    private static bool TryReadChannel(string token, out double channel)
     {
-        number = 0;
-        return NumberPattern.IsMatch(text)
-            && double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out number);
+        channel = 0;
+        if (!TryReadNumber(token, allowSign: false, out var value, out var unit))
+        {
+            return false;
+        }
+
+        if (unit.Length == 0)
+        {
+            channel = value;
+            return value <= 255;
+        }
+
+        if (unit == "%")
+        {
+            channel = value * 255 / 100;
+            return value <= 100;
+        }
+
+        return false;
     }
 
-    private static bool TryPercent(string text, out double percent)
+    private static bool TryReadHue(string token, out double hue)
     {
-        percent = 0;
-        return text.EndsWith('%') && TryNumber(text[..^1], out percent) && percent <= 100;
+        if (!TryReadNumber(token, allowSign: true, out hue, out var unit))
+        {
+            return false;
+        }
+
+        return unit.Length == 0 || string.Equals(unit, "deg", StringComparison.OrdinalIgnoreCase);
     }
 
-    private static bool TryAlpha(string? text, out double alpha)
+    private static bool TryReadPercentage(string token, out double percentage)
+    {
+        if (!TryReadNumber(token, allowSign: false, out percentage, out var unit))
+        {
+            return false;
+        }
+
+        return unit == "%" && percentage <= 100;
+    }
+
+    private static bool TryReadAlpha(string token, out double alpha)
     {
         alpha = 1;
-        if (text is null)
+        if (!TryReadNumber(token, allowSign: false, out var value, out var unit))
         {
-            return true;
+            return false;
         }
 
-        if (text.EndsWith('%'))
+        if (unit.Length == 0)
         {
-            if (!TryPercent(text, out var percent))
-            {
-                return false;
-            }
-
-            alpha = percent / 100;
-            return true;
+            alpha = value;
+            return value <= 1;
         }
 
-        return TryNumber(text, out alpha) && alpha <= 1;
+        if (unit == "%")
+        {
+            alpha = value / 100;
+            return value <= 100;
+        }
+
+        return false;
     }
 
-    private static (int Hue, int Saturation, int Lightness) ToHsl(ParsedColor color)
+    private static string FormatHex(ParsedColor color, bool translucent)
+    {
+        var text = string.Create(CultureInfo.InvariantCulture, $"#{color.Red:x2}{color.Green:x2}{color.Blue:x2}");
+        return translucent
+            ? text + Round(color.Alpha * 255).ToString("x2", CultureInfo.InvariantCulture)
+            : text;
+    }
+
+    private static string FormatHsl(ParsedColor color, bool translucent)
     {
         var r = color.Red / 255.0;
         var g = color.Green / 255.0;
         var b = color.Blue / 255.0;
         var max = Math.Max(r, Math.Max(g, b));
         var min = Math.Min(r, Math.Min(g, b));
-        var delta = max - min;
-        var lightness = (max + min) / 2;
-        var saturation = delta == 0 ? 0 : delta / (1 - Math.Abs((2 * lightness) - 1));
+        var l = (max + min) / 2;
+        double h = 0;
+        double s = 0;
 
-        double hue;
-        if (delta == 0)
+        if (max != min)
         {
-            hue = 0;
-        }
-        else if (max == r)
-        {
-            hue = 60 * (((g - b) / delta) % 6);
-        }
-        else if (max == g)
-        {
-            hue = 60 * (((b - r) / delta) + 2);
-        }
-        else
-        {
-            hue = 60 * (((r - g) / delta) + 4);
-        }
+            var d = max - min;
+            s = l > 0.5 ? d / (2 - max - min) : d / (max + min);
 
-        if (hue < 0)
-        {
-            hue += 360;
-        }
+            if (max == r)
+            {
+                h = (g - b) / d;
+                if (h < 0)
+                {
+                    h += 6;
+                }
+            }
+            else if (max == g)
+            {
+                h = ((b - r) / d) + 2;
+            }
+            else
+            {
+                h = ((r - g) / d) + 4;
+            }
 
-        var roundedHue = RoundHalfUp(hue);
-        if (roundedHue == 360)
-        {
-            roundedHue = 0;
+            h *= 60;
         }
 
-        return (roundedHue, RoundHalfUp(saturation * 100), RoundHalfUp(lightness * 100));
+        var hue = Round(h);
+        var saturation = Round(s * 100);
+        var lightness = Round(l * 100);
+
+        return translucent
+            ? string.Create(CultureInfo.InvariantCulture, $"hsla({hue}, {saturation}%, {lightness}%, {FormatAlpha(color.Alpha)})")
+            : string.Create(CultureInfo.InvariantCulture, $"hsl({hue}, {saturation}%, {lightness}%)");
     }
 
     private static string FormatAlpha(double alpha) =>
         Math.Round(alpha, 2, MidpointRounding.AwayFromZero).ToString("0.##", CultureInfo.InvariantCulture);
 
-    private static int RoundHalfUp(double value) =>
-        (int)Math.Round(value, MidpointRounding.AwayFromZero);
+    private static int Round(double value) => (int)Math.Round(value, MidpointRounding.AwayFromZero);
+
+    [GeneratedRegex(@"^#(?<digits>[0-9a-f]{8}|[0-9a-f]{6}|[0-9a-f]{4}|[0-9a-f]{3})\z", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    private static partial Regex HexRegex();
+
+    [GeneratedRegex(@"^(?<name>rgba?|hsla?)\((?<arguments>[^()]*)\)\z", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    private static partial Regex FunctionRegex();
+
+    [GeneratedRegex(@"^(?<number>(?<sign>[+-])?(?:[0-9]+(?:\.[0-9]+)?|\.[0-9]+))(?<unit>%|deg)?\z", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant)]
+    private static partial Regex NumberRegex();
 }
 
-/// <summary>Shared behaviour of the actions that paste a copied colour in another notation.</summary>
-internal static class ColorActions
-{
-    public static bool CanExecute(ClipboardItem item, ColorNotation notation)
-    {
-        ArgumentNullException.ThrowIfNull(item);
-        return item.Kind == ClipboardContentKind.Text
-            && ConvertColor.Parse(item.Snapshot.Text) is { } color
-            && color.Notation != notation;
-    }
-
-    public static string GetDescription(ClipboardItem item, ColorNotation notation)
-    {
-        ArgumentNullException.ThrowIfNull(item);
-        var color = ConvertColor.Parse(item.Snapshot.Text);
-        return color is null
-            ? Strings.ActionColorDescription
-            : Localizer.Format(Strings.ActionColorDescription, ConvertColor.Format(color, notation));
-    }
-
-    public static async Task ExecuteAsync(
-        ClipboardItem item,
-        ActionContext context,
-        ColorNotation notation,
-        CancellationToken cancellationToken)
-    {
-        ArgumentNullException.ThrowIfNull(item);
-        ArgumentNullException.ThrowIfNull(context);
-        var color = ConvertColor.Parse(item.Snapshot.Text);
-        if (color is null)
-        {
-            return;
-        }
-
-        await context.WriteAndPasteAsync(
-            new ClipboardSnapshot { Text = ConvertColor.Format(color, notation) },
-            cancellationToken).ConfigureAwait(false);
-    }
-}
-
-/// <summary>Pastes a copied rgb() or hsl() colour as a hex colour.</summary>
+/// <summary>The action that pastes a copied colour in hexadecimal notation.</summary>
 public sealed class PasteAsHexColorAction : IClipboardAction
 {
-    /// <summary>The action's stable id.</summary>
+    /// <summary>The action's unique id.</summary>
     public string Id => "paste-color-hex";
 
-    /// <summary>Where the action is listed among the actions.</summary>
+    /// <summary>Where the action appears among the actions.</summary>
     public int Order => 46;
 
-    /// <summary>Gives the action's title for the item.</summary>
+    /// <summary>Gives the action's title.</summary>
     /// <param name="item">The chosen item.</param>
     /// <returns>The title.</returns>
     public string GetTitle(ClipboardItem item)
@@ -421,35 +391,35 @@ public sealed class PasteAsHexColorAction : IClipboardAction
         return Strings.ActionColorHex;
     }
 
-    /// <summary>Gives the action's description for the item, showing the colour it will paste.</summary>
+    /// <summary>Gives the action's description, showing the colour that will be pasted.</summary>
     /// <param name="item">The chosen item.</param>
     /// <returns>The description.</returns>
-    public string GetDescription(ClipboardItem item) => ColorActions.GetDescription(item, ColorNotation.Hex);
+    public string GetDescription(ClipboardItem item) => ConvertColor.Describe(item, ColorNotation.Hex);
 
-    /// <summary>Tells whether the item is a colour not already written in hex.</summary>
+    /// <summary>Tells whether the item is a colour not already in hexadecimal notation.</summary>
     /// <param name="item">The chosen item.</param>
-    /// <returns>True when the action applies.</returns>
-    public bool CanExecute(ClipboardItem item) => ColorActions.CanExecute(item, ColorNotation.Hex);
+    /// <returns>True when the action applies to the item.</returns>
+    public bool CanExecute(ClipboardItem item) => ConvertColor.CanConvert(item, ColorNotation.Hex);
 
-    /// <summary>Pastes the item's colour as a hex colour.</summary>
+    /// <summary>Pastes the item's colour in hexadecimal notation.</summary>
     /// <param name="item">The chosen item.</param>
-    /// <param name="context">The services the action uses.</param>
+    /// <param name="context">What the action may use.</param>
     /// <param name="cancellationToken">Cancels the paste.</param>
-    /// <returns>A task that completes when the colour is pasted.</returns>
+    /// <returns>A task that completes when the colour has been pasted.</returns>
     public Task ExecuteAsync(ClipboardItem item, ActionContext context, CancellationToken cancellationToken = default) =>
-        ColorActions.ExecuteAsync(item, context, ColorNotation.Hex, cancellationToken);
+        ConvertColor.PasteAsync(item, context, ColorNotation.Hex, cancellationToken);
 }
 
-/// <summary>Pastes a copied hex or hsl() colour as an rgb() colour.</summary>
+/// <summary>The action that pastes a copied colour in rgb() notation.</summary>
 public sealed class PasteAsRgbColorAction : IClipboardAction
 {
-    /// <summary>The action's stable id.</summary>
+    /// <summary>The action's unique id.</summary>
     public string Id => "paste-color-rgb";
 
-    /// <summary>Where the action is listed among the actions.</summary>
+    /// <summary>Where the action appears among the actions.</summary>
     public int Order => 47;
 
-    /// <summary>Gives the action's title for the item.</summary>
+    /// <summary>Gives the action's title.</summary>
     /// <param name="item">The chosen item.</param>
     /// <returns>The title.</returns>
     public string GetTitle(ClipboardItem item)
@@ -458,35 +428,35 @@ public sealed class PasteAsRgbColorAction : IClipboardAction
         return Strings.ActionColorRgb;
     }
 
-    /// <summary>Gives the action's description for the item, showing the colour it will paste.</summary>
+    /// <summary>Gives the action's description, showing the colour that will be pasted.</summary>
     /// <param name="item">The chosen item.</param>
     /// <returns>The description.</returns>
-    public string GetDescription(ClipboardItem item) => ColorActions.GetDescription(item, ColorNotation.Rgb);
+    public string GetDescription(ClipboardItem item) => ConvertColor.Describe(item, ColorNotation.Rgb);
 
-    /// <summary>Tells whether the item is a colour not already written as rgb().</summary>
+    /// <summary>Tells whether the item is a colour not already in rgb() notation.</summary>
     /// <param name="item">The chosen item.</param>
-    /// <returns>True when the action applies.</returns>
-    public bool CanExecute(ClipboardItem item) => ColorActions.CanExecute(item, ColorNotation.Rgb);
+    /// <returns>True when the action applies to the item.</returns>
+    public bool CanExecute(ClipboardItem item) => ConvertColor.CanConvert(item, ColorNotation.Rgb);
 
-    /// <summary>Pastes the item's colour as an rgb() colour.</summary>
+    /// <summary>Pastes the item's colour in rgb() notation.</summary>
     /// <param name="item">The chosen item.</param>
-    /// <param name="context">The services the action uses.</param>
+    /// <param name="context">What the action may use.</param>
     /// <param name="cancellationToken">Cancels the paste.</param>
-    /// <returns>A task that completes when the colour is pasted.</returns>
+    /// <returns>A task that completes when the colour has been pasted.</returns>
     public Task ExecuteAsync(ClipboardItem item, ActionContext context, CancellationToken cancellationToken = default) =>
-        ColorActions.ExecuteAsync(item, context, ColorNotation.Rgb, cancellationToken);
+        ConvertColor.PasteAsync(item, context, ColorNotation.Rgb, cancellationToken);
 }
 
-/// <summary>Pastes a copied hex or rgb() colour as an hsl() colour.</summary>
+/// <summary>The action that pastes a copied colour in hsl() notation.</summary>
 public sealed class PasteAsHslColorAction : IClipboardAction
 {
-    /// <summary>The action's stable id.</summary>
+    /// <summary>The action's unique id.</summary>
     public string Id => "paste-color-hsl";
 
-    /// <summary>Where the action is listed among the actions.</summary>
+    /// <summary>Where the action appears among the actions.</summary>
     public int Order => 48;
 
-    /// <summary>Gives the action's title for the item.</summary>
+    /// <summary>Gives the action's title.</summary>
     /// <param name="item">The chosen item.</param>
     /// <returns>The title.</returns>
     public string GetTitle(ClipboardItem item)
@@ -495,21 +465,21 @@ public sealed class PasteAsHslColorAction : IClipboardAction
         return Strings.ActionColorHsl;
     }
 
-    /// <summary>Gives the action's description for the item, showing the colour it will paste.</summary>
+    /// <summary>Gives the action's description, showing the colour that will be pasted.</summary>
     /// <param name="item">The chosen item.</param>
     /// <returns>The description.</returns>
-    public string GetDescription(ClipboardItem item) => ColorActions.GetDescription(item, ColorNotation.Hsl);
+    public string GetDescription(ClipboardItem item) => ConvertColor.Describe(item, ColorNotation.Hsl);
 
-    /// <summary>Tells whether the item is a colour not already written as hsl().</summary>
+    /// <summary>Tells whether the item is a colour not already in hsl() notation.</summary>
     /// <param name="item">The chosen item.</param>
-    /// <returns>True when the action applies.</returns>
-    public bool CanExecute(ClipboardItem item) => ColorActions.CanExecute(item, ColorNotation.Hsl);
+    /// <returns>True when the action applies to the item.</returns>
+    public bool CanExecute(ClipboardItem item) => ConvertColor.CanConvert(item, ColorNotation.Hsl);
 
-    /// <summary>Pastes the item's colour as an hsl() colour.</summary>
+    /// <summary>Pastes the item's colour in hsl() notation.</summary>
     /// <param name="item">The chosen item.</param>
-    /// <param name="context">The services the action uses.</param>
+    /// <param name="context">What the action may use.</param>
     /// <param name="cancellationToken">Cancels the paste.</param>
-    /// <returns>A task that completes when the colour is pasted.</returns>
+    /// <returns>A task that completes when the colour has been pasted.</returns>
     public Task ExecuteAsync(ClipboardItem item, ActionContext context, CancellationToken cancellationToken = default) =>
-        ColorActions.ExecuteAsync(item, context, ColorNotation.Hsl, cancellationToken);
+        ConvertColor.PasteAsync(item, context, ColorNotation.Hsl, cancellationToken);
 }

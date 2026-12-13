@@ -4,7 +4,7 @@ The record behind the settings window, its defaults and limits, and how it is
 kept on disk.
 
 ```ail
-node Preferences : data   level: system
+node Preferences : data   level: 3-system
   why   Every setting needs one default, one valid range and one place on disk, so
         a hand-edited or older file can never break the app.   <- SettingsWindow
   what

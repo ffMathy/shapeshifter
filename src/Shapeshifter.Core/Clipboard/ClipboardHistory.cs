@@ -297,6 +297,26 @@ public sealed class ClipboardHistory
         Changed?.Invoke(this, new HistoryChangedEventArgs(HistoryChangeKind.Reset, null));
     }
 
+    /// <summary>
+    /// "Clear history": removes every unpinned item but the newest, which mirrors what is on the clipboard now, so
+    /// the clipboard's own copy stays pickable and pastes as before. Pinned items stay too.
+    /// </summary>
+    public void ClearOlder()
+    {
+        lock (gate)
+        {
+            var newest = PinnedCountLocked();
+            if (newest >= items.Count - 1)
+            {
+                return;
+            }
+
+            items.RemoveRange(newest + 1, items.Count - newest - 1);
+        }
+
+        Changed?.Invoke(this, new HistoryChangedEventArgs(HistoryChangeKind.Reset, null));
+    }
+
     private int PinnedCountLocked()
     {
         var count = 0;

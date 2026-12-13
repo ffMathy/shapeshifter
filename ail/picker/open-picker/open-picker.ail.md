@@ -1,7 +1,7 @@
 # Where the picker opens
 
 ```ail
-node OpenPicker : flow   level: experience
+node OpenPicker : flow   level: 2-experience
   why   The picker must appear where the user looks, on the screen they work on,
         entirely on that screen, and must never take the keyboard away from the
         app the paste is for (#143, #211, #280, #639).   <- Picker

@@ -4,7 +4,7 @@
 public link to it, as the action already does for an image or a text.
 
 ```ail
-node UploadFile : fn   level: system
+node UploadFile : fn   level: 3-system
   why   A file too large for an e-mail or a chat, or one to hand to someone
         outside the company, is shared by a link; getting one meant a file
         sharing website and an account (#56 asked for the same for text).   <- Actions

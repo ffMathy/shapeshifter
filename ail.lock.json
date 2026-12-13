@@ -6,46 +6,49 @@
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "e2141e9afe7979ecc218d977b333c2dd0d533f5120debd1a144f9d1e36cee25a"
+      "spec": "269d23358b7b4d7f0f0e1d6cd9e3ddad1678aedeb5ae6be011e5feb5e7bf7e0c"
     },
     "ActionCatalog": {
-      "hash": "907062282678c21aa93a1e05e52ec518eb2ccbc9ffa4293b56a0de8ec00a6d7a",
-      "spec": "b294e2923c4ece7ee0e7648b47662adf4a8f7911e45e9872c2c594c035f57562",
+      "hash": "1615bc2d8b41bc034d368fae348b02b19ae0e773574b9a6db275f2172defec57",
+      "spec": "066b1988f668740f7a1649dd9de21887f98645df475413dcb8e7149c956403c1",
       "files": {},
       "by": "adopted",
-      "adopted": true
+      "adopted": true,
+      "intent": "854db33c2c30b038beb17a57164ac841a6cb66e7612cb9cd0c3a830311b8276b"
     },
     "AutoUpdate": {
       "hash": "1d6cfb0a71fdf5cba26792252cea46084c55a39a47466cd697c0be9101ec148d",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "a77a6abac64d3aa7f57892cae92197a0641efd803aff2605454c8dcc636ef1e2"
+      "spec": "b1872e168680ad256f45d289b40f35eb2aa6a2db4b76156b47f74151c148bc93"
     },
     "CaptureRules": {
       "hash": "fa3e506b6290f2ac1c399e9666162010d25f5688aa2e2e9dcce67c971b6313a7",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "e9ae54ddf24bf1ab96e4bbb199b81d0e2c27b2c7d7109ea80fd0ffa9c5dc1ec6"
+      "spec": "326592f09df00a08e05eb733b10580d536e0f349a7ed31a3471a33db983bd0e9"
     },
     "Catbox": {
-      "hash": "641ba3ea52c75f6df7e4d1a29786e1c9c8bc8b8e00fdcec610afe51e1462a813",
+      "hash": "ec9f5a03ed2c5a1217d5b3390f0090ebce13d6ab85c23fbc7d04c010fb6338dc",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/catbox/Catbox.cs": "403f2ef6dfb6fbfd352abad8e7a8f76a1a95d15f27b0e3b436ea2af505bb8228"
+        "src/Shapeshifter.Core/Ail/actions/catbox/Catbox.cs": "dc9c9f6311db6ba868180d3d47b17a5c430556521e1f91bf9f4bbfff22b4b159"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "64eb9a90217555ecefb3a4e025fb83307f108245ca5368e3c3e7ee2c11ff751d",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "ChangeSources": {
       "hash": "d8744e135773be96d15674fb3ad1fb93744b7cf3af9a25c6f072e503d8efc767",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "f651d1a0834a58b236980e133305a0513ad4a6ba8479cea6eb350d36ee4e1371"
+      "spec": "3746f77e1f64d703ff4dac174f1362d0c53dc1534ee3ead40f42504b9f6b5a7c"
     },
     "ClipboardFormats": {
       "hash": "796739f0d63480a3ad79e6151ae42e6da1f85816903e8a09554da6fbcf833042",
-      "spec": "e2e1404695e4d3b3fb4b1d4aa726719265f64d514e6afdcb1c952913531421cc",
+      "spec": "bce41aef629ea1f62b373ca791f0c6539a44768b0c8fdcbc15e300445d545dbb",
       "files": {},
       "by": "adopted",
       "adopted": true
@@ -55,200 +58,238 @@
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "97a1d49b52e060cc2db98012a6bdd55e315b21501885dad322c1dbabeefc59c5"
+      "spec": "8ec4158480beaf34f3043f1fb7f5212c9494120349a0bd18e52e16f7d0be8913"
     },
     "ConvertColor": {
-      "hash": "09cac53b3d046fc4426138a36078879fe6abd9394be09e3b9dff7f917373fd23",
+      "hash": "7b59dfbf492d0fbf68b1bcdc870254ab4f3dbc4b050e152c2ac0a20e1bb8f0bc",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/convert-color/ConvertColor.cs": "c533ff1c654ffca85f5adcaa0a10c7560cc556c47d6fee9572b7829b26cab961"
+        "src/Shapeshifter.Core/Ail/actions/convert-color/ConvertColor.cs": "d315c95a4fd3f5adf2fc00cae2a6db7d3eec3e88e675998a4da2a951685d5f9f"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "1eefa0fde1fd7d819ecceaf92f04755f53d2ce5819c4d4c0ccffa723637928ad",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "ConvertTimestamp": {
-      "hash": "e9c0afa56093b1b29d02e56479ff751a4b449f7129c2d4f1a3531d67741a2037",
+      "hash": "54eb720cb487d9740e29591c1f2bbd2e1ca2cc2f61fef08a5f544023782d8aeb",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/convert-timestamp/ConvertTimestamp.cs": "f867f2b846e21a3a3a18fe8d48cba915f15185b5fde1b7f521b405698a0ebf3e"
+        "src/Shapeshifter.Core/Ail/actions/convert-timestamp/ConvertTimestamp.cs": "355a221edd4ad78b869fd976d297ccd1643fba2cea3769c347192e1d1734e4f9"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "0820f5a3bcee455491a872bef7f764f59580f1d576ad09244a19d30e57a700d5",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "CopySource": {
       "hash": "53bf108c6933bc5187ec4d42ac8facc0c8199c8db8f5c02d863dc8db55ed2171",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "13e480952ba232f03299ce9249de27e107bd76ecd82fdd89d913c6eaf99eb01b"
+      "spec": "5aa3f544a0ae99e2c5674d0e514cb1ff38d0e090bef5a4e707db4cff57d35a31"
     },
     "DataLocations": {
       "hash": "a00b8f274c682a3d40f957b4f21811f4c4f596bebef1b7e0184b1c1928ba5880",
-      "spec": "24ae271cb315e408519bf7b7a49eeec48a25d30a3eb73ea774f8ba9fee095319",
+      "spec": "d29650520ab095a03fe8da9575b8c2ede0e5d1057bdbf83373b73d31ae0fe552",
       "files": {},
       "by": "adopted",
       "adopted": true
     },
     "DecodeBase64": {
-      "hash": "01cdda5a62bc0e594134dd4685cbdcafa86c7bb6272ed9885dd1107fb4614ef3",
+      "hash": "e6e76a97670073a03ca7e6e15a39473c07aaad9aac0c9b1693bfe4ff79a15da1",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/decode-base64/DecodeBase64.cs": "4bfd8b47bd8e9eb7e2e7446582c43ddf22bb58ea4d90295e39dc38bfa9cffb6b"
+        "src/Shapeshifter.Core/Ail/actions/decode-base64/DecodeBase64.cs": "684e3aaacdf0b5cdc3b322e0830be388e030a53071ef84f6251a839afee0bdd0"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "0978850e0f1420dda752b0133b3f67681aa2e3b5d653940486ca954cfbf86c57",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "ExtractZip": {
-      "hash": "e759c82764c5d749ee54301aeaff54d88560a82caf3c08576c9f29a67c095e48",
+      "hash": "2bd31295e44bf436eb9dd92d954f2c711fe67fe5928d4daf28ca6b6b9813df3c",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/extract-zip/ExtractZip.cs": "974850f110af949ff478dcb97cbe9ae8d4bf96fa40e0927e913eb4e7d2d8bdde"
+        "src/Shapeshifter.Core/Ail/actions/extract-zip/ExtractZip.cs": "ad32f43aa9ccd088e5ccd3b940485905fc1574af5e2a54902ba13905c78daf0c"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "a48ac451e4e641b57f566363c7c395b221184c934399be2e0bc0dab65c085d7a",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "FilePath": {
-      "hash": "76631fe6a9d4bc999645008bcb56884b25ea194cd7c773622179334b6b4db9a1",
+      "hash": "d533d0cbf4dc02cd69cb9fffab20defce49553678e7df700dbee5b87c89ce793",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/file-path/FilePath.cs": "9492bfb584cdd48ef82e35724c1af017acb889842babec055256d12b3a1f6b65"
+        "src/Shapeshifter.Core/Ail/actions/file-path/FilePath.cs": "dd136a1cc67341c8a761af8371ff837cae3b05a3d40c081a890d20399a33d084"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "202e1f2722cabf0a64907d793b1c03b3c04b0cc2ef42f9ce80952d3249e8addd",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
+    },
+    "GeneralActions": {
+      "hash": "0e113d0057ceece0f3b6471df4399f1b78636ddd7be91ce717ea22eb5598213d",
+      "spec": "01b4d2610b1753c836f4f80754a95636d4231fb73087d38455ca779ede098ef2",
+      "files": {},
+      "by": "adopted",
+      "adopted": true,
+      "intent": "bbb3c61343dd6b3aee7a19198c976d4cbfcdaeb44c25abaa72494427e86a8c12"
     },
     "GestureRules": {
       "hash": "7ac840ff57932ad5ed92bb8db4acbdd9b87bf30f71830eddc905d4b210a2b7bd",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "e0f7a70602ba5c6dffcac5d8457c4588895ea9acf20e9103c52bc2b23981b170"
+      "spec": "9edd20e2f030828b79872370271ee9f104a04cc71c3acc2c579b83c831adef80"
     },
     "LanguageRules": {
       "hash": "5f1fd05d127fef24d8a756bd77b46b395671a207e31a0245073d71d9cb16312a",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "cbc6d724c061dd28a2e1c27a9582a20e196471d0ba10bc2ae5fac9513a69a7fc"
+      "spec": "6615a377a010c1eb9e492b113be88d875dbbe7430707c9494f2825127400aec1"
     },
     "NativeMaterial": {
       "hash": "5d91d4a7547300164fa86e80d9ed526d512a08074613d21ee1bbf67987a8f17b",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "214c9abddf62a259f0bdec1f39d4a501c31cf878607956089728a7831d30cd98"
+      "spec": "555fb7d2c4bc1e3f41c00e58d55b8073bed9140c61d3dade37309e5f3b31d61b"
     },
     "OpenQrLink": {
-      "hash": "031c3faba355adc1fb9fc4778e7ff49621f45f097734a544f64888b0ca9dff1a",
+      "hash": "db55be09a1e86e9beef5dacccd249ca9556778c807850c4569020553ce7f4b9c",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/open-qr-link/OpenQrLink.cs": "5cc8d39f2773df75f79079b2381d40b1de347ce89bbf44fd2232e2c6b54b2729"
+        "src/Shapeshifter.Core/Ail/actions/open-qr-link/OpenQrLink.cs": "36f7c342b02605c1ca6b168cd1c1448df2bb077318664d1bfd46f02ea1e5fc16"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "6d3aaf608b380b518e59cbddfac67f6d5aad91688b7938355e41644b818b5ce4",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "PasteAsMarkdown": {
-      "hash": "752d060163897f703f6e6fea8d818af66c66f0069a05dac2ace4b55ab2a64058",
+      "hash": "5747ae361d5b9649483cfb77ca58b186bd73b29096d424b5601c07c631f52ac4",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/paste-as-markdown/PasteAsMarkdown.cs": "e9c468bb560765992250c3b6cb69726c3f26206832a54f8d81c4c03bcebca987"
+        "src/Shapeshifter.Core/Ail/actions/paste-as-markdown/PasteAsMarkdown.cs": "fd0c5efe66b415449b50609a29140fbf6f660eaef44adf152f0f2e86fe92bd32"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "527ca692fe283398c7bd26091e8d25e15326f393ebb2069fc71e5f60271ecc7c",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "PasteFileAsImage": {
-      "hash": "7414f04588fe792679fd6977f55c95d2a49eedea4598e78f3b8645d666bdc81b",
+      "hash": "89cd65ecb4da72c95d0e6e397aa892c32f2b7df8bcd432f66a142e09ee2ab493",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/paste-file-as-image/PasteFileAsImage.cs": "c4e35d07410fe6214c24890fc32e922cb4edd0ff9950b137c0806e5429f730d9"
+        "src/Shapeshifter.Core/Ail/actions/paste-file-as-image/PasteFileAsImage.cs": "2d6bc0808e4158a7c013c99d51b7ece6663daeb33e885627aa0b047394d1b22a"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "143638d087bade888efd802126c259507d7da93fb798e128e00c44d045956f21",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "PasteFileContents": {
-      "hash": "1c35f3dc0345114a54e797235b4170ac94e3d3510c234a8a72291fbea298e45c",
+      "hash": "f1ea4de1246c3eb929c21f93c9b3d6608f14ae05c81aa6888d270615ab63f98f",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/paste-file-contents/PasteFileContents.cs": "206309c501cd2520469328c4d8eab1f4efacc3e03ebf1fa9218f65c29067f76f"
+        "src/Shapeshifter.Core/Ail/actions/paste-file-contents/PasteFileContents.cs": "b9a1cc2fbfc98720828b04ab474f4e7f286a6eac46366172b5026f8b3b74ab67"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "e3e8e90e49cfa43e6ebae7961e578afecf7866b451384ba54aeaf16bf61bb4d2",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "PastePaths": {
-      "hash": "dfd6147ef18ccb54764e9a1ffd5fc8c608dfc6b1b44c4650f22260be395d4681",
+      "hash": "034c05c791f5294e668da38b710310a4ddcdd2a5ae0224bfbadf4daa1787ced1",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/paste-paths/PastePaths.cs": "54a701fc2382f4c27d42a49ab8d4605a49feaa7e10e64e9253279be756083722"
+        "src/Shapeshifter.Core/Ail/actions/paste-paths/PastePaths.cs": "2f398b5da54f9800c20fea3f9770cc70834f5bc1b77283d5e649b11064f343bb"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "a5be1ec3a62ce861dde9129f3c06252c178a86d45c65849726d4cc5c7b61d799",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "PasteResult": {
-      "hash": "94d44a9c717421f4bed0ff59c85a61ef29294b4b1977a08c25fba3063a1dae43",
+      "hash": "05a8dae3e04d4cf48373adc6934da4b0b36d61d84457f9e931fc76466269c6df",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/paste-result/PasteResult.cs": "f1bb261066fe2cabdc6a4f2dcff70c71590a03c933e8fdc477636950e2d7f0b6"
+        "src/Shapeshifter.Core/Ail/actions/paste-result/PasteResult.cs": "500786abdaea4fccd2e5caec4525b29cc07318aeeb277024f8a9d343f2085cfe"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "17a9966487de0361116661469a9f4e9a7ec7132c411dd4a89157af73d0fcb08b",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "PasteSmallerImage": {
-      "hash": "5fc9a9b2a00e4494ebb4d8f95aa3e4b1ab3f96594992cef2aa99444058e641d6",
+      "hash": "70a57e676f0b31aec4da9999fa7e9fd5bbd1904d2df971a8b082209705b26b47",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/paste-smaller-image/PasteSmallerImage.cs": "3240ecdcc122cc6c7bf3ab18f30aaf275fddaea5ed9bf2c742ae559b0b5c12b7"
+        "src/Shapeshifter.Core/Ail/actions/paste-smaller-image/PasteSmallerImage.cs": "c4a3eab9707f629993659ea3d0447a4bf01472b78a7a06039af0426681d0aed9"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "227e9f2f68f39cfde065d13d1e38e87f743b9c76992a0d239e3acb18cc2d6198",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "PasteTrimmed": {
-      "hash": "45acc973ff441402daae0b33d468e21fb6c9ad483d088bbbecfe1d8b63d76cec",
+      "hash": "f8eb580d540f836a06c6b19b2fc5e0667538c7ea6bbd25f6909ed61e13391c91",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/paste-trimmed/PasteTrimmed.cs": "f7ee56f6ff06bd238eb6832f0ff5240175afdb4a582f7414f79e48e2179cb0c1"
+        "src/Shapeshifter.Core/Ail/actions/paste-trimmed/PasteTrimmed.cs": "86e1a53f348ef8ca34e9c03308413da983a7713647ca8b8a6056b31bd718a3d2"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "383e0ff391cb9b1c97d203cb41b503917dcf5e79a637c23fc196231929ef0549",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "PasteWithoutLocation": {
-      "hash": "e42ae4a99fd907cd3099442d37211ed8880b29ee66b3cc2bca5fabfdaad79a0e",
+      "hash": "2856a88777e53100d63ae0ab240f766c2a7028a7d1d8e033248308fdda8e7b8a",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/paste-without-location/PasteWithoutLocation.cs": "746a96a822e692cfa9d1bfd55bddc631ab8b899fb4f3ad5439de4b55949db35b"
+        "src/Shapeshifter.Core/Ail/actions/paste-without-location/PasteWithoutLocation.cs": "2533b280beb97779c6fe70db33ff18fe39660794671d7c5d223fafc952bc1e3c"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "0a281da2540f4e8cc15f72017bdb476a677038a43895c302be2471cff79b90c8",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "PlacementRules": {
       "hash": "830f4201a2dcdd3f3911cd4883cccb5ce7381f5d37c02f34436542c55631691d",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "6800ce53c89f22fc890643514eb2fed8ba07621e4cb1359570fe9d830266c1a5"
+      "spec": "6287a46ccdf8a73ef197b465c693fa364188f65256149d1dce4152074d8efc0c"
     },
     "PlatformRequirements": {
       "hash": "c53a7cc62b1c9bc0803da813c3e3160da86bdb07df8c868c287c20b810e98c84",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "de47e615595609673856fdec99cd8e43bdcf4f014142fb6439be834afc2405b8"
+      "spec": "d77e632ff6fad217be75e33f4559bfadbea6fc3f7fec61b55b2dec78b2e10f7b"
     },
     "Preferences": {
       "hash": "2fa0ce35a2c800f682b283a8a2d389b99d8928bfec5651c78cb371a38122c495",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "e8a25b90ebaa06b16ec1405c3466ce2e2c585d43c83000bd834d8ae829e515e1"
+      "spec": "2346eb696a46bfb6b6a7a14939b16140c3990c44e07aa19f0367239cecfc610f"
     },
     "PreviewRules": {
       "hash": "83e796b9a58d392b6a46a55b09f409391ddc39030326512a1eadb1ede681f25c",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "9e0129339a039c4d7aef7e1ebb5125c1dd6bbfc46293e1664ebba1fca02de88b"
+      "spec": "8484aefb10a8411e23286e91d80565e5f24960e92f12d992d6d89dc72ebf147b"
     },
     "ProblemReport": {
       "hash": "d92b64044b5009e7bd93d0114df63b79270e5f5b0c44b371951498b2ac3b3118",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "65782d6fea7084ef1e146e1c4a12cc83977b901043c5b463ef8cbc51477db048"
+      "spec": "36c27dad4484195438bce2746ae353a0f0ba2d9e094de7b6b913ee090d6dfa5e"
     },
     "ReformatJson": {
-      "hash": "f6c8f4b373c1aa1611bde05a7cbb435ad2cf1cb9d1c0ca630074bb7f5fb34878",
+      "hash": "b4b5f2f7ffbcb9cfbf2c553c540d3abc7c2c72a3f06b55edd618899647ac2f59",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/reformat-json/ReformatJson.cs": "3a42b9fd87f7c3c2ffa1aa6a3eed09b24a79a6fb3c0360e579386fcfc8b9c01c"
+        "src/Shapeshifter.Core/Ail/actions/reformat-json/ReformatJson.cs": "9a507835113ff83dcb0059be1b614698ceb6bc20653ebe04f8481101cd94145e"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "51f59db43bb20e06f2728f86f467846787b7b9730e283b69f183ac6471005ce2",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "RelativeTime": {
       "hash": "f74a7a5c8a9d4a2f3dd0477483219090b6f4c95ca33c0fa2572bba2f39259250",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "c86579e37be83c4b0ef89446a9dce8ad8adcd603a62e3dedc0b8b80fcf402a99"
+      "spec": "d9dd037b0132023bf0e52cfa6bb68e6aba143404a63d71df8f2b54d929891976"
     },
     "RowContent": {
       "hash": "e1cd1107d9856ecea53692ad0380622f69fec153be404d7e363b5449106fe15d",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "026c674d4ce7981279814216cb6940ab15bcc0e65cd1374ce5e47181261dfd36"
+      "spec": "466d2f69f21dc897ac60af9fdaf8a4f7d30564118f36f842bfc76d46943be89c"
     },
     "SavedItems": {
       "hash": "03cbd18a1e83e044f8b5c1d16865cd5eaf3501ca3a3cf943d7bb25b365d2a167",
-      "spec": "8638be7ed9b9608a43223a729283da8f1dc05a464af7db28a63fab0d68e7c6a6",
+      "spec": "4af239320ea5758837732520816203e3a4b895c4a876554c7ef2d95d0c61e86d",
       "files": {},
       "by": "adopted",
       "adopted": true
@@ -258,146 +299,617 @@
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "1ca890e49eb2e450b1e60d4caa22b8b1594c29d7adfa600234bd89794b3f8bc2"
+      "spec": "b24f7976429c518e778cdd84700d6958aa8092d2e94ed69535786e4e382aea63"
     },
     "SearchRules": {
       "hash": "287d759b4b9a1917f6177dd4e4948974ab1bbd2406c33e4b7a7b7e534463eab8",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "c5f1541dfdc06885fb1de5a4ea3ade37fed6ff7b3ef80f0a68ff30d8907956e9"
+      "spec": "6842d2a0e17e032dbcd92c7453a50cd5460a4a1429ba05e5355787e8da461b89"
     },
     "SearchWeb": {
-      "hash": "c07629737e68ef826483ff4a1910a08b334d9af3b3b24b0f43946d9a9cd54d64",
+      "hash": "11b811ac1845cd50114420287953ff561115b40cca277faf3d0561514e2c9dff",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/search-web/SearchWeb.cs": "7b306637500be9607009cb7a2e0ad9fd6a761fee58e2121a3cdabde24a4bfae9"
+        "src/Shapeshifter.Core/Ail/actions/search-web/SearchWeb.cs": "800b0d94a4649e5100430df83c7ba65262008b0906e99a0b868f5c428757d3f1"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "702ae4f51a1fe2062c38b49f7c00109c2d6a5efd5ae3db34dbfece85b945f99e",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "SelfInstall": {
       "hash": "ec2d1314ebaa6679569364f54d76162cc35154cc6dc5146120499beaa68d6ffe",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "a5b3c26cce69d3c17da9f1abf3e224ed9ecafcb9e86c832624f1b709e5797bd9"
+      "spec": "53257f49bfb0d7a40c0e256618fa1ac053dfb7f7a6d6c9cc3afd3fa96271f7b5"
     },
     "ShortcutChoice": {
       "hash": "c8309c5f55581491e3d43bb947141a8ffabf2de8fa52abea510e649736bb89dc",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "f28b6cb8c6dc8589b3ee54ca5b5c4fd9383115095ea4a335a88d85fdf5b6f4b0"
+      "spec": "3cf74aa3346e3daf368e8b9113bb94db22a7e444288b5595893cd782c9d9d8b0"
     },
     "ShowInFileManager": {
-      "hash": "92f4f57c0a2e9684ec1670cf4941727a12240150a39b63aa3d9a99a0f32b1dc6",
+      "hash": "bf125623c5bd277d9d489ddb0e735565b397df83cefdd448450914ff65382ec1",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/show-in-file-manager/ShowInFileManager.cs": "66b223fdeae9474cbd4c466409e9479a802bcd1a080842c340d14d072272ddaa"
+        "src/Shapeshifter.Core/Ail/actions/show-in-file-manager/ShowInFileManager.cs": "5cf089c97a9f58e091e4e83f1057c101e1cfefe21f8bfcc22522a6f508389ef9"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "a0098bcba55a3f3f59e8eaeb40173de7317bd55b22280f9bd81decd3007fe683",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "SingleInstance": {
       "hash": "e54a74a9cadde6ae8f90a48ae524c84ecc0fdf08fd8b56ae98fbfc5e6a1da5d8",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "8058fcf9ee60ba8026194afe53f1a3e558003e0137ecea383625bbaf071aad00"
+      "spec": "701bd5170c6a3badddec76e684e9699bfdc3705312c7bc86a0b11c21039d1b34"
     },
     "StartAtLogin": {
       "hash": "df23fd42e2960f8debe9267850243847099a333656c86eaf05b376567e5265e8",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "2c9d8fbb25cc7aba951a24fc83c7de3d4f2ec8bcc0e4436c7bc4e44132c788c4"
+      "spec": "0fadf5c33f1e1fe7a3d02c2301fccaf01ce01f252c1aea2c5650c2ee76b14a34"
     },
     "UploadFile": {
-      "hash": "867a6c050a78ebe0c6cc03d2460fb5b8737612d8ebb9e5c3553714a37092d639",
+      "hash": "259e111c8c9140b2b0033474dcddc705e893394cbfe41df942a97629cde92797",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/upload-file/UploadFile.cs": "0ac68b1fec76f4ca78d50c19247ba6ab6859782d317db51c2dd56e8a61f4ae2c"
+        "src/Shapeshifter.Core/Ail/actions/upload-file/UploadFile.cs": "a2c92e752ccdd6ca88d67da812230b50b1d5b3bd9429a6891e94fa8c715a6ef2"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "af75e6b9d61047f227bb718d23d2582c90787352fc3bb6a8f1b9717b8cfe0a9a",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "UploadImage": {
-      "hash": "3a9c6934c9086755fbe8e301286a3cd06689331bc134a2b7acb68f700657d86b",
+      "hash": "eceae2c14484e8b579ed04058cc14e82936baaed6f979063c717b485c038fb88",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/upload-image/UploadImage.cs": "c463fedec7ddb7473c4222c79ac031b7e4fe459726cb67974c16aaf962c55c73"
+        "src/Shapeshifter.Core/Ail/actions/upload-image/UploadImage.cs": "bce39eb06d35359d965babf1d412f13d8c20f5b0c41b18445f15264725d4a9f9"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "4abb6b07762f5c072211f89b7190627dfab36a18cb99e83236be90930aa2a2a0",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "UploadText": {
-      "hash": "d5e178e8fe6cca3708ba77c8d4af958a7c4d3475c4edac1b102ea2b404444761",
+      "hash": "ba1ef11588b2db2785fed52da689cccb80f2cd7cd0af62c3b4137bc9aec662b2",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/upload-text/UploadText.cs": "869d4d7b41e4713fb997c2044ac801b3e6d5f4735e0189fc68ae41645568aecd"
+        "src/Shapeshifter.Core/Ail/actions/upload-text/UploadText.cs": "178b7afdd8a9aad67480a262d89fa9d8661b394c08699b676ae185facc11896e"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "ef72d0fccd372a6dc113e3106e7d51a51ace294071270d6a166ed8a84ad659c6",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "UrlDecode": {
-      "hash": "5dfd558a40f0685eab7e5dc3cee562494c3c1155dd1c1d06ce25e3712f83c920",
+      "hash": "6a3fb4055b2c7eea54bfe0c06ebb91b0a72a18e41d9e4287c64c29db804e8261",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/url-decode/UrlDecode.cs": "8dbc5ea444ad181fb91567d5121b7d395b807da61e75a18b708a5efaa9ff2351"
+        "src/Shapeshifter.Core/Ail/actions/url-decode/UrlDecode.cs": "e1c8c0e992ef44591fc1a4b7d0e0eb536a1b49cedb16027ede6453a1823dbd43"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "95ed2f50eaadd703ffa96ecb2cde5743545596ed77a7a5cfacd52014695de01a",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     },
     "WriteEmail": {
-      "hash": "945b0009fde28a20d9845450d9173f2d8ef0a12243287c3e77e3bf2de4857b18",
+      "hash": "0f86f5e7f9f171c7047c98dfa961322f2f737fe5ef9d47cc1210400d39a7554d",
       "files": {
-        "src/Shapeshifter.Core/Ail/actions/write-email/WriteEmail.cs": "3c64c4946647994053ef071747cf7820afc1cc486d7c9fb37a2d77ca5c826d9a"
+        "src/Shapeshifter.Core/Ail/actions/write-email/WriteEmail.cs": "519a0bcbd7ed21f4846dc10985b1821011ef5a59ff912bd398735c7a4c0e347c"
       },
-      "by": "claude-code"
+      "by": "claude-code",
+      "intent": "9901adcb4ddb498d8439bdf7cb939ffdaba7d571e39cdb362dca43b276a911c0",
+      "conventions": "563543e9f20eb1063f82f9abe9b8eccf07c2b182e680d80a2943fd441817d9aa"
     }
   },
   "glue": {},
-  "hand": {
+  "checked": {
+    "AccentShades": {
+      "key": "abb948308c2eb00400881e4049c96583e4189ccabd6ef4ad4ea040038f94df36"
+    },
+    "ActionCatalog": {
+      "key": "4dcb53eea83370ee4c106073d841ec0a33780276337569050bf040eedf2dead2"
+    },
+    "ActionContext": {
+      "key": "052c986e29970d5104a95cf2bff0966995ec8fe42f1f84d5ab6872723368156d"
+    },
     "Actions": {
-      "shots": "adb0f4c4431849b6",
-      "look": "6c23ccdd8edf7ab279b943ae946cfc281b0956fac34c3615f0774731f1f6f99e"
+      "key": "d9a986b59316c115c0328acf7ccbd5b802401e1fa58ea8e335f17991fbb2b4a6",
+      "tests": [
+        "Right opens the actions, and letting go of Ctrl runs the chosen one",
+        "Left goes back to the history",
+        "choosing another item starts again at Paste",
+        "Escape in the actions cancels without running anything"
+      ]
     },
     "ActionsList": {
-      "shots": "9845a3dcfcd9456f",
-      "look": "373a677c45b3467dda6158e6f66201a9a91d5f22e03da3182ce6baa6e202ef6d"
+      "key": "6b7615e40685935089fa3071e4a9ea11dd61c9bc7e234f52dda6bf9aada3aa37",
+      "tests": [
+        "the actions of a text",
+        "moving into the actions",
+        "the heading in the Windows look"
+      ]
+    },
+    "App": {
+      "key": "414708999af79be98dfcf61476e4e1242b1081e6d1bafb943d329f79d3989352"
+    },
+    "AutoUpdate": {
+      "key": "5ba70d1d54e8a544b449ce6e33f42978775667d72d2a08fb814b03d94d3411d9"
     },
     "BoxedSheet": {
-      "shots": "a498c56d1888ec88",
-      "look": "38238c020c955b84b8c463d6ff9e9b8424dbc4fd0a9ecc03d03dc96b65690403"
+      "key": "977cec227611594e2179f360da02830ae791d30c3ae69f140829b19ba34c4b38",
+      "tests": [
+        "the Linux picker",
+        "without a compositor"
+      ]
+    },
+    "Capture": {
+      "key": "78c4b81d4c4e967be3b2401299d9e4136d3aed00aa75517f13beb0182fa0c48d",
+      "tests": [
+        "each copy joins the history, newest first",
+        "copying something again moves it to the top instead of adding it twice",
+        "a password manager's secret is not recorded",
+        "an app that writes the clipboard several times at once adds one item",
+        "pasting from the history adds nothing to it"
+      ]
+    },
+    "CaptureRules": {
+      "key": "84c4774956b34957d46727230c9a0bb50b618082105a2b0edb3f4e6f42a691d5"
+    },
+    "Catbox": {
+      "key": "aea8be1c4f31d6ddbe10d7a068ed5f7c67d93fdad3ba325932573b8a2857d7d8"
+    },
+    "ChangeSettings": {
+      "key": "ac1e657b2c7ceef56f6819b77ae2ee887b9bce1c7046252aab60cb2cbd1e889e",
+      "tests": [
+        "a longer delay keeps the history hidden for longer",
+        "turning off copy notifications hides the Copied notification",
+        "Items to remember limits how much is kept",
+        "Clear history forgets older copies but keeps the clipboard",
+        "Copy version puts the version and the system on the clipboard",
+        "Report a problem opens a new GitHub issue",
+        "Project page opens the project on GitHub",
+        "Check for updates opens the releases page when this copy cannot update itself",
+        "Open log folder opens the folder of the logs"
+      ]
+    },
+    "ChangeSources": {
+      "key": "cfa3c0db6f565a31e78d71f74986863b7257447620d133e249fa58a77dfe773c"
+    },
+    "ClipboardAction": {
+      "key": "b2a09cc0c5f765d6c653008201d22afa6e4a5bdd1e778908b86563d36e3dbf91"
+    },
+    "ClipboardFormats": {
+      "key": "5c167e28c87be42ec9fc900946d51be63a88fa08d0e2bc6fa4576f4e8c6ca156"
+    },
+    "ClipboardItem": {
+      "key": "e1037b3ea7592c01566568a5eb4ffb4c0e13a47422e747e6de3040e3faee7e37"
+    },
+    "CoachingTips": {
+      "key": "957a91bd11397ca944a25df2a507b75109756f3d711829cb75294aa34173a9c3",
+      "tests": [
+        "copying the same thing twice in a row shows no tip",
+        "with Tips off, copying something again shows nothing",
+        "copying something from the history again shows a tip",
+        "a second tip within five minutes is not shown",
+        "copying back and forth between two apps shows a tip"
+      ]
+    },
+    "CoachRules": {
+      "key": "d6c5cbcbb07e1d799f5ce71339ae6d3a7765b31e2c8ac9d08f85d25e46a423dc"
+    },
+    "ConvertColor": {
+      "key": "83f772f0f3580b5a6b79c41cec8f93a703d5ee0efec437be451a3991c95b9422"
+    },
+    "ConvertTimestamp": {
+      "key": "addb5023a810575a1fd28bacf914cbca0b84c2596a4b2900bca8c46d8bab5912"
+    },
+    "CopiedHtml": {
+      "key": "22aa30ae8554f04c9982a6c50c151ef00e9104d455911d32a20dd0a8b0abdf27"
+    },
+    "CopyNotification": {
+      "key": "7cb05f5756d1cf5ff0212f9c46e663bec91d8be10e299d432701d2f9ecce3541",
+      "tests": [
+        "a copy shows the Copied notification at the bottom centre for a moment",
+        "copying the same thing twice in a row shows it only once",
+        "pointing at the notification makes it go away",
+        "with Copy notifications off, a copy shows nothing"
+      ]
+    },
+    "CopySource": {
+      "key": "0f3b1a2ca5fb6f3fae00558e36677503d20db002a2a236e3287fc52122d51d3f"
+    },
+    "DataLocations": {
+      "key": "fa25753eb4f947260483d28e8411b4ded92b002d4dee54a52e2aa3b23fab7bb0"
+    },
+    "DecodeBase64": {
+      "key": "40c918da7797442a2d0ae7d0b23e501fb224d76d6a4594d78cd175df71ccf9be"
+    },
+    "DeleteItems": {
+      "key": "2943a3f9b7660b33b9c92e39426b6f20d1491a56cf9c7404e9c9f22da5e9ed4e",
+      "tests": [
+        "Delete removes the chosen item",
+        "after Delete the next item is chosen, and letting go of Ctrl pastes it"
+      ]
     },
     "EmptyPicker": {
-      "shots": "4acad5c12853298b",
-      "look": "25a94899660a7da367879c14e1765141e8b29f564b83a893a1ecd27a2b80515f"
+      "key": "51fbcf2cc7773f139cd4cfcd79c571229ebad5cf4135fc20daba2d6ff0600740",
+      "tests": [
+        "nothing copied yet",
+        "in German"
+      ]
+    },
+    "ExtractZip": {
+      "key": "b479d81769170770167e0da72436b96697824f4e5f9532527d9b3877c0ec92f4"
+    },
+    "FileActions": {
+      "key": "d86cf49ae283311a67f15221fca2d376d4cb6a058fb3cd75b37af00ab0069559",
+      "tests": [
+        "a large image also offers Paste smaller image",
+        "a text file offers Paste, Paste path, Paste file contents, Paste as compressed file and Pin",
+        "an image file offers Paste as image",
+        "a .zip file offers Paste extracted",
+        "several files offer the same as one file, with Paste paths"
+      ]
+    },
+    "FileManager": {
+      "key": "855eccd4834e13fa02b9d11dbc4c4786b91208bb13cddd01dfe0b94bbd6b03e7"
+    },
+    "FilePath": {
+      "key": "07c638774536e62339ccb2f377589386a93bd187b085f0b0018943c382d67f78"
+    },
+    "Foundation": {
+      "key": "eafea4c2671b507cea981e441faed930bbc001a13eac56965dc26ffaf90a0a77"
+    },
+    "GeneralActions": {
+      "key": "0eeea25f6fc9394a2d48990e7704bef2a4aed807bdcd27f630e5ce5420225963"
+    },
+    "GestureRules": {
+      "key": "f74c952c6c508f747b961eb012c11a0f2c41310c8ae9469efd7d3ef037e17afb"
+    },
+    "HistoryLimit": {
+      "key": "b8d890ffec922f311521a11b9c996d8b0fe8ab4f648ddf894f24afc75fff68dd",
+      "tests": [
+        "the history keeps the newest items, up to Items to remember",
+        "a pinned item stays on top and keeps its place"
+      ]
     },
     "HistoryRow": {
-      "shots": "9b01e1d5e807caa8",
-      "look": "06215980c119a7f44b0a0a0b99f01e0e72291024ad30773fe78476d9a4eff827"
+      "key": "7ffb23ee8fceae3f4cc973eda769fcded06a8108815f471fc519ad4c2fb8b0e0",
+      "tests": [
+        "a text copied in another app",
+        "a text from an unknown window describes itself",
+        "an image",
+        "files",
+        "a colour code",
+        "a pinned item",
+        "the chosen row"
+      ]
+    },
+    "ImageFormat": {
+      "key": "6f24e4ec1d8a9d7524b5dd354e05b27020b8b5a06156cbe2d94fd8be87c6ece9"
+    },
+    "KeepHistoryOpen": {
+      "key": "6caeae25daf8067baae7b9caf7f3473fef972bb259aa9fc886da613529f5ac81",
+      "tests": [
+        "Space keeps the history open, and Enter pastes",
+        "Escape closes a history kept open, without pasting"
+      ]
+    },
+    "LanguageRules": {
+      "key": "2bb3829aa761f3cc442506009e55339cebc3ed151c01b9c30b9e7555ee4d597a"
+    },
+    "Languages": {
+      "key": "fe031e213d90855c7148de968c2368c27ad58cc246606fa2823cbf9452b3ffa8",
+      "tests": [
+        "the picker speaks the language SHAPESHIFTER_LANGUAGE names",
+        "the Linux look's list headings stay in English",
+        "in Arabic the picker is laid out from right to left"
+      ]
+    },
+    "Launcher": {
+      "key": "fc3fecea55e4008e03ece9cca852bae053850525496afaeb828506ea3b71c239"
+    },
+    "Localization": {
+      "key": "d5b785c2168959b8773b7c1bc66900f84899a17982323dc01a1039e2f253d7d7"
+    },
+    "Looks": {
+      "key": "390678a144b03d55e248c2c5a0d5d2d6b64ed5d9a3bf100be260e83c95d74268"
     },
     "MicaSheets": {
-      "shots": "c3529f4f680c45ee",
-      "look": "cbf37a62501f56b95c126102b21707ac9361c0e65020d9094708e36b887a6b95"
+      "key": "d62a4ac7a515b0f82c4c617996f85397ab6d3c992f0750e9c62c4a017db6fef4",
+      "tests": [
+        "light",
+        "dark"
+      ]
+    },
+    "NativeMaterial": {
+      "key": "5a7c39c0b112910901a9b978a2ac00a7fbd267ae6220a32ff2cccce4b1f261c1"
+    },
+    "NewContent": {
+      "key": "20deeea23cd0ee43e60301ef1f76cfbc91adca37d0bf241f95e483ba342d664d"
     },
     "NotificationCard": {
-      "shots": "4258d2fd339e9550",
-      "look": "3f315100e7aa22d5696380410f83533d4b43e62e030549012fc38558951af14a"
+      "key": "ed38eb106de9dd508dac47fde9c9277d8ad8517b95bdcb7a121b47067c3d5718",
+      "tests": [
+        "a copy on Linux",
+        "a tip on Linux"
+      ]
+    },
+    "OfferedActions": {
+      "key": "9185bc580c61a5474ab49b11ba10d4597c3f819d5ab10de1e33cf301f08f39c3",
+      "tests": [
+        "plain text offers Paste, Paste as file, Upload and paste link, Search the web, and Pin",
+        "an image offers Paste, Paste as file, Upload and paste link, and Pin",
+        "other data offers only Paste and Pin"
+      ]
+    },
+    "OpenPicker": {
+      "key": "0cf84645c00601276b4c79706c43ae4dc5410debfbb7d53a0c1f0bf16b017e1c",
+      "tests": [
+        "the picker opens centred near the top of the screen",
+        "the picker never takes the keyboard focus",
+        "a picker too tall for its usual place moves up to end at the bottom of the screen",
+        "the picker is placed for the size it had the time before",
+        "on a 1000 × 1000 screen the picker shows whole, with its preview"
+      ]
+    },
+    "OpenQrLink": {
+      "key": "f9297e2cb7f10504fc4f80ce0a4a3d89b6e2a74c2d9ae232e33263573b5a10e0"
+    },
+    "PasteActions": {
+      "key": "ad536ae43f57e4c90b09a792090ec0ba71717c30bf9bb2ee7d2cf9da83e5a40b",
+      "tests": [
+        "Paste puts back every format",
+        "Paste as plain text leaves the formatting out",
+        "Paste as file turns text into a .txt file",
+        "Paste as file turns an image into an image file"
+      ]
+    },
+    "PasteAsMarkdown": {
+      "key": "5dde0c757624cd49fcb81996a7e207da4df2f2c7ed5039fce5c0ffb73b082b01"
+    },
+    "PasteFileAsImage": {
+      "key": "cb063d5f87a9d4f03a26046c7e620d92cfde56c4aea3f6db2da663827342d279"
+    },
+    "PasteFileContents": {
+      "key": "aaaad34ec682f85cb61c0cca8dc05df3a666e6ead23956728accefe33221d391"
+    },
+    "PasteGesture": {
+      "key": "327e713d59c3454d5181bd4b97561f71421bac2bf13fd45b27e43e7442ce51d2",
+      "tests": [
+        "a quick Ctrl+V pastes what was copied last",
+        "keeping Ctrl held, each tap of V pastes again",
+        "letting go of Ctrl a moment before V still pastes",
+        "typing V without Ctrl types a v",
+        "Ctrl+Shift+V is left to the app",
+        "holding Ctrl+V shows the history"
+      ]
+    },
+    "PastePaths": {
+      "key": "eb5facf4ca91fa395008f69565b9fce55f89c06216ccfd351ca087fc59be9c0f"
+    },
+    "PasteResult": {
+      "key": "db53935a815ba23fada148a5a58a8b55ca7bcac8105941d034f977e82a0c0148"
+    },
+    "PasteSmallerImage": {
+      "key": "c759c9fbd0ad40685a3851c80a777e0efe799bdf1a5fd57a5700fa79ced52f39"
+    },
+    "PasteTrimmed": {
+      "key": "b929ac2e782971c7889ea1b9d0f5d570425b855e630aa6bfa774831cf2739319"
+    },
+    "PasteWithoutLocation": {
+      "key": "449428e6b1b9abb4a0a0a6bdfb932fb130f75ec430d251e17cecd6bffda8abab"
     },
     "Picker": {
-      "shots": "f0aabbdff554e176",
-      "look": "2b53d03af0db0a25c3dc031fe34e4b6dead6c255cb5fcc9d9af44a70c3607d76"
+      "key": "25e875950e27c28f2b61ae2afa72666d9ea232d54fbe7f315996b69a715e41e9",
+      "tests": [
+        "the parts of the picker",
+        "one item is counted as such",
+        "a long history scrolls"
+      ]
     },
     "PickerFooter": {
-      "shots": "c4152e526476394b",
-      "look": "73dd0630810efcfd67846943242a0406945ae89f33bff051dd26aed3a26162b0"
+      "key": "a2c5b61deba1a1f4e81913daafd1542642bc631153dd3259dba5cf7fbae2994f",
+      "tests": [
+        "while Ctrl is held",
+        "while it is kept open",
+        "while searching",
+        "the Mac look"
+      ]
+    },
+    "PickFromHistory": {
+      "key": "d0cd9f34c68972ec3e787137401bab0d450313a965b367a291b16ed3329bf661",
+      "tests": [
+        "pressing V again picks the next older item",
+        "the arrow keys move the choice",
+        "a number jumps to that item",
+        "Enter pastes right away",
+        "the pasted item moves to the top",
+        "Escape cancels without pasting"
+      ]
+    },
+    "PinItems": {
+      "key": "1ad3266415dca3fd5c8c7aedcbfba54e54c58944da71b6c90de264eaee24fa87",
+      "tests": [
+        "pinning keeps an item at the top",
+        "a pinned item offers Unpin, and unpinning lets it move down again",
+        "pinned items come back after a restart, the rest does not",
+        "a deleted pinned item does not come back"
+      ]
+    },
+    "PlacementRules": {
+      "key": "67d6bce22205733e7e2b3a984b550053961b7b4ae36a02d3e09f62ff285fdda2"
+    },
+    "PlatformRequirements": {
+      "key": "83a37bb261c51d944e26c07bf96291b24b69de9d2608e548aa456838bb2bec38"
+    },
+    "Preferences": {
+      "key": "e9af98e8ea3bf73814ba0c7166da48c9ce89186da7db5b2fbe34260226ef91d4"
     },
     "PreviewCard": {
-      "shots": "b5d9d5592b12af5d",
-      "look": "a97f6241f64578d8160177d1cbebd14b37d409c4c3ffa60e353cb416c6bf7921"
+      "key": "bf803464998f48ec0004af6e93712045f03752753d742c645df11c2070f3fab6",
+      "tests": [
+        "code",
+        "text of several lines",
+        "a colour",
+        "an image",
+        "files",
+        "one file, on Linux",
+        "the path of an image, on Linux",
+        "a search that finds nothing"
+      ]
+    },
+    "PreviewRules": {
+      "key": "ba5c7aada5e8a96e5aa63a86f9f1fba9a5ccdfc7557b5056a7080ff3be6ab585"
+    },
+    "ProblemReport": {
+      "key": "ab33959a7f53f13cbf1d7d9b20bc5dd7d9d00ac5da8f3d369436f4f55311e4ac"
+    },
+    "ReformatJson": {
+      "key": "d12ad8ef133a414ba113b6ccbc3aa70ee4734ec5bc360fdf06ead9de509da0fb"
     },
     "Refraction": {
-      "shots": "dbc0b6b43f6c84f9",
-      "look": "4018613b8682b55b0478263d5c2263c82c22769cb63bf551da0e5456f6852504"
+      "key": "8226fc2c586c963fe323d6a1526df2baa55101ca5582363dd3d589537e63b759",
+      "tests": [
+        "the Mac picker",
+        "kept open",
+        "without the system's material"
+      ]
+    },
+    "RelativeTime": {
+      "key": "dd816f8e660812a7a4b972e9652ac28ca66232e22364ce9eec7dec3bd10fc185"
+    },
+    "RememberHistory": {
+      "key": "dcbe0b69939cb3f11f118be47158cb5eb753ed8b8a8ddb44905658d6a8407812",
+      "tests": [
+        "with the setting on, the whole history comes back in its order",
+        "with the setting off, only pinned items come back",
+        "turning the setting off deletes the saved history"
+      ]
+    },
+    "RowContent": {
+      "key": "7797754a8ab6bea6f12fe683b109ee1efbf3d40ab6d2a71371346e4606f31bba"
+    },
+    "SavedItems": {
+      "key": "9de01caea82db0db5a74681432a84b99d7928ce28ab843df83fc68852790935e"
     },
     "SearchBar": {
-      "shots": "a9735bfd1c003f47",
-      "look": "42343e6cfb104468462dd004f7ec1e74c1cca485e81b593f27286294848733d7"
+      "key": "7d668c621c3e6d47fac4d5519db368b0120375282b3a2287615f42c9386df48c",
+      "tests": [
+        "the search begins",
+        "the results",
+        "nothing matches"
+      ]
+    },
+    "SearchFocus": {
+      "key": "3dabbbfca6cd5acacc197c6055ba4b298374df2e85b145c2c442e1282c35fa8b"
+    },
+    "SearchHistory": {
+      "key": "85ec581c70d30759f1c511cbf28f6c1e1e7e43789e993a6f3d16f9cba6ad2618",
+      "tests": [
+        "S starts a search, even before the history appears",
+        "typing narrows the history, and Enter pastes into the app the user came from",
+        "the arrows move through the results, wrapping around",
+        "Right at the end of the query opens the actions",
+        "Right inside the query moves the caret instead",
+        "Escape gives the focus back without pasting",
+        "clicking another window cancels the search",
+        "Ctrl+V in the search box pastes nothing on Linux"
+      ]
+    },
+    "SearchRules": {
+      "key": "90a1bae9ed533e504be3c0809af5ef3536fa667ebf436dd98e11eddad39607d3"
+    },
+    "SearchWeb": {
+      "key": "0faa2bf47d3e39a314b96ec4ad86596f06757ddc84820ba0a1eb36597ef1f8ca"
+    },
+    "SelfInstall": {
+      "key": "73735de406879bb23b7e97826d25d2e210e21aace060cb4da1172f69b2ab6fc7"
     },
     "SettingsWindow": {
-      "shots": "d9d6acfe1ad7379e",
-      "look": "7e73023d272096a50b3722622aea245681b6afb59348434b5d586d99c628f26a"
+      "key": "1b2f5e29f5a9995fc6d7d6c6082a24d66943ee5ac0de17e1dc33996694a64518",
+      "tests": [
+        "the settings window shows every setting with its current value",
+        "a copy from an app store leaves out updating"
+      ]
+    },
+    "Shapeshifter": {
+      "key": "f2499350a8192b71f91bbf49b334a0acda59d8ccf7a398d4d160f25d4857459c"
+    },
+    "ShortcutChoice": {
+      "key": "5a9d4d1821001a46ace4eb83e05d74109b2a90846e8d188accd0f7bd991c990c"
+    },
+    "ShowInFileManager": {
+      "key": "6e1971fadd28c9fa8fc09047acd222a53be62f379bb8c304a43db0f476798adf"
+    },
+    "SingleInstance": {
+      "key": "a954a81424e0983c0450ee0ef98491eb9f4bb53e9a474b86b082c96d4f1e0323"
+    },
+    "StartAtLogin": {
+      "key": "22bb380da91b7ff13255422e2f3f031130fb4bd211bda802a6383e8150ffee0a"
+    },
+    "TempFolder": {
+      "key": "a7eb4e38f85453d6b41095a1cb2effd2a7fc3e30bee878406be2c60f3387cb0e"
+    },
+    "TextActions": {
+      "key": "5554abb710e5fa9db32f60e6365b4eb888760e77997225e746732b41077b34fe",
+      "tests": [
+        "formatted text also offers Paste as plain text and Paste as Markdown",
+        "text with spaces or blank lines around it also offers Paste trimmed",
+        "Base64 of a readable text also offers Paste decoded Base64",
+        "a text with %-codes also offers Paste URL-decoded",
+        "JSON on one line also offers Paste formatted JSON, and JSON over several lines Paste minified JSON",
+        "a colour also offers it in the other notations",
+        "a Unix time also offers Paste as date and time, and a date and time Paste as Unix time",
+        "a calculation also offers Paste result",
+        "an e-mail address also offers Write email",
+        "the path of an existing file also offers Copy file at this path and Show in file manager",
+        "text with links also offers the link actions"
+      ]
+    },
+    "TrayMenu": {
+      "key": "6fcc3fc14062fb9fbd1c5697de659897f47000ff3d887cc3bc1a01d80319cf4f",
+      "tests": [
+        "clicking the tray icon opens the settings",
+        "Settings… opens the settings, and only once",
+        "About Shapeshifter opens the settings",
+        "Report a problem… opens a new GitHub issue with the version filled in",
+        "Open log folder opens the folder of the logs",
+        "Clear history forgets what was copied before"
+      ]
+    },
+    "TrayUpdateCheck": {
+      "key": "e8e9c8174269b6353a9c2d05f862110a09278627951243f453998fbedeb04e33",
+      "tests": [
+        "Check for updates… opens the releases page when this copy cannot update itself",
+        "a copy from an app store offers no update check"
+      ]
+    },
+    "UploadFile": {
+      "key": "4e6794056e480ed35f3b7c79e9158a68149c9bedf98fd9d0e3e4b1b18bb4bd92"
+    },
+    "UploadImage": {
+      "key": "37c5df0f6fd625cb0e556ac1ccb8c85a2a08430c1651813f2f757d89b1d0d5db"
+    },
+    "UploadText": {
+      "key": "e8c7a0b7df8e2ef6aa74100a62b9ab83e166814450d7ef6344b93d3b571ca02b"
+    },
+    "UrlDecode": {
+      "key": "a15fa4a79a7a5656bf1074dc5bcc944c49dba6bb54e1544db669251eeda883dc"
+    },
+    "WhatSearchFinds": {
+      "key": "59db5fd8aea86fc53d14f197514654e45b250d6706378efcc46993e43d076952",
+      "tests": [
+        "every word must occur, in any order, ignoring case and accents",
+        "a search that finds nothing says so",
+        "the whole text is searched, not only its first line",
+        "copied HTML is searched by its words, not its markup",
+        "a copied file is found by its path and by the word file",
+        "a copied picture is found by the word image",
+        "an item is found by the window it was copied from"
+      ]
+    },
+    "WriteEmail": {
+      "key": "139a7d83487d894fb8501161639441d64fd94e6a1a0cf52e19115ef4ed02b689"
     }
   }
 }

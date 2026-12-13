@@ -3,15 +3,375 @@
   "shots": [
     {
       "test": "the Mac picker",
-      "file": "01-the-mac-picker.png"
+      "dir": "01-the-mac-picker",
+      "file": "01-the-mac-picker/final.png",
+      "doc": "01-the-mac-picker/README.md",
+      "ok": true,
+      "why": "With Ctrl+V held (shown as ⌘), the Mac-look picker appeared. Its header shows \"Clipboard\", \"5 items\" in a rounded pill, and \"Release ⌘ to paste\" at the right end. The chosen row \"Fifth item\" is a capsule filled with the blue accent, with white text and a chevron (›) at its end.",
+      "data": [
+        "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+        "typed “macos” into “Look: linux, windows or macos (empty: l…”",
+        "typed “cmd” into “Paste shortcut shown as: ctrl or cmd (e…”",
+        "chose “Copy text” in “Tool to run”",
+        "typed “First item” into “Text”",
+        "typed “Second item” into “Text”",
+        "typed “Third item” into “Text”",
+        "typed “Fourth item” into “Text”",
+        "typed “Fifth item” into “Text”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "Shapeshifter restarted with the macos look and the paste shortcut shown as cmd",
+        "five texts copied in order: \"First item\", \"Second item\", \"Third item\", \"Fourth item\", \"Fifth item\""
+      ],
+      "steps": [
+        {
+          "action": "choose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+          "file": "01-the-mac-picker/step-01.png"
+        },
+        {
+          "action": "type “macos” into “Look: linux, windows or macos (empty: l…”",
+          "file": "01-the-mac-picker/step-02.png"
+        },
+        {
+          "action": "type “cmd” into “Paste shortcut shown as: ctrl or cmd (e…”",
+          "file": "01-the-mac-picker/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-mac-picker/step-04.png"
+        },
+        {
+          "action": "choose “Copy text” in “Tool to run”",
+          "file": "01-the-mac-picker/step-05.png"
+        },
+        {
+          "action": "type “First item” into “Text”",
+          "file": "01-the-mac-picker/step-06.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-mac-picker/step-07.png"
+        },
+        {
+          "action": "type “Second item” into “Text”",
+          "file": "01-the-mac-picker/step-08.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-mac-picker/step-09.png"
+        },
+        {
+          "action": "type “Third item” into “Text”",
+          "file": "01-the-mac-picker/step-10.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-mac-picker/step-11.png"
+        },
+        {
+          "action": "type “Fourth item” into “Text”",
+          "file": "01-the-mac-picker/step-12.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-mac-picker/step-13.png"
+        },
+        {
+          "action": "type “Fifth item” into “Text”",
+          "file": "01-the-mac-picker/step-14.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-mac-picker/step-15.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "01-the-mac-picker/step-16.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "01-the-mac-picker/step-17.png"
+        },
+        {
+          "action": "0.6 s after click “Hold down”",
+          "file": "01-the-mac-picker/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "01-the-mac-picker/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "01-the-mac-picker/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "01-the-mac-picker/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after click “Hold down”",
+          "file": "01-the-mac-picker/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click “Hold down”",
+          "file": "01-the-mac-picker/step-23.png",
+          "watched": true
+        }
+      ]
     },
     {
       "test": "kept open",
-      "file": "02-kept-open.png"
+      "dir": "02-kept-open",
+      "file": "02-kept-open/final.png",
+      "doc": "02-kept-open/README.md",
+      "ok": true,
+      "why": "With Ctrl+V held and the picker open, tapping Space keeps the picker open. Its header now reads \"Clipboard\", \"5 items\" and the hint \"Press Enter to paste\", as the scenario says. Caveat: watched screen 1 shows that hint while the tool still said \"Holding ctrl+v\", so it may have been there before the tap.",
+      "data": [
+        "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+        "typed “macos” into “Look: linux, windows or macos (empty: l…”",
+        "typed “cmd” into “Paste shortcut shown as: ctrl or cmd (e…”",
+        "chose “Copy text” in “Tool to run”",
+        "typed “First item” into “Text”",
+        "typed “Second item” into “Text”",
+        "typed “Third item” into “Text”",
+        "typed “Fourth item” into “Text”",
+        "typed “Fifth item” into “Text”",
+        "typed “cmd+v” into “Keys to hold, such as ctrl+v”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “space” into “Keys to hold, such as ctrl+v”",
+        "five copied texts: \"First item\" through \"Fifth item\", from the Shapeshifter E2E Target window",
+        "Shapeshifter restarted with the macos look and the paste shortcut shown as cmd"
+      ],
+      "steps": [
+        {
+          "action": "choose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+          "file": "02-kept-open/step-01.png"
+        },
+        {
+          "action": "type “macos” into “Look: linux, windows or macos (empty: l…”",
+          "file": "02-kept-open/step-02.png"
+        },
+        {
+          "action": "type “cmd” into “Paste shortcut shown as: ctrl or cmd (e…”",
+          "file": "02-kept-open/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-kept-open/step-04.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "02-kept-open/step-05.png"
+        },
+        {
+          "action": "choose “Copy text” in “Tool to run”",
+          "file": "02-kept-open/step-06.png"
+        },
+        {
+          "action": "type “First item” into “Text”",
+          "file": "02-kept-open/step-07.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-kept-open/step-08.png"
+        },
+        {
+          "action": "type “Second item” into “Text”",
+          "file": "02-kept-open/step-09.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-kept-open/step-10.png"
+        },
+        {
+          "action": "type “Third item” into “Text”",
+          "file": "02-kept-open/step-11.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-kept-open/step-12.png"
+        },
+        {
+          "action": "type “Fourth item” into “Text”",
+          "file": "02-kept-open/step-13.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-kept-open/step-14.png"
+        },
+        {
+          "action": "type “Fifth item” into “Text”",
+          "file": "02-kept-open/step-15.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-kept-open/step-16.png"
+        },
+        {
+          "action": "type “cmd+v” into “Keys to hold, such as ctrl+v”",
+          "file": "02-kept-open/step-17.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "02-kept-open/step-18.png"
+        },
+        {
+          "action": "0.6 s after click “Hold down”",
+          "file": "02-kept-open/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "02-kept-open/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "02-kept-open/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Hold down”",
+          "file": "02-kept-open/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "click “Let go”",
+          "file": "02-kept-open/step-23.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "02-kept-open/step-24.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "02-kept-open/step-25.png"
+        },
+        {
+          "action": "0.8 s after click “Hold down”",
+          "file": "02-kept-open/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "02-kept-open/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "2.3 s after click “Hold down”",
+          "file": "02-kept-open/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "type “space” into “Keys to hold, such as ctrl+v”",
+          "file": "02-kept-open/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-kept-open/step-30.png"
+        },
+        {
+          "action": "0.6 s after click “Tap”",
+          "file": "02-kept-open/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Tap”",
+          "file": "02-kept-open/step-32.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Tap”",
+          "file": "02-kept-open/step-33.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Tap”",
+          "file": "02-kept-open/step-34.png",
+          "watched": true
+        }
+      ]
     },
     {
       "test": "without the system's material",
-      "file": "03-without-the-system-s-material.png"
+      "dir": "03-without-the-system-s-material",
+      "file": "03-without-the-system-s-material/final.png",
+      "doc": "03-without-the-system-s-material/README.md",
+      "ok": true,
+      "why": "With the Mac look on the xfce desktop (no compositor), holding the paste keys opened the picker. Its sheet is square-cornered, with no rounded frosted glass and no shadow. It is opaque light grey (about #F5F5F8) and fills its window edge to edge, with no transparent margin.",
+      "data": [
+        "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+        "typed “macos” into “Look: linux, windows or macos (empty: l…”",
+        "typed “cmd” into “Paste shortcut shown as: ctrl or cmd (e…”",
+        "chose “Copy text” in “Tool to run”",
+        "typed “First item” into “Text”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "Shapeshifter restarted with the macos look and the paste shortcut shown as cmd",
+        "one text item copied: \"First item\""
+      ],
+      "steps": [
+        {
+          "action": "choose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+          "file": "03-without-the-system-s-material/step-01.png"
+        },
+        {
+          "action": "type “macos” into “Look: linux, windows or macos (empty: l…”",
+          "file": "03-without-the-system-s-material/step-02.png"
+        },
+        {
+          "action": "type “cmd” into “Paste shortcut shown as: ctrl or cmd (e…”",
+          "file": "03-without-the-system-s-material/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-without-the-system-s-material/step-04.png"
+        },
+        {
+          "action": "choose “Copy text” in “Tool to run”",
+          "file": "03-without-the-system-s-material/step-05.png"
+        },
+        {
+          "action": "type “First item” into “Text”",
+          "file": "03-without-the-system-s-material/step-06.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-without-the-system-s-material/step-07.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "03-without-the-system-s-material/step-08.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "03-without-the-system-s-material/step-09.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "03-without-the-system-s-material/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "03-without-the-system-s-material/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "03-without-the-system-s-material/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Hold down”",
+          "file": "03-without-the-system-s-material/step-13.png",
+          "watched": true
+        }
+      ]
     }
   ]
 }

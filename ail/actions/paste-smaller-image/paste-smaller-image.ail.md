@@ -4,7 +4,7 @@
 longest side is at most 1920 pixels.
 
 ```ail
-node PasteSmallerImage : fn   level: system
+node PasteSmallerImage : fn   level: 3-system
   why   Screenshots of large screens and photos are often too big for a chat,
         a ticket or a form that limits the size, and slow to send; scaling
         one down meant an image editor.   <- Actions

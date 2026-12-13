@@ -260,6 +260,29 @@ public sealed class ShapeshifterEngine : IAsyncDisposable
         }
     }
 
+    /// <summary>
+    /// The user clicked an item (<see cref="PickerPane.Items"/>) or an action (<see cref="PickerPane.Actions"/>) in the
+    /// picker: it becomes the chosen one, exactly as if the keys had moved there, so letting go of the modifier (or Enter)
+    /// performs what is highlighted. Called on the UI thread.
+    /// </summary>
+    public void OnPickerChosen(PickerPane pane, int index)
+    {
+        lock (gestureGate)
+        {
+            GestureResult result;
+            if (search is not null)
+            {
+                result = pane == PickerPane.Items ? search.ChooseItem(index) : search.ChooseAction(index);
+            }
+            else
+            {
+                result = pane == PickerPane.Items ? gesture.ChooseItem(index) : gesture.ChooseAction(index);
+            }
+
+            Enqueue(result);
+        }
+    }
+
     /// <summary>Handles what the user does in the picker while searching. Called on the UI thread.</summary>
     /// <returns>Whether the input was used, so the search box must not handle it as well.</returns>
     internal bool OnSearchInput(PickerSearchInput input)

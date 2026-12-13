@@ -5,7 +5,7 @@ the other two notations: "Paste as hex colour", "Paste as RGB colour" and
 "Paste as HSL colour", each offered only when the colour is in another one.
 
 ```ail
-node ConvertColor : fn   level: system
+node ConvertColor : fn   level: 3-system
   why   Design tools, style sheets, code and documents each want colours in
         their own notation, and converting one by hand or on a website takes
         longer than copying it did (#299 showed copied colours already).   <- Actions

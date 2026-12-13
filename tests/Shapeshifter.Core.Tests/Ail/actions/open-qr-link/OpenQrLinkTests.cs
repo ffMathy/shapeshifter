@@ -1,54 +1,48 @@
-// ail-derived-from: OpenQrLink@2582f0553e0510e2
+// ail-derived-from: OpenQrLink@3144c94dd651107e
+using System.Globalization;
 using System.Runtime.InteropServices;
-using Shapeshifter.Core.Actions;
-using Shapeshifter.Core.Ail;
 using Shapeshifter.Core.Clipboard;
 using Shapeshifter.Core.Tests.Actions;
 using SkiaSharp;
-using Xunit;
 using ZXing;
 using ZXing.Common;
 
 namespace Shapeshifter.Core.Ail.Tests;
 
-/// <summary>Derived checks for the OpenQrLink node.</summary>
+/// <summary>Derived checks for the OpenQrLink node: the examples of its spec.</summary>
 public sealed class OpenQrLinkTests
 {
-    private static readonly byte[] NotAnImage = [1, 2, 3];
-
-    private static byte[] EncodePng(SKBitmap bitmap)
-    {
-        using var image = SKImage.FromBitmap(bitmap);
-        using var data = image.Encode(SKEncodedImageFormat.Png, 100);
-        return data.ToArray();
-    }
-
-    private static byte[] QrImagePng(string contents)
+    /// <summary>
+    /// A PNG of a white 1200 × 800 SkiaSharp bitmap with a 300 × 300 QR code (margin 2) of
+    /// <paramref name="content"/> drawn at (450, 250), as the spec describes.
+    /// </summary>
+    private static byte[] QrImage(string content)
     {
         var writer = new BarcodeWriterPixelData
         {
             Format = BarcodeFormat.QR_CODE,
             Options = new EncodingOptions { Width = 300, Height = 300, Margin = 2 },
         };
-        var pixelData = writer.Write(contents);
+        var pixelData = writer.Write(content);
 
-        using var qr = new SKBitmap(pixelData.Width, pixelData.Height, SKColorType.Bgra8888, SKAlphaType.Premul);
+        using var qr = new SKBitmap(new SKImageInfo(pixelData.Width, pixelData.Height, SKColorType.Bgra8888, SKAlphaType.Premul));
         Marshal.Copy(pixelData.Pixels, 0, qr.GetPixels(), pixelData.Pixels.Length);
 
-        using var canvasBitmap = new SKBitmap(1200, 800, SKColorType.Bgra8888, SKAlphaType.Premul);
-        using (var canvas = new SKCanvas(canvasBitmap))
+        using var bitmap = new SKBitmap(1200, 800);
+        using (var canvas = new SKCanvas(bitmap))
         {
             canvas.Clear(SKColors.White);
             canvas.DrawBitmap(qr, 450, 250);
             canvas.Flush();
         }
 
-        return EncodePng(canvasBitmap);
+        return EncodePng(bitmap);
     }
 
-    private static byte[] WhitePng(int width, int height)
+    /// <summary>A PNG of a white bitmap of the given size.</summary>
+    private static byte[] WhiteImage(int width, int height)
     {
-        using var bitmap = new SKBitmap(width, height, SKColorType.Bgra8888, SKAlphaType.Premul);
+        using var bitmap = new SKBitmap(width, height);
         using (var canvas = new SKCanvas(bitmap))
         {
             canvas.Clear(SKColors.White);
@@ -58,64 +52,69 @@ public sealed class OpenQrLinkTests
         return EncodePng(bitmap);
     }
 
-    [Fact(DisplayName = "example 1: FindLink(a PNG of such an image with the QR code of \"https://example.com/hello?x=1\") => https://example.com/hello?x=1")]
-    public void Example1()
+    private static byte[] EncodePng(SKBitmap bitmap)
     {
-        var link = OpenQrLinkAction.FindLink(QrImagePng("https://example.com/hello?x=1"));
+        using var image = SKImage.FromBitmap(bitmap);
+        using var data = image.Encode(SKEncodedImageFormat.Png, 100);
+        return data.ToArray();
+    }
+
+    [Fact(DisplayName = "example 1: FindLink(a PNG of such an image with the QR code of \"https://example.com/hello?x=1\") => https://example.com/hello?x=1")]
+    public void Example01()
+    {
+        var link = OpenQrLinkAction.FindLink(QrImage("https://example.com/hello?x=1"));
 
         Assert.NotNull(link);
-        Assert.Equal(new Uri("https://example.com/hello?x=1"), link);
         Assert.Equal("https://example.com/hello?x=1", link.AbsoluteUri);
     }
 
     [Fact(DisplayName = "example 2: FindLink(such an image with the QR code of \"http://example.org\") => http://example.org/")]
-    public void Example2()
+    public void Example02()
     {
-        var link = OpenQrLinkAction.FindLink(QrImagePng("http://example.org"));
+        var link = OpenQrLinkAction.FindLink(QrImage("http://example.org"));
 
         Assert.NotNull(link);
-        Assert.Equal(new Uri("http://example.org/"), link);
         Assert.Equal("http://example.org/", link.AbsoluteUri);
     }
 
     [Fact(DisplayName = "example 3: FindLink(such an image with the QR code of \"WIFI:S:home;T:WPA;P:secret;;\") => nothing; not a link")]
-    public void Example3()
+    public void Example03()
     {
-        Assert.Null(OpenQrLinkAction.FindLink(QrImagePng("WIFI:S:home;T:WPA;P:secret;;")));
+        Assert.Null(OpenQrLinkAction.FindLink(QrImage("WIFI:S:home;T:WPA;P:secret;;")));
     }
 
     [Fact(DisplayName = "example 4: FindLink(such an image with the QR code of \"see https://example.com\") => nothing; not only a link")]
-    public void Example4()
+    public void Example04()
     {
-        Assert.Null(OpenQrLinkAction.FindLink(QrImagePng("see https://example.com")));
+        Assert.Null(OpenQrLinkAction.FindLink(QrImage("see https://example.com")));
     }
 
     [Fact(DisplayName = "example 5: FindLink(such an image with the QR code of \"ftp://example.com/a\") => nothing; not http or https")]
-    public void Example5()
+    public void Example05()
     {
-        Assert.Null(OpenQrLinkAction.FindLink(QrImagePng("ftp://example.com/a")));
+        Assert.Null(OpenQrLinkAction.FindLink(QrImage("ftp://example.com/a")));
     }
 
     [Fact(DisplayName = "example 6: FindLink(a white PNG of 1200 × 800) => nothing; no QR code")]
-    public void Example6()
+    public void Example06()
     {
-        Assert.Null(OpenQrLinkAction.FindLink(WhitePng(1200, 800)));
+        Assert.Null(OpenQrLinkAction.FindLink(WhiteImage(1200, 800)));
     }
 
     [Fact(DisplayName = "example 7: FindLink(a PNG of 5000 × 10) => nothing; longer than MaxSide")]
-    public void Example7()
+    public void Example07()
     {
-        Assert.Null(OpenQrLinkAction.FindLink(WhitePng(5000, 10)));
+        Assert.Null(OpenQrLinkAction.FindLink(WhiteImage(5000, 10)));
     }
 
     [Fact(DisplayName = "example 8: FindLink([1, 2, 3]) => nothing")]
-    public void Example8()
+    public void Example08()
     {
-        Assert.Null(OpenQrLinkAction.FindLink(NotAnImage));
+        Assert.Null(OpenQrLinkAction.FindLink([1, 2, 3]));
     }
 
     [Fact(DisplayName = "example 9: Shorten(\"https://example.com/a\") => \"https://example.com/a\"")]
-    public void Example9()
+    public void Example09()
     {
         Assert.Equal("https://example.com/a", OpenQrLinkAction.Shorten(new Uri("https://example.com/a")));
     }
@@ -125,20 +124,31 @@ public sealed class OpenQrLinkTests
     {
         var written = "https://example.com/" + new string('a', 60);
 
-        var shortened = OpenQrLinkAction.Shorten(new Uri(written));
-
-        Assert.Equal(written[..59] + "…", shortened);
+        Assert.Equal(written[..59] + "…", OpenQrLinkAction.Shorten(new Uri(written)));
     }
 
     [Fact(DisplayName = "example 11: CanExecute(an Image item of such an image with the QR code of \"https://example.com/hello?x=1\") => true;  GetDescription => \"Opens https://example.com/hello?x=1\"")]
     public void Example11()
     {
-        using var harness = new ActionTestHarness();
-        var item = harness.AddToHistory(new ClipboardSnapshot { Image = QrImagePng("https://example.com/hello?x=1") });
-        var action = new OpenQrLinkAction();
+        var previousUi = CultureInfo.CurrentUICulture;
+        var previous = CultureInfo.CurrentCulture;
+        try
+        {
+            CultureInfo.CurrentUICulture = CultureInfo.GetCultureInfo("en-US");
+            CultureInfo.CurrentCulture = CultureInfo.GetCultureInfo("en-US");
 
-        Assert.True(action.CanExecute(item));
-        Assert.Equal("Opens https://example.com/hello?x=1", action.GetDescription(item));
+            using var harness = new ActionTestHarness();
+            var item = harness.AddToHistory(new ClipboardSnapshot { Image = QrImage("https://example.com/hello?x=1") });
+            var action = new OpenQrLinkAction();
+
+            Assert.True(action.CanExecute(item));
+            Assert.Equal("Opens https://example.com/hello?x=1", action.GetDescription(item));
+        }
+        finally
+        {
+            CultureInfo.CurrentUICulture = previousUi;
+            CultureInfo.CurrentCulture = previous;
+        }
     }
 
     [Fact(DisplayName = "example 12: CanExecute(text \"https://example.com\") => false")]
@@ -155,17 +165,17 @@ public sealed class OpenQrLinkTests
     public async Task Example13()
     {
         using var harness = new ActionTestHarness();
-        var item = harness.AddToHistory(new ClipboardSnapshot { Image = QrImagePng("https://example.com/hello?x=1") });
+        var item = harness.AddToHistory(new ClipboardSnapshot { Image = QrImage("https://example.com/hello?x=1") });
         var action = new OpenQrLinkAction();
+        var historyBefore = harness.History.Items.ToArray();
         var writesBefore = harness.Backend.Writes.Count;
 
         await action.ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
 
-        Assert.Single(harness.Launcher.OpenedUrls);
-        Assert.Equal(new Uri("https://example.com/hello?x=1"), harness.Launcher.OpenedUrls[0]);
+        var opened = Assert.Single(harness.Launcher.OpenedUrls);
+        Assert.Equal("https://example.com/hello?x=1", opened.AbsoluteUri);
         Assert.Equal(0, harness.Paste.Calls);
         Assert.Equal(writesBefore, harness.Backend.Writes.Count);
-        Assert.Single(harness.History.Items);
-        Assert.Equal(item.Id, harness.History.Items[0].Id);
+        Assert.Equal(historyBefore, harness.History.Items.ToArray());
     }
 }

@@ -1,5 +1,4 @@
-// ail-derived-from: PasteFileAsImage@29f3ca3a08e878e7
-using Shapeshifter.Core.Ail;
+// ail-derived-from: PasteFileAsImage@e970c44529de29b3
 using Shapeshifter.Core.Clipboard;
 using Shapeshifter.Core.Tests.Actions;
 using Xunit;
@@ -9,23 +8,38 @@ namespace Shapeshifter.Core.Ail.Tests;
 /// <summary>Derived checks for the PasteFileAsImage node's examples.</summary>
 public sealed class PasteFileAsImageTests : IDisposable
 {
-    private static readonly byte[] PngSignature = [0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A];
+    private static readonly byte[] PngBytes =
+    [
+        0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A,
+        0x00, 0x00, 0x00, 0x0D, 0x49, 0x48, 0x44, 0x52,
+        0x00, 0x00, 0x00, 0x01, 0x00, 0x00, 0x00, 0x01,
+    ];
 
-    private readonly string _directory;
+    private static readonly byte[] OtherPngBytes =
+    [
+        0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A,
+        0x00, 0x00, 0x00, 0x0D, 0x49, 0x48, 0x44, 0x52,
+        0x00, 0x00, 0x00, 0x02, 0x00, 0x00, 0x00, 0x02,
+    ];
 
-    /// <summary>Creates a fresh temporary folder for this test.</summary>
-    public PasteFileAsImageTests()
-    {
-        _directory = Path.Combine(Path.GetTempPath(), "shapeshifter-paste-file-as-image-" + Guid.NewGuid().ToString("N"));
-        Directory.CreateDirectory(_directory);
-    }
+    private static readonly byte[] JpegBytes =
+    [
+        0xFF, 0xD8, 0xFF, 0xE0, 0x00, 0x10, 0x4A, 0x46,
+        0x49, 0x46, 0x00, 0x01, 0x01, 0x00, 0x00, 0x01,
+    ];
 
-    /// <summary>Removes this test's temporary folder.</summary>
+    private static readonly byte[] ShortPngStart = [0x89, 0x50, 0x4E, 0x47];
+
+    private static readonly byte[] PngHeader = [0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A];
+
+    private readonly DirectoryInfo _dir = Directory.CreateTempSubdirectory("paste-file-as-image-");
+
+    /// <summary>Removes the temporary folder this test used.</summary>
     public void Dispose()
     {
         try
         {
-            Directory.Delete(_directory, recursive: true);
+            _dir.Delete(recursive: true);
         }
         catch (IOException)
         {
@@ -37,48 +51,37 @@ public sealed class PasteFileAsImageTests : IDisposable
         GC.SuppressFinalize(this);
     }
 
-    private static byte[] PngBytes() =>
-        [.. PngSignature, 0x00, 0x00, 0x00, 0x0D, 0x49, 0x48, 0x44, 0x52, 0x00, 0x00, 0x00, 0x01, 0x00, 0x00, 0x00, 0x01];
-
-    private static byte[] JpegBytes() =>
-        [0xFF, 0xD8, 0xFF, 0xE0, 0x00, 0x10, 0x4A, 0x46, 0x49, 0x46, 0x00, 0x01];
-
     private string WriteFile(string name, byte[] bytes)
     {
-        var path = Path.Combine(_directory, name);
+        var path = Path.Combine(_dir.FullName, name);
         File.WriteAllBytes(path, bytes);
         return path;
     }
 
-    /// <summary>A file holding a PNG's bytes gives those bytes.</summary>
     [Fact(DisplayName = "example 1: ReadImage(a file holding a PNG's bytes) => those bytes")]
-    public void Example1()
+    public void Example01ReadImagePngFileGivesItsBytes()
     {
-        var bytes = PngBytes();
-        var path = WriteFile("picture.png", bytes);
+        var path = WriteFile("picture.png", PngBytes);
 
         var result = PasteFileAsImageAction.ReadImage(path);
 
         Assert.NotNull(result);
-        Assert.Equal(bytes, result);
+        Assert.Equal(PngBytes, result);
     }
 
-    /// <summary>A file named .txt holding a JPEG's bytes gives those bytes.</summary>
     [Fact(DisplayName = "example 2: ReadImage(a file named photo.txt holding a JPEG's bytes) => those bytes; the start counts, not the name")]
-    public void Example2()
+    public void Example02ReadImageJpegNamedTxtGivesItsBytes()
     {
-        var bytes = JpegBytes();
-        var path = WriteFile("photo.txt", bytes);
+        var path = WriteFile("photo.txt", JpegBytes);
 
         var result = PasteFileAsImageAction.ReadImage(path);
 
         Assert.NotNull(result);
-        Assert.Equal(bytes, result);
+        Assert.Equal(JpegBytes, result);
     }
 
-    /// <summary>A file named .png holding text gives nothing.</summary>
     [Fact(DisplayName = "example 3: ReadImage(a file named image.png holding \"hello\") => nothing")]
-    public void Example3()
+    public void Example03ReadImagePngNamedTextGivesNothing()
     {
         var path = WriteFile("image.png", "hello"u8.ToArray());
 
@@ -87,82 +90,79 @@ public sealed class PasteFileAsImageTests : IDisposable
         Assert.Null(result);
     }
 
-    /// <summary>A file holding only the first 4 bytes of a PNG's start gives nothing.</summary>
     [Fact(DisplayName = "example 4: ReadImage(a file holding the 4 bytes 89 50 4E 47) => nothing; too short for a PNG's start")]
-    public void Example4()
+    public void Example04ReadImageTooShortGivesNothing()
     {
-        var path = WriteFile("short.png", [0x89, 0x50, 0x4E, 0x47]);
+        var path = WriteFile("short.png", ShortPngStart);
 
         var result = PasteFileAsImageAction.ReadImage(path);
 
         Assert.Null(result);
     }
 
-    /// <summary>A folder's path gives nothing.</summary>
     [Fact(DisplayName = "example 5: ReadImage(a folder's path) => nothing")]
-    public void Example5()
+    public void Example05ReadImageFolderGivesNothing()
     {
-        var result = PasteFileAsImageAction.ReadImage(_directory);
+        var folder = Directory.CreateDirectory(Path.Combine(_dir.FullName, "folder.png"));
+
+        var result = PasteFileAsImageAction.ReadImage(folder.FullName);
 
         Assert.Null(result);
     }
 
-    /// <summary>A file larger than MaxBytes gives nothing.</summary>
     [Fact(DisplayName = "example 6: ReadImage(a file of 26214401 bytes starting as a PNG) => nothing; larger than MaxBytes")]
-    public void Example6()
+    public void Example06ReadImageTooLargeGivesNothing()
     {
-        var bytes = new byte[26214401];
-        PngSignature.CopyTo(bytes, 0);
-        var path = WriteFile("huge.png", bytes);
+        var path = Path.Combine(_dir.FullName, "huge.png");
+        using (var stream = File.Create(path))
+        {
+            stream.Write(PngHeader);
+            stream.SetLength(26214401);
+        }
 
         var result = PasteFileAsImageAction.ReadImage(path);
 
         Assert.Null(result);
     }
 
-    /// <summary>One PNG file can be pasted as an image.</summary>
     [Fact(DisplayName = "example 7: CanExecute(files [a PNG file]) => true")]
-    public void Example7()
+    public void Example07CanExecuteOnePngFileIsTrue()
     {
         using var harness = new ActionTestHarness();
-        var path = WriteFile("picture.png", PngBytes());
+        var path = WriteFile("picture.png", PngBytes);
         var item = harness.AddToHistory(new ClipboardSnapshot { Files = [path] });
         var action = new PasteFileAsImageAction();
 
         Assert.True(action.CanExecute(item));
     }
 
-    /// <summary>Two PNG files cannot be pasted as an image.</summary>
     [Fact(DisplayName = "example 8: CanExecute(files [a PNG file, another PNG file]) => false; only one file")]
-    public void Example8()
+    public void Example08CanExecuteTwoPngFilesIsFalse()
     {
         using var harness = new ActionTestHarness();
-        var first = WriteFile("first.png", PngBytes());
-        var second = WriteFile("second.png", PngBytes());
+        var first = WriteFile("first.png", PngBytes);
+        var second = WriteFile("second.png", OtherPngBytes);
         var item = harness.AddToHistory(new ClipboardSnapshot { Files = [first, second] });
         var action = new PasteFileAsImageAction();
 
         Assert.False(action.CanExecute(item));
     }
 
-    /// <summary>An item that already is an image is not offered.</summary>
     [Fact(DisplayName = "example 9: CanExecute(PNG image) => false; already an image")]
-    public void Example9()
+    public void Example09CanExecutePngImageIsFalse()
     {
         using var harness = new ActionTestHarness();
-        var item = harness.AddToHistory(new ClipboardSnapshot { Image = PngBytes() });
+        var item = harness.AddToHistory(new ClipboardSnapshot { Image = PngBytes });
         var action = new PasteFileAsImageAction();
 
         Assert.False(action.CanExecute(item));
     }
 
-    /// <summary>Running the action pastes the file's bytes as an image and leaves the history alone.</summary>
     [Fact(DisplayName = "example 10: ExecuteAsync(files [a PNG file]) => pastes { Image: the file's bytes }; the history is unchanged")]
-    public async Task Example10()
+    public async Task Example10ExecuteAsyncPastesTheFilesBytes()
     {
         using var harness = new ActionTestHarness();
-        var bytes = PngBytes();
-        var path = WriteFile("picture.png", bytes);
+        var path = WriteFile("picture.png", PngBytes);
         var item = harness.AddToHistory(new ClipboardSnapshot { Files = [path] });
         var historyCountBefore = harness.History.Items.Count;
         var action = new PasteFileAsImageAction();
@@ -170,9 +170,8 @@ public sealed class PasteFileAsImageTests : IDisposable
         await action.ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
 
         var write = Assert.Single(harness.Backend.Writes);
-        Assert.Equal(bytes, write.Image);
+        Assert.Equal(PngBytes, write.Image);
         Assert.Equal(1, harness.Paste.Calls);
         Assert.Equal(historyCountBefore, harness.History.Items.Count);
-        Assert.Equal(item.Id, harness.History.Items[0].Id);
     }
 }

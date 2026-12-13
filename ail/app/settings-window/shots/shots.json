@@ -3,11 +3,70 @@
   "shots": [
     {
       "test": "the settings window shows every setting with its current value",
-      "file": "01-the-settings-window-shows-every-setting-with-its-current-val.png"
+      "dir": "01-the-settings-window-shows-every-setting",
+      "file": "01-the-settings-window-shows-every-setting/final.png",
+      "doc": "01-the-settings-window-shows-every-setting/README.md",
+      "ok": true,
+      "why": "The settings window on Linux shows the delay 300 and items to remember 50. \"Remember history after restart\" is off, Copy notifications and Tips are on, and Start at login is off, as it is. The Automatic updates switch is on (pressed) and greyed: this copy cannot update itself (\"Updates are turned off (SHAPESHIFTER_NO_UPDATE)\"), and the spec's 'disabled' look allows this as long as it still shows its saved state. The History group has only the delay, items to remember and remember history rows, with no \"Shortcut\" row.",
+      "steps": [
+        {
+          "action": "click “Tray icon”",
+          "file": "01-the-settings-window-shows-every-setting/step-01.png"
+        }
+      ]
     },
     {
       "test": "a copy from an app store leaves out updating",
-      "file": "02-a-copy-from-an-app-store-leaves-out-updating.png"
+      "dir": "02-a-copy-from-an-app-store-leaves-out-upda",
+      "file": "02-a-copy-from-an-app-store-leaves-out-upda/final.png",
+      "doc": "02-a-copy-from-an-app-store-leaves-out-upda/README.md",
+      "ok": true,
+      "why": "In the Settings window of the copy restarted as a store copy (Windows look), the Behaviour card ends with \"Start at login\" and has no \"Automatic updates\" row. The buttons row shows only \"Clear history\" and \"Open log folder\", with no \"Check for updates\". The Start at login row is present with its title, description and switch, greyed as the platform allows; the other two buttons are shown normally.",
+      "data": [
+        "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+        "typed “windows” into “Look: linux, windows or macos (empty: l…”",
+        "typed “yes” into “Installed from an app store: yes or no …”",
+        "chose “Click Shapeshifter's tray icon” in “Tool to run”",
+        "Shapeshifter restarted in the Windows look as a copy installed from an app store (store=yes)"
+      ],
+      "steps": [
+        {
+          "action": "choose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+          "file": "02-a-copy-from-an-app-store-leaves-out-upda/step-01.png"
+        },
+        {
+          "action": "type “windows” into “Look: linux, windows or macos (empty: l…”",
+          "file": "02-a-copy-from-an-app-store-leaves-out-upda/step-02.png"
+        },
+        {
+          "action": "type “yes” into “Installed from an app store: yes or no …”",
+          "file": "02-a-copy-from-an-app-store-leaves-out-upda/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-a-copy-from-an-app-store-leaves-out-upda/step-04.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "02-a-copy-from-an-app-store-leaves-out-upda/step-05.png"
+        },
+        {
+          "action": "choose “Click Shapeshifter's tray icon” in “Tool to run”",
+          "file": "02-a-copy-from-an-app-store-leaves-out-upda/step-06.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-a-copy-from-an-app-store-leaves-out-upda/step-07.png"
+        },
+        {
+          "action": "scroll to “Open log folder”",
+          "file": "02-a-copy-from-an-app-store-leaves-out-upda/step-08.png"
+        },
+        {
+          "action": "click “Page down”",
+          "file": "02-a-copy-from-an-app-store-leaves-out-upda/step-09.png"
+        }
+      ]
     }
   ]
 }

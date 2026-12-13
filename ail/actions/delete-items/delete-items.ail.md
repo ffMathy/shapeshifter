@@ -3,7 +3,7 @@
 Delete, while the picker is up, takes the chosen item out of the history.
 
 ```ail
-node DeleteItems : flow   level: experience
+node DeleteItems : flow   level: 2-experience   @existing
   why   Things copied by mistake, or that should not stay around such as a
         password, clutter the history and are one wrong key away from being
         pasted; the user needs to get rid of them where they see them.   <- Actions

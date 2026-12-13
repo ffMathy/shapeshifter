@@ -4,7 +4,7 @@
 full path of each, one per line.
 
 ```ail
-node PastePaths : fn   level: system
+node PastePaths : fn   level: 3-system
   why   A file's location is needed as text all the time: in a terminal, a
         configuration file, a bug report or a chat. File managers copy the
         file itself, and getting its path means a detour through a properties

@@ -4,7 +4,7 @@ Space turns the gesture into a picker that stays up without holding a key,
 for looking through the history at leisure.
 
 ```ail
-node KeepHistoryOpen : flow   level: experience
+node KeepHistoryOpen : flow   level: 2-experience   @existing
   why   Holding Ctrl down while reading through a long history is tiring;
         people asked for a way to keep it open to review it.   <- PasteGesture
   what

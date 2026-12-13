@@ -4,7 +4,7 @@ Which items a query finds: every word of it must occur somewhere in the item,
 in its content or in where it was copied from.
 
 ```ail
-node WhatSearchFinds : flow   level: experience
+node WhatSearchFinds : flow   level: 2-experience   @existing
   why   People remember a word from what they copied, or where they copied it,
         rarely how it was spelled or what it looked like.   <- SearchHistory
   what

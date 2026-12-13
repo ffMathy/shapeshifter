@@ -1,7 +1,7 @@
 # Boxed Sheet, the Linux look
 
 ```ail
-node BoxedSheet : view   level: experience
+node BoxedSheet : view   level: 2-experience   @existing
   why   On Linux the picker should read as a GNOME libadwaita sheet, on every
         desktop (commit 3ab513b "Give Linux the Boxed Sheet look").   <- Looks
   what

@@ -22,7 +22,7 @@ languages/…                                          Languages: 21 translation
 ```
 
 ```ail
-node Picker : view   level: experience
+node Picker : view   level: 2-experience
   why   The user chooses by eye while their hands stay on the keys, so each item
         must be recognisable at a glance and the chosen one shown in full before
         it is pasted (#54, #296, #341, #444).   <- Shapeshifter

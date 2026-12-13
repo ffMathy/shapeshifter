@@ -14,6 +14,8 @@
     The layout shared by every look (Styles/<Look>.axaml styles it): the app's name, how to use it, then groups of
     rows. Each row is an icon, a title with a description, and its control on the right.
   -->
+  <!-- As tall as its content, but never taller than the screen's free area: past that it scrolls (SettingsWindow.axaml.cs). -->
+  <ScrollViewer HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto">
   <StackPanel Classes="page">
     <Grid Classes="hero" ColumnDefinitions="Auto,*">
       <Image Grid.Column="0" Classes="heroIcon" Source="{x:Static services:PlatformLook.ApplicationIcon}" />
@@ -151,4 +153,5 @@
       </Button>
     </WrapPanel>
   </StackPanel>
+  </ScrollViewer>
 </Window>

@@ -1,7 +1,7 @@
 # What the preview card shows
 
 ```ail
-node PreviewRules : fn   level: system
+node PreviewRules : fn   level: 3-system
   why   The card's content and caption must be decided from the item alone, the
         same in every look, and tested without a window.   <- PreviewCard
   what

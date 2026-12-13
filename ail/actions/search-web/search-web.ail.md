@@ -4,7 +4,7 @@
 browser.
 
 ```ail
-node SearchWeb : fn   level: system
+node SearchWeb : fn   level: 3-system
   why   A word, a name, an error message or a product number is often copied
         to look it up; opening the browser and pasting it into a search takes
         three steps.   <- Actions

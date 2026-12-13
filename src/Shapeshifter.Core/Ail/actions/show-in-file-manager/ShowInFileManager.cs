@@ -5,24 +5,19 @@ using Shapeshifter.Core.Localization;
 namespace Shapeshifter.Core.Ail;
 
 /// <summary>
-/// An action that opens the folder holding a copied file or folder in the system's file manager, with it selected.
+/// An action that opens the folder holding a copied file or files in the system's file manager,
+/// with the first file selected, without pasting anything.
 /// </summary>
 public sealed class ShowInFileManagerAction : IClipboardAction
 {
-    /// <summary>
-    /// The unique id of this action.
-    /// </summary>
+    /// <summary>The unique id of this action.</summary>
     public string Id => "show-in-file-manager";
 
-    /// <summary>
-    /// Where this action sorts among the actions.
-    /// </summary>
+    /// <summary>The position of this action in the actions list.</summary>
     public int Order => 232;
 
-    /// <summary>
-    /// Gets the title shown for this action.
-    /// </summary>
-    /// <param name="item">The item the action is for.</param>
+    /// <summary>Gets the title shown for this action.</summary>
+    /// <param name="item">The item the action would apply to.</param>
     /// <returns>The localized title.</returns>
     public string GetTitle(ClipboardItem item)
     {
@@ -30,10 +25,8 @@ public sealed class ShowInFileManagerAction : IClipboardAction
         return Strings.ActionShowInFileManager;
     }
 
-    /// <summary>
-    /// Gets the description shown for this action, worded for one file or for several.
-    /// </summary>
-    /// <param name="item">The item the action is for.</param>
+    /// <summary>Gets the description shown for this action, worded for one file or several.</summary>
+    /// <param name="item">The item the action would apply to.</param>
     /// <returns>The localized description.</returns>
     public string GetDescription(ClipboardItem item)
     {
@@ -44,14 +37,14 @@ public sealed class ShowInFileManagerAction : IClipboardAction
     }
 
     /// <summary>
-    /// Tells whether the item holds files whose first path is local and still exists.
+    /// Tells whether the item holds files whose first path is a local, existing file or folder.
     /// </summary>
     /// <param name="item">The item to check.</param>
     /// <returns>True when the first file can be shown in the file manager.</returns>
     public bool CanExecute(ClipboardItem item)
     {
         ArgumentNullException.ThrowIfNull(item);
-        if (item.Kind is not (ClipboardContentKind.File or ClipboardContentKind.FileCollection))
+        if (item.Kind != ClipboardContentKind.File && item.Kind != ClipboardContentKind.FileCollection)
         {
             return false;
         }
@@ -71,13 +64,11 @@ public sealed class ShowInFileManagerAction : IClipboardAction
         return System.IO.File.Exists(path) || System.IO.Directory.Exists(path);
     }
 
-    /// <summary>
-    /// Reveals the item's first file in the system's file manager; nothing is pasted.
-    /// </summary>
+    /// <summary>Reveals the first file of the item in the system's file manager.</summary>
     /// <param name="item">The item whose first file is shown.</param>
     /// <param name="context">The context giving access to the launcher.</param>
     /// <param name="cancellationToken">A token to cancel the action.</param>
-    /// <returns>A task that completes when the file manager has been asked to open.</returns>
+    /// <returns>A task that completes when the file manager has been asked to show the file.</returns>
     public Task ExecuteAsync(ClipboardItem item, ActionContext context, CancellationToken cancellationToken = default)
     {
         ArgumentNullException.ThrowIfNull(item);

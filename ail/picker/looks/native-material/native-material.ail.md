@@ -4,7 +4,7 @@ Windows 11 and macOS only; nothing here can be driven on Linux, where the
 picker always uses its look's own panel.
 
 ```ail
-node NativeMaterial : fn   level: system
+node NativeMaterial : fn   level: 3-system
   why   A drawn panel is only an imitation of the system's frosted material;
         where the system offers it, the picker should sit on the real thing,
         with the system's corners and shadow (PRs #625, #626).   <- Looks

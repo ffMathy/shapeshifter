@@ -4,7 +4,7 @@ How pinned items, and the history while "Remember history after restart" is
 on, are written to disk and read back.
 
 ```ail
-node SavedItems : data   level: system
+node SavedItems : data   level: 3-system
   why   What survives a restart must survive a crash mid-write too, and must
         be readable on another platform and by a later version.   <- PinItems
   what

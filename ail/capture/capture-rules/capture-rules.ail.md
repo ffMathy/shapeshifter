@@ -4,7 +4,7 @@ From "the clipboard changed" to an item in the history: debouncing, ignoring
 Shapeshifter's own writes, and adding or moving the item.
 
 ```ail
-node CaptureRules : fn   level: system
+node CaptureRules : fn   level: 3-system
   why   Capturing runs on every copy the user makes in any app, so its
         timing and duplicate rules must be exact and testable without a desktop.   <- Capture
   what

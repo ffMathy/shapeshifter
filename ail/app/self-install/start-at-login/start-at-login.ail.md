@@ -3,7 +3,7 @@
 The entry that starts Shapeshifter when the user signs in, one per platform.
 
 ```ail
-node StartAtLogin : fn   level: system
+node StartAtLogin : fn   level: 3-system
   why   A clipboard manager is only useful if it is already running when something is
         copied, so it must start with the user's session.   <- SelfInstall
   what

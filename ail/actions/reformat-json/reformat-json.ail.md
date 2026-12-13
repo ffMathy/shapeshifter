@@ -5,7 +5,7 @@ on one line without spaces: "Paste formatted JSON" for JSON that is on one
 line, "Paste minified JSON" for JSON that is spread over several.
 
 ```ail
-node ReformatJson : fn   level: system
+node ReformatJson : fn   level: 3-system
   why   JSON copied from an API answer, a log or a browser's developer tools is
         either one unreadable line or spread over many lines where one is
         wanted, as in a command, a test or a configuration value; reshaping it

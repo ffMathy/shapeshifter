@@ -1,15 +1,14 @@
-// ail-derived-from: UploadFile@3b5fb3f50ee68c42
+// ail-derived-from: UploadFile@eb22b5b03b86dd51
+using System.Globalization;
 using System.Net;
-using System.Net.Http;
-using Shapeshifter.Core.Actions;
+using Shapeshifter.Core.Ail;
 using Shapeshifter.Core.Clipboard;
-using Shapeshifter.Core.Localization;
 using Shapeshifter.Core.Tests.Actions;
 using Xunit;
 
 namespace Shapeshifter.Core.Ail.Tests;
 
-/// <summary>Derived checks for the UploadFile node's examples.</summary>
+/// <summary>Checks derived from the examples of the UploadFile node.</summary>
 public sealed class UploadFileTests : IDisposable
 {
     private readonly string _directory;
@@ -17,11 +16,11 @@ public sealed class UploadFileTests : IDisposable
     /// <summary>Creates a fresh temporary folder for this test's files.</summary>
     public UploadFileTests()
     {
-        _directory = Path.Combine(Path.GetTempPath(), "ail-upload-file-" + Guid.NewGuid().ToString("N"));
+        _directory = Path.Combine(Path.GetTempPath(), "UploadFileTests-" + Guid.NewGuid().ToString("N"));
         Directory.CreateDirectory(_directory);
     }
 
-    /// <summary>Removes the temporary folder.</summary>
+    /// <summary>Removes this test's temporary folder.</summary>
     public void Dispose()
     {
         try
@@ -34,12 +33,14 @@ public sealed class UploadFileTests : IDisposable
         catch (UnauthorizedAccessException)
         {
         }
+
+        GC.SuppressFinalize(this);
     }
 
-    private string CreateFile(string name, byte[] contents)
+    private string CreateFile(string name, byte[] content)
     {
         var path = Path.Combine(_directory, name);
-        File.WriteAllBytes(path, contents);
+        File.WriteAllBytes(path, content);
         return path;
     }
 
@@ -47,7 +48,7 @@ public sealed class UploadFileTests : IDisposable
         new(status) { Content = new StringContent(body) };
 
     [Fact(DisplayName = "example 1: CanExecute(files [an existing file \"report.pdf\" of 3 bytes]) => true")]
-    public void Example01ExistingFileOfThreeBytes()
+    public void Example01ExistingFileCanExecute()
     {
         using var harness = new ActionTestHarness();
         var path = CreateFile("report.pdf", [1, 2, 3]);
@@ -57,7 +58,7 @@ public sealed class UploadFileTests : IDisposable
     }
 
     [Fact(DisplayName = "example 2: CanExecute(files [an existing empty file]) => false")]
-    public void Example02ExistingEmptyFile()
+    public void Example02EmptyFileCannotExecute()
     {
         using var harness = new ActionTestHarness();
         var path = CreateFile("empty.txt", []);
@@ -67,18 +68,19 @@ public sealed class UploadFileTests : IDisposable
     }
 
     [Fact(DisplayName = "example 3: CanExecute(files [a folder]) => false")]
-    public void Example03Folder()
+    public void Example03FolderCannotExecute()
     {
         using var harness = new ActionTestHarness();
         var folder = Path.Combine(_directory, "folder");
         Directory.CreateDirectory(folder);
+        File.WriteAllBytes(Path.Combine(folder, "inside.txt"), [1, 2, 3]);
         var item = harness.AddToHistory(new ClipboardSnapshot { Files = [folder] });
 
         Assert.False(new UploadFileAction().CanExecute(item));
     }
 
     [Fact(DisplayName = "example 4: CanExecute(files [a file, another file]) => false; one file only")]
-    public void Example04TwoFiles()
+    public void Example04TwoFilesCannotExecute()
     {
         using var harness = new ActionTestHarness();
         var first = CreateFile("a.txt", [1, 2, 3]);
@@ -89,26 +91,26 @@ public sealed class UploadFileTests : IDisposable
     }
 
     [Fact(DisplayName = "example 5: CanExecute(files [the path of nothing]) => false")]
-    public void Example05PathOfNothing()
+    public void Example05MissingPathCannotExecute()
     {
         using var harness = new ActionTestHarness();
-        var path = Path.Combine(_directory, "missing.txt");
+        var path = Path.Combine(_directory, "does-not-exist.pdf");
         var item = harness.AddToHistory(new ClipboardSnapshot { Files = [path] });
 
         Assert.False(new UploadFileAction().CanExecute(item));
     }
 
     [Fact(DisplayName = "example 6: CanExecute(files [\"\\\\\\\\server\\\\share\\\\a.txt\"]) => false; a network path")]
-    public void Example06NetworkPath()
+    public void Example06NetworkPathCannotExecute()
     {
         using var harness = new ActionTestHarness();
-        var item = harness.AddToHistory(new ClipboardSnapshot { Files = ["\\\\server\\share\\a.txt"] });
+        var item = harness.AddToHistory(new ClipboardSnapshot { Files = [@"\\server\share\a.txt"] });
 
         Assert.False(new UploadFileAction().CanExecute(item));
     }
 
     [Fact(DisplayName = "example 7: CanExecute(text \"report.pdf\") => false")]
-    public void Example07Text()
+    public void Example07TextCannotExecute()
     {
         using var harness = new ActionTestHarness();
         var item = harness.AddToHistory(new ClipboardSnapshot { Text = "report.pdf" });
@@ -119,26 +121,35 @@ public sealed class UploadFileTests : IDisposable
     [Fact(DisplayName = "example 8: GetTitle(files [an existing file]) => \"Upload and paste link\"")]
     public void Example08Title()
     {
-        using var harness = new ActionTestHarness();
-        var path = CreateFile("report.pdf", [1, 2, 3]);
-        var item = harness.AddToHistory(new ClipboardSnapshot { Files = [path] });
+        var previous = CultureInfo.CurrentUICulture;
+        try
+        {
+            CultureInfo.CurrentUICulture = CultureInfo.InvariantCulture;
+            using var harness = new ActionTestHarness();
+            var path = CreateFile("report.pdf", [1, 2, 3]);
+            var item = harness.AddToHistory(new ClipboardSnapshot { Files = [path] });
 
-        Assert.Equal(Strings.ActionUploadText, new UploadFileAction().GetTitle(item));
+            Assert.Equal("Upload and paste link", new UploadFileAction().GetTitle(item));
+        }
+        finally
+        {
+            CultureInfo.CurrentUICulture = previous;
+        }
     }
 
     [Fact(DisplayName = "example 9: ExecuteAsync(files [\"…/report.pdf\" holding 01 02 03]) => uploads \"report.pdf\" as application/octet-stream holding 01 02 03")]
-    public async Task Example09UploadsFileWithItsNameAndBytes()
+    public async Task Example09UploadsFileWithItsNameAndType()
     {
         using var harness = new ActionTestHarness();
-        var path = CreateFile("report.pdf", [1, 2, 3]);
+        var path = CreateFile("report.pdf", [0x01, 0x02, 0x03]);
         var item = harness.AddToHistory(new ClipboardSnapshot { Files = [path] });
 
-        string? sentName = null;
-        string? sentMediaType = null;
-        byte[]? sentBytes = null;
+        string? fileName = null;
+        string? mediaType = null;
+        byte[]? data = null;
         harness.Handler.Respond = request =>
         {
-            if (request.Content is MultipartFormDataContent multipart)
+            if (request.Content is MultipartContent multipart)
             {
                 foreach (var part in multipart)
                 {
@@ -148,12 +159,12 @@ public sealed class UploadFileTests : IDisposable
                         continue;
                     }
 
-                    sentName = (disposition.FileName ?? disposition.FileNameStar)?.Trim('"');
-                    sentMediaType = part.Headers.ContentType?.ToString();
+                    fileName = (disposition.FileNameStar ?? disposition.FileName)?.Trim('"');
+                    mediaType = part.Headers.ContentType?.MediaType;
                     using var stream = part.ReadAsStream();
                     using var buffer = new MemoryStream();
                     stream.CopyTo(buffer);
-                    sentBytes = buffer.ToArray();
+                    data = buffer.ToArray();
                 }
             }
 
@@ -162,13 +173,14 @@ public sealed class UploadFileTests : IDisposable
 
         await new UploadFileAction().ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
 
-        Assert.Equal("report.pdf", sentName);
-        Assert.Equal("application/octet-stream", sentMediaType);
-        Assert.Equal(new byte[] { 1, 2, 3 }, sentBytes);
+        Assert.Single(harness.Handler.RequestedUris);
+        Assert.Equal("report.pdf", fileName);
+        Assert.Equal("application/octet-stream", mediaType);
+        Assert.Equal(new byte[] { 0x01, 0x02, 0x03 }, data);
     }
 
     [Fact(DisplayName = "example 10: Catbox answers 200 \"https://files.catbox.moe/abc123.pdf\" => pastes the text \"https://files.catbox.moe/abc123.pdf\", and adds it to the history as its newest item")]
-    public async Task Example10PastesLinkAndAddsItToHistory()
+    public async Task Example10PastesLinkAndAddsToHistory()
     {
         using var harness = new ActionTestHarness();
         var path = CreateFile("report.pdf", [1, 2, 3]);
@@ -179,14 +191,12 @@ public sealed class UploadFileTests : IDisposable
 
         var written = Assert.Single(harness.Backend.Writes);
         Assert.Equal("https://files.catbox.moe/abc123.pdf", written.Text);
-        Assert.Null(written.Image);
-        Assert.Empty(written.Files);
         Assert.Equal(1, harness.Paste.Calls);
         Assert.Equal("https://files.catbox.moe/abc123.pdf", harness.History.Items[0].Snapshot.Text);
     }
 
     [Fact(DisplayName = "example 11: ExecuteAsync(the same item again) => no second upload; the link remembered for that item is pasted again")]
-    public async Task Example11SameItemAgainIsNotUploadedTwice()
+    public async Task Example11SameItemIsUploadedOnce()
     {
         using var harness = new ActionTestHarness();
         var path = CreateFile("report.pdf", [1, 2, 3]);

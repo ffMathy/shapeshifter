@@ -4,7 +4,7 @@ A copied Unix time, such as 1795703400, can be pasted as a date and time, and
 a copied date and time, such as 2026-11-26T14:30:00Z, as a Unix time.
 
 ```ail
-node ConvertTimestamp : fn   level: system
+node ConvertTimestamp : fn   level: 3-system
   why   Logs, databases and APIs write moments as Unix times or as ISO 8601
         dates, and reading one, or writing it into a query, meant converting
         it by hand or on a website.   <- Actions

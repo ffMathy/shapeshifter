@@ -286,11 +286,15 @@ public sealed class ShapeshifterSession : IAsyncLifetime
         throw new TimeoutException($"Timed out waiting for: {description}. Last state: {state}\n{Logs}");
     }
 
-    /// <summary>Waits until all queued gesture effects (paste, hide, ...) have been processed.</summary>
+    /// <summary>
+    /// Waits until all queued gesture effects (paste, hide, ...) have been processed, and for longer than the clipboard
+    /// monitor's grace after Shapeshifter wrote the clipboard itself (750 ms): a copy within it is taken for Shapeshifter's
+    /// own and not captured, so a test that copies right after one that pasted timed out waiting for the capture.
+    /// </summary>
     internal async Task WaitForIdleAsync()
     {
         var previous = -1;
-        for (var stable = 0; stable < 4;)
+        for (var stable = 0; stable < 9;)
         {
             var current = ReadState().EffectsProcessed;
             stable = current == previous ? stable + 1 : 0;

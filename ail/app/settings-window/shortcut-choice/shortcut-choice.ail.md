@@ -4,7 +4,7 @@ The "Shortcut" row: another key to hold instead of the paste keys. Linux has
 none, so this is described from the code and the pull request, not driven.
 
 ```ail
-node ShortcutChoice : data   level: system
+node ShortcutChoice : data   level: 3-system
   why   Some people want the history on a key of its own and the paste keys left
         exactly as they were: Win+V on Windows, in place of the Windows clipboard
         history (#28).   <- SettingsWindow

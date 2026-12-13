@@ -4,7 +4,7 @@
 first of them selected.
 
 ```ail
-node ShowInFileManager : fn   level: system
+node ShowInFileManager : fn   level: 3-system
   why   Files copied a while ago, or in another app, are often wanted again
         where they live: to rename them, open a neighbour, or see what else
         is there. Finding the folder by hand means retracing where they came

@@ -1,92 +1,92 @@
-// ail-derived-from: SearchWeb@ee6da03e2e137b0e
-using System;
+// ail-derived-from: SearchWeb@3c82182b9731ab69
 using System.Globalization;
-using System.Threading.Tasks;
 using Shapeshifter.Core.Clipboard;
 using Shapeshifter.Core.Tests.Actions;
-using Xunit;
 
 namespace Shapeshifter.Core.Ail.Tests;
 
-/// <summary>Derived checks for the SearchWeb node: the "Search the web" action.</summary>
+/// <summary>Derived checks for the SearchWeb node: the examples of SearchWebAction.</summary>
 public sealed class SearchWebTests
 {
-    private static readonly byte[] PngBytes =
-    [
-        0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A,
-        0x00, 0x00, 0x00, 0x0D, 0x49, 0x48, 0x44, 0x52,
-    ];
-
-    private static void AssertLink(string expected, Uri? actual)
+    private static void AssertUrl(string expected, Uri? actual)
     {
         Assert.NotNull(actual);
-        Assert.True(actual.IsAbsoluteUri);
         Assert.Equal(expected, actual.AbsoluteUri);
     }
 
+    /// <summary>Example 1.</summary>
     [Fact(DisplayName = "example 1: SearchUrl(\"shapeshifter clipboard\") => https://duckduckgo.com/?q=shapeshifter%20clipboard")]
-    public void Example1PlainWords()
+    public void Example1SearchUrlEncodesSpace()
     {
-        AssertLink("https://duckduckgo.com/?q=shapeshifter%20clipboard", SearchWebAction.SearchUrl("shapeshifter clipboard"));
+        AssertUrl("https://duckduckgo.com/?q=shapeshifter%20clipboard", SearchWebAction.SearchUrl("shapeshifter clipboard"));
     }
 
+    /// <summary>Example 2.</summary>
     [Fact(DisplayName = "example 2: SearchUrl(\"  NullReferenceException  \") => https://duckduckgo.com/?q=NullReferenceException")]
-    public void Example2TrimsWhiteSpace()
+    public void Example2SearchUrlTrimsWhiteSpace()
     {
-        AssertLink("https://duckduckgo.com/?q=NullReferenceException", SearchWebAction.SearchUrl("  NullReferenceException  "));
+        AssertUrl("https://duckduckgo.com/?q=NullReferenceException", SearchWebAction.SearchUrl("  NullReferenceException  "));
     }
 
+    /// <summary>Example 3.</summary>
     [Fact(DisplayName = "example 3: SearchUrl(\"C# & .NET?\") => https://duckduckgo.com/?q=C%23%20%26%20.NET%3F")]
-    public void Example3EncodesReservedCharacters()
+    public void Example3SearchUrlEncodesReservedCharacters()
     {
-        AssertLink("https://duckduckgo.com/?q=C%23%20%26%20.NET%3F", SearchWebAction.SearchUrl("C# & .NET?"));
+        AssertUrl("https://duckduckgo.com/?q=C%23%20%26%20.NET%3F", SearchWebAction.SearchUrl("C# & .NET?"));
     }
 
+    /// <summary>Example 4.</summary>
     [Fact(DisplayName = "example 4: SearchUrl(\"æble\") => https://duckduckgo.com/?q=%C3%A6ble")]
-    public void Example4EncodesNonAscii()
+    public void Example4SearchUrlEncodesNonAscii()
     {
-        AssertLink("https://duckduckgo.com/?q=%C3%A6ble", SearchWebAction.SearchUrl("æble"));
+        AssertUrl("https://duckduckgo.com/?q=%C3%A6ble", SearchWebAction.SearchUrl("æble"));
     }
 
+    /// <summary>Example 5.</summary>
     [Fact(DisplayName = "example 5: SearchUrl(\"two\\nlines\") => nothing")]
-    public void Example5LineBreakGivesNothing()
+    public void Example5SearchUrlRejectsLineBreak()
     {
         Assert.Null(SearchWebAction.SearchUrl("two\nlines"));
     }
 
+    /// <summary>Example 6.</summary>
     [Fact(DisplayName = "example 6: SearchUrl(\"   \") => nothing")]
-    public void Example6WhiteSpaceGivesNothing()
+    public void Example6SearchUrlRejectsWhiteSpaceOnly()
     {
         Assert.Null(SearchWebAction.SearchUrl("   "));
     }
 
+    /// <summary>Example 7.</summary>
     [Fact(DisplayName = "example 7: SearchUrl(\"!!!\") => nothing; no letter or digit")]
-    public void Example7NoLetterOrDigitGivesNothing()
+    public void Example7SearchUrlRejectsTextWithoutLetterOrDigit()
     {
         Assert.Null(SearchWebAction.SearchUrl("!!!"));
     }
 
+    /// <summary>Example 8.</summary>
     [Fact(DisplayName = "example 8: SearchUrl(\"https://example.com/page\") => nothing; Open link opens it")]
-    public void Example8LinkGivesNothing()
+    public void Example8SearchUrlRejectsLinkOnItsOwn()
     {
         Assert.Null(SearchWebAction.SearchUrl("https://example.com/page"));
     }
 
+    /// <summary>Example 9.</summary>
     [Fact(DisplayName = "example 9: SearchUrl(a text of 201 characters) => nothing")]
-    public void Example9TooLongGivesNothing()
+    public void Example9SearchUrlRejectsTooLongText()
     {
         Assert.Null(SearchWebAction.SearchUrl(new string('a', 201)));
     }
 
+    /// <summary>Example 10.</summary>
     [Fact(DisplayName = "example 10: CanExecute(text \"hello world\") => true;  GetDescription => \"Searches DuckDuckGo for this text in your browser.\"")]
-    public void Example10CanExecuteTextAndDescription()
+    public void Example10CanExecuteTextAndDescriptionNamesEngine()
     {
         var previousUi = CultureInfo.CurrentUICulture;
         var previous = CultureInfo.CurrentCulture;
         try
         {
-            CultureInfo.CurrentUICulture = new CultureInfo("en-US");
-            CultureInfo.CurrentCulture = new CultureInfo("en-US");
+            CultureInfo.CurrentUICulture = CultureInfo.InvariantCulture;
+            CultureInfo.CurrentCulture = CultureInfo.InvariantCulture;
 
             using var harness = new ActionTestHarness();
             var item = harness.AddToHistory(new ClipboardSnapshot { Text = "hello world" });
@@ -102,32 +102,33 @@ public sealed class SearchWebTests
         }
     }
 
+    /// <summary>Example 11.</summary>
     [Fact(DisplayName = "example 11: CanExecute(PNG image) => false")]
-    public void Example11CannotExecuteImage()
+    public void Example11CanExecuteImageIsFalse()
     {
         using var harness = new ActionTestHarness();
-        var item = harness.AddToHistory(new ClipboardSnapshot { Image = PngBytes });
+        byte[] png = [0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A];
+        var item = harness.AddToHistory(new ClipboardSnapshot { Image = png });
         var action = new SearchWebAction();
 
         Assert.False(action.CanExecute(item));
     }
 
+    /// <summary>Example 12.</summary>
     [Fact(DisplayName = "example 12: ExecuteAsync(text \"hello world\") => opens https://duckduckgo.com/?q=hello%20world; nothing is pasted, the clipboard and the history are unchanged")]
-    public async Task Example12ExecuteOpensSearch()
+    public async Task Example12ExecuteOpensSearchAndPastesNothing()
     {
         using var harness = new ActionTestHarness();
         var item = harness.AddToHistory(new ClipboardSnapshot { Text = "hello world" });
-        var historyBefore = harness.History.Items.Count;
-        var writesBefore = harness.Backend.Writes.Count;
         var action = new SearchWebAction();
 
         await action.ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
 
         var opened = Assert.Single(harness.Launcher.OpenedUrls);
-        AssertLink("https://duckduckgo.com/?q=hello%20world", opened);
+        Assert.Equal("https://duckduckgo.com/?q=hello%20world", opened.AbsoluteUri);
         Assert.Equal(0, harness.Paste.Calls);
-        Assert.Equal(writesBefore, harness.Backend.Writes.Count);
-        Assert.Equal(historyBefore, harness.History.Items.Count);
-        Assert.Equal(item.Id, harness.History.Items[0].Id);
+        Assert.Empty(harness.Backend.Writes);
+        var remaining = Assert.Single(harness.History.Items);
+        Assert.Equal(item.Id, remaining.Id);
     }
 }

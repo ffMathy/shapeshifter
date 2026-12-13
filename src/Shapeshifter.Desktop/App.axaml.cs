@@ -143,6 +143,7 @@ public partial class App : Application
                 PasteDelay = TimeSpan.FromMilliseconds(settings.Current.PasteDelayMilliseconds),
             };
 
+            picker.Chosen += engine.OnPickerChosen;
             settings.Changed += (_, current) =>
             {
                 engine.PasteDelay = TimeSpan.FromMilliseconds(current.PasteDelayMilliseconds);
@@ -186,7 +187,7 @@ public partial class App : Application
             var menu = new NativeMenu();
             menu.Items.Add(MenuItem(Strings.TraySettings, ShowSettings));
             menu.Items.Add(MenuItem(Strings.SettingsOpenLogFolder, () => platform?.Launcher.OpenFolder(Paths.LogDirectory)));
-            menu.Items.Add(MenuItem(Strings.SettingsClearHistory, () => history?.Clear()));
+            menu.Items.Add(MenuItem(Strings.SettingsClearHistory, () => history?.ClearOlder()));
             if (!StoreInstall.IsActive)
             {
                 // A copy from an app store is updated by the store, so it offers no update check.

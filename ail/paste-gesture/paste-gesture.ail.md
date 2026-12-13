@@ -4,7 +4,7 @@ Ctrl+V, the shortcut everyone already knows, either pastes as usual or opens
 the history. Which one depends only on how long V is held.
 
 ```ail
-node PasteGesture : flow   level: experience
+node PasteGesture : flow   level: 2-experience
   why   Reach the history with keys people already press dozens of times a day,
         without slowing down the ordinary paste.   <- Shapeshifter
   what

@@ -1,119 +1,118 @@
-// ail-derived-from: UrlDecode@e29c1f7dda6ab732
+// ail-derived-from: UrlDecode@ce32b7ea6ee00ffb
+using Shapeshifter.Core.Actions;
 using Shapeshifter.Core.Clipboard;
 using Shapeshifter.Core.Tests.Actions;
 using Xunit;
 
 namespace Shapeshifter.Core.Ail.Tests;
 
-/// <summary>Derived checks for the UrlDecode node: the examples of UrlDecodeAction.</summary>
+/// <summary>Derived checks for the UrlDecode node's examples.</summary>
 public sealed class UrlDecodeTests
 {
-    /// <summary>Example 1: a link with a space and UTF-8 letters.</summary>
+    /// <summary>A link with a %-encoded space and UTF-8 letters is decoded.</summary>
     [Fact(DisplayName = "example 1: TryDecode(\"https://example.com/a%20b?q=%C3%A6%C3%B8\") => \"https://example.com/a b?q=æø\"")]
-    public void Example1()
+    public void Example01DecodesLinkWithSpaceAndUtf8()
     {
         Assert.Equal("https://example.com/a b?q=æø", UrlDecodeAction.TryDecode("https://example.com/a%20b?q=%C3%A6%C3%B8"));
     }
 
-    /// <summary>Example 2: upper- and lower-case hexadecimal digits.</summary>
+    /// <summary>Upper- and lower-case hexadecimal digits both decode.</summary>
     [Fact(DisplayName = "example 2: TryDecode(\"name%3Dvalue%26x%3d1\") => \"name=value&x=1\"; lower-case hexadecimal digits work too")]
-    public void Example2()
+    public void Example02DecodesEitherCaseOfHexDigits()
     {
         Assert.Equal("name=value&x=1", UrlDecodeAction.TryDecode("name%3Dvalue%26x%3d1"));
     }
 
-    /// <summary>Example 3: + is left as it is.</summary>
+    /// <summary>A plus sign stays a plus sign.</summary>
     [Fact(DisplayName = "example 3: TryDecode(\"a+b%21\") => \"a+b!\"; + is not a space")]
-    public void Example3()
+    public void Example03KeepsPlus()
     {
         Assert.Equal("a+b!", UrlDecodeAction.TryDecode("a+b%21"));
     }
 
-    /// <summary>Example 4: a stray % is not a %-code.</summary>
+    /// <summary>A stray % without two hexadecimal digits is not a %-code.</summary>
     [Fact(DisplayName = "example 4: TryDecode(\"50% off\") => nothing; no %-code")]
-    public void Example4()
+    public void Example04StrayPercentGivesNothing()
     {
         Assert.Null(UrlDecodeAction.TryDecode("50% off"));
     }
 
-    /// <summary>Example 5: a trailing % is not a %-code.</summary>
+    /// <summary>A trailing % is not a %-code.</summary>
     [Fact(DisplayName = "example 5: TryDecode(\"100%\") => nothing")]
-    public void Example5()
+    public void Example05TrailingPercentGivesNothing()
     {
         Assert.Null(UrlDecodeAction.TryDecode("100%"));
     }
 
-    /// <summary>Example 6: % followed by non-hexadecimal characters.</summary>
+    /// <summary>A % followed by non-hexadecimal characters is not a %-code.</summary>
     [Fact(DisplayName = "example 6: TryDecode(\"%zz\") => nothing")]
-    public void Example6()
+    public void Example06NonHexGivesNothing()
     {
         Assert.Null(UrlDecodeAction.TryDecode("%zz"));
     }
 
-    /// <summary>Example 7: an incomplete UTF-8 sequence.</summary>
+    /// <summary>Half a UTF-8 character is rejected.</summary>
     [Fact(DisplayName = "example 7: TryDecode(\"%C3\") => nothing; half a character is not UTF-8")]
-    public void Example7()
+    public void Example07InvalidUtf8GivesNothing()
     {
         Assert.Null(UrlDecodeAction.TryDecode("%C3"));
     }
 
-    /// <summary>Example 8: a decoded control character.</summary>
+    /// <summary>A decoded control character is rejected.</summary>
     [Fact(DisplayName = "example 8: TryDecode(\"%00\") => nothing; a control character")]
-    public void Example8()
+    public void Example08ControlCharacterGivesNothing()
     {
         Assert.Null(UrlDecodeAction.TryDecode("%00"));
     }
 
-    /// <summary>Example 9: an encoded percent sign.</summary>
+    /// <summary>An encoded percent sign decodes to a percent sign.</summary>
     [Fact(DisplayName = "example 9: TryDecode(\"100%25 sure\") => \"100% sure\"")]
-    public void Example9()
+    public void Example09EncodedPercentDecodes()
     {
         Assert.Equal("100% sure", UrlDecodeAction.TryDecode("100%25 sure"));
     }
 
-    /// <summary>Example 10: nothing gives nothing.</summary>
+    /// <summary>No text gives nothing.</summary>
     [Fact(DisplayName = "example 10: TryDecode(nothing) => nothing")]
-    public void Example10()
+    public void Example10NullGivesNothing()
     {
         Assert.Null(UrlDecodeAction.TryDecode(null));
     }
 
-    /// <summary>Example 11: offered for a text with a %-code.</summary>
+    /// <summary>The action is offered for text holding a %-code.</summary>
     [Fact(DisplayName = "example 11: CanExecute(text \"a%20b\") => true")]
-    public void Example11()
+    public void Example11CanExecuteWithPercentCode()
     {
         using var harness = new ActionTestHarness();
         var item = harness.AddToHistory(new ClipboardSnapshot { Text = "a%20b" });
-        var action = new UrlDecodeAction();
 
-        Assert.True(action.CanExecute(item));
+        Assert.True(new UrlDecodeAction().CanExecute(item));
     }
 
-    /// <summary>Example 12: not offered for a text without a %-code.</summary>
+    /// <summary>The action is not offered for text without a %-code.</summary>
     [Fact(DisplayName = "example 12: CanExecute(text \"hello world\") => false")]
-    public void Example12()
+    public void Example12CannotExecuteWithoutPercentCode()
     {
         using var harness = new ActionTestHarness();
         var item = harness.AddToHistory(new ClipboardSnapshot { Text = "hello world" });
-        var action = new UrlDecodeAction();
 
-        Assert.False(action.CanExecute(item));
+        Assert.False(new UrlDecodeAction().CanExecute(item));
     }
 
-    /// <summary>Example 13: pastes the decoded text and leaves the history unchanged.</summary>
+    /// <summary>Executing pastes the decoded text and leaves the history unchanged.</summary>
     [Fact(DisplayName = "example 13: ExecuteAsync(text \"a%20b\") => pastes { Text: \"a b\" }; the history is unchanged")]
-    public async Task Example13()
+    public async Task Example13ExecutePastesDecodedText()
     {
         using var harness = new ActionTestHarness();
         var item = harness.AddToHistory(new ClipboardSnapshot { Text = "a%20b" });
-        var action = new UrlDecodeAction();
-        var historyBefore = harness.History.Items.Select(i => i.Id).ToArray();
+        var countBefore = harness.History.Items.Count;
 
-        await action.ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
+        await new UrlDecodeAction().ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
 
-        Assert.Single(harness.Backend.Writes);
-        Assert.Equal("a b", harness.Backend.Writes[0].Text);
+        var write = Assert.Single(harness.Backend.Writes);
+        Assert.Equal("a b", write.Text);
         Assert.Equal(1, harness.Paste.Calls);
-        Assert.Equal(historyBefore, harness.History.Items.Select(i => i.Id).ToArray());
+        Assert.Equal(countBefore, harness.History.Items.Count);
+        Assert.Equal(item.Id, harness.History.Items[0].Id);
     }
 }

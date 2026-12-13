@@ -4,7 +4,7 @@
 says where it was taken.
 
 ```ail
-node PasteWithoutLocation : fn   level: system
+node PasteWithoutLocation : fn   level: 3-system
   why   Phones write the place a photo was taken into the photo itself. Sent
         on as it is, it tells strangers where someone lives or works, and
         removing it needs a tool few people have.   <- Actions

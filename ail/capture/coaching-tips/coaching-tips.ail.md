@@ -4,7 +4,7 @@ When the user does something the history could have saved them, a tip takes
 the place of the "Copied" notification and says how.
 
 ```ail
-node CoachingTips : flow   level: experience
+node CoachingTips : flow   level: 2-experience
   why   Shapeshifter is easy to use, but only once people remember it is
         there; it stays hidden until Ctrl+V is held (#284).   <- Capture
   what

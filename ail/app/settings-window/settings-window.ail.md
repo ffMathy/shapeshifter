@@ -4,7 +4,7 @@ One window with every setting, how to use the gesture, the version, and links
 to report a problem.
 
 ```ail
-node SettingsWindow : view   level: experience
+node SettingsWindow : view   level: 2-experience
   why   People need one place that explains the gesture and holds every choice,
         and that names the version when something goes wrong.   <- App
   what
@@ -25,12 +25,12 @@ node SettingsWindow : view   level: experience
       Then there is no "Automatic updates" row and no "Check for updates" button
       And start at login, clear history and open log folder are shown as in any copy
   look
-    window      titled with the "title" copy, 540 wide (660 in the Windows look), as tall as its content, not resizable, centred on the screen
+    window      titled with the "title" copy, 540 wide (660 in the Windows look), as tall as its content but never taller than the screen's free area (past that its content scrolls), not resizable, centred on the screen and kept above its panels
     hero        the app icon, the app's name in bold and under it the version with three links: copy version,
                 report a problem, project page
     usage       the usage text in dim text: centred in the Linux look, from the start edge in the Windows and Mac looks
     warning     only when the platform limits the app: a yellow card with each limit, a blank line between them
-    groups      a "History" heading over a card of rows: Shortcut (Windows and Mac only), the delay, items to remember,
+    groups      a "History" heading over a card of rows: Shortcut (when running on Windows or a Mac, whatever the look: never on Linux), the delay, items to remember,
                 remember history; a "Behaviour" heading over: copy notifications, tips, start at login, automatic updates
     row         a title, a smaller dim description under it, and its control on the right: a number box (with − and +
                 buttons in the Linux look, the platform's up and down arrows in the Windows and Mac looks), a switch or a
@@ -67,8 +67,8 @@ node SettingsWindow : view   level: experience
     decide a store copy's settings leave out the update row and "Check for updates"
       because the store updates that copy, so both could only ever say it cannot update itself
       rejected showing them greyed, as for a build from source, because store customers never update by hand
-    decide the window is as tall as its content, with no scrolling
-      because "unknown, confirm with the owner: keep this? on a screen lower than about 860 pixels (driven at 1280×800) the bottom row of buttons is cut off and 'Open log folder' cannot be clicked"
+    decide the window is as tall as its content up to the screen's free area, and scrolls past that
+      because on a screen lower than about 860 pixels (driven at 1280×800) the bottom row of buttons was cut off and "Open log folder" could not be clicked
     decide the buttons wrap onto a second row
       because translated labels can be much longer than the English ones
     decide Esc does not close the window; the window manager's close does

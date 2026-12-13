@@ -3,7 +3,7 @@
 A copied calculation, such as 12*7+3, can be pasted as its result, 87.
 
 ```ail
-node PasteResult : fn   level: system
+node PasteResult : fn   level: 3-system
   why   Sums copied from a chat, a spreadsheet formula or a note needed a
         calculator, and the result typed back by hand.   <- Actions
   what

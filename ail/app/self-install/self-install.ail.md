@@ -4,7 +4,7 @@ A downloaded release is one file. Its first start installs it for the user and
 starts the installed copy; there is no installer to run.
 
 ```ail
-node SelfInstall : fn   level: system
+node SelfInstall : fn   level: 3-system
   why   Downloading one file and starting it should be all it takes, without
         administrator rights, and later downloads must not leave stray copies.   <- App
   what

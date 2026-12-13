@@ -5,7 +5,7 @@ using Shapeshifter.Core.Localization;
 namespace Shapeshifter.Core.Ail;
 
 /// <summary>
-/// Recognises copied text that names an existing file or folder on this computer.
+/// Works out whether a copied text names an existing file or folder on this computer, and where.
 /// </summary>
 public static class FilePath
 {
@@ -32,52 +32,13 @@ public static class FilePath
             candidate = candidate[1..^1];
         }
 
-        if (candidate.Contains('\n', StringComparison.Ordinal)
-            || candidate.Contains('\r', StringComparison.Ordinal)
-            || candidate.Length > MaxLength)
+        if (candidate.Length > MaxLength || candidate.Contains('\n') || candidate.Contains('\r'))
         {
             return null;
         }
 
-        string path;
-        if (candidate.StartsWith(FileScheme, StringComparison.OrdinalIgnoreCase))
-        {
-            var rest = candidate[FileScheme.Length..];
-            if (!rest.StartsWith('/'))
-            {
-                return null;
-            }
-
-            path = Uri.UnescapeDataString(rest);
-            if (OperatingSystem.IsWindows()
-                && path.Length >= 3
-                && char.IsAsciiLetter(path[1])
-                && path[2] == ':')
-            {
-                path = path[1..];
-            }
-        }
-        else if (candidate == "~")
-        {
-            path = Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
-        }
-        else if (candidate.StartsWith("~/", StringComparison.Ordinal)
-            || candidate.StartsWith("~\\", StringComparison.Ordinal))
-        {
-            path = Environment.GetFolderPath(Environment.SpecialFolder.UserProfile) + candidate[1..];
-        }
-        else
-        {
-            path = candidate;
-        }
-
-        if (path.StartsWith("\\\\", StringComparison.Ordinal)
-            || path.StartsWith("//", StringComparison.Ordinal))
-        {
-            return null;
-        }
-
-        if (!IsAbsolute(path))
+        var path = ToLocalPath(candidate);
+        if (path is null || !IsAbsoluteLocalPath(path))
         {
             return null;
         }
@@ -90,8 +51,49 @@ public static class FilePath
         return Path.GetFullPath(path);
     }
 
-    private static bool IsAbsolute(string path)
+    private static string? ToLocalPath(string candidate)
     {
+        if (candidate.StartsWith(FileScheme, StringComparison.OrdinalIgnoreCase))
+        {
+            var rest = candidate[FileScheme.Length..];
+            if (!rest.StartsWith('/'))
+            {
+                return null;
+            }
+
+            var decoded = Uri.UnescapeDataString(rest);
+            if (OperatingSystem.IsWindows()
+                && decoded.Length >= 3
+                && decoded[0] == '/'
+                && char.IsAsciiLetter(decoded[1])
+                && decoded[2] == ':')
+            {
+                decoded = decoded[1..];
+            }
+
+            return decoded;
+        }
+
+        if (candidate == "~")
+        {
+            return Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
+        }
+
+        if (candidate.StartsWith("~/", StringComparison.Ordinal) || candidate.StartsWith("~\\", StringComparison.Ordinal))
+        {
+            return Path.Join(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), candidate[2..]);
+        }
+
+        return candidate;
+    }
+
+    private static bool IsAbsoluteLocalPath(string path)
+    {
+        if (path.StartsWith("\\\\", StringComparison.Ordinal) || path.StartsWith("//", StringComparison.Ordinal))
+        {
+            return false;
+        }
+
         if (OperatingSystem.IsWindows())
         {
             return path.Length >= 3
@@ -105,19 +107,19 @@ public static class FilePath
 }
 
 /// <summary>
-/// The action that puts the file or folder a copied path names on the clipboard, and in the history.
+/// Puts the file or folder a copied path names on the clipboard, and in the history, ready to paste in a file manager or an e-mail.
 /// </summary>
 public sealed class CopyFileAtPathAction : IClipboardAction
 {
-    /// <summary>The action's stable id.</summary>
+    /// <summary>The action's unique id.</summary>
     public string Id => "copy-file-at-path";
 
-    /// <summary>Where the action sits among the actions.</summary>
+    /// <summary>Where the action is listed among the others.</summary>
     public int Order => 110;
 
     /// <summary>Gives the action's title.</summary>
-    /// <param name="item">The chosen item.</param>
-    /// <returns>The title.</returns>
+    /// <param name="item">The item the action is offered for.</param>
+    /// <returns>The localized title.</returns>
     public string GetTitle(ClipboardItem item)
     {
         ArgumentNullException.ThrowIfNull(item);
@@ -125,8 +127,8 @@ public sealed class CopyFileAtPathAction : IClipboardAction
     }
 
     /// <summary>Gives the action's description.</summary>
-    /// <param name="item">The chosen item.</param>
-    /// <returns>The description.</returns>
+    /// <param name="item">The item the action is offered for.</param>
+    /// <returns>The localized description.</returns>
     public string GetDescription(ClipboardItem item)
     {
         ArgumentNullException.ThrowIfNull(item);
@@ -134,19 +136,19 @@ public sealed class CopyFileAtPathAction : IClipboardAction
     }
 
     /// <summary>Tells whether the item is text naming an existing local file or folder.</summary>
-    /// <param name="item">The chosen item.</param>
-    /// <returns>True when the action applies.</returns>
+    /// <param name="item">The item to check.</param>
+    /// <returns>True when the action can be done on the item.</returns>
     public bool CanExecute(ClipboardItem item)
     {
         ArgumentNullException.ThrowIfNull(item);
         return item.Kind == ClipboardContentKind.Text && FilePath.Resolve(item.Snapshot.Text) is not null;
     }
 
-    /// <summary>Puts the file or folder on the clipboard and adds it to the history, without pasting.</summary>
-    /// <param name="item">The chosen item.</param>
-    /// <param name="context">What the action may use.</param>
-    /// <param name="cancellationToken">Cancels the copy.</param>
-    /// <returns>A task that completes when the file is copied.</returns>
+    /// <summary>Puts the file or folder the item names on the clipboard and adds it to the history; nothing is pasted.</summary>
+    /// <param name="item">The item naming the path.</param>
+    /// <param name="context">The context the action runs in.</param>
+    /// <param name="cancellationToken">Cancels the action.</param>
+    /// <returns>A task that completes when the file is on the clipboard.</returns>
     public Task ExecuteAsync(ClipboardItem item, ActionContext context, CancellationToken cancellationToken = default)
     {
         ArgumentNullException.ThrowIfNull(item);
@@ -162,19 +164,19 @@ public sealed class CopyFileAtPathAction : IClipboardAction
 }
 
 /// <summary>
-/// The action that opens the folder holding the file or folder a copied path names, with it selected.
+/// Opens the folder a copied path is in, in the system's file manager, with the file or folder selected.
 /// </summary>
 public sealed class ShowPathInFileManagerAction : IClipboardAction
 {
-    /// <summary>The action's stable id.</summary>
+    /// <summary>The action's unique id.</summary>
     public string Id => "show-path-in-file-manager";
 
-    /// <summary>Where the action sits among the actions.</summary>
+    /// <summary>Where the action is listed among the others.</summary>
     public int Order => 230;
 
     /// <summary>Gives the action's title.</summary>
-    /// <param name="item">The chosen item.</param>
-    /// <returns>The title.</returns>
+    /// <param name="item">The item the action is offered for.</param>
+    /// <returns>The localized title.</returns>
     public string GetTitle(ClipboardItem item)
     {
         ArgumentNullException.ThrowIfNull(item);
@@ -182,8 +184,8 @@ public sealed class ShowPathInFileManagerAction : IClipboardAction
     }
 
     /// <summary>Gives the action's description.</summary>
-    /// <param name="item">The chosen item.</param>
-    /// <returns>The description.</returns>
+    /// <param name="item">The item the action is offered for.</param>
+    /// <returns>The localized description.</returns>
     public string GetDescription(ClipboardItem item)
     {
         ArgumentNullException.ThrowIfNull(item);
@@ -191,18 +193,18 @@ public sealed class ShowPathInFileManagerAction : IClipboardAction
     }
 
     /// <summary>Tells whether the item is text naming an existing local file or folder.</summary>
-    /// <param name="item">The chosen item.</param>
-    /// <returns>True when the action applies.</returns>
+    /// <param name="item">The item to check.</param>
+    /// <returns>True when the action can be done on the item.</returns>
     public bool CanExecute(ClipboardItem item)
     {
         ArgumentNullException.ThrowIfNull(item);
         return item.Kind == ClipboardContentKind.Text && FilePath.Resolve(item.Snapshot.Text) is not null;
     }
 
-    /// <summary>Reveals the file or folder in the system's file manager; the clipboard and history stay as they are.</summary>
-    /// <param name="item">The chosen item.</param>
-    /// <param name="context">What the action may use.</param>
-    /// <param name="cancellationToken">Not used; revealing is immediate.</param>
+    /// <summary>Reveals the file or folder the item names in the file manager; the clipboard and the history are unchanged.</summary>
+    /// <param name="item">The item naming the path.</param>
+    /// <param name="context">The context the action runs in.</param>
+    /// <param name="cancellationToken">Cancels the action.</param>
     /// <returns>A completed task.</returns>
     public Task ExecuteAsync(ClipboardItem item, ActionContext context, CancellationToken cancellationToken = default)
     {

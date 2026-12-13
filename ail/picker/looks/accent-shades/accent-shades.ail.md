@@ -1,7 +1,7 @@
 # Accent shades
 
 ```ail
-node AccentShades : fn   level: system
+node AccentShades : fn   level: 3-system
   why   The system's accent colour can be any colour; text and marks drawn in it
         must stay readable on light and dark surfaces (#164; commit fd387a4
         "Give the looks softer and text-safe accent shades").   <- Looks

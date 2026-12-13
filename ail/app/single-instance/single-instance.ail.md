@@ -4,7 +4,7 @@ Two copies would both grab Ctrl+V and both record every copy. So one runs, and
 a newer one takes over from an older one.
 
 ```ail
-node SingleInstance : fn   level: system
+node SingleInstance : fn   level: 3-system
   why   Two running copies fight over the paste keys; and after a download or an
         update, the newest copy must be the one that runs.   <- App
   what

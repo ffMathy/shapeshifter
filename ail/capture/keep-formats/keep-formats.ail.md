@@ -5,7 +5,7 @@ files, an image, or an app's own data. Pasting an item from the history puts
 all of it back.
 
 ```ail
-node KeepFormats : flow   level: experience
+node KeepFormats : flow   level: 2-experience   @existing
   why   An item pasted from the history must paste exactly as it did when it
         was copied, or the history cannot stand in for copying again.   <- Capture
   what

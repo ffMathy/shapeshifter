@@ -4,7 +4,7 @@ How each system tells Shapeshifter that the clipboard changed. None of them
 reads the clipboard; that is the monitor's job once the debounce has passed.
 
 ```ail
-node ChangeSources : fn   level: system
+node ChangeSources : fn   level: 3-system
   why   Noticing a copy must cost nothing and never get in another app's
         way, on every system.   <- CaptureRules
   what

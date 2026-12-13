@@ -4,7 +4,7 @@ Paste puts the item back exactly as it was copied. Paste as plain text drops
 its formatting, and Paste as file hands it over as a file.
 
 ```ail
-node PasteActions : flow   level: experience
+node PasteActions : flow   level: 2-experience   @existing
   why   The app being pasted into decides what it does with the clipboard, so
         the user needs a way to give it only the text, or a file instead of
         text, when the original shape does not fit (#6, #158).   <- Actions

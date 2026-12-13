@@ -4,7 +4,7 @@
 opens that link in the browser. Its description shows the link first.
 
 ```ail
-node OpenQrLink : fn   level: system
+node OpenQrLink : fn   level: 3-system
   why   QR codes on screen, in a slide, a PDF or a screenshot from a phone,
         hold links meant for a phone camera; on the computer the user had to
         pick up a phone to follow them, then send the link back over.   <- Actions

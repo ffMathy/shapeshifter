@@ -1,7 +1,7 @@
 # Clipboard item
 
 ```ail
-node ClipboardItem : data   level: system   @existing
+node ClipboardItem : data   level: 3-system   @existing
   why   Every action takes the item it acts on.   <- Foundation
   what
     type ClipboardContentKind = "Text" | "Image" | "File" | "FileCollection" | "Other"

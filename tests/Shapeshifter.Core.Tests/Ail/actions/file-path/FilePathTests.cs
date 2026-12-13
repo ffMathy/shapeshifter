@@ -1,225 +1,201 @@
-// ail-derived-from: FilePath@b9fb1758ede4a091
-using Shapeshifter.Core.Actions;
+// ail-derived-from: FilePath@304a8043588306e7
 using Shapeshifter.Core.Clipboard;
 using Shapeshifter.Core.Tests.Actions;
+using Xunit;
 
 namespace Shapeshifter.Core.Ail.Tests;
 
-/// <summary>Derived checks for the FilePath node: Resolve and the two path actions.</summary>
+/// <summary>Derived checks for the FilePath node: resolving copied text to a local path, and the two actions built on it.</summary>
 public sealed class FilePathTests
 {
-    private static readonly byte[] PngBytes =
-    [
-        0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A,
-        0x00, 0x00, 0x00, 0x0D, 0x49, 0x48, 0x44, 0x52,
-        0x00, 0x00, 0x00, 0x01, 0x00, 0x00, 0x00, 0x01,
-        0x08, 0x06, 0x00, 0x00, 0x00, 0x1F, 0x15, 0xC4, 0x89,
-    ];
+    private static readonly byte[] PngBytes = Convert.FromBase64String(
+        "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==");
 
     [Fact(DisplayName = "example 1: Resolve(the path of an existing file, such as \"/home/anna/report.pdf\") => \"/home/anna/report.pdf\"")]
-    public void Example1ExistingFile()
+    public void Example1ResolvesAnExistingFile()
     {
-        using var temp = new TempFolder();
-        var file = temp.CreateFile("report.pdf");
+        using var folder = new TempFolder();
+        var path = folder.CreateFile("report.pdf");
 
-        Assert.Equal(Path.GetFullPath(file), FilePath.Resolve(file));
+        Assert.Equal(path, FilePath.Resolve(path));
     }
 
     [Fact(DisplayName = "example 2: Resolve(\"\\\"/home/anna/My report.pdf\\\"\") => \"/home/anna/My report.pdf\", when it exists")]
-    public void Example2QuotedPath()
+    public void Example2ResolvesAQuotedPath()
     {
-        using var temp = new TempFolder();
-        var file = temp.CreateFile("My report.pdf");
+        using var folder = new TempFolder();
+        var path = folder.CreateFile("My report.pdf");
 
-        Assert.Equal(Path.GetFullPath(file), FilePath.Resolve("\"" + file + "\""));
+        Assert.Equal(path, FilePath.Resolve("\"" + path + "\""));
     }
 
     [Fact(DisplayName = "example 3: Resolve(\"file:///home/anna/My%20report.pdf\") => \"/home/anna/My report.pdf\", when it exists")]
-    public void Example3FileLink()
+    public void Example3ResolvesAFileLink()
     {
-        using var temp = new TempFolder();
-        var file = temp.CreateFile("My report.pdf");
-        var link = new Uri(file).AbsoluteUri;
+        using var folder = new TempFolder();
+        var path = folder.CreateFile("My report.pdf");
+        var link = new Uri(path).AbsoluteUri;
 
-        Assert.Contains("%20", link, StringComparison.Ordinal);
-        Assert.Equal(Path.GetFullPath(file), FilePath.Resolve(link));
+        Assert.Equal(path, FilePath.Resolve(link));
     }
 
     [Fact(DisplayName = "example 4: Resolve(\"~/report.pdf\") => the home folder's report.pdf, when it exists")]
-    public void Example4HomeRelative()
+    public void Example4ResolvesAPathInTheHomeFolder()
     {
         var home = Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
-        var name = "shapeshifter-filepath-check-" + Guid.NewGuid().ToString("N") + ".pdf";
-        var file = Path.Combine(home, name);
-        File.WriteAllText(file, "report");
+        var name = "ail-filepath-report-" + Guid.NewGuid().ToString("N") + ".pdf";
+        var path = Path.Combine(home, name);
+        File.WriteAllText(path, "report");
         try
         {
-            Assert.Equal(Path.GetFullPath(file), FilePath.Resolve("~/" + name));
+            Assert.Equal(path, FilePath.Resolve("~/" + name));
         }
         finally
         {
-            File.Delete(file);
+            File.Delete(path);
         }
     }
 
     [Fact(DisplayName = "example 5: Resolve(\"~\") => the home folder")]
-    public void Example5Home()
+    public void Example5ResolvesTheHomeFolder()
     {
         var home = Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
 
-        Assert.Equal(Path.GetFullPath(home), FilePath.Resolve("~"));
+        Assert.Equal(home, FilePath.Resolve("~"));
     }
 
     [Fact(DisplayName = "example 6: Resolve(the path of an existing folder) => that path")]
-    public void Example6ExistingFolder()
+    public void Example6ResolvesAnExistingFolder()
     {
-        using var temp = new TempFolder();
-        var folder = temp.CreateFolder("docs");
+        using var folder = new TempFolder();
 
-        Assert.Equal(Path.GetFullPath(folder), FilePath.Resolve(folder));
+        Assert.Equal(folder.Path, FilePath.Resolve(folder.Path));
     }
 
     [Fact(DisplayName = "example 7: Resolve(the path of nothing that exists) => nothing")]
-    public void Example7Missing()
+    public void Example7GivesNothingForAMissingPath()
     {
-        using var temp = new TempFolder();
-        var missing = Path.Combine(temp.Root, "missing.pdf");
+        using var folder = new TempFolder();
+        var missing = System.IO.Path.Combine(folder.Path, Guid.NewGuid().ToString("N") + ".pdf");
 
         Assert.Null(FilePath.Resolve(missing));
     }
 
     [Fact(DisplayName = "example 8: Resolve(\"report.pdf\") => nothing; not absolute")]
-    public void Example8Relative()
+    public void Example8GivesNothingForARelativePath()
     {
         Assert.Null(FilePath.Resolve("report.pdf"));
     }
 
     [Fact(DisplayName = "example 9: Resolve(\"\\\\\\\\server\\\\share\\\\a.txt\") => nothing; a network path")]
-    public void Example9UncPath()
+    public void Example9GivesNothingForAUncPath()
     {
-        Assert.Null(FilePath.Resolve("\\\\server\\share\\a.txt"));
+        Assert.Null(FilePath.Resolve(@"\\server\share\a.txt"));
     }
 
     [Fact(DisplayName = "example 10: Resolve(\"file://server/share/a.txt\") => nothing")]
-    public void Example10FileLinkWithHost()
+    public void Example10GivesNothingForAFileLinkWithAHost()
     {
         Assert.Null(FilePath.Resolve("file://server/share/a.txt"));
     }
 
     [Fact(DisplayName = "example 11: Resolve(\"/home/anna/a.txt and /home/anna/b.txt\") => nothing, unless a file has that whole name")]
-    public void Example11TwoPathsInOneLine()
+    public void Example11GivesNothingForTwoPathsInOneLine()
     {
-        using var temp = new TempFolder();
-        var a = temp.CreateFile("a.txt");
-        var b = temp.CreateFile("b.txt");
+        using var folder = new TempFolder();
+        var a = folder.CreateFile("a.txt");
+        var b = folder.CreateFile("b.txt");
 
         Assert.Null(FilePath.Resolve(a + " and " + b));
     }
 
     [Fact(DisplayName = "example 12: Resolve(two paths on two lines) => nothing")]
-    public void Example12TwoLines()
+    public void Example12GivesNothingForTwoPathsOnTwoLines()
     {
-        using var temp = new TempFolder();
-        var a = temp.CreateFile("a.txt");
-        var b = temp.CreateFile("b.txt");
+        using var folder = new TempFolder();
+        var a = folder.CreateFile("a.txt");
+        var b = folder.CreateFile("b.txt");
 
         Assert.Null(FilePath.Resolve(a + "\n" + b));
     }
 
     [Fact(DisplayName = "example 13: CanExecute of either action(text: an existing file's path) => true")]
-    public void Example13CanExecuteExistingPath()
+    public void Example13BothActionsCanExecuteOnAnExistingFilesPath()
     {
-        using var temp = new TempFolder();
-        var file = temp.CreateFile("report.pdf");
+        using var folder = new TempFolder();
+        var path = folder.CreateFile("report.pdf");
         using var harness = new ActionTestHarness();
-        var item = harness.AddToHistory(new ClipboardSnapshot { Text = file });
+        var item = harness.AddToHistory(new ClipboardSnapshot { Text = path });
 
-        IClipboardAction[] actions = [new CopyFileAtPathAction(), new ShowPathInFileManagerAction()];
-        foreach (var action in actions)
-        {
-            Assert.True(action.CanExecute(item));
-        }
+        Assert.True(new CopyFileAtPathAction().CanExecute(item));
+        Assert.True(new ShowPathInFileManagerAction().CanExecute(item));
     }
 
     [Fact(DisplayName = "example 14: CanExecute of either action(PNG image) => false")]
-    public void Example14CanExecuteImage()
+    public void Example14NeitherActionCanExecuteOnAnImage()
     {
         using var harness = new ActionTestHarness();
         var item = harness.AddToHistory(new ClipboardSnapshot { Image = PngBytes });
 
-        IClipboardAction[] actions = [new CopyFileAtPathAction(), new ShowPathInFileManagerAction()];
-        foreach (var action in actions)
-        {
-            Assert.False(action.CanExecute(item));
-        }
+        Assert.False(new CopyFileAtPathAction().CanExecute(item));
+        Assert.False(new ShowPathInFileManagerAction().CanExecute(item));
     }
 
     [Fact(DisplayName = "example 15: ExecuteAsync of CopyFileAtPathAction(text \"/home/anna/report.pdf\", which exists) => the clipboard holds { Files: [\"/home/anna/report.pdf\"] }, which is the history's newest item; nothing is pasted")]
-    public async Task Example15CopyFileAtPath()
+    public async Task Example15CopyFileAtPathPutsTheFileOnTheClipboard()
     {
-        using var temp = new TempFolder();
-        var file = temp.CreateFile("report.pdf");
-        var expected = Path.GetFullPath(file);
+        using var folder = new TempFolder();
+        var path = folder.CreateFile("report.pdf");
         using var harness = new ActionTestHarness();
-        var item = harness.AddToHistory(new ClipboardSnapshot { Text = file });
+        var item = harness.AddToHistory(new ClipboardSnapshot { Text = path });
 
         await new CopyFileAtPathAction().ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
 
-        Assert.NotEmpty(harness.Backend.Writes);
-        var written = harness.Backend.Writes[harness.Backend.Writes.Count - 1];
-        Assert.Equal(new[] { expected }, written.Files);
-        Assert.Equal(new[] { expected }, harness.History.Items[0].Snapshot.Files);
+        var writes = harness.Backend.Writes;
+        Assert.True(writes.Count > 0);
+        Assert.Equal(new[] { path }, writes[writes.Count - 1].Files);
+        Assert.Equal(new[] { path }, harness.History.Items[0].Snapshot.Files);
         Assert.Equal(0, harness.Paste.Calls);
     }
 
     [Fact(DisplayName = "example 16: ExecuteAsync of ShowPathInFileManagerAction(the same) => Launcher.RevealInFileManager(\"/home/anna/report.pdf\"); the history is unchanged")]
-    public async Task Example16ShowPathInFileManager()
+    public async Task Example16ShowPathInFileManagerRevealsThePath()
     {
-        using var temp = new TempFolder();
-        var file = temp.CreateFile("report.pdf");
-        var expected = Path.GetFullPath(file);
+        using var folder = new TempFolder();
+        var path = folder.CreateFile("report.pdf");
         using var harness = new ActionTestHarness();
-        var item = harness.AddToHistory(new ClipboardSnapshot { Text = file });
-        var historyBefore = harness.History.Items.Select(i => i.Id).ToList();
-        var writesBefore = harness.Backend.Writes.Count;
+        var item = harness.AddToHistory(new ClipboardSnapshot { Text = path });
+        var historyCount = harness.History.Items.Count;
+        var newestId = harness.History.Items[0].Id;
 
         await new ShowPathInFileManagerAction().ExecuteAsync(item, harness.Context, ActionTestHarness.Ct);
 
-        Assert.Equal(new[] { expected }, harness.Launcher.RevealedPaths);
-        Assert.Equal(historyBefore, harness.History.Items.Select(i => i.Id).ToList());
-        Assert.Equal(writesBefore, harness.Backend.Writes.Count);
-        Assert.Equal(0, harness.Paste.Calls);
+        Assert.Equal(new[] { path }, harness.Launcher.RevealedPaths);
+        Assert.Equal(historyCount, harness.History.Items.Count);
+        Assert.Equal(newestId, harness.History.Items[0].Id);
     }
 
     private sealed class TempFolder : IDisposable
     {
         public TempFolder()
         {
-            Root = Path.Combine(Path.GetTempPath(), "shapeshifter-filepath-" + Guid.NewGuid().ToString("N"));
-            Directory.CreateDirectory(Root);
+            Path = Directory.CreateTempSubdirectory("ail-filepath-").FullName;
         }
 
-        public string Root { get; }
+        public string Path { get; }
 
         public string CreateFile(string name)
         {
-            var path = Path.Combine(Root, name);
-            File.WriteAllText(path, "content");
-            return path;
-        }
-
-        public string CreateFolder(string name)
-        {
-            var path = Path.Combine(Root, name);
-            Directory.CreateDirectory(path);
-            return path;
+            var file = System.IO.Path.Combine(Path, name);
+            File.WriteAllText(file, "content");
+            return file;
         }
 
         public void Dispose()
         {
             try
             {
-                Directory.Delete(Root, recursive: true);
+                Directory.Delete(Path, recursive: true);
             }
             catch (IOException)
             {

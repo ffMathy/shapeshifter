@@ -4,7 +4,7 @@ A setting keeps the whole history, not just the pinned items, across
 restarts of Shapeshifter and of the computer. It is off unless turned on.
 
 ```ail
-node RememberHistory : flow   level: experience
+node RememberHistory : flow   level: 2-experience   @existing
   why   People asked for the history to survive a restart, as a backup of the
         clipboard that outlives a reboot (#459, #577); others copy passwords
         and want nothing written to disk, so it is a choice.   <- PinItems

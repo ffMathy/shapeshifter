@@ -4,7 +4,7 @@ The gesture needs to see and send keystrokes system-wide. Where the platform
 does not allow that, the user is told, in the settings window, at start.
 
 ```ail
-node PlatformRequirements : fn   level: system
+node PlatformRequirements : fn   level: 3-system
   why   A gesture that silently does nothing looks like a broken app; people must be
         told what is missing and how to fix it.   <- App
   what

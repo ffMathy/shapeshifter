@@ -46,6 +46,7 @@ internal sealed class PickerPresenter : IPickerPresenter
     private PickerWindow? window;
     private Func<PickerSearchInput, bool>? searchInput;
     private bool activatedForSearch;
+    private bool applying;
 
     public PickerPresenter(
         ICursorLocator cursorLocator,
@@ -63,6 +64,15 @@ internal sealed class PickerPresenter : IPickerPresenter
             {
                 searchInput?.Invoke(PickerSearchInput.Typed(viewModel.SearchQuery));
             }
+            else if (!applying && IsVisible && e.PropertyName == nameof(PickerViewModel.SelectedIndex) && viewModel.SelectedIndex >= 0)
+            {
+                // Only a click changes the selection outside Apply: the lists never take the keyboard focus.
+                Chosen?.Invoke(PickerPane.Items, viewModel.SelectedIndex);
+            }
+            else if (!applying && IsVisible && e.PropertyName == nameof(PickerViewModel.SelectedActionIndex) && viewModel.SelectedActionIndex >= 0)
+            {
+                Chosen?.Invoke(PickerPane.Actions, viewModel.SelectedActionIndex);
+            }
         };
         this.cursorLocator = cursorLocator;
         this.windowFocus = windowFocus;
@@ -71,6 +81,12 @@ internal sealed class PickerPresenter : IPickerPresenter
     }
 
     public event EventHandler<bool>? VisibilityChanged;
+
+    /// <summary>
+    /// The user clicked an item (<see cref="PickerPane.Items"/>) or an action (<see cref="PickerPane.Actions"/>) in the
+    /// picker. The click highlights it; the engine makes it the one that is pasted (or performed).
+    /// </summary>
+    public event Action<PickerPane, int>? Chosen;
 
     /// <summary>Follows a change of the paste shortcut: "Ctrl", "Cmd" or "Win".</summary>
     public void SetModifierName(string modifierName) =>
@@ -256,6 +272,19 @@ internal sealed class PickerPresenter : IPickerPresenter
     };
 
     private void Apply(PickerViewState state)
+    {
+        applying = true;
+        try
+        {
+            ApplyState(state);
+        }
+        finally
+        {
+            applying = false;
+        }
+    }
+
+    private void ApplyState(PickerViewState state)
     {
         var ids = state.Items.Select(item => item.Id).ToArray();
         if (!viewModel.Items.Select(item => item.Id).SequenceEqual(ids)
