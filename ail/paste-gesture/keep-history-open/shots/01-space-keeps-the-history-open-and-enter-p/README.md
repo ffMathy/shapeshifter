@@ -1,6 +1,6 @@
 # KeepHistoryOpen · Space keeps the history open, and Enter pastes
 
-✅ **Holds.** The picker stayed open after letting go of V and then Ctrl. After Down, Down, 2 and Enter without Ctrl, the picker is gone. The text box reads exactly "elm", pasted once, with no space, digit or new line, and the cursor sits right after it on the first line.
+✅ **Holds.** The picker stayed open after V and then Ctrl were let go. After Down, Down, 2 and Enter without Ctrl, the picker is gone from the screen. The text box reads exactly "elm": pasted once, with no space, digit or new line.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -28,9 +28,9 @@ And no space, digit or new line reaches the text box
 - typed “down” into “Keys to hold, such as ctrl+v”
 - typed “2” into “Keys to hold, such as ctrl+v”
 - typed “enter” into “Keys to hold, such as ctrl+v”
-- clipboard history: "oak", then "elm", then "ash" copied with the Copy text tool
+- copied "oak", then "elm", then "ash" with the Copy text tool
 
-**Steps** (26)
+**Steps** (22)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -99,18 +99,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 22. after: type “enter” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-22.png" width="512" alt="step 22: after: type “enter” into “Keys to hold, such as ctrl+v”">
-
-23. 👁 watched, 0.5 s after click “Tap”<br>
-   <img src="step-23.png" width="512" alt="step 23: 👁 watched, 0.5 s after click “Tap”">
-
-24. 👁 watched, 1 s after click “Tap”<br>
-   <img src="step-24.png" width="512" alt="step 24: 👁 watched, 1 s after click “Tap”">
-
-25. 👁 watched, 1.5 s after click “Tap”<br>
-   <img src="step-25.png" width="512" alt="step 25: 👁 watched, 1.5 s after click “Tap”">
-
-26. 👁 watched, 2 s after click “Tap”<br>
-   <img src="step-26.png" width="512" alt="step 26: 👁 watched, 2 s after click “Tap”">
 
 **The screen it ended on**, after: click “Tap”
 

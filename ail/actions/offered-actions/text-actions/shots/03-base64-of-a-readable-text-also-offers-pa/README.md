@@ -1,6 +1,6 @@
 # TextActions · Base64 of a readable text also offers Paste decoded Base64
 
-✅ **Holds.** With "aGVsbG8gd29ybGQ=" copied and Ctrl+V held, the history shows it as the top item, labelled "Just now". Its Actions list reads, in order: "Paste", "Paste as file", "Upload and paste link", "Paste decoded Base64", "Search the web", "Pin to clipboard". That is exactly what the scenario states.
+✅ **Holds.** After copying "aGVsbG8gd29ybGQ=" and holding Ctrl+V, the history shows that item selected. Its Actions panel lists "Paste", "Paste as file", "Upload and paste link", "Paste decoded Base64", "Search the web", "Pin to clipboard", exactly the scenario's list in its order.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,9 +17,9 @@ Then they are "Paste", "Paste as file", "Upload and paste link", "Paste decoded 
 
 - typed “aGVsbG8gd29ybGQ=” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- the Base64 text "aGVsbG8gd29ybGQ=" ("hello world") copied from the E2E target window
+- copied the text "aGVsbG8gd29ybGQ=" (Base64 of "hello world") with the Copy text tool
 
-**Steps** (8)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -46,6 +46,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 8. 👁 watched, 1.1 s after click “Hold down”<br>
    <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click “Hold down”">
+
+9. 👁 watched, 1.6 s after click “Hold down”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.6 s after click “Hold down”">
 
 **The screen it ended on**, after: click “Hold down”
 

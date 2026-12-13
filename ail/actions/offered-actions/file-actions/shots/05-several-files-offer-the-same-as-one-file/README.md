@@ -1,6 +1,6 @@
 # FileActions · several files offer the same as one file, with Paste paths
 
-✅ **Holds.** With the item "2 items · notes.txt, report.txt" selected and its actions opened (→), the Actions list shows exactly "Paste", "Paste paths", "Paste as compressed file", "Show in file manager", "Pin to clipboard", in that order.
+✅ **Holds.** Holding Ctrl+V opened the history with "2 items · notes.txt, report.txt" selected on top. Its Actions list shows exactly "Paste", "Paste paths", "Paste as compressed file", "Show in file manager" and "Pin to clipboard", in that order, with nothing else.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,14 +19,12 @@ Then they are "Paste", "Paste paths", "Paste as compressed file", "Show in file 
 - typed “notes.txt report.txt” into “File names of the files folder, or full…”
 - chose “Save a file” in “Tool to run”
 - typed “notes.txt” into “File name”
-- typed “Some notes” into “Contents”
+- typed “Meeting notes” into “Contents”
 - typed “report.txt” into “File name”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- typed “right” into “Keys to hold, such as ctrl+v”
-- two text files saved in the files folder: notes.txt ("Some notes") and report.txt
-- both files copied together with the Copy files tool
+- two text files saved in the files folder, notes.txt ("Meeting notes") and report.txt, then copied together with the Copy files tool
 
-**Steps** (18)
+**Steps** (19)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -48,8 +46,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: type “notes.txt” into “File name”<br>
    <img src="step-06.png" width="512" alt="step 6: after: type “notes.txt” into “File name”">
 
-7. after: type “Some notes” into “Contents”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: type “Some notes” into “Contents”">
+7. after: type “Meeting notes” into “Contents”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “Meeting notes” into “Contents”">
 
 8. after: click “Run tool”<br>
    <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
@@ -78,12 +76,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 16. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-16.png" width="512" alt="step 16: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-17. after: click “Hold down”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: click “Hold down”">
+17. 👁 watched, 0.5 s after click “Hold down”<br>
+   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 0.5 s after click “Hold down”">
 
-18. after: type “right” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-18.png" width="512" alt="step 18: after: type “right” into “Keys to hold, such as ctrl+v”">
+18. 👁 watched, 1.1 s after click “Hold down”<br>
+   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 1.1 s after click “Hold down”">
 
-**The screen it ended on**, after: click “Tap”
+19. 👁 watched, 1.6 s after click “Hold down”<br>
+   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 1.6 s after click “Hold down”">
+
+**The screen it ended on**, after: click “Hold down”
 
 <img src="final.png" width="512" alt="several files offer the same as one file, with Paste paths: the final screen">

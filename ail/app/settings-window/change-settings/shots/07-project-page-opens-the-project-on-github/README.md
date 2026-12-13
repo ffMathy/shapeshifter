@@ -1,6 +1,6 @@
 # ChangeSettings · Project page opens the project on GitHub
 
-✅ **Holds.** After clicking "Project page" in the settings window, the desktop tools report "Opened by the app: https://github.com/ffMathy/Shapeshifter". That is the project's GitHub page.
+✅ **Holds.** After clicking "Project page" in the settings window, the desktop tools report "Opened by the app: https://github.com/ffMathy/Shapeshifter", the project's GitHub page.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

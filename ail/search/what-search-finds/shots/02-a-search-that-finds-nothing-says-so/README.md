@@ -1,6 +1,6 @@
 # WhatSearchFinds · a search that finds nothing says so
 
-✅ **Holds.** With "walnut" copied, searching "walnut pecan" made the picker show "No matches" and "Nothing you copied contains “walnut pecan”." After one Enter tap (status "Tapped Return") the picker is still open and frontmost. It still shows "walnut pecan" and the same message, and the E2E target text field stayed empty, so nothing was pasted.
+✅ **Holds.** After searching "walnut pecan" the picker shows "No matches" and "Nothing you copied contains “walnut pecan”." After tapping Enter (status "Tapped Return") the picker stays open with the same query and message across every watched screen. Its search box still shows the blinking caret, so it keeps the focus. Nothing was pasted: the target's text box is still empty.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -23,9 +23,9 @@ Then nothing happens: the picker stays open and keeps the focus
 - typed “s” into “Keys to hold, such as ctrl+v”
 - typed “walnut pecan” into “Text field of Shapeshifter”
 - typed “enter” into “Keys to hold, such as ctrl+v”
-- copied the text "walnut" with the desktop Copy text tool
+- copied the text "walnut" with the Copy text tool
 
-**Steps** (15)
+**Steps** (24)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -47,32 +47,59 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-06.png" width="512" alt="step 6: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-7. after: click “Hold down”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click “Hold down”">
+7. 👁 watched, 0.4 s after click “Hold down”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.4 s after click “Hold down”">
 
-8. after: type “space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “space” into “Keys to hold, such as ctrl+v”">
+8. 👁 watched, 0.9 s after click “Hold down”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 0.9 s after click “Hold down”">
 
-9. after: click “Tap”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click “Tap”">
+9. 👁 watched, 1.3 s after click “Hold down”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.3 s after click “Hold down”">
 
-10. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+10. after: click “Hold down”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click “Hold down”">
 
-11. after: click “Let go”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click “Let go”">
+11. after: type “space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: type “space” into “Keys to hold, such as ctrl+v”">
 
-12. after: type “s” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: type “s” into “Keys to hold, such as ctrl+v”">
+12. after: click “Tap”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click “Tap”">
 
-13. after: click “Tap”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click “Tap”">
+13. after: click “Let go”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click “Let go”">
 
-14. after: type “walnut pecan” into “Text field of Shapeshifter”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: type “walnut pecan” into “Text field of Shapeshifter”">
+14. after: type “s” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: type “s” into “Keys to hold, such as ctrl+v”">
 
-15. after: type “enter” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: type “enter” into “Keys to hold, such as ctrl+v”">
+15. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+
+16. after: click “Let go”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click “Let go”">
+
+17. after: type “s” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-17.png" width="512" alt="step 17: after: type “s” into “Keys to hold, such as ctrl+v”">
+
+18. after: click “Tap”<br>
+   <img src="step-18.png" width="512" alt="step 18: after: click “Tap”">
+
+19. after: type “walnut pecan” into “Text field of Shapeshifter”<br>
+   <img src="step-19.png" width="512" alt="step 19: after: type “walnut pecan” into “Text field of Shapeshifter”">
+
+20. after: type “enter” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-20.png" width="512" alt="step 20: after: type “enter” into “Keys to hold, such as ctrl+v”">
+
+21. 👁 watched, 0.6 s after click “Tap”<br>
+   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 0.6 s after click “Tap”">
+
+22. 👁 watched, 1.1 s after click “Tap”<br>
+   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 1.1 s after click “Tap”">
+
+23. 👁 watched, 1.6 s after click “Tap”<br>
+   <img src="step-23.png" width="512" alt="step 23: 👁 watched, 1.6 s after click “Tap”">
+
+24. 👁 watched, 2.1 s after click “Tap”<br>
+   <img src="step-24.png" width="512" alt="step 24: 👁 watched, 2.1 s after click “Tap”">
 
 **The screen it ended on**, after: click “Tap”
 

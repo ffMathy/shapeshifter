@@ -1,6 +1,6 @@
 # ChangeSettings · Copy version puts the version and the system on the clipboard
 
-✅ **Holds.** After clicking "Copy version", the Read the clipboard tool reports the text "Shapeshifter 7.1.0 · Ubuntu 24.04.5 LTS · X64 · X11": name, version, system, processor and X11, joined by " · ", matching the spec's example.
+✅ **Holds.** After clicking "Copy version" once, reading the clipboard shows the text "Shapeshifter 7.1.0 · Ubuntu 24.04.5 LTS · X64 · X11". This is the name, version, system, processor and X11, joined by " · ", as the scenario states.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

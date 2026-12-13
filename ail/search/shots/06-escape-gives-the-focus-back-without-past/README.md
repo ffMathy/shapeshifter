@@ -1,6 +1,6 @@
 # SearchHistory · Escape gives the focus back without pasting
 
-✅ **Holds.** After Escape the Shapeshifter picker window is gone and only "Shapeshifter E2E Target" remains. Its text box holds just "z": no "first" or "second" was pasted, and the "z" tapped next reached the other app.
+✅ **Holds.** After the search for "first" and the Escape tap, the Shapeshifter picker is gone. The target app's text box was empty right after Escape, so neither "first" nor "second" was pasted. The "x" tapped next now shows in "Text field of Avalonia Application", so the focus went back to the other app.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -21,9 +21,8 @@ Then the picker closes, nothing is pasted, and what the user types next reaches 
 - typed “s” into “Keys to hold, such as ctrl+v”
 - typed “first” into “Text field of Shapeshifter”
 - typed “escape” into “Keys to hold, such as ctrl+v”
-- typed “z” into “Keys to hold, such as ctrl+v”
-- copied "first" then "second" with the desktop Copy text tool
-- started a search with Ctrl+V held and S tapped in the E2E Target's text box
+- typed “x” into “Keys to hold, such as ctrl+v”
+- copied "first", then "second", with the desktop tools' Copy text
 
 **Steps** (17)
 
@@ -77,8 +76,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 16. after: click “Tap”<br>
    <img src="step-16.png" width="512" alt="step 16: after: click “Tap”">
 
-17. after: type “z” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: type “z” into “Keys to hold, such as ctrl+v”">
+17. after: type “x” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-17.png" width="512" alt="step 17: after: type “x” into “Keys to hold, such as ctrl+v”">
 
 **The screen it ended on**, after: click “Tap”
 

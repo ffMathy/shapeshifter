@@ -1,6 +1,6 @@
 # FileActions · an image file offers Paste as image
 
-✅ **Holds.** With the copied PNG file red.png selected in the history, the Actions panel lists "Paste", "Paste path", "Paste as image", "Paste as compressed file", "Upload and paste link", "Show in file manager" and "Pin to clipboard". These are exactly the seven actions the scenario names, in that order.
+✅ **Holds.** With the copied red.png selected in the history, the Actions panel lists exactly "Paste", "Paste path", "Paste as image", "Paste as compressed file", "Upload and paste link", "Show in file manager", "Pin to clipboard", in that order.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,11 +20,11 @@ Then they are "Paste", "Paste path", "Paste as image", "Paste as compressed file
 - typed “red” into “Colour, such as red”
 - chose “Copy files” in “Tool to run”
 - typed “red.png” into “File names of the files folder, or full…”
+- chose “Click Shapeshifter's tray icon” in “Tool to run”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- a red PNG picture file named red.png, saved with the desktop tool
-- red.png copied as one file with the "Copy files" tool
+- a red PNG file red.png saved and copied as a file with the desktop tools
 
-**Steps** (14)
+**Steps** (12)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -52,23 +52,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: click “Run tool”<br>
    <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
 
-9. after: click “Tray icon”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click “Tray icon”">
+9. after: choose “Click Shapeshifter's tray icon” in “Tool to run”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: choose “Click Shapeshifter's tray icon” in “Tool to run”">
 
-10. after: click “Text field of Avalonia Application”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click “Text field of Avalonia Application”">
+10. after: click “Run tool”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click “Run tool”">
 
-11. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+11. after: click “Text field of Avalonia Application”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click “Text field of Avalonia Application”">
 
-12. 👁 watched, 0.6 s after click “Hold down”<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 0.6 s after click “Hold down”">
-
-13. 👁 watched, 1.1 s after click “Hold down”<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.1 s after click “Hold down”">
-
-14. 👁 watched, 1.6 s after click “Hold down”<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.6 s after click “Hold down”">
+12. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
 **The screen it ended on**, after: click “Hold down”
 

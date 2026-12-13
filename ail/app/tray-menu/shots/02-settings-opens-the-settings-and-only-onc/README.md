@@ -1,6 +1,6 @@
 # TrayMenu · Settings… opens the settings, and only once
 
-✅ **Holds.** The first "Settings…" opened the "Shapeshifter Settings" window. After choosing "Settings…" again, the tree still has exactly one 'Window: Shapeshifter Settings' region, listed first and drawn on top of the E2E Target window. So the same window came forward and no second one opened.
+✅ **Holds.** After the first "Settings…" the "Shapeshifter Settings" window opened. After choosing "Settings…" again, the desktop still holds exactly one "Window: Shapeshifter Settings" region. It shows the name, Version 7.1.0 and the settings, and it is in front, drawn over the E2E target window. No second settings window opened.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,9 +17,8 @@ Then the same window comes forward and no second one opens
 **Test data**
 
 - chose “Click Shapeshifter's tray icon” in “Tool to run”
-- typed “right” into “Button: left (empty) or right”
 
-**Steps** (9)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -29,26 +28,20 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click “Right-click the next click”<br>
    <img src="step-02.png" width="512" alt="step 2: after: click “Right-click the next click”">
 
-3. after: click “Tray icon”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click “Tray icon”">
+3. after: choose “Click Shapeshifter's tray icon” in “Tool to run”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: choose “Click Shapeshifter's tray icon” in “Tool to run”">
 
-4. after: click “Settings...”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click “Settings...”">
+4. after: click “Tray icon”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Tray icon”">
 
-5. after: click “Right-click the next click”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click “Right-click the next click”">
+5. after: click “Settings...”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click “Settings...”">
 
-6. after: click “Tray icon”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click “Tray icon”">
+6. after: click “Right-click the next click”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click “Right-click the next click”">
 
-7. after: choose “Click Shapeshifter's tray icon” in “Tool to run”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: choose “Click Shapeshifter's tray icon” in “Tool to run”">
-
-8. after: type “right” into “Button: left (empty) or right”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “right” into “Button: left (empty) or right”">
-
-9. after: click “Run tool”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click “Run tool”">
+7. after: click “Tray icon”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Tray icon”">
 
 **The screen it ended on**, after: click “Settings...”
 

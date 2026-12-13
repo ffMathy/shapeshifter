@@ -1,6 +1,6 @@
 # PinItems · pinned items come back after a restart, the rest does not
 
-✅ **Holds.** After quitting from the tray menu and starting Shapeshifter again, holding Ctrl+V opened the picker. It listed "pinned" (with "current") but not "gone". Tapping 1 and letting go of Ctrl closed the picker, and the text editor now shows "pinned".
+✅ **Holds.** After quitting from the tray menu and starting again, holding Ctrl+V opened the picker. It listed "pinned" (with a pin) and "current", and did not list "gone". Tapping 1 and letting go of Ctrl closed the picker, and the text editor now shows "pinned".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,18 +19,18 @@ And tapping 1 and letting go of Ctrl pastes "pinned"
 
 - typed “pinned” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- typed “right” into “Keys to hold, such as ctrl+v”
-- typed “up” into “Keys to hold, such as ctrl+v”
+- typed “Right” into “Keys to hold, such as ctrl+v”
+- typed “Up” into “Keys to hold, such as ctrl+v”
 - typed “gone” into “Text”
 - typed “current” into “Text”
 - chose “Click Shapeshifter's tray icon” in “Tool to run”
+- typed “right” into “Button: left (empty) or right”
 - chose “Start Shapeshifter again with a look, t…” in “Tool to run”
 - typed “1” into “Keys to hold, such as ctrl+v”
-- "pinned" copied and pinned through the picker (Right, Up, let go)
+- "pinned" copied, then pinned through the picker (Right, Up to "Pin to clipboard", let go of Ctrl)
 - "gone" then "current" copied after it
-- Shapeshifter quit through the tray menu's "Quit Shapeshifter" and started again
 
-**Steps** (57)
+**Steps** (39)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -61,149 +61,95 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. after: click “Hold down”<br>
    <img src="step-09.png" width="512" alt="step 9: after: click “Hold down”">
 
-10. after: type “right” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: type “right” into “Keys to hold, such as ctrl+v”">
+10. after: type “Right” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “Right” into “Keys to hold, such as ctrl+v”">
 
 11. after: click “Tap”<br>
    <img src="step-11.png" width="512" alt="step 11: after: click “Tap”">
 
-12. after: type “up” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: type “up” into “Keys to hold, such as ctrl+v”">
+12. after: type “Up” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: type “Up” into “Keys to hold, such as ctrl+v”">
 
 13. after: click “Tap”<br>
    <img src="step-13.png" width="512" alt="step 13: after: click “Tap”">
 
-14. 👁 watched, 0.6 s after click “Let go”<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 0.6 s after click “Let go”">
+14. after: click “Let go”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click “Let go”">
 
-15. 👁 watched, 1.1 s after click “Let go”<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 1.1 s after click “Let go”">
+15. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-16. 👁 watched, 1.6 s after click “Let go”<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 1.6 s after click “Let go”">
+16. after: click “Let go”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click “Let go”">
 
-17. 👁 watched, 2 s after click “Let go”<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 2 s after click “Let go”">
+17. after: type “gone” into “Text”<br>
+   <img src="step-17.png" width="512" alt="step 17: after: type “gone” into “Text”">
 
-18. after: click “Let go”<br>
-   <img src="step-18.png" width="512" alt="step 18: after: click “Let go”">
+18. after: click “Run tool”<br>
+   <img src="step-18.png" width="512" alt="step 18: after: click “Run tool”">
 
-19. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-19.png" width="512" alt="step 19: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+19. after: type “current” into “Text”<br>
+   <img src="step-19.png" width="512" alt="step 19: after: type “current” into “Text”">
 
-20. 👁 watched, 0.5 s after click “Let go”<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 0.5 s after click “Let go”">
+20. after: click “Run tool”<br>
+   <img src="step-20.png" width="512" alt="step 20: after: click “Run tool”">
 
-21. 👁 watched, 1.1 s after click “Let go”<br>
-   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 1.1 s after click “Let go”">
+21. after: choose “Click Shapeshifter's tray icon” in “Tool to run”<br>
+   <img src="step-21.png" width="512" alt="step 21: after: choose “Click Shapeshifter's tray icon” in “Tool to run”">
 
-22. 👁 watched, 1.5 s after click “Let go”<br>
-   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 1.5 s after click “Let go”">
+22. after: click “Run tool”<br>
+   <img src="step-22.png" width="512" alt="step 22: after: click “Run tool”">
 
-23. 👁 watched, type “gone” into “Text”<br>
-   <img src="step-23.png" width="512" alt="step 23: 👁 watched, type “gone” into “Text”">
+23. after: type “right” into “Button: left (empty) or right”<br>
+   <img src="step-23.png" width="512" alt="step 23: after: type “right” into “Button: left (empty) or right”">
 
-24. after: click “Let go”<br>
-   <img src="step-24.png" width="512" alt="step 24: after: click “Let go”">
+24. after: click “Run tool”<br>
+   <img src="step-24.png" width="512" alt="step 24: after: click “Run tool”">
 
-25. after: click “Run tool”<br>
-   <img src="step-25.png" width="512" alt="step 25: after: click “Run tool”">
+25. after: wait 1.5 s<br>
+   <img src="step-25.png" width="512" alt="step 25: after: wait 1.5 s">
 
-26. after: type “current” into “Text”<br>
-   <img src="step-26.png" width="512" alt="step 26: after: type “current” into “Text”">
+26. after: click “Quit Shapeshifter”<br>
+   <img src="step-26.png" width="512" alt="step 26: after: click “Quit Shapeshifter”">
 
-27. after: click “Run tool”<br>
-   <img src="step-27.png" width="512" alt="step 27: after: click “Run tool”">
+27. after: choose “Start Shapeshifter again with a look, t…” in “Tool to run”<br>
+   <img src="step-27.png" width="512" alt="step 27: after: choose “Start Shapeshifter again with a look, t…” in “Tool to run”">
 
-28. after: click “Tray icon”<br>
-   <img src="step-28.png" width="512" alt="step 28: after: click “Tray icon”">
+28. after: click “Run tool”<br>
+   <img src="step-28.png" width="512" alt="step 28: after: click “Run tool”">
 
-29. after: click “Right-click the next click”<br>
-   <img src="step-29.png" width="512" alt="step 29: after: click “Right-click the next click”">
+29. 👁 watched, 0.8 s after click “Hold down”<br>
+   <img src="step-29.png" width="512" alt="step 29: 👁 watched, 0.8 s after click “Hold down”">
 
-30. after: choose “Click Shapeshifter's tray icon” in “Tool to run”<br>
-   <img src="step-30.png" width="512" alt="step 30: after: choose “Click Shapeshifter's tray icon” in “Tool to run”">
+30. 👁 watched, 1.6 s after click “Hold down”<br>
+   <img src="step-30.png" width="512" alt="step 30: 👁 watched, 1.6 s after click “Hold down”">
 
-31. after: click “Run tool”<br>
-   <img src="step-31.png" width="512" alt="step 31: after: click “Run tool”">
+31. 👁 watched, 2.3 s after click “Hold down”<br>
+   <img src="step-31.png" width="512" alt="step 31: 👁 watched, 2.3 s after click “Hold down”">
 
-32. 👁 watched, 0.6 s after click “Tray icon”<br>
-   <img src="step-32.png" width="512" alt="step 32: 👁 watched, 0.6 s after click “Tray icon”">
+32. 👁 watched, type “1” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-32.png" width="512" alt="step 32: 👁 watched, type “1” into “Keys to hold, such as ctrl+v”">
 
-33. 👁 watched, 1.1 s after click “Tray icon”<br>
-   <img src="step-33.png" width="512" alt="step 33: 👁 watched, 1.1 s after click “Tray icon”">
+33. after: click “Hold down”<br>
+   <img src="step-33.png" width="512" alt="step 33: after: click “Hold down”">
 
-34. 👁 watched, 1.6 s after click “Tray icon”<br>
-   <img src="step-34.png" width="512" alt="step 34: 👁 watched, 1.6 s after click “Tray icon”">
+34. after: click “Tap”<br>
+   <img src="step-34.png" width="512" alt="step 34: after: click “Tap”">
 
-35. after: click “Tray icon”<br>
-   <img src="step-35.png" width="512" alt="step 35: after: click “Tray icon”">
+35. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-35.png" width="512" alt="step 35: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-36. after: click “Quit Shapeshifter”<br>
-   <img src="step-36.png" width="512" alt="step 36: after: click “Quit Shapeshifter”">
+36. 👁 watched, 0.5 s after click “Let go”<br>
+   <img src="step-36.png" width="512" alt="step 36: 👁 watched, 0.5 s after click “Let go”">
 
-37. after: choose “Start Shapeshifter again with a look, t…” in “Tool to run”<br>
-   <img src="step-37.png" width="512" alt="step 37: after: choose “Start Shapeshifter again with a look, t…” in “Tool to run”">
+37. 👁 watched, 1 s after click “Let go”<br>
+   <img src="step-37.png" width="512" alt="step 37: 👁 watched, 1 s after click “Let go”">
 
-38. after: click “Run tool”<br>
-   <img src="step-38.png" width="512" alt="step 38: after: click “Run tool”">
+38. 👁 watched, 1.5 s after click “Let go”<br>
+   <img src="step-38.png" width="512" alt="step 38: 👁 watched, 1.5 s after click “Let go”">
 
-39. after: wait 2 s<br>
-   <img src="step-39.png" width="512" alt="step 39: after: wait 2 s">
-
-40. 👁 watched, 0.5 s after click “Hold down”<br>
-   <img src="step-40.png" width="512" alt="step 40: 👁 watched, 0.5 s after click “Hold down”">
-
-41. 👁 watched, 1 s after click “Hold down”<br>
-   <img src="step-41.png" width="512" alt="step 41: 👁 watched, 1 s after click “Hold down”">
-
-42. 👁 watched, 1.6 s after click “Hold down”<br>
-   <img src="step-42.png" width="512" alt="step 42: 👁 watched, 1.6 s after click “Hold down”">
-
-43. 👁 watched, 2.1 s after click “Hold down”<br>
-   <img src="step-43.png" width="512" alt="step 43: 👁 watched, 2.1 s after click “Hold down”">
-
-44. 👁 watched, 2.6 s after click “Hold down”<br>
-   <img src="step-44.png" width="512" alt="step 44: 👁 watched, 2.6 s after click “Hold down”">
-
-45. after: click “Hold down”<br>
-   <img src="step-45.png" width="512" alt="step 45: after: click “Hold down”">
-
-46. after: type “1” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-46.png" width="512" alt="step 46: after: type “1” into “Keys to hold, such as ctrl+v”">
-
-47. after: click “Tap”<br>
-   <img src="step-47.png" width="512" alt="step 47: after: click “Tap”">
-
-48. 👁 watched, 0.6 s after click “Let go”<br>
-   <img src="step-48.png" width="512" alt="step 48: 👁 watched, 0.6 s after click “Let go”">
-
-49. 👁 watched, 1.1 s after click “Let go”<br>
-   <img src="step-49.png" width="512" alt="step 49: 👁 watched, 1.1 s after click “Let go”">
-
-50. 👁 watched, 1.6 s after click “Let go”<br>
-   <img src="step-50.png" width="512" alt="step 50: 👁 watched, 1.6 s after click “Let go”">
-
-51. 👁 watched, 2.1 s after click “Let go”<br>
-   <img src="step-51.png" width="512" alt="step 51: 👁 watched, 2.1 s after click “Let go”">
-
-52. after: click “Let go”<br>
-   <img src="step-52.png" width="512" alt="step 52: after: click “Let go”">
-
-53. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-53.png" width="512" alt="step 53: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
-
-54. 👁 watched, 0.5 s after click “Let go”<br>
-   <img src="step-54.png" width="512" alt="step 54: 👁 watched, 0.5 s after click “Let go”">
-
-55. 👁 watched, 1 s after click “Let go”<br>
-   <img src="step-55.png" width="512" alt="step 55: 👁 watched, 1 s after click “Let go”">
-
-56. 👁 watched, 1.5 s after click “Let go”<br>
-   <img src="step-56.png" width="512" alt="step 56: 👁 watched, 1.5 s after click “Let go”">
-
-57. 👁 watched, 2.1 s after click “Let go”<br>
-   <img src="step-57.png" width="512" alt="step 57: 👁 watched, 2.1 s after click “Let go”">
+39. 👁 watched, 2 s after click “Let go”<br>
+   <img src="step-39.png" width="512" alt="step 39: 👁 watched, 2 s after click “Let go”">
 
 **The screen it ended on**, after: click “Let go”
 

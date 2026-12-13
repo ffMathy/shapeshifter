@@ -1,6 +1,6 @@
 # RememberHistory · turning the setting off deletes the saved history
 
-✅ **Holds.** With the setting on and "saved" copied, the data folder listing showed a History folder with order.json. After the setting was turned off, the next listing had no History folder. After copying "after", quitting from the tray and starting Shapeshifter again, holding Ctrl+V shows a history of "1 item": only "after", and no "saved".
+✅ **Holds.** With the setting on and "saved" copied, listing the data folder showed a History folder with order.json. After turning the setting off, the listing no longer had the History folder. After copying "after", quitting from the tray menu and starting Shapeshifter again, holding Ctrl+V opens the picker. Its History says "1 item" and lists only "after", not "saved".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -24,10 +24,10 @@ Then the history does not show "saved"
 - typed “after” into “Text”
 - chose “Start Shapeshifter again with a look, t…” in “Tool to run”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- copied "saved" with the setting on
-- copied "after" after turning the setting off
+- "Remember history after restart" turned on, then "saved" copied
+- the setting turned off, then "after" copied before quitting and restarting Shapeshifter
 
-**Steps** (20)
+**Steps** (23)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -90,6 +90,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 20. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-20.png" width="512" alt="step 20: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+
+21. 👁 watched, 0.6 s after click “Hold down”<br>
+   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 0.6 s after click “Hold down”">
+
+22. 👁 watched, 1 s after click “Hold down”<br>
+   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 1 s after click “Hold down”">
+
+23. 👁 watched, 1.6 s after click “Hold down”<br>
+   <img src="step-23.png" width="512" alt="step 23: 👁 watched, 1.6 s after click “Hold down”">
 
 **The screen it ended on**, after: click “Hold down”
 

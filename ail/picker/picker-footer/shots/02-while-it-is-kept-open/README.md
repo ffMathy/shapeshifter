@@ -1,6 +1,6 @@
 # PickerFooter · while it is kept open
 
-✅ **Holds.** After tapping Space the picker stayed open, and its footer shows, in order: "Enter" "Paste", "V" "↑↓" "Move", "1–9" "Jump", "←→" "Actions", "S" "Search", "Del" "Remove", "Esc" "Close". That is what the scenario lists.
+✅ **Holds.** After tapping Space while Ctrl+V was held, the footer changed from "Ctrl Release to paste, Space Keep open… Esc Cancel" to "Enter" "Paste", "V" "↑↓" "Move", "1–9" "Jump", "←→" "Actions", "S" "Search", "Del" "Remove", "Esc" "Close", exactly as the scenario states.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,9 +17,9 @@ Then the footer shows "Enter" "Paste", "V" "↑↓" "Move", "1–9" "Jump", "←
 - typed “Hello from the clipboard” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “space” into “Keys to hold, such as ctrl+v”
-- the text "Hello from the clipboard" copied from the Shapeshifter E2E Target window, then Ctrl+V held to open the picker
+- copied the text "Hello from the clipboard" and held Ctrl+V to open the picker
 
-**Steps** (13)
+**Steps** (14)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -38,29 +38,32 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. 👁 watched, 0.5 s after click “Hold down”<br>
    <img src="step-05.png" width="512" alt="step 5: 👁 watched, 0.5 s after click “Hold down”">
 
-6. 👁 watched, 1 s after click “Hold down”<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1 s after click “Hold down”">
+6. 👁 watched, 1.1 s after click “Hold down”<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.1 s after click “Hold down”">
 
-7. 👁 watched, 1.5 s after click “Hold down”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.5 s after click “Hold down”">
+7. 👁 watched, 1.6 s after click “Hold down”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.6 s after click “Hold down”">
 
-8. 👁 watched, type “space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, type “space” into “Keys to hold, such as ctrl+v”">
+8. 👁 watched, 2.1 s after click “Hold down”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2.1 s after click “Hold down”">
 
 9. after: click “Hold down”<br>
    <img src="step-09.png" width="512" alt="step 9: after: click “Hold down”">
 
-10. 👁 watched, 0.5 s after click “Tap”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 0.5 s after click “Tap”">
+10. after: type “space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “space” into “Keys to hold, such as ctrl+v”">
 
-11. 👁 watched, 1 s after click “Tap”<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1 s after click “Tap”">
+11. 👁 watched, 0.6 s after click “Tap”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 0.6 s after click “Tap”">
 
-12. 👁 watched, 1.5 s after click “Tap”<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.5 s after click “Tap”">
+12. 👁 watched, 1 s after click “Tap”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1 s after click “Tap”">
 
-13. 👁 watched, 2 s after click “Tap”<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2 s after click “Tap”">
+13. 👁 watched, 1.6 s after click “Tap”<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.6 s after click “Tap”">
+
+14. 👁 watched, 2.1 s after click “Tap”<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 2.1 s after click “Tap”">
 
 **The screen it ended on**, after: click “Tap”
 

@@ -7,7 +7,7 @@
       "file": "01-clicking-the-tray-icon-opens-the-setting/final.png",
       "doc": "01-clicking-the-tray-icon-opens-the-setting/README.md",
       "ok": true,
-      "why": "After clicking the tray icon, the \"Shapeshifter Settings\" window is on screen. It shows the name Shapeshifter, Version 7.1.0, and the History and Behaviour settings.",
+      "why": "After one click on the tray icon in the xfce4 panel, the \"Shapeshifter Settings\" window is open, showing Shapeshifter, Version 7.1.0 and its History and Behaviour settings.",
       "steps": [
         {
           "action": "click “Tray icon”",
@@ -21,10 +21,9 @@
       "file": "02-settings-opens-the-settings-and-only-onc/final.png",
       "doc": "02-settings-opens-the-settings-and-only-onc/README.md",
       "ok": true,
-      "why": "The first \"Settings…\" opened the \"Shapeshifter Settings\" window. After choosing \"Settings…\" again, the tree still has exactly one 'Window: Shapeshifter Settings' region, listed first and drawn on top of the E2E Target window. So the same window came forward and no second one opened.",
+      "why": "After the first \"Settings…\" the \"Shapeshifter Settings\" window opened. After choosing \"Settings…\" again, the desktop still holds exactly one \"Window: Shapeshifter Settings\" region. It shows the name, Version 7.1.0 and the settings, and it is in front, drawn over the E2E target window. No second settings window opened.",
       "data": [
-        "chose “Click Shapeshifter's tray icon” in “Tool to run”",
-        "typed “right” into “Button: left (empty) or right”"
+        "chose “Click Shapeshifter's tray icon” in “Tool to run”"
       ],
       "steps": [
         {
@@ -32,36 +31,28 @@
           "file": "02-settings-opens-the-settings-and-only-onc/step-01.png"
         },
         {
-          "action": "click “Tray icon”",
+          "action": "choose “Click Shapeshifter's tray icon” in “Tool to run”",
           "file": "02-settings-opens-the-settings-and-only-onc/step-02.png"
         },
         {
-          "action": "click “Settings...”",
+          "action": "click “Tray icon”",
           "file": "02-settings-opens-the-settings-and-only-onc/step-03.png"
         },
         {
-          "action": "click “Right-click the next click”",
+          "action": "click “Settings...”",
           "file": "02-settings-opens-the-settings-and-only-onc/step-04.png"
         },
         {
-          "action": "click “Tray icon”",
+          "action": "click “Right-click the next click”",
           "file": "02-settings-opens-the-settings-and-only-onc/step-05.png"
         },
         {
-          "action": "choose “Click Shapeshifter's tray icon” in “Tool to run”",
+          "action": "click “Tray icon”",
           "file": "02-settings-opens-the-settings-and-only-onc/step-06.png"
         },
         {
-          "action": "type “right” into “Button: left (empty) or right”",
-          "file": "02-settings-opens-the-settings-and-only-onc/step-07.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "02-settings-opens-the-settings-and-only-onc/step-08.png"
-        },
-        {
           "action": "click “Settings...”",
-          "file": "02-settings-opens-the-settings-and-only-onc/step-09.png"
+          "file": "02-settings-opens-the-settings-and-only-onc/step-07.png"
         }
       ]
     },
@@ -71,27 +62,19 @@
       "file": "03-about-shapeshifter-opens-the-settings/final.png",
       "doc": "03-about-shapeshifter-opens-the-settings/README.md",
       "ok": true,
-      "why": "After choosing \"About Shapeshifter 7.1.0\" in the tray menu, the Shapeshifter Settings window is open and its header shows the name \"Shapeshifter\" and \"Version 7.1.0\".",
-      "data": [
-        "chose “Click Shapeshifter's tray icon” in “Tool to run”",
-        "typed “right” into “Button: left (empty) or right”"
-      ],
+      "why": "After choosing \"About Shapeshifter 7.1.0\" in the tray menu, the Shapeshifter Settings window is open, showing the name \"Shapeshifter\" and \"Version 7.1.0\".",
       "steps": [
         {
-          "action": "choose “Click Shapeshifter's tray icon” in “Tool to run”",
+          "action": "click “Right-click the next click”",
           "file": "03-about-shapeshifter-opens-the-settings/step-01.png"
         },
         {
-          "action": "type “right” into “Button: left (empty) or right”",
+          "action": "click “Tray icon”",
           "file": "03-about-shapeshifter-opens-the-settings/step-02.png"
         },
         {
-          "action": "click “Run tool”",
-          "file": "03-about-shapeshifter-opens-the-settings/step-03.png"
-        },
-        {
           "action": "click “About Shapeshifter 7.1.0”",
-          "file": "03-about-shapeshifter-opens-the-settings/step-04.png"
+          "file": "03-about-shapeshifter-opens-the-settings/step-03.png"
         }
       ]
     },
@@ -101,7 +84,7 @@
       "file": "04-report-a-problem-opens-a-new-github-issu/final.png",
       "doc": "04-report-a-problem-opens-a-new-github-issu/README.md",
       "ok": true,
-      "why": "After choosing \"Report a problem…\", the app opened https://github.com/ffMathy/Shapeshifter/issues/new?labels=bug, a new issue on the project's GitHub page labelled as a bug. The body asks \"What happened?\", \"What did you expect to happen?\" and \"Steps to reproduce\". Its Environment line reads \"Shapeshifter 7.1.0 · Ubuntu 24.04.5 LTS · X64 · X11\": the version, the system, the processor and X11. The only window on the desktop is still the Shapeshifter E2E Target editor, so no settings window opened.",
+      "why": "After choosing \"Report a problem…\" the app opened https://github.com/ffMathy/Shapeshifter/issues/new?labels=bug. Its body asks \"What happened?\", \"What did you expect to happen?\" and \"Steps to reproduce\". Its Environment line reads \"Shapeshifter 7.1.0 · Ubuntu 24.04.5 LTS · X64 · X11\": version, system, processor and X11. The desktop shows only the text editor window, so no settings window opened.",
       "steps": [
         {
           "action": "click “Right-click the next click”",
@@ -123,7 +106,7 @@
       "file": "05-open-log-folder-opens-the-folder-of-the/final.png",
       "doc": "05-open-log-folder-opens-the-folder-of-the/README.md",
       "ok": true,
-      "why": "After choosing \"Open log folder\" in the tray menu, the desktop reports \"Opened by the app: /home/user/shapeshifter/.ail/desktop/0/state/home/logs\": the app handed the logs folder to the system to open in the file manager.",
+      "why": "After choosing \"Open log folder\" in the tray menu, the desktop's record of what the app opened reads \"Opened by the app: /home/user/shapeshifter/.ail/desktop/0/state/home/logs\": the app handed the logs folder to the system to open in the file manager.",
       "steps": [
         {
           "action": "click “Right-click the next click”",
@@ -144,15 +127,15 @@
       "dir": "06-clear-history-forgets-what-was-copied-be",
       "file": "06-clear-history-forgets-what-was-copied-be/final.png",
       "doc": "06-clear-history-forgets-what-was-copied-be/README.md",
-      "ok": false,
-      "why": "After choosing \"Clear history\", holding Ctrl+V, tapping V again and letting go of Ctrl, the text field of the target window stays empty: nothing was pasted in the six screens watched over 3 seconds after the release, and while Ctrl was held the history showed \"Nothing copied yet\". The spec says \"latest\", still on the clipboard, is pasted (Clear history keeps the current clipboard).",
+      "ok": true,
+      "why": "After Clear history, holding Ctrl+V showed a history holding only \"latest\". After tapping V and letting go of Ctrl, the text editor went from empty to showing \"latest\", the current clipboard. \"older\" was not pasted.",
       "data": [
         "typed “older” into “Text”",
         "typed “latest” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “v” into “Keys to hold, such as ctrl+v”",
         "typed “ctrl” into “Keys to hold, such as ctrl+v”",
-        "copied \"older\" and then \"latest\" with the desktop tool, before choosing Clear history from the tray menu"
+        "copied \"older\" and then \"latest\" with the desktop Copy text tool, then chose Clear history from the tray icon's right-click menu"
       ],
       "steps": [
         {
@@ -202,7 +185,7 @@
           "watched": true
         },
         {
-          "action": "1.5 s after click “Hold down”",
+          "action": "1.6 s after click “Hold down”",
           "file": "06-clear-history-forgets-what-was-copied-be/step-12.png",
           "watched": true
         },
@@ -220,65 +203,31 @@
           "file": "06-clear-history-forgets-what-was-copied-be/step-15.png"
         },
         {
-          "action": "click “Let go”",
+          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
           "file": "06-clear-history-forgets-what-was-copied-be/step-16.png"
         },
         {
-          "action": "0.7 s after click “Let go”",
-          "file": "06-clear-history-forgets-what-was-copied-be/step-17.png",
-          "watched": true
+          "action": "click “Let go”",
+          "file": "06-clear-history-forgets-what-was-copied-be/step-17.png"
         },
         {
-          "action": "1.1 s after click “Let go”",
+          "action": "0.5 s after click “Let go”",
           "file": "06-clear-history-forgets-what-was-copied-be/step-18.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click “Let go”",
+          "action": "1.1 s after click “Let go”",
           "file": "06-clear-history-forgets-what-was-copied-be/step-19.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click “Let go”",
+          "action": "1.6 s after click “Let go”",
           "file": "06-clear-history-forgets-what-was-copied-be/step-20.png",
           "watched": true
         },
         {
-          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
-          "file": "06-clear-history-forgets-what-was-copied-be/step-21.png"
-        },
-        {
-          "action": "click “Let go”",
-          "file": "06-clear-history-forgets-what-was-copied-be/step-22.png"
-        },
-        {
-          "action": "0.6 s after click “Let go”",
-          "file": "06-clear-history-forgets-what-was-copied-be/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Let go”",
-          "file": "06-clear-history-forgets-what-was-copied-be/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Let go”",
-          "file": "06-clear-history-forgets-what-was-copied-be/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Let go”",
-          "file": "06-clear-history-forgets-what-was-copied-be/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after click “Let go”",
-          "file": "06-clear-history-forgets-what-was-copied-be/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click “Let go”",
-          "file": "06-clear-history-forgets-what-was-copied-be/step-28.png",
+          "action": "2 s after click “Let go”",
+          "file": "06-clear-history-forgets-what-was-copied-be/step-21.png",
           "watched": true
         }
       ]

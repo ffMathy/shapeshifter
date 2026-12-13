@@ -1,6 +1,6 @@
 # TrayMenu · Clear history forgets what was copied before
 
-❌ **Does not hold.** After choosing "Clear history", holding Ctrl+V, tapping V again and letting go of Ctrl, the text field of the target window stays empty: nothing was pasted in the six screens watched over 3 seconds after the release, and while Ctrl was held the history showed "Nothing copied yet". The spec says "latest", still on the clipboard, is pasted (Clear history keeps the current clipboard).
+✅ **Holds.** After Clear history, holding Ctrl+V showed a history holding only "latest". After tapping V and letting go of Ctrl, the text editor went from empty to showing "latest", the current clipboard. "older" was not pasted.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -21,9 +21,9 @@ Then "latest", still on the clipboard, is pasted, not "older"
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “v” into “Keys to hold, such as ctrl+v”
 - typed “ctrl” into “Keys to hold, such as ctrl+v”
-- copied "older" and then "latest" with the desktop tool, before choosing Clear history from the tray menu
+- copied "older" and then "latest" with the desktop Copy text tool, then chose Clear history from the tray icon's right-click menu
 
-**Steps** (28)
+**Steps** (21)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -60,8 +60,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 11. 👁 watched, 1.1 s after click “Hold down”<br>
    <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.1 s after click “Hold down”">
 
-12. 👁 watched, 1.5 s after click “Hold down”<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.5 s after click “Hold down”">
+12. 👁 watched, 1.6 s after click “Hold down”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.6 s after click “Hold down”">
 
 13. 👁 watched, 2.1 s after click “Hold down”<br>
    <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2.1 s after click “Hold down”">
@@ -75,41 +75,20 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 16. after: click “Tap”<br>
    <img src="step-16.png" width="512" alt="step 16: after: click “Tap”">
 
-17. 👁 watched, 0.7 s after click “Let go”<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 0.7 s after click “Let go”">
+17. after: type “ctrl” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-17.png" width="512" alt="step 17: after: type “ctrl” into “Keys to hold, such as ctrl+v”">
 
-18. 👁 watched, 1.1 s after click “Let go”<br>
-   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 1.1 s after click “Let go”">
+18. 👁 watched, 0.5 s after click “Let go”<br>
+   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 0.5 s after click “Let go”">
 
-19. 👁 watched, 1.6 s after click “Let go”<br>
-   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 1.6 s after click “Let go”">
+19. 👁 watched, 1.1 s after click “Let go”<br>
+   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 1.1 s after click “Let go”">
 
-20. 👁 watched, 2.1 s after click “Let go”<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 2.1 s after click “Let go”">
+20. 👁 watched, 1.6 s after click “Let go”<br>
+   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 1.6 s after click “Let go”">
 
-21. after: click “Let go”<br>
-   <img src="step-21.png" width="512" alt="step 21: after: click “Let go”">
-
-22. after: type “ctrl” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-22.png" width="512" alt="step 22: after: type “ctrl” into “Keys to hold, such as ctrl+v”">
-
-23. 👁 watched, 0.6 s after click “Let go”<br>
-   <img src="step-23.png" width="512" alt="step 23: 👁 watched, 0.6 s after click “Let go”">
-
-24. 👁 watched, 1 s after click “Let go”<br>
-   <img src="step-24.png" width="512" alt="step 24: 👁 watched, 1 s after click “Let go”">
-
-25. 👁 watched, 1.6 s after click “Let go”<br>
-   <img src="step-25.png" width="512" alt="step 25: 👁 watched, 1.6 s after click “Let go”">
-
-26. 👁 watched, 2.1 s after click “Let go”<br>
-   <img src="step-26.png" width="512" alt="step 26: 👁 watched, 2.1 s after click “Let go”">
-
-27. 👁 watched, 2.5 s after click “Let go”<br>
-   <img src="step-27.png" width="512" alt="step 27: 👁 watched, 2.5 s after click “Let go”">
-
-28. 👁 watched, 3.1 s after click “Let go”<br>
-   <img src="step-28.png" width="512" alt="step 28: 👁 watched, 3.1 s after click “Let go”">
+21. 👁 watched, 2 s after click “Let go”<br>
+   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 2 s after click “Let go”">
 
 **The screen it ended on**, after: click “Let go”
 

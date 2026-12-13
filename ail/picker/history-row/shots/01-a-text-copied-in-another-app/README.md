@@ -1,6 +1,6 @@
 # HistoryRow · a text copied in another app
 
-✅ **Holds.** Holding Ctrl+V opened the picker. Its history row shows a page line icon in the tile and the title "focus 7svfio". Below the title it shows a small window icon and "Shapeshifter E2E Target". "Just now" is at the end of the row.
+✅ **Holds.** With Ctrl+V held the picker opened. Its single history row has a page icon tile and "focus 7svfio". Below that is a small window icon and "Shapeshifter E2E Target", and "Just now" sits at the end side.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ Then its row shows a page icon, "focus 7svfio" and, below it, that window's icon
 
 - typed “focus 7svfio” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- the text "focus 7svfio" copied with the Copy text tool while the window "Shapeshifter E2E Target" was active
+- the text "focus 7svfio" copied in the window "Shapeshifter E2E Target" with the desktop tool "Copy text"
 
 **Steps** (10)
 
@@ -41,14 +41,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. 👁 watched, 1 s after click “Hold down”<br>
    <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1 s after click “Hold down”">
 
-7. 👁 watched, 1.5 s after click “Hold down”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.5 s after click “Hold down”">
+7. 👁 watched, 1.6 s after click “Hold down”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.6 s after click “Hold down”">
 
 8. 👁 watched, 2 s after click “Hold down”<br>
    <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2 s after click “Hold down”">
 
-9. 👁 watched, 2.6 s after click “Hold down”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.6 s after click “Hold down”">
+9. 👁 watched, 2.5 s after click “Hold down”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.5 s after click “Hold down”">
 
 10. 👁 watched, 3.1 s after click “Hold down”<br>
    <img src="step-10.png" width="512" alt="step 10: 👁 watched, 3.1 s after click “Hold down”">

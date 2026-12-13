@@ -1,6 +1,6 @@
 # PasteActions · Paste as file turns an image into an image file
 
-✅ **Holds.** After choosing "Paste as file" and letting go of Ctrl, reading the clipboard shows one file in text/uri-list: "Image 2026-12-13 16.44.23.png" (132 bytes). That name fits "Image &lt;date&gt; &lt;time&gt;.png", and the file's picture is a 4x3 PNG, the same size as the copied image.
+✅ **Holds.** Reading the clipboard after letting go of Ctrl with "Paste as file" chosen shows only text/uri-list with one file, "Image 2026-12-13 19.13.02.png" (132 bytes). Its picture is a 4x3 PNG, the same size as the picture that was copied.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,12 +17,10 @@ Then the clipboard holds one file, "Image <date> <time>.png", showing that image
 
 - chose “Copy a picture” in “Tool to run”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- typed “right” into “Keys to hold, such as ctrl+v”
-- typed “down” into “Keys to hold, such as ctrl+v”
 - chose “Read the clipboard” in “Tool to run”
-- a 4x3 PNG picture copied with the "Copy a picture" desktop tool
+- a 4x3 PNG picture copied with the desktop tool "Copy a picture"
 
-**Steps** (13)
+**Steps** (8)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -41,29 +39,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click “Hold down”<br>
    <img src="step-05.png" width="512" alt="step 5: after: click “Hold down”">
 
-6. after: type “right” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “right” into “Keys to hold, such as ctrl+v”">
+6. after: click “Paste as file”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click “Paste as file”">
 
-7. after: click “Tap”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click “Tap”">
+7. after: click “Let go”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Let go”">
 
-8. after: type “down” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “down” into “Keys to hold, such as ctrl+v”">
-
-9. after: click “Tap”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click “Tap”">
-
-10. after: click “Let go”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click “Let go”">
-
-11. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
-
-12. after: click “Let go”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click “Let go”">
-
-13. after: choose “Read the clipboard” in “Tool to run”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: choose “Read the clipboard” in “Tool to run”">
+8. after: choose “Read the clipboard” in “Tool to run”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: choose “Read the clipboard” in “Tool to run”">
 
 **The screen it ended on**, after: click “Run tool”
 

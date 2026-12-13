@@ -1,6 +1,6 @@
 # TrayMenu · Open log folder opens the folder of the logs
 
-✅ **Holds.** After choosing "Open log folder" in the tray menu, the desktop reports "Opened by the app: /home/user/shapeshifter/.ail/desktop/0/state/home/logs": the app handed the logs folder to the system to open in the file manager.
+✅ **Holds.** After choosing "Open log folder" in the tray menu, the desktop's record of what the app opened reads "Opened by the app: /home/user/shapeshifter/.ail/desktop/0/state/home/logs": the app handed the logs folder to the system to open in the file manager.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

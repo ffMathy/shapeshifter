@@ -1,6 +1,6 @@
 # Picker · the parts of the picker
 
-✅ **Holds.** With Ctrl+V held, the picker's header reads "Shapeshifter". The left column is titled "History" with "3 items" beside it, and the rows read "dotnet run --project src/App", "bravo", "alpha". The first row is highlighted as chosen. The preview card shows "dotnet run --project src/App" (28 characters). Its actions (Paste, Paste as file, Upload and paste link, Search the web, Pin to clipboard) are listed under "Actions". The footer shows the key hints Ctrl Release to paste, Space Keep open, V/↑↓ Move, 1–9 Jump, ←→ Actions, S Search, Del Remove, Esc Cancel.
+✅ **Holds.** With Ctrl+V held, the picker shows the header "Shapeshifter", the history titled "History" with "3 items" beside it, and the row "dotnet run --project src/App" marked as chosen above bravo and alpha. The preview shows "dotnet run --project src/App" (28 characters), and the actions sit under "Actions": Paste, Paste as file, Upload and paste link, Search the web, Pin to clipboard. The footer shows the key hints Ctrl Release to paste, Space Keep open, V/↑↓ Move, 1–9 Jump, ←→ Actions, S Search, Del Remove, Esc Cancel.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,9 +22,9 @@ And the footer shows the keys
 - typed “bravo” into “Text”
 - typed “dotnet run --project src/App” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- copied "alpha", then "bravo", then "dotnet run --project src/App" from the desktop tools
+- three copied texts, in order: "alpha", "bravo", "dotnet run --project src/App"
 
-**Steps** (11)
+**Steps** (14)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -52,14 +52,23 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-08.png" width="512" alt="step 8: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-9. 👁 watched, 1 s after click “Hold down”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1 s after click “Hold down”">
+9. 👁 watched, 0.6 s after click “Hold down”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.6 s after click “Hold down”">
 
-10. 👁 watched, 2.1 s after click “Hold down”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.1 s after click “Hold down”">
+10. 👁 watched, 1.1 s after click “Hold down”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.1 s after click “Hold down”">
 
-11. 👁 watched, 3 s after click “Hold down”<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 3 s after click “Hold down”">
+11. 👁 watched, 1.6 s after click “Hold down”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.6 s after click “Hold down”">
+
+12. 👁 watched, 2.1 s after click “Hold down”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2.1 s after click “Hold down”">
+
+13. 👁 watched, 2.6 s after click “Hold down”<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2.6 s after click “Hold down”">
+
+14. 👁 watched, 3.1 s after click “Hold down”<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 3.1 s after click “Hold down”">
 
 **The screen it ended on**, after: click “Hold down”
 

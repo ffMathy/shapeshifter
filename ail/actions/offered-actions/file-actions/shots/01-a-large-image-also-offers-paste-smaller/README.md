@@ -1,6 +1,6 @@
 # FileActions · a large image also offers Paste smaller image
 
-✅ **Holds.** With the 2400 × 1300 image copied and ctrl+v held, Shapeshifter's Actions list shows exactly "Paste", "Paste as file", "Upload and paste link", "Paste smaller image", "Pin to clipboard", in that order.
+✅ **Holds.** After copying a 2400 × 1300 picture and opening its actions (ctrl+v held, then →), the Actions list shows exactly "Paste", "Paste as file", "Upload and paste link", "Paste smaller image", "Pin to clipboard", in that order.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,9 +19,9 @@ Then they are "Paste", "Paste as file", "Upload and paste link", "Paste smaller 
 - typed “2400” into “Width in pixels (empty: 4)”
 - typed “1300” into “Height in pixels (empty: 3)”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- an image of 2400 × 1300 pixels copied with the desktop tool "Copy a picture"
+- a 2400 × 1300 picture copied with the desktop tool "Copy a picture"
 
-**Steps** (6)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -43,6 +43,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-06.png" width="512" alt="step 6: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-**The screen it ended on**, after: click “Hold down”
+7. after: click “Hold down”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Hold down”">
+
+**The screen it ended on**, after: press ArrowRight
 
 <img src="final.png" width="512" alt="a large image also offers Paste smaller image: the final screen">

@@ -403,16 +403,16 @@
   "glue": {},
   "checked": {
     "AccentShades": {
-      "key": "e9ade4d7d9974f2845cbee138f25939930f3c375bf39e41ee60afddb14689593"
+      "key": "abb948308c2eb00400881e4049c96583e4189ccabd6ef4ad4ea040038f94df36"
     },
     "ActionCatalog": {
-      "key": "1c4267a83b5237dbce59b5a94a19fe0b3a678f9134e19b312deb8fd2f7bfc03e"
+      "key": "4dcb53eea83370ee4c106073d841ec0a33780276337569050bf040eedf2dead2"
     },
     "ActionContext": {
-      "key": "e753f4766e175184fe92e4218558825b8406390a80f368a4fd3271d1f891d81e"
+      "key": "052c986e29970d5104a95cf2bff0966995ec8fe42f1f84d5ab6872723368156d"
     },
     "Actions": {
-      "key": "a253460f9473fea2ad8e03bf1e5ff3d26f8512ebfd85926ddfd015ed41777504",
+      "key": "d9a986b59316c115c0328acf7ccbd5b802401e1fa58ea8e335f17991fbb2b4a6",
       "tests": [
         "Right opens the actions, and letting go of Ctrl runs the chosen one",
         "Left goes back to the history",
@@ -421,7 +421,7 @@
       ]
     },
     "ActionsList": {
-      "key": "6bea17e1b1b4be0781cc2c70bfd0b0e8102375dc8ae11302eb8f51c818b4bbec",
+      "key": "6b7615e40685935089fa3071e4a9ea11dd61c9bc7e234f52dda6bf9aada3aa37",
       "tests": [
         "the actions of a text",
         "moving into the actions",
@@ -429,20 +429,20 @@
       ]
     },
     "App": {
-      "key": "6eccf02b3b200e99b71480f4d8f9d39c016175a73520e4bb367251da84e3e0e3"
+      "key": "414708999af79be98dfcf61476e4e1242b1081e6d1bafb943d329f79d3989352"
     },
     "AutoUpdate": {
-      "key": "b741f27aeb525d82ba65c604341a8492e619b0f5c8a23e5a82b23b23832ffe07"
+      "key": "5ba70d1d54e8a544b449ce6e33f42978775667d72d2a08fb814b03d94d3411d9"
     },
     "BoxedSheet": {
-      "key": "2fd3ae928f4837b75b977a2834f28eb91a73aa4ce8b34e8239627656f5ddb882",
+      "key": "977cec227611594e2179f360da02830ae791d30c3ae69f140829b19ba34c4b38",
       "tests": [
         "the Linux picker",
         "without a compositor"
       ]
     },
     "Capture": {
-      "key": "d57ca4abbb61e8f458900fdad8be38456028acb3d86d9fc7f4523df1f95b0cca",
+      "key": "78c4b81d4c4e967be3b2401299d9e4136d3aed00aa75517f13beb0182fa0c48d",
       "tests": [
         "each copy joins the history, newest first",
         "copying something again moves it to the top instead of adding it twice",
@@ -452,25 +452,39 @@
       ]
     },
     "CaptureRules": {
-      "key": "9b6c80344a0506f0e51c38bfeeed20a5f68e33b4db821d62e35d8c56811f271e"
+      "key": "84c4774956b34957d46727230c9a0bb50b618082105a2b0edb3f4e6f42a691d5"
     },
     "Catbox": {
-      "key": "852a993a8b9c9c5bfb8311d4c289a526fd1315c9a61de318207cd98da0005f8f"
+      "key": "aea8be1c4f31d6ddbe10d7a068ed5f7c67d93fdad3ba325932573b8a2857d7d8"
+    },
+    "ChangeSettings": {
+      "key": "ac1e657b2c7ceef56f6819b77ae2ee887b9bce1c7046252aab60cb2cbd1e889e",
+      "tests": [
+        "a longer delay keeps the history hidden for longer",
+        "turning off copy notifications hides the Copied notification",
+        "Items to remember limits how much is kept",
+        "Clear history forgets older copies but keeps the clipboard",
+        "Copy version puts the version and the system on the clipboard",
+        "Report a problem opens a new GitHub issue",
+        "Project page opens the project on GitHub",
+        "Check for updates opens the releases page when this copy cannot update itself",
+        "Open log folder opens the folder of the logs"
+      ]
     },
     "ChangeSources": {
-      "key": "819db3ac88930243fc192804776ebc5f3e0c8f5c05a79769ba26cf683d247d4e"
+      "key": "cfa3c0db6f565a31e78d71f74986863b7257447620d133e249fa58a77dfe773c"
     },
     "ClipboardAction": {
-      "key": "42836840fa0b1ae6ba6b2fe16c7591094a00187de3ebf3cd154ee12c78bf5299"
+      "key": "b2a09cc0c5f765d6c653008201d22afa6e4a5bdd1e778908b86563d36e3dbf91"
     },
     "ClipboardFormats": {
-      "key": "347a2d8ec4576c41f917cec0e08f91ed79535911e01d57fb35ef2be17d875030"
+      "key": "5c167e28c87be42ec9fc900946d51be63a88fa08d0e2bc6fa4576f4e8c6ca156"
     },
     "ClipboardItem": {
-      "key": "6be546d351abe92897429e4985ea52c0d7195e88911e45b0e9d45ccf8bc97741"
+      "key": "e1037b3ea7592c01566568a5eb4ffb4c0e13a47422e747e6de3040e3faee7e37"
     },
     "CoachingTips": {
-      "key": "e6a08a187d68123c7c223b6a3bb3c97fc6965d27794cf6cea9e8175e260b53b0",
+      "key": "957a91bd11397ca944a25df2a507b75109756f3d711829cb75294aa34173a9c3",
       "tests": [
         "copying the same thing twice in a row shows no tip",
         "with Tips off, copying something again shows nothing",
@@ -480,16 +494,16 @@
       ]
     },
     "CoachRules": {
-      "key": "41e70a30bb0996ee3c2aadb06960e77edcfb1a38503a21236ebd28a5e6e312e2"
+      "key": "d6c5cbcbb07e1d799f5ce71339ae6d3a7765b31e2c8ac9d08f85d25e46a423dc"
     },
     "ConvertColor": {
-      "key": "02a850fcee7562ce50c99c430953c01a9a00015e5ecc91a57db021021c71cc28"
+      "key": "83f772f0f3580b5a6b79c41cec8f93a703d5ee0efec437be451a3991c95b9422"
     },
     "ConvertTimestamp": {
-      "key": "42380740167dbecb91d755f32041fcd6a43ef920ce56f2b1affecd02fc8b72e3"
+      "key": "addb5023a810575a1fd28bacf914cbca0b84c2596a4b2900bca8c46d8bab5912"
     },
     "CopiedHtml": {
-      "key": "c4c8cdc7b45147825c21d086fd762cae162ee8f035db58eace91e606d44fed6a"
+      "key": "22aa30ae8554f04c9982a6c50c151ef00e9104d455911d32a20dd0a8b0abdf27"
     },
     "CopyNotification": {
       "key": "7cb05f5756d1cf5ff0212f9c46e663bec91d8be10e299d432701d2f9ecce3541",
@@ -501,33 +515,33 @@
       ]
     },
     "CopySource": {
-      "key": "8abe15922028dffa9ba39f45e0b4aef3bf38b9fd2beac4ccacbac4d620114c61"
+      "key": "0f3b1a2ca5fb6f3fae00558e36677503d20db002a2a236e3287fc52122d51d3f"
     },
     "DataLocations": {
-      "key": "d8655a51104fd336a4acdaa9ce9a8d6bd9adc268ba5b175ab43182da49e5768b"
+      "key": "fa25753eb4f947260483d28e8411b4ded92b002d4dee54a52e2aa3b23fab7bb0"
     },
     "DecodeBase64": {
-      "key": "ee09c015b86cb2ccc68c9bae506af7fde11628dab1a003b999de9d28483f7319"
+      "key": "40c918da7797442a2d0ae7d0b23e501fb224d76d6a4594d78cd175df71ccf9be"
     },
     "DeleteItems": {
-      "key": "f0fe9c8636fb2325220696559232d7254bbf5bf82f52f363e244513817536c22",
+      "key": "2943a3f9b7660b33b9c92e39426b6f20d1491a56cf9c7404e9c9f22da5e9ed4e",
       "tests": [
         "Delete removes the chosen item",
         "after Delete the next item is chosen, and letting go of Ctrl pastes it"
       ]
     },
     "EmptyPicker": {
-      "key": "2c9032abdf7033f90b2085d061480fb960bad0ce9ba9e426edb3202e3d2d5528",
+      "key": "51fbcf2cc7773f139cd4cfcd79c571229ebad5cf4135fc20daba2d6ff0600740",
       "tests": [
         "nothing copied yet",
         "in German"
       ]
     },
     "ExtractZip": {
-      "key": "0f0f2fefaf12ae8c5862ba013168ed7d5044ecf0203b862bcb8d6c2bf0c3f2da"
+      "key": "b479d81769170770167e0da72436b96697824f4e5f9532527d9b3877c0ec92f4"
     },
     "FileActions": {
-      "key": "7fb27db923002295afa3d71d1e4b6c2f820eef1ab71a6694ed56d784c58b0d02",
+      "key": "d86cf49ae283311a67f15221fca2d376d4cb6a058fb3cd75b37af00ab0069559",
       "tests": [
         "a large image also offers Paste smaller image",
         "a text file offers Paste, Paste path, Paste file contents, Paste as compressed file and Pin",
@@ -537,29 +551,29 @@
       ]
     },
     "FileManager": {
-      "key": "d2e6c7dec9f4de6f586422059d2417316d350734d5eaedd37e816019af65b10f"
+      "key": "855eccd4834e13fa02b9d11dbc4c4786b91208bb13cddd01dfe0b94bbd6b03e7"
     },
     "FilePath": {
-      "key": "9b60db0fe9b3319eeff25f9e0fbc894a7162225e1567e9127f6cbf756943201c"
+      "key": "07c638774536e62339ccb2f377589386a93bd187b085f0b0018943c382d67f78"
     },
     "Foundation": {
-      "key": "91afd9889b75b5c6e4771191bd415c554fd16c4e03f01ea835ef67610c74a632"
+      "key": "eafea4c2671b507cea981e441faed930bbc001a13eac56965dc26ffaf90a0a77"
     },
     "GeneralActions": {
-      "key": "033d5a7cb6b5398ccb37e84ee16526c3926d1da685fe7e8473ed440c6f5be4bc"
+      "key": "0eeea25f6fc9394a2d48990e7704bef2a4aed807bdcd27f630e5ce5420225963"
     },
     "GestureRules": {
-      "key": "1be73ca3707e70dc240bac667e9401ef627a013dc51e57fed0c0aeb0b3039745"
+      "key": "f74c952c6c508f747b961eb012c11a0f2c41310c8ae9469efd7d3ef037e17afb"
     },
     "HistoryLimit": {
-      "key": "3c5f152d4535ff174c91c6c1a4eb714d0fe5491f6d6a062116abad7ecf6d9270",
+      "key": "b8d890ffec922f311521a11b9c996d8b0fe8ab4f648ddf894f24afc75fff68dd",
       "tests": [
         "the history keeps the newest items, up to Items to remember",
         "a pinned item stays on top and keeps its place"
       ]
     },
     "HistoryRow": {
-      "key": "65094270956f2f49aca3f4b8bbee3bd02abc37cc2df3e493851c3cd2feff5956",
+      "key": "7ffb23ee8fceae3f4cc973eda769fcded06a8108815f471fc519ad4c2fb8b0e0",
       "tests": [
         "a text copied in another app",
         "a text from an unknown window describes itself",
@@ -571,20 +585,20 @@
       ]
     },
     "ImageFormat": {
-      "key": "fc099ce1e4397ea0d45926eb9354e78c29150fedbe79634d6c0a1ce676e974ed"
+      "key": "6f24e4ec1d8a9d7524b5dd354e05b27020b8b5a06156cbe2d94fd8be87c6ece9"
     },
     "KeepHistoryOpen": {
-      "key": "b8547115203cf4cdc3845984b9b11b5558faffb017c27dc73911016c942605f2",
+      "key": "6caeae25daf8067baae7b9caf7f3473fef972bb259aa9fc886da613529f5ac81",
       "tests": [
         "Space keeps the history open, and Enter pastes",
         "Escape closes a history kept open, without pasting"
       ]
     },
     "LanguageRules": {
-      "key": "471f3cd643b69eed9b70766daba98d9ea1c8cb31367ab5f1a89970fa362682dd"
+      "key": "2bb3829aa761f3cc442506009e55339cebc3ed151c01b9c30b9e7555ee4d597a"
     },
     "Languages": {
-      "key": "685b565303809fcc77d02acc9236584722ccbd970275e2a951180fbcd623fc6c",
+      "key": "fe031e213d90855c7148de968c2368c27ad58cc246606fa2823cbf9452b3ffa8",
       "tests": [
         "the picker speaks the language SHAPESHIFTER_LANGUAGE names",
         "the Linux look's list headings stay in English",
@@ -592,36 +606,36 @@
       ]
     },
     "Launcher": {
-      "key": "31d239e38975b9ddf665f0cf6bc08ce2cf321a9cbffff5b42042b6de329338a1"
+      "key": "fc3fecea55e4008e03ece9cca852bae053850525496afaeb828506ea3b71c239"
     },
     "Localization": {
-      "key": "cec3652b7f7d5d6034f17e6301127c1a490c5f6bd506d52f4ebad90f6e0f4cf6"
+      "key": "d5b785c2168959b8773b7c1bc66900f84899a17982323dc01a1039e2f253d7d7"
     },
     "Looks": {
-      "key": "adc7f9635419094eb892934f9b5c4e0dcd4359416866c4c131cbd6458953a4db"
+      "key": "390678a144b03d55e248c2c5a0d5d2d6b64ed5d9a3bf100be260e83c95d74268"
     },
     "MicaSheets": {
-      "key": "3ff8fe5f8cd6130e8ec7e4e2f7a1e2c7e853787207521e79529671b793f6eda3",
+      "key": "d62a4ac7a515b0f82c4c617996f85397ab6d3c992f0750e9c62c4a017db6fef4",
       "tests": [
         "light",
         "dark"
       ]
     },
     "NativeMaterial": {
-      "key": "85030c4cc487d32180b3995f262b8bfae802220d117df953866aa9e03c234274"
+      "key": "5a7c39c0b112910901a9b978a2ac00a7fbd267ae6220a32ff2cccce4b1f261c1"
     },
     "NewContent": {
-      "key": "2b680152cce1901414d5ad4fc90194119aeb1bdc1863a26bc35c7d2c9b3d2ded"
+      "key": "20deeea23cd0ee43e60301ef1f76cfbc91adca37d0bf241f95e483ba342d664d"
     },
     "NotificationCard": {
-      "key": "068c566498981ee15abe60ce1da3ac238c87bbdde41e1c6420916312836636ab",
+      "key": "ed38eb106de9dd508dac47fde9c9277d8ad8517b95bdcb7a121b47067c3d5718",
       "tests": [
         "a copy on Linux",
         "a tip on Linux"
       ]
     },
     "OfferedActions": {
-      "key": "eb42131b8d93080c562727e2df94b778c71a0f54cb205b3c33277029875953ee",
+      "key": "9185bc580c61a5474ab49b11ba10d4597c3f819d5ab10de1e33cf301f08f39c3",
       "tests": [
         "plain text offers Paste, Paste as file, Upload and paste link, Search the web, and Pin",
         "an image offers Paste, Paste as file, Upload and paste link, and Pin",
@@ -629,7 +643,7 @@
       ]
     },
     "OpenPicker": {
-      "key": "7d9140658bdbe7911d77153d00161a6d5e72159900f3d9a12e226fddcbce31f5",
+      "key": "0cf84645c00601276b4c79706c43ae4dc5410debfbb7d53a0c1f0bf16b017e1c",
       "tests": [
         "the picker opens centred near the top of the screen",
         "the picker never takes the keyboard focus",
@@ -639,10 +653,10 @@
       ]
     },
     "OpenQrLink": {
-      "key": "c8b92b503ad4914e3a4c3d28a8b544780757cab344a7ffafdc39dac775bd5ff0"
+      "key": "f9297e2cb7f10504fc4f80ce0a4a3d89b6e2a74c2d9ae232e33263573b5a10e0"
     },
     "PasteActions": {
-      "key": "c3efc0159420987418898497e0520efed393062e8de1fd508844c78238d59aa9",
+      "key": "ad536ae43f57e4c90b09a792090ec0ba71717c30bf9bb2ee7d2cf9da83e5a40b",
       "tests": [
         "Paste puts back every format",
         "Paste as plain text leaves the formatting out",
@@ -651,16 +665,16 @@
       ]
     },
     "PasteAsMarkdown": {
-      "key": "599d427dc4e5280a8c24d982ed148913cb09b7ed6f95db918c2bd39dbd132201"
+      "key": "5dde0c757624cd49fcb81996a7e207da4df2f2c7ed5039fce5c0ffb73b082b01"
     },
     "PasteFileAsImage": {
-      "key": "2e6a23370fc408bf7d613ba3860b2c2429dbe09616b25b8b41da7a4f3bdd473b"
+      "key": "cb063d5f87a9d4f03a26046c7e620d92cfde56c4aea3f6db2da663827342d279"
     },
     "PasteFileContents": {
-      "key": "7d2d0ed6eff157e3b649a744fd7617cd419a07435989ef554cb77cae510dc6b4"
+      "key": "aaaad34ec682f85cb61c0cca8dc05df3a666e6ead23956728accefe33221d391"
     },
     "PasteGesture": {
-      "key": "672b714d9af56c3dd34e3f65df574682eb476ebff0f5148a14abf365a7006f69",
+      "key": "327e713d59c3454d5181bd4b97561f71421bac2bf13fd45b27e43e7442ce51d2",
       "tests": [
         "a quick Ctrl+V pastes what was copied last",
         "keeping Ctrl held, each tap of V pastes again",
@@ -671,19 +685,19 @@
       ]
     },
     "PastePaths": {
-      "key": "369362938b9bf8c512e96acafcc5a12636d52839e9505a21cf06c99e4fd3465b"
+      "key": "eb5facf4ca91fa395008f69565b9fce55f89c06216ccfd351ca087fc59be9c0f"
     },
     "PasteResult": {
-      "key": "6c61687c6737415df8e32a1a7708ed885ac342ca158d53774eba5692464058a2"
+      "key": "db53935a815ba23fada148a5a58a8b55ca7bcac8105941d034f977e82a0c0148"
     },
     "PasteSmallerImage": {
-      "key": "43ef6720ac25cdd1c8d53b55d4c0423fbf40b24b2cac099ec59e41b9f3a9a892"
+      "key": "c759c9fbd0ad40685a3851c80a777e0efe799bdf1a5fd57a5700fa79ced52f39"
     },
     "PasteTrimmed": {
-      "key": "c6991ead22e4847373c5b150cc90ce345c4ce4dc1aa31dec8bf4acb220c37d85"
+      "key": "b929ac2e782971c7889ea1b9d0f5d570425b855e630aa6bfa774831cf2739319"
     },
     "PasteWithoutLocation": {
-      "key": "f3c7f213afc0c0ed6a7a11706fe4b21b216642af314b82bf9405f1660e98ac17"
+      "key": "449428e6b1b9abb4a0a0a6bdfb932fb130f75ec430d251e17cecd6bffda8abab"
     },
     "Picker": {
       "key": "25e875950e27c28f2b61ae2afa72666d9ea232d54fbe7f315996b69a715e41e9",
@@ -694,7 +708,7 @@
       ]
     },
     "PickerFooter": {
-      "key": "52c0a5aac613be39c7e9756061e17af1293e405d8cb9f63bb8815e1b6839cf16",
+      "key": "a2c5b61deba1a1f4e81913daafd1542642bc631153dd3259dba5cf7fbae2994f",
       "tests": [
         "while Ctrl is held",
         "while it is kept open",
@@ -703,7 +717,7 @@
       ]
     },
     "PickFromHistory": {
-      "key": "30751a02e5214f717b3a4faf04561ccb8bcfebdd6e25541f54f518b67b5cc1f0",
+      "key": "d0cd9f34c68972ec3e787137401bab0d450313a965b367a291b16ed3329bf661",
       "tests": [
         "pressing V again picks the next older item",
         "the arrow keys move the choice",
@@ -714,7 +728,7 @@
       ]
     },
     "PinItems": {
-      "key": "5ff2117418cf82d22ef682121a580ae2c7f773ebcc3cdfa6f953cc25638f230f",
+      "key": "1ad3266415dca3fd5c8c7aedcbfba54e54c58944da71b6c90de264eaee24fa87",
       "tests": [
         "pinning keeps an item at the top",
         "a pinned item offers Unpin, and unpinning lets it move down again",
@@ -723,16 +737,16 @@
       ]
     },
     "PlacementRules": {
-      "key": "58abcdf1bc751f01bbe22fb07656b09ff5d343ec1aefb6fe0ede7fe8ab7cada3"
+      "key": "67d6bce22205733e7e2b3a984b550053961b7b4ae36a02d3e09f62ff285fdda2"
     },
     "PlatformRequirements": {
-      "key": "8b0156822a4fb2983a9c1b9abc3b57880261511d86c849b8c7b7f50760f75065"
+      "key": "83a37bb261c51d944e26c07bf96291b24b69de9d2608e548aa456838bb2bec38"
     },
     "Preferences": {
-      "key": "5455abbc0a658d5895406cda67f67eb3c33c0ae80cc3879a82667c42f85f2bf3"
+      "key": "e9af98e8ea3bf73814ba0c7166da48c9ce89186da7db5b2fbe34260226ef91d4"
     },
     "PreviewCard": {
-      "key": "f92d7198242ac30de028c88598d39842f832c7c8e4d5d50f39f010c0a7f26a55",
+      "key": "bf803464998f48ec0004af6e93712045f03752753d742c645df11c2070f3fab6",
       "tests": [
         "code",
         "text of several lines",
@@ -745,16 +759,16 @@
       ]
     },
     "PreviewRules": {
-      "key": "34fc82e6314c50d2163d5329ac9a4123ff9491b568b40f19e78699b34f59a357"
+      "key": "ba5c7aada5e8a96e5aa63a86f9f1fba9a5ccdfc7557b5056a7080ff3be6ab585"
     },
     "ProblemReport": {
-      "key": "3d9ad220621c1d78d8aed6c29f0d75a1ba1af48abb79f449cc83f57c1d094851"
+      "key": "ab33959a7f53f13cbf1d7d9b20bc5dd7d9d00ac5da8f3d369436f4f55311e4ac"
     },
     "ReformatJson": {
-      "key": "0ac38da41f24b957e4100466bd132765c1d1a8fd9f48d9c8ac81b3c78147fdc7"
+      "key": "d12ad8ef133a414ba113b6ccbc3aa70ee4734ec5bc360fdf06ead9de509da0fb"
     },
     "Refraction": {
-      "key": "862c1e5b049e276d5f0a924812808b8e4cef3741703d8a16e634524a13e1881e",
+      "key": "8226fc2c586c963fe323d6a1526df2baa55101ca5582363dd3d589537e63b759",
       "tests": [
         "the Mac picker",
         "kept open",
@@ -762,10 +776,10 @@
       ]
     },
     "RelativeTime": {
-      "key": "bd216d8b099cda92485b7bbbcb4f2894f918a362127b487b49cd76036ddd96f5"
+      "key": "dd816f8e660812a7a4b972e9652ac28ca66232e22364ce9eec7dec3bd10fc185"
     },
     "RememberHistory": {
-      "key": "278a8c559a8c67b7c4cfff710e15c5ae57e3bf31a48080ab1621002e80315c49",
+      "key": "dcbe0b69939cb3f11f118be47158cb5eb753ed8b8a8ddb44905658d6a8407812",
       "tests": [
         "with the setting on, the whole history comes back in its order",
         "with the setting off, only pinned items come back",
@@ -773,13 +787,13 @@
       ]
     },
     "RowContent": {
-      "key": "7fcd521231bf479a2ba36ee4cb7bb14b6b5f0e4db65f0c6a0eb929349ef36260"
+      "key": "7797754a8ab6bea6f12fe683b109ee1efbf3d40ab6d2a71371346e4606f31bba"
     },
     "SavedItems": {
-      "key": "9f2304d641f557156ada30f74ea89b56fddfc60fe4f04e78f980df359dfe03bb"
+      "key": "9de01caea82db0db5a74681432a84b99d7928ce28ab843df83fc68852790935e"
     },
     "SearchBar": {
-      "key": "43a385c35655ee682fc45ed34ba21800ef834b4867923663eee9105ef3753e21",
+      "key": "7d668c621c3e6d47fac4d5519db368b0120375282b3a2287615f42c9386df48c",
       "tests": [
         "the search begins",
         "the results",
@@ -787,10 +801,10 @@
       ]
     },
     "SearchFocus": {
-      "key": "a3fe53901b5eff1d069d76321f19d04dd07c67a95213cc884cab3d30090ab70d"
+      "key": "3dabbbfca6cd5acacc197c6055ba4b298374df2e85b145c2c442e1282c35fa8b"
     },
     "SearchHistory": {
-      "key": "0ee2d0f2aefde25fa89db1d3329ba3d226d194743efda647f8aed2cda424365b",
+      "key": "85ec581c70d30759f1c511cbf28f6c1e1e7e43789e993a6f3d16f9cba6ad2618",
       "tests": [
         "S starts a search, even before the history appears",
         "typing narrows the history, and Enter pastes into the app the user came from",
@@ -803,41 +817,41 @@
       ]
     },
     "SearchRules": {
-      "key": "aea21c98662ac9e1a25dc1067ec5b04504468706d92cef137dd0cfe01232c7fd"
+      "key": "90a1bae9ed533e504be3c0809af5ef3536fa667ebf436dd98e11eddad39607d3"
     },
     "SearchWeb": {
-      "key": "260beb49c6eab6f1016485c78a2b05a8d8ecbe9a4a8471e409de8fcbef7b1aa7"
+      "key": "0faa2bf47d3e39a314b96ec4ad86596f06757ddc84820ba0a1eb36597ef1f8ca"
     },
     "SelfInstall": {
-      "key": "92b779a31d9b229814732cfb4b7e49152121e4bc5fc57b420ea9d9e87f7dda3c"
+      "key": "73735de406879bb23b7e97826d25d2e210e21aace060cb4da1172f69b2ab6fc7"
     },
     "SettingsWindow": {
-      "key": "1445e4adaf8764e5c2adc32c5e3d20fb55809e223ede40414ab2e3ff132943a9",
+      "key": "1b2f5e29f5a9995fc6d7d6c6082a24d66943ee5ac0de17e1dc33996694a64518",
       "tests": [
         "the settings window shows every setting with its current value",
         "a copy from an app store leaves out updating"
       ]
     },
     "Shapeshifter": {
-      "key": "7198e4747f7ca540910db3d66f0671ea72fd295d6eae5b0f384611b66d60d15d"
+      "key": "f2499350a8192b71f91bbf49b334a0acda59d8ccf7a398d4d160f25d4857459c"
     },
     "ShortcutChoice": {
-      "key": "4a5a523e59d46a36bc2aa92526635d87b431d206ef8ff4e4d49a38e80b2db118"
+      "key": "5a9d4d1821001a46ace4eb83e05d74109b2a90846e8d188accd0f7bd991c990c"
     },
     "ShowInFileManager": {
-      "key": "6aaea386c9d2960bd3b2764b3ce88809635aee2d52d28870b0289465de60115e"
+      "key": "6e1971fadd28c9fa8fc09047acd222a53be62f379bb8c304a43db0f476798adf"
     },
     "SingleInstance": {
-      "key": "6878bfc247eaa2020c73f96256756da360b861c4367a3c9db0a5b275511f13ef"
+      "key": "a954a81424e0983c0450ee0ef98491eb9f4bb53e9a474b86b082c96d4f1e0323"
     },
     "StartAtLogin": {
-      "key": "d41a45e4d85b97fff41d214e921e06cedb29adfc35095fff31a3b97bf0960cc3"
+      "key": "22bb380da91b7ff13255422e2f3f031130fb4bd211bda802a6383e8150ffee0a"
     },
     "TempFolder": {
-      "key": "bf955b23abbd3189fdb096818150225db2ca9f7b03c312d72d6acffa9533e2c3"
+      "key": "a7eb4e38f85453d6b41095a1cb2effd2a7fc3e30bee878406be2c60f3387cb0e"
     },
     "TextActions": {
-      "key": "950caf8be3ae1ad7ab77dd1e673c5c0b71cfa909075a83bdbbc6766099114aaa",
+      "key": "5554abb710e5fa9db32f60e6365b4eb888760e77997225e746732b41077b34fe",
       "tests": [
         "formatted text also offers Paste as plain text and Paste as Markdown",
         "text with spaces or blank lines around it also offers Paste trimmed",
@@ -853,7 +867,7 @@
       ]
     },
     "TrayMenu": {
-      "key": "851f0d7321a82bb802d0ff03bb3a8f24a055b414c8b634d3afaf2c78493bb986",
+      "key": "6fcc3fc14062fb9fbd1c5697de659897f47000ff3d887cc3bc1a01d80319cf4f",
       "tests": [
         "clicking the tray icon opens the settings",
         "Settings… opens the settings, and only once",
@@ -864,26 +878,26 @@
       ]
     },
     "TrayUpdateCheck": {
-      "key": "37516238040bb665768dde56a158859eb8d5f5402bad956ddc578b53d7f759fa",
+      "key": "e8e9c8174269b6353a9c2d05f862110a09278627951243f453998fbedeb04e33",
       "tests": [
         "Check for updates… opens the releases page when this copy cannot update itself",
         "a copy from an app store offers no update check"
       ]
     },
     "UploadFile": {
-      "key": "7f807eab5953926079aa6dc5f8323383a5ed3d5b73f2f75b7b32a59742de94fe"
+      "key": "4e6794056e480ed35f3b7c79e9158a68149c9bedf98fd9d0e3e4b1b18bb4bd92"
     },
     "UploadImage": {
-      "key": "22b19e331629094cf0f19d70b25618985c3bc0e55ff962ad272585ab53eee573"
+      "key": "37c5df0f6fd625cb0e556ac1ccb8c85a2a08430c1651813f2f757d89b1d0d5db"
     },
     "UploadText": {
-      "key": "8c21fc08f63248f934b14d350216f8426fdfbbdc9532604b3bff407c2cb638cd"
+      "key": "e8c7a0b7df8e2ef6aa74100a62b9ab83e166814450d7ef6344b93d3b571ca02b"
     },
     "UrlDecode": {
-      "key": "05bab9d909a343d8170dcad756362dfec3f41eb2ee58939c7f97a62336441f33"
+      "key": "a15fa4a79a7a5656bf1074dc5bcc944c49dba6bb54e1544db669251eeda883dc"
     },
     "WhatSearchFinds": {
-      "key": "fdaf7915953233f6d4099f062f436a627cbe5cf22b894b61ed3807f955af2f0b",
+      "key": "59db5fd8aea86fc53d14f197514654e45b250d6706378efcc46993e43d076952",
       "tests": [
         "every word must occur, in any order, ignoring case and accents",
         "a search that finds nothing says so",
@@ -895,7 +909,7 @@
       ]
     },
     "WriteEmail": {
-      "key": "f2d0d5ad3a2f0eaadf6e8e0945b5b3bb1f31d620e373d1fa4e35048e46cafd9c"
+      "key": "139a7d83487d894fb8501161639441d64fd94e6a1a0cf52e19115ef4ed02b689"
     }
   }
 }

@@ -7,10 +7,10 @@
       "file": "01-copying-the-same-thing-twice-in-a-row-sh/final.png",
       "doc": "01-copying-the-same-thing-twice-in-a-row-sh/README.md",
       "ok": true,
-      "why": "After copying \"double\" and then copying \"double\" again (the status says \"Run 2, Copy text: done (OK)\"), none of the six screens watched over 3 seconds shows a tip or a \"Copied\" notification. Only the target window and the desktop tools are on screen.",
+      "why": "\"double\" was copied once (Run 1), then copied again (status: \"Run 2, Copy text: done (OK)\"). None of the eight screens watched over 4 seconds after the second copy shows a tip or a \"Copied\" notification. The desktop shows only the target window and the panel.",
       "data": [
         "typed “double” into “Text”",
-        "copied the text \"double\" twice in a row with the desktop Copy text tool"
+        "copied the text \"double\" twice in a row with the Copy text tool"
       ],
       "steps": [
         {
@@ -22,62 +22,58 @@
           "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-02.png"
         },
         {
-          "action": "0.5 s after click “Run tool”",
+          "action": "1.1 s after click “Run tool”",
           "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-03.png",
           "watched": true
         },
         {
-          "action": "1 s after click “Run tool”",
+          "action": "2.1 s after click “Run tool”",
           "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-04.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Run tool”",
+          "action": "click “Run tool”",
           "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-05.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Run tool”",
+          "action": "0.6 s after click “Run tool”",
           "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-06.png",
           "watched": true
         },
         {
-          "action": "2.5 s after click “Run tool”",
+          "action": "1.1 s after click “Run tool”",
           "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-07.png",
           "watched": true
         },
         {
-          "action": "click “Run tool”",
-          "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-08.png"
-        },
-        {
-          "action": "0.5 s after click “Run tool”",
-          "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Run tool”",
-          "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-10.png",
-          "watched": true
-        },
-        {
           "action": "1.5 s after click “Run tool”",
-          "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-11.png",
+          "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-08.png",
           "watched": true
         },
         {
           "action": "2 s after click “Run tool”",
-          "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-12.png",
+          "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-09.png",
           "watched": true
         },
         {
           "action": "2.5 s after click “Run tool”",
-          "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-13.png",
+          "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-10.png",
           "watched": true
         },
         {
-          "action": "3 s after click “Run tool”",
-          "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-14.png",
+          "action": "3.1 s after click “Run tool”",
+          "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "3.5 s after click “Run tool”",
+          "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "4 s after click “Run tool”",
+          "file": "01-copying-the-same-thing-twice-in-a-row-sh/step-13.png",
           "watched": true
         }
       ]
@@ -88,21 +84,18 @@
       "file": "02-with-tips-off-copying-something-again-sh/final.png",
       "doc": "02-with-tips-off-copying-something-again-sh/README.md",
       "ok": true,
-      "why": "The \"Tips\" switch is off (not pressed). \"Copy notifications\" is on. \"a\" then \"b\" were copied, then \"a\" again; the status reads \"Run 4, Copy text: done (OK)\". None of the 16 screens watched over 8 seconds shows a tip (\"Already in your history\") or a \"Copied\" notification: only the Settings window and the target window are on screen. This covers more than 5 seconds after the copy finished, longer than a 1.5 s Copied notification would last.",
+      "why": "With the \"Tips\" switch off (not pressed) and \"a\", then \"b\" copied, copying \"a\" again (Run 3, Copy text: done (OK)) showed no tip and no \"Copied\" notification on any of the six screens watched over 3.1 s, nor on the screen now.",
       "data": [
-        "chose “Click Shapeshifter's tray icon” in “Tool to run”",
-        "chose “Copy text” in “Tool to run”",
         "typed “a” into “Text”",
-        "typed “b” into “Text”",
-        "copied \"a\", then \"b\", then \"a\" again with the Copy text tool, with Tips turned off in Settings"
+        "typed “b” into “Text”"
       ],
       "steps": [
         {
-          "action": "choose “Click Shapeshifter's tray icon” in “Tool to run”",
+          "action": "click “Tray icon”",
           "file": "02-with-tips-off-copying-something-again-sh/step-01.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "click “Tips”",
           "file": "02-with-tips-off-copying-something-again-sh/step-02.png"
         },
         {
@@ -110,111 +103,57 @@
           "file": "02-with-tips-off-copying-something-again-sh/step-03.png"
         },
         {
-          "action": "choose “Copy text” in “Tool to run”",
+          "action": "type “a” into “Text”",
           "file": "02-with-tips-off-copying-something-again-sh/step-04.png"
         },
         {
-          "action": "type “a” into “Text”",
+          "action": "click “Run tool”",
           "file": "02-with-tips-off-copying-something-again-sh/step-05.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “b” into “Text”",
           "file": "02-with-tips-off-copying-something-again-sh/step-06.png"
         },
         {
-          "action": "type “b” into “Text”",
+          "action": "click “Run tool”",
           "file": "02-with-tips-off-copying-something-again-sh/step-07.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “a” into “Text”",
           "file": "02-with-tips-off-copying-something-again-sh/step-08.png"
         },
         {
-          "action": "type “a” into “Text”",
+          "action": "click “Run tool”",
           "file": "02-with-tips-off-copying-something-again-sh/step-09.png"
         },
         {
-          "action": "click “Run tool”",
-          "file": "02-with-tips-off-copying-something-again-sh/step-10.png"
-        },
-        {
-          "action": "0.5 s after click “Run tool”",
-          "file": "02-with-tips-off-copying-something-again-sh/step-11.png",
+          "action": "0.6 s after click “Run tool”",
+          "file": "02-with-tips-off-copying-something-again-sh/step-10.png",
           "watched": true
         },
         {
           "action": "1.1 s after click “Run tool”",
+          "file": "02-with-tips-off-copying-something-again-sh/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Run tool”",
           "file": "02-with-tips-off-copying-something-again-sh/step-12.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Run tool”",
+          "action": "2.1 s after click “Run tool”",
           "file": "02-with-tips-off-copying-something-again-sh/step-13.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click “Run tool”",
+          "action": "2.6 s after click “Run tool”",
           "file": "02-with-tips-off-copying-something-again-sh/step-14.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click “Run tool”",
+          "action": "3.1 s after click “Run tool”",
           "file": "02-with-tips-off-copying-something-again-sh/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after click “Run tool”",
-          "file": "02-with-tips-off-copying-something-again-sh/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "3.5 s after click “Run tool”",
-          "file": "02-with-tips-off-copying-something-again-sh/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "4 s after click “Run tool”",
-          "file": "02-with-tips-off-copying-something-again-sh/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "4.6 s after click “Run tool”",
-          "file": "02-with-tips-off-copying-something-again-sh/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "5 s after click “Run tool”",
-          "file": "02-with-tips-off-copying-something-again-sh/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "5.6 s after click “Run tool”",
-          "file": "02-with-tips-off-copying-something-again-sh/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after click “Run tool”",
-          "file": "02-with-tips-off-copying-something-again-sh/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "6.6 s after click “Run tool”",
-          "file": "02-with-tips-off-copying-something-again-sh/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "7.1 s after click “Run tool”",
-          "file": "02-with-tips-off-copying-something-again-sh/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "7.5 s after click “Run tool”",
-          "file": "02-with-tips-off-copying-something-again-sh/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "8 s after click “Run tool”",
-          "file": "02-with-tips-off-copying-something-again-sh/step-26.png",
           "watched": true
         }
       ]
@@ -225,11 +164,11 @@
       "file": "03-copying-something-from-the-history-again/final.png",
       "doc": "03-copying-something-from-the-history-again/README.md",
       "ok": true,
-      "why": "After copying \"a\", then \"b\", then \"a\" again, a tip appeared at the bottom where the notification shows: \"Already in your history\" / \"No need to copy it again: hold Ctrl+V to pick it from your history.\" It was there on the watched screens from 1.1 s to 7 s after the copy and gone at 8 s, so it stayed about seven seconds. No \"Copied\" notification showed in its place.",
+      "why": "After copying \"a\", then \"b\", then \"a\" again (Run 3), a tip appeared in the notification's place: \"Already in your history\" / \"No need to copy it again: hold Ctrl+V to pick it from your history.\" It was shown on watched screens 1 to 7 (1.1 s to 7.1 s after the click) and gone by 8.1 s, so it stayed about seven seconds. Screen 1 still says Run 2 while the tip is up, likely because the status updates late; the proof ends on screen 2, which shows Run 3 with the tip.",
       "data": [
         "typed “a” into “Text”",
         "typed “b” into “Text”",
-        "copied the texts \"a\", then \"b\", then \"a\" again with the Copy text tool; no tip had shown earlier in this session"
+        "copied \"a\", then \"b\", then \"a\" again with the Copy text tool"
       ],
       "steps": [
         {
@@ -262,22 +201,22 @@
           "watched": true
         },
         {
-          "action": "2 s after click “Run tool”",
+          "action": "2.1 s after click “Run tool”",
           "file": "03-copying-something-from-the-history-again/step-08.png",
           "watched": true
         },
         {
-          "action": "3 s after click “Run tool”",
+          "action": "3.1 s after click “Run tool”",
           "file": "03-copying-something-from-the-history-again/step-09.png",
           "watched": true
         },
         {
-          "action": "4 s after click “Run tool”",
+          "action": "4.1 s after click “Run tool”",
           "file": "03-copying-something-from-the-history-again/step-10.png",
           "watched": true
         },
         {
-          "action": "5 s after click “Run tool”",
+          "action": "5.1 s after click “Run tool”",
           "file": "03-copying-something-from-the-history-again/step-11.png",
           "watched": true
         },
@@ -287,17 +226,17 @@
           "watched": true
         },
         {
-          "action": "7 s after click “Run tool”",
+          "action": "7.1 s after click “Run tool”",
           "file": "03-copying-something-from-the-history-again/step-13.png",
           "watched": true
         },
         {
-          "action": "8 s after click “Run tool”",
+          "action": "8.1 s after click “Run tool”",
           "file": "03-copying-something-from-the-history-again/step-14.png",
           "watched": true
         },
         {
-          "action": "9 s after click “Run tool”",
+          "action": "9.1 s after click “Run tool”",
           "file": "03-copying-something-from-the-history-again/step-15.png",
           "watched": true
         }
@@ -309,11 +248,11 @@
       "file": "04-a-second-tip-within-five-minutes-is-not/final.png",
       "doc": "04-a-second-tip-within-five-minutes-is-not/README.md",
       "ok": true,
-      "why": "A tip (\"Already in your history\") was shown at step 6 after copying a, b, then a again. About a minute later \"b\" was copied again (the status says \"Run 4, Copy text: done (OK)\"). On all 8 screens watched over 4 s, and on the screen now, only the empty target window and the tools appear: no tip and no \"Copied\" notification.",
+      "why": "A tip had just been shown when I copied \"a\" again (after \"a\", then \"b\"). Well within five minutes, I copied \"b\" again, which is in the history but not on the clipboard. The tool reported \"Run 4, Copy text: done (OK)\". On none of the six screens over the next 3 seconds, nor on the screen now, does a tip (\"Already in your history\") or the \"Copied\" notification appear. The desktop shows only the text editor window and the tools bar.",
       "data": [
         "typed “a” into “Text”",
         "typed “b” into “Text”",
-        "copied \"a\", then \"b\", then \"a\" again, which showed the tip",
+        "copied \"a\", then \"b\", then \"a\" again, which showed a tip",
         "then copied \"b\" again within about a minute of that tip"
       ],
       "steps": [
@@ -326,151 +265,91 @@
           "file": "04-a-second-tip-within-five-minutes-is-not/step-02.png"
         },
         {
-          "action": "0.6 s after click “Run tool”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-03.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Run tool”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Run tool”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Run tool”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-06.png",
-          "watched": true
-        },
-        {
           "action": "type “b” into “Text”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-07.png"
+          "file": "04-a-second-tip-within-five-minutes-is-not/step-03.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-08.png"
-        },
-        {
-          "action": "0.6 s after click “Run tool”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Run tool”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Run tool”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Run tool”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after click “Run tool”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after click “Run tool”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-14.png",
-          "watched": true
+          "file": "04-a-second-tip-within-five-minutes-is-not/step-04.png"
         },
         {
           "action": "type “a” into “Text”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-15.png"
+          "file": "04-a-second-tip-within-five-minutes-is-not/step-05.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-16.png"
+          "file": "04-a-second-tip-within-five-minutes-is-not/step-06.png"
         },
         {
           "action": "0.5 s after click “Run tool”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-17.png",
+          "file": "04-a-second-tip-within-five-minutes-is-not/step-07.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click “Run tool”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-18.png",
+          "action": "1 s after click “Run tool”",
+          "file": "04-a-second-tip-within-five-minutes-is-not/step-08.png",
           "watched": true
         },
         {
           "action": "1.6 s after click “Run tool”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-19.png",
+          "file": "04-a-second-tip-within-five-minutes-is-not/step-09.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Run tool”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-20.png",
+          "action": "2.1 s after click “Run tool”",
+          "file": "04-a-second-tip-within-five-minutes-is-not/step-10.png",
           "watched": true
         },
         {
           "action": "2.5 s after click “Run tool”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-21.png",
+          "file": "04-a-second-tip-within-five-minutes-is-not/step-11.png",
           "watched": true
         },
         {
           "action": "3 s after click “Run tool”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-22.png",
+          "file": "04-a-second-tip-within-five-minutes-is-not/step-12.png",
           "watched": true
         },
         {
           "action": "wait 6 s",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-23.png"
+          "file": "04-a-second-tip-within-five-minutes-is-not/step-13.png"
         },
         {
           "action": "type “b” into “Text”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-24.png"
+          "file": "04-a-second-tip-within-five-minutes-is-not/step-14.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-25.png"
+          "file": "04-a-second-tip-within-five-minutes-is-not/step-15.png"
         },
         {
           "action": "0.5 s after click “Run tool”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-26.png",
+          "file": "04-a-second-tip-within-five-minutes-is-not/step-16.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click “Run tool”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-27.png",
+          "action": "1 s after click “Run tool”",
+          "file": "04-a-second-tip-within-five-minutes-is-not/step-17.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Run tool”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-28.png",
+          "action": "1.6 s after click “Run tool”",
+          "file": "04-a-second-tip-within-five-minutes-is-not/step-18.png",
           "watched": true
         },
         {
           "action": "2 s after click “Run tool”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-29.png",
+          "file": "04-a-second-tip-within-five-minutes-is-not/step-19.png",
           "watched": true
         },
         {
           "action": "2.5 s after click “Run tool”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-30.png",
+          "file": "04-a-second-tip-within-five-minutes-is-not/step-20.png",
           "watched": true
         },
         {
           "action": "3 s after click “Run tool”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "3.5 s after click “Run tool”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-32.png",
-          "watched": true
-        },
-        {
-          "action": "4 s after click “Run tool”",
-          "file": "04-a-second-tip-within-five-minutes-is-not/step-33.png",
+          "file": "04-a-second-tip-within-five-minutes-is-not/step-21.png",
           "watched": true
         }
       ]
@@ -481,12 +360,12 @@
       "file": "05-copying-back-and-forth-between-two-apps/final.png",
       "doc": "05-copying-back-and-forth-between-two-apps/README.md",
       "ok": true,
-      "why": "The text editor copied \"alpha one\", a quick Ctrl+V pasted it in XTerm, and the editor then copied \"beta two\" within seconds. A tip then appeared in the notification's place, titled \"Did you know?\" and reading \"You can copy several things from Shapeshifter.EndToEnd.TargetApp first, then hold Ctrl+V in XTerm to pick each one from your history.\" This matches the spec's template, with the first app and the other app filled in. This was the first run, and no tip had been shown before it.",
+      "why": "The tool ran the sequence: the text editor copied \"alpha\", a quick Ctrl+V pasted it in the terminal (XTerm), and the editor then copied \"beta\". On watched screen 3, about 3 s after the click, a tip showed in the notification's place. Its title was \"Did you know?\" and its text was \"You can copy several things from Shapeshifter.EndToEnd.TargetApp first, then hold Ctrl+V in XTerm to pick each one from your history.\" It names the first app and the other app, as the scenario says. This was the first run of the session, and no tip appeared before it.",
       "data": [
         "chose “Copy, paste in the terminal and copy ag…” in “Tool to run”",
-        "typed “alpha one” into “First text”",
-        "typed “beta two” into “Second text”",
-        "the text editor copied \"alpha one\", a quick Ctrl+V pasted it in XTerm, then the text editor copied \"beta two\""
+        "typed “alpha” into “First text”",
+        "typed “beta” into “Second text”",
+        "copied \"alpha\" in the text editor (Shapeshifter.EndToEnd.TargetApp), pasted it with a quick Ctrl+V in XTerm, then copied \"beta\" in the text editor within 30 seconds"
       ],
       "steps": [
         {
@@ -494,11 +373,11 @@
           "file": "05-copying-back-and-forth-between-two-apps/step-01.png"
         },
         {
-          "action": "type “alpha one” into “First text”",
+          "action": "type “alpha” into “First text”",
           "file": "05-copying-back-and-forth-between-two-apps/step-02.png"
         },
         {
-          "action": "type “beta two” into “Second text”",
+          "action": "type “beta” into “Second text”",
           "file": "05-copying-back-and-forth-between-two-apps/step-03.png"
         },
         {
@@ -506,17 +385,17 @@
           "file": "05-copying-back-and-forth-between-two-apps/step-04.png"
         },
         {
-          "action": "1 s after click “Run tool”",
+          "action": "1.1 s after click “Run tool”",
           "file": "05-copying-back-and-forth-between-two-apps/step-05.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Run tool”",
+          "action": "2.1 s after click “Run tool”",
           "file": "05-copying-back-and-forth-between-two-apps/step-06.png",
           "watched": true
         },
         {
-          "action": "3 s after click “Run tool”",
+          "action": "3.1 s after click “Run tool”",
           "file": "05-copying-back-and-forth-between-two-apps/step-07.png",
           "watched": true
         },
@@ -536,23 +415,18 @@
           "watched": true
         },
         {
-          "action": "7 s after click “Run tool”",
+          "action": "7.1 s after click “Run tool”",
           "file": "05-copying-back-and-forth-between-two-apps/step-11.png",
           "watched": true
         },
         {
-          "action": "8 s after click “Run tool”",
+          "action": "8.1 s after click “Run tool”",
           "file": "05-copying-back-and-forth-between-two-apps/step-12.png",
           "watched": true
         },
         {
           "action": "9 s after click “Run tool”",
           "file": "05-copying-back-and-forth-between-two-apps/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "10 s after click “Run tool”",
-          "file": "05-copying-back-and-forth-between-two-apps/step-14.png",
           "watched": true
         }
       ]

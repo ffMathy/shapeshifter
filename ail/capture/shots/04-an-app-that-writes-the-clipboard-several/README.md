@@ -1,6 +1,6 @@
 # Capture · an app that writes the clipboard several times at once adds one item
 
-✅ **Holds.** With Ctrl+V held, the Shapeshifter history shows 2 items: "final" first, then "steady". No "draft" item was added, so the two quick writes counted as one copy.
+✅ **Holds.** With Ctrl+V held, the history opened showing 2 items: "final" first, then "steady". "draft" was not added as a separate item, so the history starts "final", "steady".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,7 +20,8 @@ Then the history starts "final", "steady"
 - typed “draft” into “First text”
 - typed “final” into “Second text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- copied "steady", then the desktop tool put "draft" and then "final" on the clipboard a moment apart
+- "steady" copied with the Copy text tool
+- "draft" then "final" copied a moment apart with the Copy two texts quickly tool
 
 **Steps** (8)
 

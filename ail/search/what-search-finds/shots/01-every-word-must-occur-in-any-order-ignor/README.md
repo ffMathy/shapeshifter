@@ -1,6 +1,6 @@
 # WhatSearchFinds · every word must occur, in any order, ignoring case and accents
 
-✅ **Holds.** I searched the picker for "BRULEE creme" and only "Crème brûlée" was left. After I tapped Enter the picker closed, and the target window's text box now shows "Crème brûlée", not "crème fraîche".
+✅ **Holds.** I searched the picker for "BRULEE creme" and only "Crème brûlée" was listed, not "crème fraîche". After tapping Enter, the editor window shows "Crème brûlée", so the item with every word was pasted, ignoring case and accents.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,7 +22,7 @@ Then "Crème brûlée" is pasted
 - typed “s” into “Keys to hold, such as ctrl+v”
 - typed “BRULEE creme” into “Text field of Shapeshifter”
 - typed “enter” into “Keys to hold, such as ctrl+v”
-- copied "Crème brûlée" and then "crème fraîche" with the Copy text tool
+- copied "Crème brûlée" and then "crème fraîche" with the Copy text desktop tool, both from the E2E Target editor window
 
 **Steps** (22)
 
@@ -55,8 +55,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-09.png" width="512" alt="step 9: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-10. 👁 watched, 0.7 s after click “Hold down”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 0.7 s after click “Hold down”">
+10. 👁 watched, 0.6 s after click “Hold down”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 0.6 s after click “Hold down”">
 
 11. 👁 watched, 1.1 s after click “Hold down”<br>
    <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.1 s after click “Hold down”">

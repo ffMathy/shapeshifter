@@ -1,6 +1,6 @@
 # ChangeSettings · Items to remember limits how much is kept
 
-❌ **Does not hold.** not decided after 60 actions
+✅ **Holds.** With Items to remember set to 1, I copied "dropped" and then "kept". Holding Ctrl+V showed a history with only one item, "kept": "dropped" was no longer in it. After pressing V again and letting go of Ctrl, the target text box reads "kept", not "dropped".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,18 +17,15 @@ Then "kept" is pasted, not "dropped", which is no longer in the history
 **Test data**
 
 - typed “1” into “Text field of Shapeshifter”
-- typed “1” into “Items to remember”
-- typed “5” into “Text field of Shapeshifter”
-- typed “1” into “Keys to hold, such as ctrl+v”
-- chose “Start Shapeshifter again with a look, t…” in “Tool to run”
-- chose “Copy text” in “Tool to run”
 - typed “dropped” into “Text”
 - typed “kept” into “Text”
-- chose “Click the text editor's text box” in “Tool to run”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “v” into “Keys to hold, such as ctrl+v”
+- typed “ctrl” into “Keys to hold, such as ctrl+v”
+- Items to remember set to 1 in Settings
+- copied "dropped" and then "kept" with the Copy text tool
 
-**Steps** (61)
+**Steps** (26)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -44,177 +41,72 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: press Tab on “Text field of Shapeshifter”<br>
    <img src="step-04.png" width="512" alt="step 4: after: press Tab on “Text field of Shapeshifter”">
 
-5. after: press Tab on “Items to remember”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: press Tab on “Items to remember”">
+5. after: click<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click">
 
-6. after: type “1” into “Items to remember”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “1” into “Items to remember”">
+6. after: type “dropped” into “Text”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “dropped” into “Text”">
 
-7. after: press 1 on “Items to remember”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: press 1 on “Items to remember”">
+7. after: click “Run tool”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. after: click “50”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click “50”">
+8. after: type “kept” into “Text”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: type “kept” into “Text”">
 
-9. after: click “Items to remember”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click “Items to remember”">
+9. after: click “Run tool”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click “Run tool”">
 
-10. after: press 1 on “Items to remember”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: press 1 on “Items to remember”">
+10. after: click “Text field of Avalonia Application”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click “Text field of Avalonia Application”">
 
-11. after: press Backspace on “Items to remember”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: press Backspace on “Items to remember”">
+11. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-12. after: type “1” into “Text field of Shapeshifter”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: type “1” into “Text field of Shapeshifter”">
+12. 👁 watched, 0.6 s after click “Hold down”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 0.6 s after click “Hold down”">
 
-13. after: type “5” into “Text field of Shapeshifter”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: type “5” into “Text field of Shapeshifter”">
+13. 👁 watched, 1.1 s after click “Hold down”<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.1 s after click “Hold down”">
 
-14. after: press Tab on “Items to remember”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: press Tab on “Items to remember”">
+14. 👁 watched, 1.6 s after click “Hold down”<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.6 s after click “Hold down”">
 
-15. after: type “5” into “Text field of Shapeshifter”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: type “5” into “Text field of Shapeshifter”">
+15. after: click “Hold down”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click “Hold down”">
 
-16. after: press Backspace on “Text field of Shapeshifter”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: press Backspace on “Text field of Shapeshifter”">
+16. after: type “v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: type “v” into “Keys to hold, such as ctrl+v”">
 
-17. after: press Tab on “Items to remember”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: press Tab on “Items to remember”">
+17. after: click “Tap”<br>
+   <img src="step-17.png" width="512" alt="step 17: after: click “Tap”">
 
-18. after: click “+”<br>
-   <img src="step-18.png" width="512" alt="step 18: after: click “+”">
+18. 👁 watched, 0.6 s after click “Let go”<br>
+   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 0.6 s after click “Let go”">
 
-19. after: press Digit1 on “Items to remember”<br>
-   <img src="step-19.png" width="512" alt="step 19: after: press Digit1 on “Items to remember”">
+19. 👁 watched, 1 s after click “Let go”<br>
+   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 1 s after click “Let go”">
 
-20. after: type “1” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-20.png" width="512" alt="step 20: after: type “1” into “Keys to hold, such as ctrl+v”">
+20. 👁 watched, 1.5 s after click “Let go”<br>
+   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 1.5 s after click “Let go”">
 
-21. after: click “Tap”<br>
-   <img src="step-21.png" width="512" alt="step 21: after: click “Tap”">
+21. after: click “Let go”<br>
+   <img src="step-21.png" width="512" alt="step 21: after: click “Let go”">
 
-22. after: press Shift+Digit1 on “Items to remember”<br>
-   <img src="step-22.png" width="512" alt="step 22: after: press Shift+Digit1 on “Items to remember”">
+22. after: type “ctrl” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-22.png" width="512" alt="step 22: after: type “ctrl” into “Keys to hold, such as ctrl+v”">
 
-23. after: press ArrowUp on “Items to remember”<br>
-   <img src="step-23.png" width="512" alt="step 23: after: press ArrowUp on “Items to remember”">
+23. 👁 watched, 0.5 s after click “Let go”<br>
+   <img src="step-23.png" width="512" alt="step 23: 👁 watched, 0.5 s after click “Let go”">
 
-24. after: click “+”<br>
-   <img src="step-24.png" width="512" alt="step 24: after: click “+”">
+24. 👁 watched, 1.1 s after click “Let go”<br>
+   <img src="step-24.png" width="512" alt="step 24: 👁 watched, 1.1 s after click “Let go”">
 
-25. after: press Numpad1 on “Items to remember”<br>
-   <img src="step-25.png" width="512" alt="step 25: after: press Numpad1 on “Items to remember”">
+25. 👁 watched, 1.5 s after click “Let go”<br>
+   <img src="step-25.png" width="512" alt="step 25: 👁 watched, 1.5 s after click “Let go”">
 
-26. after: click<br>
-   <img src="step-26.png" width="512" alt="step 26: after: click">
+26. 👁 watched, 2 s after click “Let go”<br>
+   <img src="step-26.png" width="512" alt="step 26: 👁 watched, 2 s after click “Let go”">
 
-27. after: click “Items to remember”<br>
-   <img src="step-27.png" width="512" alt="step 27: after: click “Items to remember”">
-
-28. after: click “Tap”<br>
-   <img src="step-28.png" width="512" alt="step 28: after: click “Tap”">
-
-29. after: choose “Start Shapeshifter again with a look, t…” in “Tool to run”<br>
-   <img src="step-29.png" width="512" alt="step 29: after: choose “Start Shapeshifter again with a look, t…” in “Tool to run”">
-
-30. after: click “Run tool”<br>
-   <img src="step-30.png" width="512" alt="step 30: after: click “Run tool”">
-
-31. after: click “Tray icon”<br>
-   <img src="step-31.png" width="512" alt="step 31: after: click “Tray icon”">
-
-32. after: press ArrowDown on “Items to remember”<br>
-   <img src="step-32.png" width="512" alt="step 32: after: press ArrowDown on “Items to remember”">
-
-33. after: click<br>
-   <img src="step-33.png" width="512" alt="step 33: after: click">
-
-34. after: click<br>
-   <img src="step-34.png" width="512" alt="step 34: after: click">
-
-35. after: click<br>
-   <img src="step-35.png" width="512" alt="step 35: after: click">
-
-36. after: click<br>
-   <img src="step-36.png" width="512" alt="step 36: after: click">
-
-37. after: click<br>
-   <img src="step-37.png" width="512" alt="step 37: after: click">
-
-38. after: click<br>
-   <img src="step-38.png" width="512" alt="step 38: after: click">
-
-39. after: click<br>
-   <img src="step-39.png" width="512" alt="step 39: after: click">
-
-40. after: click<br>
-   <img src="step-40.png" width="512" alt="step 40: after: click">
-
-41. after: click<br>
-   <img src="step-41.png" width="512" alt="step 41: after: click">
-
-42. after: click<br>
-   <img src="step-42.png" width="512" alt="step 42: after: click">
-
-43. after: click<br>
-   <img src="step-43.png" width="512" alt="step 43: after: click">
-
-44. after: click<br>
-   <img src="step-44.png" width="512" alt="step 44: after: click">
-
-45. after: click<br>
-   <img src="step-45.png" width="512" alt="step 45: after: click">
-
-46. after: click<br>
-   <img src="step-46.png" width="512" alt="step 46: after: click">
-
-47. after: click<br>
-   <img src="step-47.png" width="512" alt="step 47: after: click">
-
-48. after: choose “Copy text” in “Tool to run”<br>
-   <img src="step-48.png" width="512" alt="step 48: after: choose “Copy text” in “Tool to run”">
-
-49. after: type “dropped” into “Text”<br>
-   <img src="step-49.png" width="512" alt="step 49: after: type “dropped” into “Text”">
-
-50. after: click “Run tool”<br>
-   <img src="step-50.png" width="512" alt="step 50: after: click “Run tool”">
-
-51. after: type “kept” into “Text”<br>
-   <img src="step-51.png" width="512" alt="step 51: after: type “kept” into “Text”">
-
-52. after: click “Run tool”<br>
-   <img src="step-52.png" width="512" alt="step 52: after: click “Run tool”">
-
-53. after: click “Shapeshifter E2E Target”<br>
-   <img src="step-53.png" width="512" alt="step 53: after: click “Shapeshifter E2E Target”">
-
-54. after: choose “Click the text editor's text box” in “Tool to run”<br>
-   <img src="step-54.png" width="512" alt="step 54: after: choose “Click the text editor's text box” in “Tool to run”">
-
-55. after: click “Run tool”<br>
-   <img src="step-55.png" width="512" alt="step 55: after: click “Run tool”">
-
-56. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-56.png" width="512" alt="step 56: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
-
-57. 👁 watched, 0.3 s after click “Hold down”<br>
-   <img src="step-57.png" width="512" alt="step 57: 👁 watched, 0.3 s after click “Hold down”">
-
-58. 👁 watched, 0.6 s after click “Hold down”<br>
-   <img src="step-58.png" width="512" alt="step 58: 👁 watched, 0.6 s after click “Hold down”">
-
-59. 👁 watched, 0.8 s after click “Hold down”<br>
-   <img src="step-59.png" width="512" alt="step 59: 👁 watched, 0.8 s after click “Hold down”">
-
-60. 👁 watched, 1 s after click “Hold down”<br>
-   <img src="step-60.png" width="512" alt="step 60: 👁 watched, 1 s after click “Hold down”">
-
-61. after: click “Hold down”<br>
-   <img src="step-61.png" width="512" alt="step 61: after: click “Hold down”">
-
-**The screen it ended on**, after: type “v” into “Keys to hold, such as ctrl+v”
+**The screen it ended on**, after: click “Let go”
 
 <img src="final.png" width="512" alt="Items to remember limits how much is kept: the final screen">

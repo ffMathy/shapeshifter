@@ -1,6 +1,6 @@
 # Picker · one item is counted as such
 
-✅ **Holds.** With only "solo" copied, the picker opened while Ctrl+V was held. Its history is titled "History" and the count beside it says "1 item", with the single row "solo" chosen.
+✅ **Holds.** With only "solo" copied, holding Ctrl+V opened the picker. The history lists just the row "solo", and the count beside "History" says "1 item".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ Then the count says "1 item"
 
 - typed “solo” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- one clipboard item, the text "solo", copied from the Shapeshifter E2E Target window
+- a single copied text "solo" (Copy text tool), the only item in the history
 
 **Steps** (10)
 
@@ -44,11 +44,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. 👁 watched, 1.6 s after click “Hold down”<br>
    <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.6 s after click “Hold down”">
 
-8. 👁 watched, 2 s after click “Hold down”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2 s after click “Hold down”">
+8. 👁 watched, 2.1 s after click “Hold down”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2.1 s after click “Hold down”">
 
-9. 👁 watched, 2.5 s after click “Hold down”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.5 s after click “Hold down”">
+9. 👁 watched, 2.6 s after click “Hold down”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.6 s after click “Hold down”">
 
 10. 👁 watched, 3.1 s after click “Hold down”<br>
    <img src="step-10.png" width="512" alt="step 10: 👁 watched, 3.1 s after click “Hold down”">

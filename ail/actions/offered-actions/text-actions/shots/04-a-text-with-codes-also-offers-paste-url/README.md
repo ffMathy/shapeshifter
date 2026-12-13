@@ -1,6 +1,6 @@
 # TextActions · a text with %-codes also offers Paste URL-decoded
 
-✅ **Holds.** With "a%20b" copied and selected in the history, the Actions list shows "Paste", "Paste as file", "Upload and paste link", "Paste URL-decoded", "Search the web", "Pin to clipboard": exactly the six the scenario names, in that order.
+✅ **Holds.** With "a%20b" copied and the history open on it, the Actions panel lists, in order: "Paste", "Paste as file", "Upload and paste link", "Paste URL-decoded", "Search the web", "Pin to clipboard". This is exactly the list the scenario names.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ Then they are "Paste", "Paste as file", "Upload and paste link", "Paste URL-deco
 
 - typed “a%20b” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- copied the text "a%20b" into the clipboard history
+- the text "a%20b" copied to the clipboard with the Copy text desktop tool
 
 **Steps** (6)
 

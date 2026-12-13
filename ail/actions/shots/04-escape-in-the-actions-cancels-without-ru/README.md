@@ -1,6 +1,6 @@
 # Actions · Escape in the actions cancels without running anything
 
-✅ **Holds.** After holding Ctrl+V until the picker appeared, then tapping Right, Down and Escape and letting go, the text box is still empty: nothing was pasted. Reading the clipboard shows only text formats with Text: "calm", so it is unchanged and no file was made.
+✅ **Holds.** After Right, Down, Escape and letting go of Ctrl, the picker closed and the text box stayed empty, so nothing was pasted. Reading the clipboard shows it still holds only the plain text "calm" (formats UTF8_STRING, text/plain, and so on), with no file, so it is unchanged.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,9 +22,9 @@ Then nothing is pasted and the clipboard is unchanged
 - typed “down” into “Keys to hold, such as ctrl+v”
 - typed “escape” into “Keys to hold, such as ctrl+v”
 - chose “Read the clipboard” in “Tool to run”
-- copied the text "calm" to the clipboard
+- the text "calm" copied through the desktop's Copy text tool
 
-**Steps** (27)
+**Steps** (19)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -76,38 +76,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 16. after: click “Tap”<br>
    <img src="step-16.png" width="512" alt="step 16: after: click “Tap”">
 
-17. 👁 watched, 0.6 s after click “Let go”<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 0.6 s after click “Let go”">
+17. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-17.png" width="512" alt="step 17: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-18. 👁 watched, 1 s after click “Let go”<br>
-   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 1 s after click “Let go”">
+18. after: click “Let go”<br>
+   <img src="step-18.png" width="512" alt="step 18: after: click “Let go”">
 
-19. 👁 watched, 1.5 s after click “Let go”<br>
-   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 1.5 s after click “Let go”">
-
-20. after: click “Let go”<br>
-   <img src="step-20.png" width="512" alt="step 20: after: click “Let go”">
-
-21. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-21.png" width="512" alt="step 21: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
-
-22. 👁 watched, 0.5 s after click “Let go”<br>
-   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 0.5 s after click “Let go”">
-
-23. 👁 watched, 1 s after click “Let go”<br>
-   <img src="step-23.png" width="512" alt="step 23: 👁 watched, 1 s after click “Let go”">
-
-24. 👁 watched, 1.5 s after click “Let go”<br>
-   <img src="step-24.png" width="512" alt="step 24: 👁 watched, 1.5 s after click “Let go”">
-
-25. 👁 watched, 2 s after click “Let go”<br>
-   <img src="step-25.png" width="512" alt="step 25: 👁 watched, 2 s after click “Let go”">
-
-26. after: click “Let go”<br>
-   <img src="step-26.png" width="512" alt="step 26: after: click “Let go”">
-
-27. after: choose “Read the clipboard” in “Tool to run”<br>
-   <img src="step-27.png" width="512" alt="step 27: after: choose “Read the clipboard” in “Tool to run”">
+19. after: choose “Read the clipboard” in “Tool to run”<br>
+   <img src="step-19.png" width="512" alt="step 19: after: choose “Read the clipboard” in “Tool to run”">
 
 **The screen it ended on**, after: click “Run tool”
 

@@ -1,6 +1,6 @@
 # SearchHistory · Right at the end of the query opens the actions
 
-✅ **Holds.** After searching "memo", Right opened the actions, Down chose the second action and Enter closed the picker. Reading the clipboard shows the text/uri-list format with a file "Text 2026-12-13 16.59.25.txt" (7 bytes) whose contents are "memo". The "Paste as file" action ran and the clipboard holds a .txt file containing "memo".
+✅ **Holds.** After searching "memo", Right opened the actions (Paste chosen), Down chose "Paste as file", and Enter closed the picker. Reading the clipboard shows formats TARGETS MULTIPLE text/uri-list with the file "Text 2026-12-13 19.30.42.txt" (7 bytes), contents: memo.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,10 +19,13 @@ Then the second action, "Paste as file", runs: the clipboard holds a .txt file c
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “s” into “Keys to hold, such as ctrl+v”
 - typed “memo” into “Text field of Shapeshifter”
+- typed “right” into “Keys to hold, such as ctrl+v”
+- typed “down” into “Keys to hold, such as ctrl+v”
+- typed “enter” into “Keys to hold, such as ctrl+v”
 - chose “Read the clipboard” in “Tool to run”
-- "memo" copied as text into the clipboard history
+- "memo" copied to the clipboard with the Copy text tool
 
-**Steps** (15)
+**Steps** (18)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -59,17 +62,26 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 11. after: type “memo” into “Text field of Shapeshifter”<br>
    <img src="step-11.png" width="512" alt="step 11: after: type “memo” into “Text field of Shapeshifter”">
 
-12. after: press ArrowRight on “Text field of Shapeshifter”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: press ArrowRight on “Text field of Shapeshifter”">
+12. after: type “right” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: type “right” into “Keys to hold, such as ctrl+v”">
 
-13. after: press ArrowDown on “Text field of Shapeshifter”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: press ArrowDown on “Text field of Shapeshifter”">
+13. after: click “Tap”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click “Tap”">
 
-14. after: press Enter on “Text field of Shapeshifter”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: press Enter on “Text field of Shapeshifter”">
+14. after: type “down” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: type “down” into “Keys to hold, such as ctrl+v”">
 
-15. after: choose “Read the clipboard” in “Tool to run”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: choose “Read the clipboard” in “Tool to run”">
+15. after: click “Tap”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click “Tap”">
+
+16. after: type “enter” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: type “enter” into “Keys to hold, such as ctrl+v”">
+
+17. after: click “Tap”<br>
+   <img src="step-17.png" width="512" alt="step 17: after: click “Tap”">
+
+18. after: choose “Read the clipboard” in “Tool to run”<br>
+   <img src="step-18.png" width="512" alt="step 18: after: choose “Read the clipboard” in “Tool to run”">
 
 **The screen it ended on**, after: click “Run tool”
 

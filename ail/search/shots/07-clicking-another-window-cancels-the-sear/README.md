@@ -1,6 +1,6 @@
 # SearchHistory · clicking another window cancels the search
 
-✅ **Holds.** After starting a search (Ctrl+V held, S tapped), typing "apricot" and clicking the editor's text box (with the 'Click the text editor's text box' tool), the picker is gone. The editor holds only "x", the key tapped afterwards, so nothing (no "banana") was pasted and the clicked window kept the focus. Caveat: an earlier click on the editor (step 11) did not close the picker, likely because the picker covered that spot.
+✅ **Holds.** After typing "apricot" into the search box and clicking the other app's text box, the Shapeshifter picker closed. The target text box stayed empty: no "banana" or "apricot" was pasted. Tapping x then put "x" in that text box, so the clicked window kept the focus.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,9 +20,9 @@ Then the picker closes, nothing is pasted, and the clicked window keeps the focu
 - typed “apricot” into “Text field of Shapeshifter”
 - chose “Click the text editor's text box” in “Tool to run”
 - typed “x” into “Keys to hold, such as ctrl+v”
-- copied "banana" so the history was not empty
+- copied "banana" with the desktop tool so the history had an item to search
 
-**Steps** (15)
+**Steps** (19)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -62,14 +62,26 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 12. after: click “Text field of Avalonia Application”<br>
    <img src="step-12.png" width="512" alt="step 12: after: click “Text field of Avalonia Application”">
 
-13. after: choose “Click the text editor's text box” in “Tool to run”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: choose “Click the text editor's text box” in “Tool to run”">
+13. after: wait 1.5 s<br>
+   <img src="step-13.png" width="512" alt="step 13: after: wait 1.5 s">
 
-14. after: click “Run tool”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: click “Run tool”">
+14. after: choose “Click the text editor's text box” in “Tool to run”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: choose “Click the text editor's text box” in “Tool to run”">
 
-15. after: type “x” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: type “x” into “Keys to hold, such as ctrl+v”">
+15. 👁 watched, 0.5 s after click “Run tool”<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 0.5 s after click “Run tool”">
+
+16. 👁 watched, 1 s after click “Run tool”<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 1 s after click “Run tool”">
+
+17. 👁 watched, 1.6 s after click “Run tool”<br>
+   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 1.6 s after click “Run tool”">
+
+18. 👁 watched, type “x” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-18.png" width="512" alt="step 18: 👁 watched, type “x” into “Keys to hold, such as ctrl+v”">
+
+19. after: click “Run tool”<br>
+   <img src="step-19.png" width="512" alt="step 19: after: click “Run tool”">
 
 **The screen it ended on**, after: click “Tap”
 

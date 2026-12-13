@@ -1,6 +1,6 @@
 # SearchHistory · the arrows move through the results, wrapping around
 
-✅ **Holds.** After searching "kiwi", tapping Up and Enter, the picker closed and the target window's text box shows "kiwi red" once. Up from the first result wrapped to the last result, kiwi red.
+✅ **Holds.** After searching "kiwi", tapping Up and then Enter, the picker closed. The other app's text field now shows "kiwi red", pasted once. That is the last (oldest) result, so Up wrapped around from the first result to the last.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -23,7 +23,7 @@ Then "kiwi red", the last result, is pasted
 - typed “kiwi” into “Text field of Shapeshifter”
 - copied "kiwi red", then "kiwi green", then "kiwi blue" with the Copy text tool
 
-**Steps** (17)
+**Steps** (16)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -75,9 +75,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 16. after: press ArrowUp on “Text field of Shapeshifter”<br>
    <img src="step-16.png" width="512" alt="step 16: after: press ArrowUp on “Text field of Shapeshifter”">
 
-17. after: press Enter on “Text field of Shapeshifter”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: press Enter on “Text field of Shapeshifter”">
-
-**The screen it ended on**, after: press Enter
+**The screen it ended on**, after: press Enter on “Text field of Shapeshifter”
 
 <img src="final.png" width="512" alt="the arrows move through the results, wrapping around: the final screen">
