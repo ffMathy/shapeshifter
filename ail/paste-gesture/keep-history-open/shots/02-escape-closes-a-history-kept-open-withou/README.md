@@ -1,6 +1,6 @@
 # KeepHistoryOpen · Escape closes a history kept open, without pasting
 
-✅ **Holds.** Earlier, the picker stayed open after letting go of V and then Ctrl. After tapping Escape, no picker window shows in any watched screen or the current one, and the app's text box is still empty (only a caret, no value in the tree), so nothing was pasted.
+✅ **Holds.** After Space and letting go of V and then Ctrl, the picker stayed open. After tapping Escape, the picker is no longer on screen. The app's text field ('Text field of Avalonia Application') shows no text, so nothing was pasted.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -23,9 +23,9 @@ Then the picker closes and nothing is pasted
 - typed “v” into “Keys to hold, such as ctrl+v”
 - typed “ctrl” into “Keys to hold, such as ctrl+v”
 - typed “escape” into “Keys to hold, such as ctrl+v”
-- copied "stay" and then "newest" with the Copy text tool
+- copied "stay" and then "newest" to the clipboard with the Copy text tool
 
-**Steps** (19)
+**Steps** (15)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -73,18 +73,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 15. after: type “escape” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-15.png" width="512" alt="step 15: after: type “escape” into “Keys to hold, such as ctrl+v”">
-
-16. 👁 watched, 0.6 s after click “Tap”<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 0.6 s after click “Tap”">
-
-17. 👁 watched, 1 s after click “Tap”<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 1 s after click “Tap”">
-
-18. 👁 watched, 1.5 s after click “Tap”<br>
-   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 1.5 s after click “Tap”">
-
-19. 👁 watched, 2.1 s after click “Tap”<br>
-   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 2.1 s after click “Tap”">
 
 **The screen it ended on**, after: click “Tap”
 

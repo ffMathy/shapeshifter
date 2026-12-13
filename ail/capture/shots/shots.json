@@ -7,13 +7,12 @@
       "file": "01-each-copy-joins-the-history-newest-first/final.png",
       "doc": "01-each-copy-joins-the-history-newest-first/README.md",
       "ok": true,
-      "why": "After copying \"older\" and then \"newer\", I held Ctrl+V, tapped Down to the second history item and let go. The text editor's text box now reads \"older\", as the scenario says.",
+      "why": "After copying \"older\" then \"newer\" with the Copy text tool, I held Ctrl+V, picked the second history item (\"older\") and let go. The text editor now contains \"older\", so \"older\" was pasted.",
       "data": [
         "typed “older” into “Text”",
         "typed “newer” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "typed “down” into “Keys to hold, such as ctrl+v”",
-        "copied \"older\" and then \"newer\" with the desktop Copy text tool"
+        "copied \"older\" and then \"newer\" with the desktop's Copy text tool"
       ],
       "steps": [
         {
@@ -45,24 +44,12 @@
           "file": "01-each-copy-joins-the-history-newest-first/step-07.png"
         },
         {
-          "action": "type “down” into “Keys to hold, such as ctrl+v”",
+          "action": "click “older”",
           "file": "01-each-copy-joins-the-history-newest-first/step-08.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "click “Let go”",
           "file": "01-each-copy-joins-the-history-newest-first/step-09.png"
-        },
-        {
-          "action": "click “Let go”",
-          "file": "01-each-copy-joins-the-history-newest-first/step-10.png"
-        },
-        {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "01-each-copy-joins-the-history-newest-first/step-11.png"
-        },
-        {
-          "action": "click “Let go”",
-          "file": "01-each-copy-joins-the-history-newest-first/step-12.png"
         }
       ]
     },
@@ -72,13 +59,13 @@
       "file": "02-copying-something-again-moves-it-to-the/final.png",
       "doc": "02-copying-something-again-moves-it-to-the/README.md",
       "ok": true,
-      "why": "With Ctrl+V held, the history shows 3 items in order \"again\", \"between\", \"before\"; \"again\" appears only once.",
+      "why": "With Ctrl+V held, the history shows 3 items in order \"again\", \"between\", \"before\" (header \"3 items\"), and \"again\" appears only once, at the top.",
       "data": [
         "typed “before” into “Text”",
         "typed “again” into “Text”",
         "typed “between” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "copied \"before\", \"again\", \"between\", \"again\" in that order from the E2E target via the Copy text tool"
+        "copied \"before\", \"again\", \"between\", \"again\" in that order from the desktop Copy text tool"
       ],
       "steps": [
         {
@@ -129,14 +116,13 @@
       "file": "03-a-password-manager-s-secret-is-not-recor/final.png",
       "doc": "03-a-password-manager-s-secret-is-not-recor/README.md",
       "ok": true,
-      "why": "After the password manager copied \"secret\" marked as a secret, no notification appeared in the screens I watched. The history opened with Ctrl+V now shows \"1 item\", and its newest (only) item is \"plain\". \"secret\" is not in it.",
+      "why": "After the password manager tool copied \"secret\" (marked as a secret), no notification appeared on the 8 screens watched afterwards. Holding Ctrl+V now opens the history, which shows \"1 item\" with \"plain\" as its newest and only item; \"secret\" is not in it.",
       "data": [
         "typed “plain” into “Text”",
-        "typed “secret” into “Text”",
         "chose “Copy a password” in “Tool to run”",
         "typed “secret” into “Password”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "\"plain\" copied as plain text from the test window, then \"secret\" copied as a password-manager secret"
+        "\"plain\" copied as ordinary text, then \"secret\" copied through the password-manager tool (marked as a secret)"
       ],
       "steps": [
         {
@@ -148,58 +134,92 @@
           "file": "03-a-password-manager-s-secret-is-not-recor/step-02.png"
         },
         {
-          "action": "type “secret” into “Text”",
+          "action": "choose “Copy a password” in “Tool to run”",
           "file": "03-a-password-manager-s-secret-is-not-recor/step-03.png"
         },
         {
-          "action": "choose “Copy a password” in “Tool to run”",
+          "action": "type “secret” into “Password”",
           "file": "03-a-password-manager-s-secret-is-not-recor/step-04.png"
         },
         {
-          "action": "type “secret” into “Password”",
+          "action": "click “Run tool”",
           "file": "03-a-password-manager-s-secret-is-not-recor/step-05.png"
         },
         {
-          "action": "click “Run tool”",
-          "file": "03-a-password-manager-s-secret-is-not-recor/step-06.png"
+          "action": "0.5 s after click “Run tool”",
+          "file": "03-a-password-manager-s-secret-is-not-recor/step-06.png",
+          "watched": true
         },
         {
-          "action": "0.6 s after click “Run tool”",
+          "action": "1 s after click “Run tool”",
           "file": "03-a-password-manager-s-secret-is-not-recor/step-07.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click “Run tool”",
+          "action": "1.6 s after click “Run tool”",
           "file": "03-a-password-manager-s-secret-is-not-recor/step-08.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click “Run tool”",
+          "action": "2.1 s after click “Run tool”",
           "file": "03-a-password-manager-s-secret-is-not-recor/step-09.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Run tool”",
+          "action": "2.5 s after click “Run tool”",
           "file": "03-a-password-manager-s-secret-is-not-recor/step-10.png",
           "watched": true
         },
         {
-          "action": "2.5 s after click “Run tool”",
+          "action": "3.1 s after click “Run tool”",
           "file": "03-a-password-manager-s-secret-is-not-recor/step-11.png",
           "watched": true
         },
         {
-          "action": "3 s after click “Run tool”",
+          "action": "3.6 s after click “Run tool”",
           "file": "03-a-password-manager-s-secret-is-not-recor/step-12.png",
           "watched": true
         },
         {
+          "action": "4.1 s after click “Run tool”",
+          "file": "03-a-password-manager-s-secret-is-not-recor/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "03-a-password-manager-s-secret-is-not-recor/step-14.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "03-a-password-manager-s-secret-is-not-recor/step-15.png"
+        },
+        {
           "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "03-a-password-manager-s-secret-is-not-recor/step-13.png"
+          "file": "03-a-password-manager-s-secret-is-not-recor/step-16.png"
         },
         {
           "action": "click “Hold down”",
-          "file": "03-a-password-manager-s-secret-is-not-recor/step-14.png"
+          "file": "03-a-password-manager-s-secret-is-not-recor/step-17.png"
+        },
+        {
+          "action": "0.6 s after click “Hold down”",
+          "file": "03-a-password-manager-s-secret-is-not-recor/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "03-a-password-manager-s-secret-is-not-recor/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "03-a-password-manager-s-secret-is-not-recor/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Hold down”",
+          "file": "03-a-password-manager-s-secret-is-not-recor/step-21.png",
+          "watched": true
         }
       ]
     },
@@ -209,15 +229,15 @@
       "file": "04-an-app-that-writes-the-clipboard-several/final.png",
       "doc": "04-an-app-that-writes-the-clipboard-several/README.md",
       "ok": true,
-      "why": "With Ctrl+V held, the history opened showing 2 items: \"final\" first, then \"steady\". \"draft\" was not added as a separate item, so the history starts \"final\", \"steady\".",
+      "why": "With Ctrl+V held, the Shapeshifter history shows \"2 items\": \"final\" first and \"steady\" second. \"draft\" is not in it, so the two quick writes added one item.",
       "data": [
         "typed “steady” into “Text”",
         "chose “Copy two texts quickly” in “Tool to run”",
         "typed “draft” into “First text”",
         "typed “final” into “Second text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "\"steady\" copied with the Copy text tool",
-        "\"draft\" then \"final\" copied a moment apart with the Copy two texts quickly tool"
+        "\"steady\" copied from the Shapeshifter E2E Target window",
+        "\"draft\" then \"final\" put on the clipboard a moment apart with the \"Copy two texts quickly\" tool"
       ],
       "steps": [
         {
@@ -251,6 +271,21 @@
         {
           "action": "click “Hold down”",
           "file": "04-an-app-that-writes-the-clipboard-several/step-08.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "04-an-app-that-writes-the-clipboard-several/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "04-an-app-that-writes-the-clipboard-several/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "04-an-app-that-writes-the-clipboard-several/step-11.png",
+          "watched": true
         }
       ]
     },
@@ -260,13 +295,13 @@
       "file": "05-pasting-from-the-history-adds-nothing-to/final.png",
       "doc": "05-pasting-from-the-history-adds-nothing-to/README.md",
       "ok": true,
-      "why": "After picking \"picked\" from the history and letting go of Ctrl+V, the text box shows \"picked\" and no notification appeared on the watched screens. The reopened history says \"2 items\" and lists \"picked\" first, then \"last\". The paste added no new item.",
+      "why": "After 'picked' was picked from the history and pasted (it now shows in the target's text box), no notification appeared in the screens watched after the paste. The reopened history lists 'picked' then 'last' (2 items), so the paste added nothing.",
       "data": [
         "typed “picked” into “Text”",
         "typed “last” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “down” into “Keys to hold, such as ctrl+v”",
-        "copied \"picked\" and then \"last\" with the desktop's Copy text tool in the Shapeshifter E2E Target window"
+        "copied \"picked\" and then \"last\" with the desktop Copy text tool"
       ],
       "steps": [
         {
@@ -294,7 +329,7 @@
           "file": "05-pasting-from-the-history-adds-nothing-to/step-06.png"
         },
         {
-          "action": "0.6 s after click “Hold down”",
+          "action": "0.5 s after click “Hold down”",
           "file": "05-pasting-from-the-history-adds-nothing-to/step-07.png",
           "watched": true
         },
@@ -310,8 +345,7 @@
         },
         {
           "action": "type “down” into “Keys to hold, such as ctrl+v”",
-          "file": "05-pasting-from-the-history-adds-nothing-to/step-10.png",
-          "watched": true
+          "file": "05-pasting-from-the-history-adds-nothing-to/step-10.png"
         },
         {
           "action": "click “Tap”",
@@ -322,12 +356,12 @@
           "file": "05-pasting-from-the-history-adds-nothing-to/step-12.png"
         },
         {
-          "action": "0.6 s after click “Let go”",
+          "action": "0.5 s after click “Let go”",
           "file": "05-pasting-from-the-history-adds-nothing-to/step-13.png",
           "watched": true
         },
         {
-          "action": "1 s after click “Let go”",
+          "action": "1.1 s after click “Let go”",
           "file": "05-pasting-from-the-history-adds-nothing-to/step-14.png",
           "watched": true
         },
@@ -342,87 +376,62 @@
           "watched": true
         },
         {
-          "action": "2.6 s after click “Let go”",
+          "action": "2.5 s after click “Let go”",
           "file": "05-pasting-from-the-history-adds-nothing-to/step-17.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click “Let go”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "05-pasting-from-the-history-adds-nothing-to/step-18.png",
           "watched": true
         },
         {
-          "action": "3.6 s after click “Let go”",
-          "file": "05-pasting-from-the-history-adds-nothing-to/step-19.png",
-          "watched": true
+          "action": "click “Let go”",
+          "file": "05-pasting-from-the-history-adds-nothing-to/step-19.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "0.5 s after click “Let go”",
           "file": "05-pasting-from-the-history-adds-nothing-to/step-20.png",
           "watched": true
         },
         {
-          "action": "click “Let go”",
-          "file": "05-pasting-from-the-history-adds-nothing-to/step-21.png"
+          "action": "1 s after click “Let go”",
+          "file": "05-pasting-from-the-history-adds-nothing-to/step-21.png",
+          "watched": true
         },
         {
-          "action": "0.6 s after click “Let go”",
+          "action": "1.5 s after click “Let go”",
           "file": "05-pasting-from-the-history-adds-nothing-to/step-22.png",
           "watched": true
         },
         {
-          "action": "1 s after click “Let go”",
+          "action": "2 s after click “Let go”",
           "file": "05-pasting-from-the-history-adds-nothing-to/step-23.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click “Let go”",
+          "action": "2.5 s after click “Let go”",
           "file": "05-pasting-from-the-history-adds-nothing-to/step-24.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Let go”",
+          "action": "click “Hold down”",
           "file": "05-pasting-from-the-history-adds-nothing-to/step-25.png",
           "watched": true
         },
         {
-          "action": "2.5 s after click “Let go”",
+          "action": "0.6 s after click “Hold down”",
           "file": "05-pasting-from-the-history-adds-nothing-to/step-26.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click “Let go”",
+          "action": "1.1 s after click “Hold down”",
           "file": "05-pasting-from-the-history-adds-nothing-to/step-27.png",
           "watched": true
         },
         {
-          "action": "3.6 s after click “Let go”",
+          "action": "1.5 s after click “Hold down”",
           "file": "05-pasting-from-the-history-adds-nothing-to/step-28.png",
-          "watched": true
-        },
-        {
-          "action": "click “Hold down”",
-          "file": "05-pasting-from-the-history-adds-nothing-to/step-29.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click “Hold down”",
-          "file": "05-pasting-from-the-history-adds-nothing-to/step-30.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Hold down”",
-          "file": "05-pasting-from-the-history-adds-nothing-to/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Hold down”",
-          "file": "05-pasting-from-the-history-adds-nothing-to/step-32.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Hold down”",
-          "file": "05-pasting-from-the-history-adds-nothing-to/step-33.png",
           "watched": true
         }
       ]
