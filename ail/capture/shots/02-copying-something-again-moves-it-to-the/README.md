@@ -1,6 +1,6 @@
 # Capture · copying something again moves it to the top instead of adding it twice
 
-✅ **Holds.** With Ctrl+V held, the history shows 3 items in order "again", "between", "before"; "again" appears only once.
+✅ **Holds.** With Ctrl+V held, the history shows 3 items in order "again", "between", "before" (header "3 items"), and "again" appears only once, at the top.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,7 +19,7 @@ And "again" is in it only once
 - typed “again” into “Text”
 - typed “between” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- copied "before", "again", "between", "again" in that order from the E2E target via the Copy text tool
+- copied "before", "again", "between", "again" in that order from the desktop Copy text tool
 
 **Steps** (10)
 

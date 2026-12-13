@@ -7,7 +7,7 @@
       "file": "01-space-keeps-the-history-open-and-enter-p/final.png",
       "doc": "01-space-keeps-the-history-open-and-enter-p/README.md",
       "ok": true,
-      "why": "The picker stayed open after V and then Ctrl were let go. After Down, Down, 2 and Enter without Ctrl, the picker is gone from the screen. The text box reads exactly \"elm\": pasted once, with no space, digit or new line.",
+      "why": "Once Ctrl was let go after Space, the picker stayed open. After Down, Down, 2 and Enter it closed, and the text box (\"Text field of Avalonia Application\") now holds exactly \"elm\". It was pasted once, with no space, no '2' and no line break: the caret stays on the first line after \"elm\".",
       "data": [
         "typed “oak” into “Text”",
         "typed “elm” into “Text”",
@@ -19,7 +19,7 @@
         "typed “down” into “Keys to hold, such as ctrl+v”",
         "typed “2” into “Keys to hold, such as ctrl+v”",
         "typed “enter” into “Keys to hold, such as ctrl+v”",
-        "copied \"oak\", then \"elm\", then \"ash\" with the Copy text tool"
+        "the clipboard history: \"oak\", \"elm\" and \"ash\", copied in that order with the Copy text tool"
       ],
       "steps": [
         {
@@ -109,6 +109,26 @@
         {
           "action": "click “Tap”",
           "file": "01-space-keeps-the-history-open-and-enter-p/step-22.png"
+        },
+        {
+          "action": "0.6 s after click “Tap”",
+          "file": "01-space-keeps-the-history-open-and-enter-p/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Tap”",
+          "file": "01-space-keeps-the-history-open-and-enter-p/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Tap”",
+          "file": "01-space-keeps-the-history-open-and-enter-p/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Tap”",
+          "file": "01-space-keeps-the-history-open-and-enter-p/step-26.png",
+          "watched": true
         }
       ]
     },
@@ -118,7 +138,7 @@
       "file": "02-escape-closes-a-history-kept-open-withou/final.png",
       "doc": "02-escape-closes-a-history-kept-open-withou/README.md",
       "ok": true,
-      "why": "Earlier, the picker stayed open after letting go of V and then Ctrl. After tapping Escape, no picker window shows in any watched screen or the current one, and the app's text box is still empty (only a caret, no value in the tree), so nothing was pasted.",
+      "why": "After Space and letting go of V and then Ctrl, the picker stayed open. After tapping Escape, the picker is no longer on screen. The app's text field ('Text field of Avalonia Application') shows no text, so nothing was pasted.",
       "data": [
         "typed “stay” into “Text”",
         "typed “newest” into “Text”",
@@ -127,7 +147,7 @@
         "typed “v” into “Keys to hold, such as ctrl+v”",
         "typed “ctrl” into “Keys to hold, such as ctrl+v”",
         "typed “escape” into “Keys to hold, such as ctrl+v”",
-        "copied \"stay\" and then \"newest\" with the Copy text tool"
+        "copied \"stay\" and then \"newest\" to the clipboard with the Copy text tool"
       ],
       "steps": [
         {
@@ -189,26 +209,6 @@
         {
           "action": "click “Tap”",
           "file": "02-escape-closes-a-history-kept-open-withou/step-15.png"
-        },
-        {
-          "action": "0.6 s after click “Tap”",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Tap”",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Tap”",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Tap”",
-          "file": "02-escape-closes-a-history-kept-open-withou/step-19.png",
-          "watched": true
         }
       ]
     }

@@ -1,6 +1,6 @@
 # Capture · each copy joins the history, newest first
 
-✅ **Holds.** After copying "older" and then "newer", I held Ctrl+V, tapped Down to the second history item and let go. The text editor's text box now reads "older", as the scenario says.
+✅ **Holds.** After copying "older" then "newer" with the Copy text tool, I held Ctrl+V, picked the second history item ("older") and let go. The text editor now contains "older", so "older" was pasted.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,10 +18,9 @@ Then "older" is pasted
 - typed “older” into “Text”
 - typed “newer” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- typed “down” into “Keys to hold, such as ctrl+v”
-- copied "older" and then "newer" with the desktop Copy text tool
+- copied "older" and then "newer" with the desktop's Copy text tool
 
-**Steps** (12)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -49,17 +48,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: click “Hold down”<br>
    <img src="step-08.png" width="512" alt="step 8: after: click “Hold down”">
 
-9. after: type “down” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “down” into “Keys to hold, such as ctrl+v”">
-
-10. after: click “Tap”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click “Tap”">
-
-11. after: click “Let go”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click “Let go”">
-
-12. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+9. after: click “older”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click “older”">
 
 **The screen it ended on**, after: click “Let go”
 

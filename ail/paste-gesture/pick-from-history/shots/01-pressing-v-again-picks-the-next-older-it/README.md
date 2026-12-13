@@ -1,6 +1,6 @@
 # PickFromHistory · pressing V again picks the next older item
 
-✅ **Holds.** After holding Ctrl+V until the picker appeared, letting go of V, tapping V once more and letting go of Ctrl, no picker is on screen. The editor's text box holds exactly "two", once, which is the next older item after "three". It stayed that way on all six screens watched over 3 seconds.
+✅ **Holds.** After letting go of Ctrl, no picker window shows and the target's text field reads "two", pasted once. Setup: Ctrl+V was held until the picker opened with "three" chosen, V was let go and tapped once more, which moved the choice to "two".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,7 +22,7 @@ Then the picker closes and "two" is pasted, once
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “v” into “Keys to hold, such as ctrl+v”
 - typed “ctrl” into “Keys to hold, such as ctrl+v”
-- copied "one", then "two", then "three" with the desktop Copy text tool
+- copied "one", "two" and "three", in that order, with the Copy text tool
 
 **Steps** (24)
 
@@ -91,8 +91,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 21. 👁 watched, 1.5 s after click “Let go”<br>
    <img src="step-21.png" width="512" alt="step 21: 👁 watched, 1.5 s after click “Let go”">
 
-22. 👁 watched, 2.1 s after click “Let go”<br>
-   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 2.1 s after click “Let go”">
+22. 👁 watched, 2 s after click “Let go”<br>
+   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 2 s after click “Let go”">
 
 23. 👁 watched, 2.5 s after click “Let go”<br>
    <img src="step-23.png" width="512" alt="step 23: 👁 watched, 2.5 s after click “Let go”">
