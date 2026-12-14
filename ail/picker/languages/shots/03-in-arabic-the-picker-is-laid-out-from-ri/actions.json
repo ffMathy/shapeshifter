@@ -1,0 +1,59 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Start Shapeshifter again with a look, theme, display language or as a store copy"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Display language, such as de (empty: the system's)",
+  "value": "ar"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 2000
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+v"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Hold down"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Let go"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Display language, such as de (empty: the system's)",
+  "value": "de"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 2000
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Hold down"
+ }
+]

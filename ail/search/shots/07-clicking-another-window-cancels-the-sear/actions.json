@@ -1,0 +1,79 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text",
+  "value": "apricot jam"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "click",
+  "role": "textbox",
+  "name": "Text field of Avalonia Application"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+v"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Hold down"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "s"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+v"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Let go"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text field of Shapeshifter",
+  "value": "apricot"
+ },
+ {
+  "do": "click",
+  "role": "textbox",
+  "nth": 0
+ },
+ {
+  "do": "wait",
+  "ms": 1500
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Click the text editor's text box"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool",
+  "watch": 2000,
+  "every": 500
+ }
+]

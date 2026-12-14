@@ -1,6 +1,6 @@
 # ChangeSettings · Check for updates opens the releases page when this copy cannot update itself
 
-✅ **Holds.** Automatic updates is disabled with "Updates are turned off (SHAPESHIFTER_NO_UPDATE)", so this copy cannot update itself. After one press of "Check for updates" in the settings, the desktop tools report "Opened by the app: https://github.com/ffMathy/Shapeshifter/releases", which is the project's releases page.
+✅ **Holds.** The settings show "Updates are turned off (SHAPESHIFTER_NO_UPDATE)", with the Automatic updates switch disabled, so this copy cannot update itself. After one press of "Check for updates", the desktop status reads "Opened by the app: https://github.com/ffMathy/Shapeshifter/releases", which is the project's releases page.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

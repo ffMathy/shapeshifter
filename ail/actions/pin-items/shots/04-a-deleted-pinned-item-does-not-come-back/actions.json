@@ -1,0 +1,179 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text",
+  "value": "doomed"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+v"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Hold down",
+  "watch": 1500,
+  "every": 500
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "right"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "down"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "up"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Let go"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+v"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Let go"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text",
+  "value": "other"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Hold down",
+  "watch": 2500,
+  "every": 500
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "up"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "delete"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+v"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Let go"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Click Shapeshifter's tray icon"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Button: left (empty) or right",
+  "value": "right"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 1000
+ },
+ {
+  "do": "click",
+  "role": "checkbox",
+  "name": "Right-click the next click"
+ },
+ {
+  "do": "click",
+  "role": "menuitem",
+  "name": "Quit Shapeshifter"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Start Shapeshifter again with a look, theme, display language or as a store copy"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 2000
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Hold down",
+  "watch": 2000,
+  "every": 500
+ }
+]

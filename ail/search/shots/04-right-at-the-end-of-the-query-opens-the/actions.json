@@ -1,0 +1,106 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text",
+  "value": "memo"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "click",
+  "role": "textbox",
+  "name": "Text field of Avalonia Application"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+v"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Hold down"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "s"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Let go"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+v"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Let go"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text field of Shapeshifter",
+  "value": "memo"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "right"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "down"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "enter"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Read the clipboard"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ }
+]

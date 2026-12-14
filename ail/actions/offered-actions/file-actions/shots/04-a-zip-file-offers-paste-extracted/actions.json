@@ -1,0 +1,111 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Zip files"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Zip file name",
+  "value": "archive.zip"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "File names, separated by spaces",
+  "value": "notes.txt"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a file"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "File name",
+  "value": "notes.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Some notes to zip."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Zip files"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Zip file name",
+  "value": "archive.zip"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "File names, separated by spaces",
+  "value": "notes.txt"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Copy files"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "File names of the files folder, or full paths, separated by spaces",
+  "value": "archive.zip"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tray icon"
+ },
+ {
+  "do": "click",
+  "role": "textbox",
+  "name": "Text field of Avalonia Application"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+v"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Hold down",
+  "watch": 1500,
+  "every": 500
+ }
+]

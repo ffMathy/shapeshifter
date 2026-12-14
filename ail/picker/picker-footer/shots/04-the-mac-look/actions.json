@@ -1,0 +1,73 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Start Shapeshifter again with a look, theme, display language or as a store copy"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Look: linux, windows or macos (empty: linux)",
+  "value": "macos"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Paste shortcut shown as: ctrl or cmd (empty: ctrl)",
+  "value": "cmd"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Copy text"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text",
+  "value": "Hello from the clipboard"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+v"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Hold down",
+  "watch": 2000,
+  "every": 500
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "space"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap",
+  "watch": 2000,
+  "every": 500
+ }
+]

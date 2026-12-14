@@ -1,6 +1,6 @@
 # SettingsWindow · the settings window shows every setting with its current value
 
-✅ **Holds.** The settings window on Linux shows the delay 300 and items to remember 50. "Remember history after restart" is off, Copy notifications and Tips are on, and Start at login is off, as it is. The Automatic updates switch is on (pressed) and greyed: this copy cannot update itself ("Updates are turned off (SHAPESHIFTER_NO_UPDATE)"), and the spec's 'disabled' look allows this as long as it still shows its saved state. The History group has only the delay, items to remember and remember history rows, with no "Shortcut" row.
+✅ **Holds.** In the settings window opened from the tray icon: delay 300, items to remember 50, "Remember history after restart" off, Copy notifications on, Tips on, Start at login off as it is, Automatic updates on (greyed, still showing its saved state, as SHAPESHIFTER_NO_UPDATE prevents updating). The History group starts with the delay row; there is no "Shortcut" row.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

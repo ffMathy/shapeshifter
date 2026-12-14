@@ -1,6 +1,6 @@
 # TextActions · a calculation also offers Paste result
 
-✅ **Holds.** With the copied "12*7+3" selected in Shapeshifter's history, its Actions list shows exactly "Paste", "Paste as file", "Upload and paste link", "Paste result" ("Calculates this and pastes 87."), "Search the web", "Pin to clipboard", in that order.
+✅ **Holds.** With "12*7+3" copied and the history open on it, its actions read "Paste", "Paste as file", "Upload and paste link", "Paste result" ("Calculates this and pastes 87."), "Search the web", "Pin to clipboard", exactly as the scenario lists them.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,9 +17,9 @@ Then they are "Paste", "Paste as file", "Upload and paste link", "Paste result",
 
 - typed “12*7+3” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- copied the text "12*7+3" from the E2E target window
+- copied the text "12*7+3" with the desktop Copy text tool, from the E2E target window
 
-**Steps** (8)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -46,6 +46,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 8. 👁 watched, 1.1 s after click “Hold down”<br>
    <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click “Hold down”">
+
+9. 👁 watched, 1.6 s after click “Hold down”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.6 s after click “Hold down”">
 
 **The screen it ended on**, after: click “Hold down”
 

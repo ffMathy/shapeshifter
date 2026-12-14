@@ -1,0 +1,68 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Start Shapeshifter again with a look, theme, display language or as a store copy"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Installed from an app store: yes or no (empty: no)",
+  "value": "yes"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Look: linux, windows or macos (empty: linux)",
+  "value": "windows"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Click Shapeshifter's tray icon"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool",
+  "watch": 3000,
+  "every": 1000
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Button: left (empty) or right",
+  "value": "right"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool",
+  "watch": 2000,
+  "every": 500
+ },
+ {
+  "do": "click",
+  "role": "checkbox",
+  "name": "Right-click the next click"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tray icon",
+  "watch": 2000,
+  "every": 500
+ }
+]

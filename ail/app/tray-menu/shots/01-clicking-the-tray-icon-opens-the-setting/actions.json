@@ -1,0 +1,15 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Click Shapeshifter's tray icon"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool",
+  "watch": 3000,
+  "every": 1000
+ }
+]

@@ -1,6 +1,6 @@
 # Languages · the Linux look's list headings stay in English
 
-✅ **Holds.** With SHAPESHIFTER_LANGUAGE=de and 'ein kurzer Text' copied, holding Ctrl+V opened the picker. Its row 'ein kurzer Text' says "Gerade eben", and the rest of the picker is German (Einfügen, Strg, Abbrechen). The list headings still read "History" and "Actions", and the hint reads "→ to choose", in English as the scenario states.
+✅ **Holds.** With Shapeshifter restarted in German and "ein kurzer Text" copied, holding Ctrl+V opened the picker. Its row says "Gerade eben", and the headings read "History", "Actions" and "→ to choose" in English, while the rest is in German (Strg, Abbrechen, 15 Zeichen).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,8 +20,9 @@ Then the row says "Gerade eben", yet the headings say "History", "Actions" and "
 - chose “Copy text” in “Tool to run”
 - typed “ein kurzer Text” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
+- Shapeshifter restarted with display language "de", then "ein kurzer Text" copied as the only history item
 
-**Steps** (14)
+**Steps** (11)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -49,23 +50,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-08.png" width="512" alt="step 8: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-9. 👁 watched, 0.5 s after click “Hold down”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.5 s after click “Hold down”">
+9. 👁 watched, 1 s after click “Hold down”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1 s after click “Hold down”">
 
-10. 👁 watched, 1.1 s after click “Hold down”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.1 s after click “Hold down”">
+10. 👁 watched, 2.1 s after click “Hold down”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.1 s after click “Hold down”">
 
-11. 👁 watched, 1.6 s after click “Hold down”<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.6 s after click “Hold down”">
-
-12. 👁 watched, 2.1 s after click “Hold down”<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2.1 s after click “Hold down”">
-
-13. 👁 watched, 2.6 s after click “Hold down”<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2.6 s after click “Hold down”">
-
-14. 👁 watched, 3.1 s after click “Hold down”<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 3.1 s after click “Hold down”">
+11. 👁 watched, 3.1 s after click “Hold down”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 3.1 s after click “Hold down”">
 
 **The screen it ended on**, after: click “Hold down”
 

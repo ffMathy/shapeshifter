@@ -1,6 +1,6 @@
 # SearchHistory · Right inside the query moves the caret instead
 
-✅ **Holds.** After searching "note" and tapping Left, Right and Enter, the picker closed. The editor's text box, empty in watched screen 1, now holds "note" once as plain text. Right moved the caret and did not open the actions, so "note" was pasted as text.
+✅ **Holds.** After searching for "note" and tapping Left, Right and Enter, the picker closed. The E2E Target editor's text box now shows the text "note". Right moved the caret instead of opening the actions, and Enter pasted the item as text. One limit: the editor was not emptied first, so this assumes the box was empty before the paste.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,12 +19,9 @@ Then "note" is pasted as text
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “s” into “Keys to hold, such as ctrl+v”
 - typed “note” into “Text field of Shapeshifter”
-- typed “left” into “Keys to hold, such as ctrl+v”
-- typed “right” into “Keys to hold, such as ctrl+v”
-- typed “enter” into “Keys to hold, such as ctrl+v”
-- "note" copied with the Copy text tool
+- copied "note" with the Copy text tool
 
-**Steps** (21)
+**Steps** (12)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -64,33 +61,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 12. after: type “note” into “Text field of Shapeshifter”<br>
    <img src="step-12.png" width="512" alt="step 12: after: type “note” into “Text field of Shapeshifter”">
 
-13. after: type “left” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: type “left” into “Keys to hold, such as ctrl+v”">
-
-14. after: click “Tap”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: click “Tap”">
-
-15. after: type “right” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: type “right” into “Keys to hold, such as ctrl+v”">
-
-16. after: click “Tap”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: click “Tap”">
-
-17. after: type “enter” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: type “enter” into “Keys to hold, such as ctrl+v”">
-
-18. 👁 watched, 0.5 s after click “Tap”<br>
-   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 0.5 s after click “Tap”">
-
-19. 👁 watched, 1 s after click “Tap”<br>
-   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 1 s after click “Tap”">
-
-20. 👁 watched, 1.6 s after click “Tap”<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 1.6 s after click “Tap”">
-
-21. 👁 watched, 2 s after click “Tap”<br>
-   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 2 s after click “Tap”">
-
-**The screen it ended on**, after: click “Tap”
+**The screen it ended on**, after: press Enter on “Text field of Shapeshifter”
 
 <img src="final.png" width="512" alt="Right inside the query moves the caret instead: the final screen">

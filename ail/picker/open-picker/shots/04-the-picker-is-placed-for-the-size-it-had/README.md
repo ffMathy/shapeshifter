@@ -1,6 +1,6 @@
 # OpenPicker · the picker is placed for the size it had the time before
 
-✅ **Holds.** The shorter picker (text 'short note' chosen, bottom ≈568) opened with its top at ≈52 and spanning x≈210–814. That is exactly where the tall image picker was placed (top ≈52, bottom ≈613, x≈210–814). This is higher than 16 % down (≈98 px), so it is placed for its previous, taller size.
+✅ **Holds.** The tall picker (image chosen) had its top edge at about y52. After copying "short" and holding Ctrl+V, the shorter picker opens with its top edge at the same y52, where the tall one was placed. 16 % of the ~614 px working area would be about y98, so it is higher than 16 % down. It also spans x210–814, which is centred on the 1024-wide screen.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,13 +20,12 @@ Then the shorter picker opens where the tall one was placed, higher than 16 % do
 - typed “640” into “Width in pixels (empty: 4)”
 - typed “400” into “Height in pixels (empty: 3)”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- typed “escape” into “Keys to hold, such as ctrl+v”
 - chose “Copy text” in “Tool to run”
-- typed “short note” into “Text”
-- a 640 × 400 picture copied, then the picker shown tall with the image chosen and closed with Escape
-- the text "short note" copied afterwards
+- typed “short” into “Text”
+- a 640 × 400 image copied and shown in the picker (tall, image chosen)
+- then the short text "short" copied
 
-**Steps** (23)
+**Steps** (19)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -48,56 +47,44 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-06.png" width="512" alt="step 6: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-7. 👁 watched, 0.6 s after click “Hold down”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.6 s after click “Hold down”">
+7. 👁 watched, 1 s after click “Hold down”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1 s after click “Hold down”">
 
-8. 👁 watched, 1.1 s after click “Hold down”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click “Hold down”">
+8. 👁 watched, 2 s after click “Hold down”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2 s after click “Hold down”">
 
-9. 👁 watched, 1.6 s after click “Hold down”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.6 s after click “Hold down”">
+9. 👁 watched, click “Let go”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, click “Let go”">
 
-10. 👁 watched, 2.1 s after click “Hold down”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.1 s after click “Hold down”">
+10. after: click “Hold down”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click “Hold down”">
 
-11. after: click “Hold down”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click “Hold down”">
+11. after: choose “Copy text” in “Tool to run”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: choose “Copy text” in “Tool to run”">
 
-12. after: type “escape” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: type “escape” into “Keys to hold, such as ctrl+v”">
+12. after: type “short” into “Text”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: type “short” into “Text”">
 
-13. after: click “Tap”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click “Tap”">
+13. after: click “Run tool”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click “Run tool”">
 
-14. after: click “Let go”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: click “Let go”">
+14. 👁 watched, 0.5 s after click “Hold down”<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 0.5 s after click “Hold down”">
 
-15. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+15. 👁 watched, 1.1 s after click “Hold down”<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 1.1 s after click “Hold down”">
 
-16. after: click “Let go”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: click “Let go”">
+16. 👁 watched, 1.5 s after click “Hold down”<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 1.5 s after click “Hold down”">
 
-17. after: choose “Copy text” in “Tool to run”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: choose “Copy text” in “Tool to run”">
+17. 👁 watched, 2.1 s after click “Hold down”<br>
+   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 2.1 s after click “Hold down”">
 
-18. after: type “short note” into “Text”<br>
-   <img src="step-18.png" width="512" alt="step 18: after: type “short note” into “Text”">
+18. 👁 watched, 2.6 s after click “Hold down”<br>
+   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 2.6 s after click “Hold down”">
 
-19. after: click “Run tool”<br>
-   <img src="step-19.png" width="512" alt="step 19: after: click “Run tool”">
-
-20. 👁 watched, 0.8 s after click “Hold down”<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 0.8 s after click “Hold down”">
-
-21. 👁 watched, 1.6 s after click “Hold down”<br>
-   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 1.6 s after click “Hold down”">
-
-22. 👁 watched, 2.3 s after click “Hold down”<br>
-   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 2.3 s after click “Hold down”">
-
-23. 👁 watched, 3.1 s after click “Hold down”<br>
-   <img src="step-23.png" width="512" alt="step 23: 👁 watched, 3.1 s after click “Hold down”">
+19. 👁 watched, 3.1 s after click “Hold down”<br>
+   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 3.1 s after click “Hold down”">
 
 **The screen it ended on**, after: click “Hold down”
 

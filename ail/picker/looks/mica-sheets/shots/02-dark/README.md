@@ -1,6 +1,6 @@
 # MicaSheets · dark
 
-✅ **Holds.** With the Windows look and the dark theme, holding Ctrl+V opened the picker as an opaque, square near-black flyout (about #202020; no compositor, so no material). Its text is white: "Clipboard history", "First copied text", "Actions for this text". The chosen row "First copied text" has a faint white fill, and a short light-blue pill (a lighter shade of the accent) sits at its start edge.
+✅ **Holds.** With the Windows look restarted with the theme set to dark, holding Ctrl+V opened the picker. The flyout is a square, near-black (#202020-like) opaque window with a grey border and no shadow, which is the no-compositor look. The title, item titles and action names are white. The chosen row "Third copied text" has a faint white fill. The pill at its start edge is a light blue, lighter than the default accent.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,12 +19,12 @@ Then the flyout is #202020 without a compositor, the text white, the chosen row 
 - typed “dark” into “Theme of the Windows look: light or dar…”
 - chose “Copy text” in “Tool to run”
 - typed “First copied text” into “Text”
-- chose “Click the text editor's text box” in “Tool to run”
+- typed “Second copied text” into “Text”
+- typed “Third copied text” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- one copied text, "First copied text", from the Shapeshifter E2E Target window
-- Shapeshifter restarted with the windows look and the dark theme
+- three texts copied in the Shapeshifter E2E Target: "First copied text", "Second copied text", "Third copied text"
 
-**Steps** (15)
+**Steps** (14)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -43,35 +43,32 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click “Run tool”<br>
    <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. after: choose “Copy text” in “Tool to run”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: choose “Copy text” in “Tool to run”">
+6. after: wait 2 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 2 s">
 
-7. after: type “First copied text” into “Text”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: type “First copied text” into “Text”">
+7. after: choose “Copy text” in “Tool to run”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: choose “Copy text” in “Tool to run”">
 
-8. after: click “Run tool”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
+8. after: type “First copied text” into “Text”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: type “First copied text” into “Text”">
 
-9. after: choose “Click the text editor's text box” in “Tool to run”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: choose “Click the text editor's text box” in “Tool to run”">
+9. after: click “Run tool”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click “Run tool”">
 
-10. after: click “Run tool”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click “Run tool”">
+10. after: type “Second copied text” into “Text”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “Second copied text” into “Text”">
 
-11. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+11. after: click “Run tool”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click “Run tool”">
 
-12. 👁 watched, 0.6 s after click “Hold down”<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 0.6 s after click “Hold down”">
+12. after: type “Third copied text” into “Text”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: type “Third copied text” into “Text”">
 
-13. 👁 watched, 1.1 s after click “Hold down”<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.1 s after click “Hold down”">
+13. after: click “Run tool”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click “Run tool”">
 
-14. 👁 watched, 1.6 s after click “Hold down”<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.6 s after click “Hold down”">
-
-15. 👁 watched, 2.1 s after click “Hold down”<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 2.1 s after click “Hold down”">
+14. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
 **The screen it ended on**, after: click “Hold down”
 

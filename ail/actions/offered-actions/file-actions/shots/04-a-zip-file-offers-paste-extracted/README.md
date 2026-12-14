@@ -1,6 +1,6 @@
 # FileActions · a .zip file offers Paste extracted
 
-✅ **Holds.** With archive.zip copied as a file and its actions opened (→ while holding Ctrl+V), the Actions list shows exactly "Paste", "Paste path", "Paste as compressed file", "Paste extracted", "Upload and paste link", "Show in file manager", "Pin to clipboard", in that order.
+✅ **Holds.** With archive.zip, the one .zip file copied with the Copy files tool, open in Shapeshifter, its actions are listed as "Paste", "Paste path", "Paste as compressed file", "Paste extracted", "Upload and paste link", "Show in file manager", "Pin to clipboard". That is exactly the list and order the Then gives.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,16 +20,14 @@ Then they are "Paste", "Paste path", "Paste as compressed file", "Paste extracte
 - typed “notes.txt” into “File names, separated by spaces”
 - chose “Save a file” in “Tool to run”
 - typed “notes.txt” into “File name”
-- typed “Some notes for the archive.” into “Contents”
+- typed “Some notes to zip.” into “Contents”
 - chose “Copy files” in “Tool to run”
 - typed “archive.zip” into “File names of the files folder, or full…”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- typed “right” into “Keys to hold, such as ctrl+v”
-- a text file notes.txt containing "Some notes for the archive."
-- a zip file archive.zip containing notes.txt
-- archive.zip copied as a file to the clipboard
+- a text file notes.txt saved with the contents "Some notes to zip."
+- archive.zip made from notes.txt, then copied as a file
 
-**Steps** (24)
+**Steps** (22)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -54,8 +52,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: type “notes.txt” into “File name”<br>
    <img src="step-07.png" width="512" alt="step 7: after: type “notes.txt” into “File name”">
 
-8. after: type “Some notes for the archive.” into “Contents”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “Some notes for the archive.” into “Contents”">
+8. after: type “Some notes to zip.” into “Contents”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: type “Some notes to zip.” into “Contents”">
 
 9. after: click “Run tool”<br>
    <img src="step-09.png" width="512" alt="step 9: after: click “Run tool”">
@@ -90,21 +88,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 19. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-19.png" width="512" alt="step 19: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-20. 👁 watched, 0.6 s after click “Hold down”<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 0.6 s after click “Hold down”">
+20. 👁 watched, 0.5 s after click “Hold down”<br>
+   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 0.5 s after click “Hold down”">
 
-21. 👁 watched, 1.1 s after click “Hold down”<br>
-   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 1.1 s after click “Hold down”">
+21. 👁 watched, 1 s after click “Hold down”<br>
+   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 1 s after click “Hold down”">
 
-22. 👁 watched, 1.6 s after click “Hold down”<br>
-   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 1.6 s after click “Hold down”">
+22. 👁 watched, 1.5 s after click “Hold down”<br>
+   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 1.5 s after click “Hold down”">
 
-23. after: click “Hold down”<br>
-   <img src="step-23.png" width="512" alt="step 23: after: click “Hold down”">
-
-24. after: type “right” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-24.png" width="512" alt="step 24: after: type “right” into “Keys to hold, such as ctrl+v”">
-
-**The screen it ended on**, after: click “Tap”
+**The screen it ended on**, after: click “Hold down”
 
 <img src="final.png" width="512" alt="a .zip file offers Paste extracted: the final screen">

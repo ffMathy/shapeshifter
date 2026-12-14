@@ -1,0 +1,69 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a picture file"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "File name, such as red.png, or a full path, such as /tmp/pictures/sunset.png",
+  "value": "/tmp/pictures/red.png"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Colour, such as red",
+  "value": "red"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Copy files"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "File names of the files folder, or full paths, separated by spaces",
+  "value": "/tmp/pictures/red.png"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tray icon"
+ },
+ {
+  "do": "click",
+  "role": "textbox",
+  "name": "Text field of Avalonia Application"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+v"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Hold down"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "right"
+ }
+]

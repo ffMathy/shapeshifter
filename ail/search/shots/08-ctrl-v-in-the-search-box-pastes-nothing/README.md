@@ -1,6 +1,6 @@
 # SearchHistory · Ctrl+V in the search box pastes nothing on Linux
 
-✅ **Holds.** After starting the search (Ctrl+V held, S tapped) and then tapping Ctrl+V in the search box, the box is still empty. It still shows "Search everything you copied", and the picker stays open with "clip" listed.
+✅ **Holds.** After starting a search (holding Ctrl+V, tapping S, letting go) and then tapping Ctrl+V in the search box, the picker stays open. Its search box is still empty and still shows the placeholder "Search everything you copied"; the history still lists "clip".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,9 +18,9 @@ Then the search box stays empty and still shows "Search everything you copied"
 - typed “clip” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “s” into “Keys to hold, such as ctrl+v”
-- "clip" copied from the Shapeshifter E2E Target window with the Copy text tool
+- "clip" copied to the clipboard with the Copy text tool
 
-**Steps** (12)
+**Steps** (11)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -48,17 +48,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: click “Tap”<br>
    <img src="step-08.png" width="512" alt="step 8: after: click “Tap”">
 
-9. after: wait 1 s<br>
-   <img src="step-09.png" width="512" alt="step 9: after: wait 1 s">
+9. after: click “Let go”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click “Let go”">
 
-10. after: click “Let go”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click “Let go”">
+10. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-11. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
-
-12. after: click “Let go”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click “Let go”">
+11. after: click “Let go”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click “Let go”">
 
 **The screen it ended on**, after: click “Tap”
 

@@ -1,0 +1,111 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a picture file"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "File name, such as red.png, or a full path, such as /tmp/pictures/sunset.png",
+  "value": "/tmp/pictures/sunset.png"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Colour, such as red",
+  "value": "orange"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Copy text"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text",
+  "value": "/tmp/pictures/sunset.png"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+v"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Hold down",
+  "watch": 2000,
+  "every": 500
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Let go"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Set the screen size"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Width in pixels, such as 1000",
+  "value": "1280"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Height in pixels, such as 1000",
+  "value": "1024"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text",
+  "value": "/tmp/pictures/sunset.png"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+v"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Hold down",
+  "watch": 3000,
+  "every": 750
+ }
+]

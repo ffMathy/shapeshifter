@@ -1,6 +1,6 @@
 # CopyNotification · copying the same thing twice in a row shows it only once
 
-✅ **Holds.** "twice" was copied and its notification had gone. Then "twice" was copied again (Run 2, Copy text: done (OK)). In the six screens watched over the 3 s after that copy, no "Copied · …" notification appeared at the bottom centre or anywhere else.
+✅ **Holds.** After "twice" was copied a second time (status "Run 2, Copy text: done (OK)"), none of the six screens watched over 3 s shows a notification at the bottom centre or anywhere else. Only the target window and the desktop are visible, as the scenario expects.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,9 @@ Then no notification appears
 **Test data**
 
 - typed “twice” into “Text”
-- copied "twice" with the Copy text tool, waited for its notification to go, then copied "twice" again
+- the text "twice" copied once in the target app, its notification left to go, then copied again
 
-**Steps** (15)
+**Steps** (14)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -31,11 +31,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. 👁 watched, 0.5 s after click “Run tool”<br>
    <img src="step-03.png" width="512" alt="step 3: 👁 watched, 0.5 s after click “Run tool”">
 
-4. 👁 watched, 1 s after click “Run tool”<br>
-   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 1 s after click “Run tool”">
+4. 👁 watched, 1.1 s after click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 1.1 s after click “Run tool”">
 
-5. 👁 watched, 1.5 s after click “Run tool”<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1.5 s after click “Run tool”">
+5. 👁 watched, 1.6 s after click “Run tool”<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1.6 s after click “Run tool”">
 
 6. 👁 watched, 2 s after click “Run tool”<br>
    <img src="step-06.png" width="512" alt="step 6: 👁 watched, 2 s after click “Run tool”">
@@ -43,29 +43,26 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. 👁 watched, 2.5 s after click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: 👁 watched, 2.5 s after click “Run tool”">
 
-8. 👁 watched, 3 s after click “Run tool”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 3 s after click “Run tool”">
+8. 👁 watched, click “Run tool”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, click “Run tool”">
 
-9. after: click “Run tool”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click “Run tool”">
+9. 👁 watched, 0.5 s after click “Run tool”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.5 s after click “Run tool”">
 
-10. 👁 watched, 0.5 s after click “Run tool”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 0.5 s after click “Run tool”">
+10. 👁 watched, 1 s after click “Run tool”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1 s after click “Run tool”">
 
-11. 👁 watched, 1 s after click “Run tool”<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1 s after click “Run tool”">
+11. 👁 watched, 1.5 s after click “Run tool”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.5 s after click “Run tool”">
 
-12. 👁 watched, 1.5 s after click “Run tool”<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.5 s after click “Run tool”">
+12. 👁 watched, 2 s after click “Run tool”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2 s after click “Run tool”">
 
-13. 👁 watched, 2 s after click “Run tool”<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2 s after click “Run tool”">
+13. 👁 watched, 2.5 s after click “Run tool”<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2.5 s after click “Run tool”">
 
-14. 👁 watched, 2.5 s after click “Run tool”<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 2.5 s after click “Run tool”">
-
-15. 👁 watched, 3 s after click “Run tool”<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 3 s after click “Run tool”">
+14. 👁 watched, 3 s after click “Run tool”<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 3 s after click “Run tool”">
 
 **The screen it ended on**, after: click “Run tool”
 

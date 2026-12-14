@@ -1,0 +1,211 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Copy files"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "File names of the files folder, or full paths, separated by spaces",
+  "value": "notes.txt"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a file in a folder"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Folder, such as /tmp/files",
+  "value": "/tmp/files"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "File name",
+  "value": "notes.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "some notes"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Copy files"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "File names of the files folder, or full paths, separated by spaces",
+  "value": "/tmp/files/notes.txt"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+v"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Hold down",
+  "watch": 2000,
+  "every": 500
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Let go"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Copy files with no window active"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "File names of the files folder, or full paths, separated by spaces",
+  "value": "/tmp/files/notes.txt"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Hold down",
+  "watch": 3000,
+  "every": 750
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Let go"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Start Shapeshifter again with a look, theme, display language or as a store copy"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Look: linux, windows or macos (empty: linux)",
+  "value": "linux"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Copy files with no window active"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "File names of the files folder, or full paths, separated by spaces",
+  "value": "/tmp/files/notes.txt"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Hold down",
+  "watch": 2000,
+  "every": 500
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Let go"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a file in a folder"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Folder, such as /tmp/files",
+  "value": "/tmp/files"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "File name",
+  "value": "report.pdf"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "a report"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Copy files with no window active"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "File names of the files folder, or full paths, separated by spaces",
+  "value": "/tmp/files/notes.txt /tmp/files/report.pdf"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Hold down",
+  "watch": 3000,
+  "every": 750
+ }
+]
