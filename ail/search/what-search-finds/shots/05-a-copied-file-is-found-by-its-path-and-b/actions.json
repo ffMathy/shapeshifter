@@ -3,6 +3,12 @@
   "do": "select",
   "role": "combobox",
   "name": "Tool to run",
+  "value": "Copy files"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
   "value": "Save a file"
  },
  {
@@ -15,7 +21,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Quarterly report draft"
+  "value": "Quarterly report"
  },
  {
   "do": "click",
@@ -40,15 +46,14 @@
   "name": "Run tool"
  },
  {
-  "do": "select",
-  "role": "combobox",
-  "name": "Tool to run",
-  "value": "Click Shapeshifter's tray icon"
+  "do": "click",
+  "role": "button",
+  "name": "Tray icon"
  },
  {
   "do": "click",
-  "role": "button",
-  "name": "Run tool"
+  "role": "textbox",
+  "name": "Text field of Avalonia Application"
  },
  {
   "do": "fill",
@@ -73,6 +78,11 @@
   "do": "click",
   "role": "button",
   "name": "Tap"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Let go"
  },
  {
   "do": "fill",

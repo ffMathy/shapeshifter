@@ -49,7 +49,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Text",
-  "value": "a caption"
+  "value": "sunset caption"
  },
  {
   "do": "click",
@@ -83,6 +83,128 @@
   "do": "fill",
   "role": "textbox",
   "name": "Keys to hold, such as ctrl+v",
+  "value": "s"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text field of Shapeshifter",
+  "nth": 2,
+  "value": "image album"
+ },
+ {
+  "do": "wait",
+  "ms": 800
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "space"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Let go"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text field of Shapeshifter",
+  "nth": 2,
+  "value": "image album"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+v"
+ },
+ {
+  "do": "press",
+  "key": "i",
+  "role": "textbox",
+  "name": "Text field of Shapeshifter",
+  "nth": 2
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Let go"
+ },
+ {
+  "do": "wait",
+  "ms": 1000
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "i"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "m"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "a"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "g"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "e"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
   "value": "space"
  },
  {
@@ -94,18 +216,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Keys to hold, such as ctrl+v",
-  "value": "ctrl+v"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Let go"
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Keys to hold, such as ctrl+v",
-  "value": "s"
+  "value": "a"
  },
  {
   "do": "click",
@@ -115,8 +226,45 @@
  {
   "do": "fill",
   "role": "textbox",
-  "name": "",
-  "nth": 3,
-  "value": "image album"
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "l"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "b"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "u"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "m"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
  }
 ]

@@ -1,6 +1,6 @@
 # WhatSearchFinds · every word must occur, in any order, ignoring case and accents
 
-✅ **Holds.** After searching "BRULEE creme" in the picker and tapping Enter, the text editor shows "Crème brûlée". That is the older of the two copies; a plain paste would have given "crème fraîche". So the search matched both words, in a different order, ignoring case and accents, and pasted the item.
+✅ **Holds.** "crème fraîche" was the newest copy. After searching "BRULEE creme" in the picker and pressing Enter, the E2E Target text box, which was empty before, now shows "Crème brûlée". The search matched both words in any order, ignoring case and accents, and pasted that item.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,16 +17,17 @@ Then "Crème brûlée" is pasted
 
 - typed “Crème brûlée” into “Text”
 - typed “crème fraîche” into “Text”
-- chose “Click the text editor's text box” in “Tool to run”
 - chose “Click Shapeshifter's tray icon” in “Tool to run”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “space” into “Keys to hold, such as ctrl+v”
 - typed “s” into “Keys to hold, such as ctrl+v”
 - typed “BRULEE creme” into “Text field of Shapeshifter”
+- chose “Read the clipboard” in “Tool to run”
+- chose “Copy text” in “Tool to run”
 - typed “enter” into “Keys to hold, such as ctrl+v”
-- copied "Crème brûlée", then "crème fraîche", with the Copy text tool
+- copied "Crème brûlée", then "crème fraîche" (copied again before the second attempt)
 
-**Steps** (25)
+**Steps** (43)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -45,65 +46,119 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click “Run tool”<br>
    <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. after: choose “Click the text editor's text box” in “Tool to run”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: choose “Click the text editor's text box” in “Tool to run”">
+6. after: click “Text field of Avalonia Application”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click “Text field of Avalonia Application”">
 
-7. after: click “Run tool”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
+7. after: choose “Click Shapeshifter's tray icon” in “Tool to run”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: choose “Click Shapeshifter's tray icon” in “Tool to run”">
 
-8. after: choose “Click Shapeshifter's tray icon” in “Tool to run”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: choose “Click Shapeshifter's tray icon” in “Tool to run”">
+8. after: click “Run tool”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
 
-9. after: click “Run tool”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click “Run tool”">
+9. after: click “Text field of Avalonia Application”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click “Text field of Avalonia Application”">
 
-10. after: choose “Click the text editor's text box” in “Tool to run”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: choose “Click the text editor's text box” in “Tool to run”">
+10. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-11. after: click “Run tool”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click “Run tool”">
+11. 👁 watched, 0.5 s after click “Hold down”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 0.5 s after click “Hold down”">
 
-12. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+12. 👁 watched, 1.1 s after click “Hold down”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.1 s after click “Hold down”">
 
-13. 👁 watched, 0.6 s after click “Hold down”<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 0.6 s after click “Hold down”">
+13. 👁 watched, 1.5 s after click “Hold down”<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.5 s after click “Hold down”">
 
-14. 👁 watched, 1.1 s after click “Hold down”<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.1 s after click “Hold down”">
+14. after: click “Hold down”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click “Hold down”">
 
-15. 👁 watched, 1.6 s after click “Hold down”<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 1.6 s after click “Hold down”">
+15. after: type “space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: type “space” into “Keys to hold, such as ctrl+v”">
 
-16. after: click “Hold down”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: click “Hold down”">
+16. after: click “Tap”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click “Tap”">
 
-17. after: type “space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: type “space” into “Keys to hold, such as ctrl+v”">
+17. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-17.png" width="512" alt="step 17: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-18. after: click “Tap”<br>
-   <img src="step-18.png" width="512" alt="step 18: after: click “Tap”">
+18. after: click “Let go”<br>
+   <img src="step-18.png" width="512" alt="step 18: after: click “Let go”">
 
-19. after: click “Let go”<br>
-   <img src="step-19.png" width="512" alt="step 19: after: click “Let go”">
+19. after: type “s” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-19.png" width="512" alt="step 19: after: type “s” into “Keys to hold, such as ctrl+v”">
 
-20. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-20.png" width="512" alt="step 20: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+20. after: click “Tap”<br>
+   <img src="step-20.png" width="512" alt="step 20: after: click “Tap”">
 
-21. after: click “Let go”<br>
-   <img src="step-21.png" width="512" alt="step 21: after: click “Let go”">
+21. after: type “BRULEE creme” into “Text field of Shapeshifter”<br>
+   <img src="step-21.png" width="512" alt="step 21: after: type “BRULEE creme” into “Text field of Shapeshifter”">
 
-22. after: type “s” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-22.png" width="512" alt="step 22: after: type “s” into “Keys to hold, such as ctrl+v”">
+22. after: press Enter on “Text field of Shapeshifter”<br>
+   <img src="step-22.png" width="512" alt="step 22: after: press Enter on “Text field of Shapeshifter”">
 
-23. after: click “Tap”<br>
-   <img src="step-23.png" width="512" alt="step 23: after: click “Tap”">
+23. after: wait 1.5 s<br>
+   <img src="step-23.png" width="512" alt="step 23: after: wait 1.5 s">
 
-24. after: type “BRULEE creme” into “Text field of Shapeshifter”<br>
-   <img src="step-24.png" width="512" alt="step 24: after: type “BRULEE creme” into “Text field of Shapeshifter”">
+24. after: choose “Read the clipboard” in “Tool to run”<br>
+   <img src="step-24.png" width="512" alt="step 24: after: choose “Read the clipboard” in “Tool to run”">
 
-25. after: type “enter” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-25.png" width="512" alt="step 25: after: type “enter” into “Keys to hold, such as ctrl+v”">
+25. after: click “Run tool”<br>
+   <img src="step-25.png" width="512" alt="step 25: after: click “Run tool”">
+
+26. after: choose “Copy text” in “Tool to run”<br>
+   <img src="step-26.png" width="512" alt="step 26: after: choose “Copy text” in “Tool to run”">
+
+27. after: type “crème fraîche” into “Text”<br>
+   <img src="step-27.png" width="512" alt="step 27: after: type “crème fraîche” into “Text”">
+
+28. after: click “Run tool”<br>
+   <img src="step-28.png" width="512" alt="step 28: after: click “Run tool”">
+
+29. after: click “Text field of Avalonia Application”<br>
+   <img src="step-29.png" width="512" alt="step 29: after: click “Text field of Avalonia Application”">
+
+30. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-30.png" width="512" alt="step 30: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+
+31. 👁 watched, 0.6 s after click “Hold down”<br>
+   <img src="step-31.png" width="512" alt="step 31: 👁 watched, 0.6 s after click “Hold down”">
+
+32. 👁 watched, 1 s after click “Hold down”<br>
+   <img src="step-32.png" width="512" alt="step 32: 👁 watched, 1 s after click “Hold down”">
+
+33. 👁 watched, 1.5 s after click “Hold down”<br>
+   <img src="step-33.png" width="512" alt="step 33: 👁 watched, 1.5 s after click “Hold down”">
+
+34. after: click “Hold down”<br>
+   <img src="step-34.png" width="512" alt="step 34: after: click “Hold down”">
+
+35. after: type “space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-35.png" width="512" alt="step 35: after: type “space” into “Keys to hold, such as ctrl+v”">
+
+36. after: click “Tap”<br>
+   <img src="step-36.png" width="512" alt="step 36: after: click “Tap”">
+
+37. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-37.png" width="512" alt="step 37: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+
+38. after: click “Let go”<br>
+   <img src="step-38.png" width="512" alt="step 38: after: click “Let go”">
+
+39. after: type “s” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-39.png" width="512" alt="step 39: after: type “s” into “Keys to hold, such as ctrl+v”">
+
+40. after: click “Tap”<br>
+   <img src="step-40.png" width="512" alt="step 40: after: click “Tap”">
+
+41. after: type “BRULEE creme” into “Text field of Shapeshifter”<br>
+   <img src="step-41.png" width="512" alt="step 41: after: type “BRULEE creme” into “Text field of Shapeshifter”">
+
+42. after: press Enter on “Text field of Shapeshifter”<br>
+   <img src="step-42.png" width="512" alt="step 42: after: press Enter on “Text field of Shapeshifter”">
+
+43. after: type “enter” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-43.png" width="512" alt="step 43: after: type “enter” into “Keys to hold, such as ctrl+v”">
 
 **The screen it ended on**, after: click “Tap”
 

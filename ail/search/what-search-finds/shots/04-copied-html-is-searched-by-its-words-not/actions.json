@@ -8,14 +8,19 @@
  {
   "do": "fill",
   "role": "textbox",
-  "name": "Text",
-  "value": "Hello tangerine"
+  "name": "HTML",
+  "value": "<p class=\"marker\">Hello tangerine</p>"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
  },
  {
   "do": "fill",
   "role": "textbox",
-  "name": "HTML",
-  "value": "<span class=\"marker\">Hello tangerine</span>"
+  "name": "Text",
+  "value": "Hello tangerine"
  },
  {
   "do": "click",
@@ -41,7 +46,9 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Hold down"
+  "name": "Hold down",
+  "watch": 1500,
+  "every": 500
  },
  {
   "do": "fill",
@@ -57,7 +64,9 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Let go"
+  "name": "Let go",
+  "watch": 1500,
+  "every": 500
  },
  {
   "do": "fill",
@@ -68,16 +77,26 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Let go"
+  "name": "Let go",
+  "watch": 1500,
+  "every": 500
  },
  {
-  "do": "press",
-  "key": "s"
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "s"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Text field of Shapeshifter",
+  "nth": 0,
   "value": "marker"
  },
  {
@@ -88,10 +107,15 @@
   "value": "hello tangerine"
  },
  {
-  "do": "press",
-  "key": "Enter",
+  "do": "fill",
   "role": "textbox",
-  "name": "Text field of Shapeshifter"
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "enter"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
  },
  {
   "do": "select",
