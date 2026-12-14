@@ -1,0 +1,134 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a file in a folder"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Folder, such as /tmp/files",
+  "value": "/tmp/files"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "File name",
+  "value": "notes.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Some notes for the preview test."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Copy files"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "File names of the files folder, or full paths, separated by spaces",
+  "value": "/tmp/files/notes.txt"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+v"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Hold down",
+  "watch": 2000,
+  "every": 500
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Let go"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Set the screen size"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Width in pixels, such as 1000",
+  "value": "1280"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Height in pixels, such as 1000",
+  "value": "1024"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Read the clipboard"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Copy files"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "File names of the files folder, or full paths, separated by spaces",
+  "value": "/tmp/files/notes.txt"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+v"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Hold down",
+  "watch": 3000,
+  "every": 750
+ }
+]

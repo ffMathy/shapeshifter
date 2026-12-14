@@ -1,6 +1,6 @@
 # RememberHistory · with the setting off, only pinned items come back
 
-✅ **Holds.** After restarting Shapeshifter, holding Ctrl+V showed a picker with only "current" (the clipboard's content) and no "lost". "List Shapeshifter's data folder" shows only ./config/, ./data/instance.json, ./data/instance.lock, ./logs/… and ./temp/: no History folder or order.json, so no saved history is on disk.
+✅ **Holds.** After quitting from the tray menu and starting Shapeshifter again, holding Ctrl+V opened a picker listing only "current", not "lost". The data folder listing shows ./config/, ./data/ (only instance.json and instance.lock), ./logs/ and ./temp/, with no History folder or order.json, so no history was saved.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -21,9 +21,9 @@ And no saved history is in Shapeshifter's data folder
 - chose “Start Shapeshifter again with a look, t…” in “Tool to run”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - chose “List Shapeshifter's data folder” in “Tool to run”
-- "lost" and then "current" copied with the setting left off (never turned on)
+- copied "lost" and then "current" with the setting left off (fresh app)
 
-**Steps** (12)
+**Steps** (14)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -42,26 +42,32 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click “Run tool”<br>
    <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. after: choose “Start Shapeshifter again with a look, t…” in “Tool to run”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: choose “Start Shapeshifter again with a look, t…” in “Tool to run”">
+6. after: click “Right-click the next click”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click “Right-click the next click”">
 
-7. after: click “Run tool”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
+7. after: click “Tray icon”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Tray icon”">
 
-8. after: wait 2 s<br>
-   <img src="step-08.png" width="512" alt="step 8: after: wait 2 s">
+8. after: click “Quit Shapeshifter”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Quit Shapeshifter”">
 
-9. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+9. after: choose “Start Shapeshifter again with a look, t…” in “Tool to run”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: choose “Start Shapeshifter again with a look, t…” in “Tool to run”">
 
-10. after: click “Hold down”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click “Hold down”">
+10. after: click “Run tool”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click “Run tool”">
 
-11. after: click “Let go”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click “Let go”">
+11. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-12. after: choose “List Shapeshifter's data folder” in “Tool to run”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: choose “List Shapeshifter's data folder” in “Tool to run”">
+12. after: click “Hold down”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click “Hold down”">
+
+13. after: click “Let go”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click “Let go”">
+
+14. after: choose “List Shapeshifter's data folder” in “Tool to run”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: choose “List Shapeshifter's data folder” in “Tool to run”">
 
 **The screen it ended on**, after: click “Run tool”
 

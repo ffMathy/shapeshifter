@@ -7,12 +7,18 @@
       "file": "01-the-actions-of-a-text/final.png",
       "doc": "01-the-actions-of-a-text/README.md",
       "ok": true,
-      "why": "With \"dotnet run --project src/App\" chosen, the actions list shows, in order: \"Paste\" (\"Pastes clipboard contents as-is.\"), \"Paste as file\" (\"Saves this text to a .txt file and pastes the file.\"), \"Upload and paste link\" (\"Uploads this text to Catbox and pastes a public link to it.\"), \"Search the web\" (\"Searches DuckDuckGo for this text in your browser.\") and \"Pin to clipboard\" (\"Keeps this item at the top, saved for next time.\"). \"Paste\" has a blue check mark at its end, and its title and clipboard icon are in the blue accent colour.",
+      "why": "With \"dotnet run --project src/App\" chosen in the picker, the Actions list shows these entries in order, each with its description: \"Paste\" (\"Pastes clipboard contents as-is.\"), \"Paste as file\" (\"Saves this text to a .txt file and pastes the file.\"), \"Upload and paste link\" (\"Uploads this text to Catbox and pastes a public link to it.\"), \"Search the web\" (\"Searches DuckDuckGo for this text in your browser.\") and \"Pin to clipboard\" (\"Keeps this item at the top, saved for next time.\"). \"Paste\" has a blue check mark at its end, and its title and clipboard icon are in the blue accent.",
       "data": [
         "typed “dotnet run --project src/App” into “Text”",
-        "typed “ctrl+shift+v” into “Keys to hold, such as ctrl+v”",
+        "typed “ctrl” into “Keys to hold, such as ctrl+v”",
+        "typed “v” into “Keys to hold, such as ctrl+v”",
+        "chose “Play a timed key sequence” in “Tool to run”",
+        "typed “ctrl down, wait 100, v down, wait 100, …” into “Steps, such as: ctrl down, v down, wait…”",
+        "typed “ctrl down, wait 100, v down, wait 700, …” into “Steps, such as: ctrl down, v down, wait…”",
+        "typed “300” into “Delay before the history appears, in mi…”",
+        "typed “300” into “Text field of Shapeshifter”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "the text \"dotnet run --project src/App\" copied from the Shapeshifter E2E Target window, so it is the only history item"
+        "the text \"dotnet run --project src/App\" copied, as the only history item"
       ],
       "steps": [
         {
@@ -24,7 +30,7 @@
           "file": "01-the-actions-of-a-text/step-02.png"
         },
         {
-          "action": "type “ctrl+shift+v” into “Keys to hold, such as ctrl+v”",
+          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
           "file": "01-the-actions-of-a-text/step-03.png"
         },
         {
@@ -32,20 +38,147 @@
           "file": "01-the-actions-of-a-text/step-04.png"
         },
         {
-          "action": "click “Let go”",
+          "action": "type “v” into “Keys to hold, such as ctrl+v”",
           "file": "01-the-actions-of-a-text/step-05.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Tap”",
           "file": "01-the-actions-of-a-text/step-06.png"
         },
         {
-          "action": "click “Text field of Avalonia Application”",
+          "action": "wait 2 s",
           "file": "01-the-actions-of-a-text/step-07.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "click “Let go”",
           "file": "01-the-actions-of-a-text/step-08.png"
+        },
+        {
+          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
+          "file": "01-the-actions-of-a-text/step-09.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "01-the-actions-of-a-text/step-10.png"
+        },
+        {
+          "action": "choose “Play a timed key sequence” in “Tool to run”",
+          "file": "01-the-actions-of-a-text/step-11.png"
+        },
+        {
+          "action": "type “ctrl down, wait 100, v down, wait 100, …” into “Steps, such as: ctrl down, v down, wait…”",
+          "file": "01-the-actions-of-a-text/step-12.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-actions-of-a-text/step-13.png"
+        },
+        {
+          "action": "0.8 s after click “Run tool”",
+          "file": "01-the-actions-of-a-text/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Run tool”",
+          "file": "01-the-actions-of-a-text/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "2.3 s after click “Run tool”",
+          "file": "01-the-actions-of-a-text/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Run tool”",
+          "file": "01-the-actions-of-a-text/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "01-the-actions-of-a-text/step-18.png"
+        },
+        {
+          "action": "click",
+          "file": "01-the-actions-of-a-text/step-19.png"
+        },
+        {
+          "action": "type “ctrl down, wait 100, v down, wait 700, …” into “Steps, such as: ctrl down, v down, wait…”",
+          "file": "01-the-actions-of-a-text/step-20.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-actions-of-a-text/step-21.png"
+        },
+        {
+          "action": "0.7 s after click “Run tool”",
+          "file": "01-the-actions-of-a-text/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "1.3 s after click “Run tool”",
+          "file": "01-the-actions-of-a-text/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "1.9 s after click “Run tool”",
+          "file": "01-the-actions-of-a-text/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Run tool”",
+          "file": "01-the-actions-of-a-text/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "type “300” into “Delay before the history appears, in mi…”",
+          "file": "01-the-actions-of-a-text/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "type “300” into “Text field of Shapeshifter”",
+          "file": "01-the-actions-of-a-text/step-27.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "01-the-actions-of-a-text/step-28.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "01-the-actions-of-a-text/step-29.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "01-the-actions-of-a-text/step-30.png"
+        },
+        {
+          "action": "0.6 s after click “Hold down”",
+          "file": "01-the-actions-of-a-text/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "01-the-actions-of-a-text/step-32.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "01-the-actions-of-a-text/step-33.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Hold down”",
+          "file": "01-the-actions-of-a-text/step-34.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after click “Hold down”",
+          "file": "01-the-actions-of-a-text/step-35.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click “Hold down”",
+          "file": "01-the-actions-of-a-text/step-36.png",
+          "watched": true
         }
       ]
     },
@@ -55,13 +188,18 @@
       "file": "02-moving-into-the-actions/final.png",
       "doc": "02-moving-into-the-actions/README.md",
       "ok": true,
-      "why": "After tapping Right (status \"Tapped Right\") with Ctrl still held, the \"Paste\" entry is ringed in the blue accent colour (2-pixel outline, check mark at the end). The image's history row \"Image · 4 × 3\" keeps only a faint pale-blue tint.",
+      "why": "Before Right (screen 3) the picker showed the \"Image · 4 × 3\" row chosen with a blue ring. After Right (screen 4) \"Paste\" has a blue accent ring around it, and the image row has lost its ring, keeping only a faint light-blue tint.",
       "data": [
         "chose “Copy a picture” in “Tool to run”",
-        "typed “ctrl+shift+v” into “Keys to hold, such as ctrl+v”",
-        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "typed “right” into “Keys to hold, such as ctrl+v”",
-        "a 4 × 3 picture copied with the \"Copy a picture\" tool, chosen in the picker opened by holding ctrl+v"
+        "typed “ctrl” into “Keys to hold, such as ctrl+v”",
+        "typed “v” into “Keys to hold, such as ctrl+v”",
+        "chose “Read the clipboard” in “Tool to run”",
+        "chose “Play a timed key sequence” in “Tool to run”",
+        "typed “ctrl down, v down, wait 100, v up, wait…” into “Steps, such as: ctrl down, v down, wait…”",
+        "typed “ctrl down, v down, wait 150, v up, wait…” into “Steps, such as: ctrl down, v down, wait…”",
+        "chose “Click Shapeshifter's tray icon” in “Tool to run”",
+        "typed “ctrl down, v down, wait 900, v up, wait…” into “Steps, such as: ctrl down, v down, wait…”",
+        "a 4 × 3 colour picture copied to the clipboard from the E2E target, the only item in the history"
       ],
       "steps": [
         {
@@ -73,7 +211,7 @@
           "file": "02-moving-into-the-actions/step-02.png"
         },
         {
-          "action": "type “ctrl+shift+v” into “Keys to hold, such as ctrl+v”",
+          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
           "file": "02-moving-into-the-actions/step-03.png"
         },
         {
@@ -81,76 +219,371 @@
           "file": "02-moving-into-the-actions/step-04.png"
         },
         {
-          "action": "click “Let go”",
+          "action": "type “v” into “Keys to hold, such as ctrl+v”",
           "file": "02-moving-into-the-actions/step-05.png"
         },
         {
-          "action": "click “Text field of Avalonia Application”",
+          "action": "click “Tap”",
           "file": "02-moving-into-the-actions/step-06.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "click “Let go”",
           "file": "02-moving-into-the-actions/step-07.png"
         },
         {
-          "action": "1.1 s after click “Hold down”",
-          "file": "02-moving-into-the-actions/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Hold down”",
-          "file": "02-moving-into-the-actions/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after click “Hold down”",
-          "file": "02-moving-into-the-actions/step-10.png",
-          "watched": true
+          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
+          "file": "02-moving-into-the-actions/step-08.png"
         },
         {
           "action": "click “Let go”",
-          "file": "02-moving-into-the-actions/step-11.png"
+          "file": "02-moving-into-the-actions/step-09.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "02-moving-into-the-actions/step-12.png"
+          "action": "click “Text field of Avalonia Application”",
+          "file": "02-moving-into-the-actions/step-10.png"
         },
         {
           "action": "click “Hold down”",
+          "file": "02-moving-into-the-actions/step-11.png"
+        },
+        {
+          "action": "type “v” into “Keys to hold, such as ctrl+v”",
+          "file": "02-moving-into-the-actions/step-12.png"
+        },
+        {
+          "action": "click “Tap”",
           "file": "02-moving-into-the-actions/step-13.png"
         },
         {
-          "action": "1.1 s after click “Hold down”",
+          "action": "0.6 s after click “Tap”",
           "file": "02-moving-into-the-actions/step-14.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click “Hold down”",
+          "action": "1 s after click “Tap”",
           "file": "02-moving-into-the-actions/step-15.png",
           "watched": true
         },
         {
-          "action": "type “right” into “Keys to hold, such as ctrl+v”",
+          "action": "1.5 s after click “Tap”",
           "file": "02-moving-into-the-actions/step-16.png",
           "watched": true
         },
         {
-          "action": "click “Tap”",
-          "file": "02-moving-into-the-actions/step-17.png"
-        },
-        {
-          "action": "0.6 s after click “Tap”",
-          "file": "02-moving-into-the-actions/step-18.png",
+          "action": "2 s after click “Tap”",
+          "file": "02-moving-into-the-actions/step-17.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click “Tap”",
-          "file": "02-moving-into-the-actions/step-19.png",
+          "action": "click “Let go”",
+          "file": "02-moving-into-the-actions/step-18.png"
+        },
+        {
+          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
+          "file": "02-moving-into-the-actions/step-19.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "02-moving-into-the-actions/step-20.png"
+        },
+        {
+          "action": "choose “Read the clipboard” in “Tool to run”",
+          "file": "02-moving-into-the-actions/step-21.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-moving-into-the-actions/step-22.png"
+        },
+        {
+          "action": "choose “Play a timed key sequence” in “Tool to run”",
+          "file": "02-moving-into-the-actions/step-23.png"
+        },
+        {
+          "action": "type “ctrl down, v down, wait 100, v up, wait…” into “Steps, such as: ctrl down, v down, wait…”",
+          "file": "02-moving-into-the-actions/step-24.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-moving-into-the-actions/step-25.png"
+        },
+        {
+          "action": "0.7 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-26.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click “Tap”",
-          "file": "02-moving-into-the-actions/step-20.png",
+          "action": "1.4 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "2.8 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "3.6 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "4.2 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "4.9 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-32.png",
+          "watched": true
+        },
+        {
+          "action": "5.6 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-33.png",
+          "watched": true
+        },
+        {
+          "action": "6.3 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-34.png",
+          "watched": true
+        },
+        {
+          "action": "7.1 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-35.png",
+          "watched": true
+        },
+        {
+          "action": "type “ctrl down, v down, wait 150, v up, wait…” into “Steps, such as: ctrl down, v down, wait…”",
+          "file": "02-moving-into-the-actions/step-36.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-moving-into-the-actions/step-37.png"
+        },
+        {
+          "action": "0.7 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-38.png",
+          "watched": true
+        },
+        {
+          "action": "1.4 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-39.png",
+          "watched": true
+        },
+        {
+          "action": "2.2 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-40.png",
+          "watched": true
+        },
+        {
+          "action": "2.8 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-41.png",
+          "watched": true
+        },
+        {
+          "action": "3.5 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-42.png",
+          "watched": true
+        },
+        {
+          "action": "4.2 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-43.png",
+          "watched": true
+        },
+        {
+          "action": "4.9 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-44.png",
+          "watched": true
+        },
+        {
+          "action": "5.6 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-45.png",
+          "watched": true
+        },
+        {
+          "action": "6.4 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-46.png",
+          "watched": true
+        },
+        {
+          "action": "7 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-47.png",
+          "watched": true
+        },
+        {
+          "action": "7.7 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-48.png",
+          "watched": true
+        },
+        {
+          "action": "8.4 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-49.png",
+          "watched": true
+        },
+        {
+          "action": "choose “Click Shapeshifter's tray icon” in “Tool to run”",
+          "file": "02-moving-into-the-actions/step-50.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-moving-into-the-actions/step-51.png"
+        },
+        {
+          "action": "0.8 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-52.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-53.png",
+          "watched": true
+        },
+        {
+          "action": "2.3 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-54.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-55.png",
+          "watched": true
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "02-moving-into-the-actions/step-56.png"
+        },
+        {
+          "action": "choose “Play a timed key sequence” in “Tool to run”",
+          "file": "02-moving-into-the-actions/step-57.png"
+        },
+        {
+          "action": "type “ctrl down, v down, wait 900, v up, wait…” into “Steps, such as: ctrl down, v down, wait…”",
+          "file": "02-moving-into-the-actions/step-58.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-moving-into-the-actions/step-59.png"
+        },
+        {
+          "action": "0.7 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-60.png",
+          "watched": true
+        },
+        {
+          "action": "1.3 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-61.png",
+          "watched": true
+        },
+        {
+          "action": "1.9 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-62.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-63.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-64.png",
+          "watched": true
+        },
+        {
+          "action": "3.7 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-65.png",
+          "watched": true
+        },
+        {
+          "action": "4.2 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-66.png",
+          "watched": true
+        },
+        {
+          "action": "4.8 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-67.png",
+          "watched": true
+        },
+        {
+          "action": "5.5 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-68.png",
+          "watched": true
+        },
+        {
+          "action": "6 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-69.png",
+          "watched": true
+        },
+        {
+          "action": "6.7 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-70.png",
+          "watched": true
+        },
+        {
+          "action": "type “ctrl down, v down, wait 900, v up, wait…” into “Steps, such as: ctrl down, v down, wait…”",
+          "file": "02-moving-into-the-actions/step-71.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-moving-into-the-actions/step-72.png"
+        },
+        {
+          "action": "0.7 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-73.png",
+          "watched": true
+        },
+        {
+          "action": "1.2 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-74.png",
+          "watched": true
+        },
+        {
+          "action": "1.9 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-75.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-76.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-77.png",
+          "watched": true
+        },
+        {
+          "action": "3.7 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-78.png",
+          "watched": true
+        },
+        {
+          "action": "4.3 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-79.png",
+          "watched": true
+        },
+        {
+          "action": "4.9 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-80.png",
+          "watched": true
+        },
+        {
+          "action": "5.4 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-81.png",
+          "watched": true
+        },
+        {
+          "action": "6 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-82.png",
+          "watched": true
+        },
+        {
+          "action": "6.6 s after click “Run tool”",
+          "file": "02-moving-into-the-actions/step-83.png",
           "watched": true
         }
       ]
@@ -161,17 +594,17 @@
       "file": "03-the-heading-in-the-windows-look/final.png",
       "doc": "03-the-heading-in-the-windows-look/README.md",
       "ok": true,
-      "why": "With Shapeshifter restarted in the Windows look and \"dotnet run --project src/App\" chosen, the picker's actions pane heading says \"Actions for this text\". The first entry \"Paste\" has \"Default\" written dim at its right end.",
+      "why": "In the Windows look, with the text \"dotnet run --project src/App\" chosen in the picker, the actions heading reads \"Actions for this text\" and \"Default\" is written at the end of the \"Paste\" entry.",
       "data": [
         "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
         "typed “windows” into “Look: linux, windows or macos (empty: l…”",
         "chose “Copy text” in “Tool to run”",
         "typed “dotnet run --project src/App” into “Text”",
         "typed “ctrl+shift+v” into “Keys to hold, such as ctrl+v”",
-        "chose “List what the app opened” in “Tool to run”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "Shapeshifter restarted with the windows look",
-        "copied text \"dotnet run --project src/App\" from the E2E target window"
+        "chose “Click the text editor's text box” in “Tool to run”",
+        "Shapeshifter restarted in the Windows look",
+        "the text \"dotnet run --project src/App\" copied from the E2E target editor, so it is the only history item"
       ],
       "steps": [
         {
@@ -187,89 +620,71 @@
           "file": "03-the-heading-in-the-windows-look/step-03.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "choose “Copy text” in “Tool to run”",
           "file": "03-the-heading-in-the-windows-look/step-04.png"
         },
         {
-          "action": "choose “Copy text” in “Tool to run”",
+          "action": "type “dotnet run --project src/App” into “Text”",
           "file": "03-the-heading-in-the-windows-look/step-05.png"
         },
         {
-          "action": "type “dotnet run --project src/App” into “Text”",
+          "action": "click “Run tool”",
           "file": "03-the-heading-in-the-windows-look/step-06.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “ctrl+shift+v” into “Keys to hold, such as ctrl+v”",
           "file": "03-the-heading-in-the-windows-look/step-07.png"
         },
         {
-          "action": "type “ctrl+shift+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Hold down”",
           "file": "03-the-heading-in-the-windows-look/step-08.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "wait 1.5 s",
           "file": "03-the-heading-in-the-windows-look/step-09.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click “Let go”",
           "file": "03-the-heading-in-the-windows-look/step-10.png"
         },
         {
-          "action": "click “Let go”",
+          "action": "click “Tray icon”",
           "file": "03-the-heading-in-the-windows-look/step-11.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "03-the-heading-in-the-windows-look/step-12.png"
         },
         {
-          "action": "1 s after click “Hold down”",
-          "file": "03-the-heading-in-the-windows-look/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Hold down”",
-          "file": "03-the-heading-in-the-windows-look/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after click “Hold down”",
-          "file": "03-the-heading-in-the-windows-look/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "click “Let go”",
-          "file": "03-the-heading-in-the-windows-look/step-16.png"
-        },
-        {
-          "action": "choose “List what the app opened” in “Tool to run”",
-          "file": "03-the-heading-in-the-windows-look/step-17.png"
+          "action": "choose “Click the text editor's text box” in “Tool to run”",
+          "file": "03-the-heading-in-the-windows-look/step-13.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "03-the-heading-in-the-windows-look/step-18.png"
-        },
-        {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "03-the-heading-in-the-windows-look/step-19.png"
+          "file": "03-the-heading-in-the-windows-look/step-14.png"
         },
         {
           "action": "click “Hold down”",
-          "file": "03-the-heading-in-the-windows-look/step-20.png"
+          "file": "03-the-heading-in-the-windows-look/step-15.png"
         },
         {
-          "action": "1.1 s after click “Hold down”",
-          "file": "03-the-heading-in-the-windows-look/step-21.png",
+          "action": "0.6 s after click “Hold down”",
+          "file": "03-the-heading-in-the-windows-look/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "03-the-heading-in-the-windows-look/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
+          "file": "03-the-heading-in-the-windows-look/step-18.png",
           "watched": true
         },
         {
           "action": "2.1 s after click “Hold down”",
-          "file": "03-the-heading-in-the-windows-look/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click “Hold down”",
-          "file": "03-the-heading-in-the-windows-look/step-23.png",
+          "file": "03-the-heading-in-the-windows-look/step-19.png",
           "watched": true
         }
       ]

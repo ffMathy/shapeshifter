@@ -1,0 +1,167 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Set the screen size"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Width in pixels, such as 1000",
+  "value": "1280"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Height in pixels, such as 1000",
+  "value": "800"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 2000
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Copy text"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text",
+  "value": "item 1"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text",
+  "value": "item 2"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text",
+  "value": "item 3"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text",
+  "value": "item 4"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text",
+  "value": "item 5"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text",
+  "value": "item 6"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text",
+  "value": "item 7"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text",
+  "value": "item 8"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+v"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Hold down",
+  "watch": 3000,
+  "every": 500
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Let go"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text",
+  "value": "item 9"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Hold down",
+  "watch": 3000,
+  "every": 500
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "8"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap",
+  "watch": 2000,
+  "every": 500
+ }
+]

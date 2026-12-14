@@ -1,0 +1,107 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Copy text and HTML"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text",
+  "value": "Hello tangerine"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "HTML",
+  "value": "<span class=\"marker\">Hello tangerine</span>"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tray icon"
+ },
+ {
+  "do": "click",
+  "role": "textbox",
+  "name": "Text field of Avalonia Application"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+v"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Hold down"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "space"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Let go"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+v"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Let go"
+ },
+ {
+  "do": "press",
+  "key": "s"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text field of Shapeshifter",
+  "value": "marker"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text field of Shapeshifter",
+  "nth": 2,
+  "value": "hello tangerine"
+ },
+ {
+  "do": "press",
+  "key": "Enter",
+  "role": "textbox",
+  "name": "Text field of Shapeshifter"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Read the clipboard"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ }
+]

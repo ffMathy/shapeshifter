@@ -1,6 +1,6 @@
 # HistoryRow · an image
 
-✅ **Holds.** The picker's only history row has the copied red-to-blue picture itself as its tile and reads "Image · 320 × 200", with "Just now" at the end. The scenario's "no second line" applies only when no window was named. Here the copy came from "Shapeshifter E2E Target", so the row correctly names that window on its second line.
+✅ **Holds.** The picker's only history row has a tile showing the copied picture itself (the red-to-blue gradient, the same as the preview). Its text reads "Image · 320 × 200". This copy was made in the window "Shapeshifter E2E Target", so its second line names that window, as the spec's second-line rule says. The "no second line when no window was named" case doesn't apply to this copy, and this run did not check it.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ Then its tile is the image itself and its row says "Image · 320 × 200", with n
 - typed “320” into “Width in pixels (empty: 4)”
 - typed “200” into “Height in pixels (empty: 3)”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- a 320 × 200 red-to-blue picture copied with the "Copy a picture" desktop tool, while "Shapeshifter E2E Target" was the active window
+- a 320 × 200 picture (red to blue gradient) copied with the "Copy a picture" desktop tool while "Shapeshifter E2E Target" was active
 
 **Steps** (10)
 
@@ -45,11 +45,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. 👁 watched, 0.6 s after click “Hold down”<br>
    <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.6 s after click “Hold down”">
 
-8. 👁 watched, 1.1 s after click “Hold down”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after click “Hold down”">
+8. 👁 watched, 1 s after click “Hold down”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1 s after click “Hold down”">
 
-9. 👁 watched, 1.6 s after click “Hold down”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.6 s after click “Hold down”">
+9. 👁 watched, 1.5 s after click “Hold down”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.5 s after click “Hold down”">
 
 10. 👁 watched, 2.1 s after click “Hold down”<br>
    <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.1 s after click “Hold down”">

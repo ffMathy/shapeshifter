@@ -1,6 +1,6 @@
 # PreviewCard · files
 
-✅ **Holds.** With the picker open on the item "2 items · notes.txt, report.pdf", the preview card lists "notes.txt" and "report.pdf", each with its file icon. The strip along its bottom says "2 files".
+✅ **Holds.** With the picker open on the row "2 items · notes.txt, report.pdf", the preview card lists "notes.txt" and "report.pdf", each with its file icon. The strip along the card's bottom shows a folder icon and "2 files".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,13 +18,12 @@ Then the card lists "notes.txt" and "report.pdf" with their icons, and the strip
 - typed “notes.txt report.pdf” into “File names of the files folder, or full…”
 - chose “Save a file” in “Tool to run”
 - typed “notes.txt” into “File name”
-- typed “Some notes” into “Contents”
+- typed “some notes” into “Contents”
 - typed “report.pdf” into “File name”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- two files saved in the files folder: notes.txt (contents "Some notes") and report.pdf
-- notes.txt and report.pdf copied together with the Copy files tool
+- two files saved in the files folder, "notes.txt" ("some notes") and "report.pdf", then copied together
 
-**Steps** (18)
+**Steps** (17)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -46,8 +45,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: type “notes.txt” into “File name”<br>
    <img src="step-06.png" width="512" alt="step 6: after: type “notes.txt” into “File name”">
 
-7. after: type “Some notes” into “Contents”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: type “Some notes” into “Contents”">
+7. after: type “some notes” into “Contents”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “some notes” into “Contents”">
 
 8. after: click “Run tool”<br>
    <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
@@ -70,17 +69,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 14. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-14.png" width="512" alt="step 14: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-15. 👁 watched, 0.6 s after click “Hold down”<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 0.6 s after click “Hold down”">
+15. 👁 watched, 1.1 s after click “Hold down”<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 1.1 s after click “Hold down”">
 
-16. 👁 watched, 1.1 s after click “Hold down”<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 1.1 s after click “Hold down”">
+16. 👁 watched, 2.1 s after click “Hold down”<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 2.1 s after click “Hold down”">
 
-17. 👁 watched, 1.6 s after click “Hold down”<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 1.6 s after click “Hold down”">
-
-18. 👁 watched, 2.1 s after click “Hold down”<br>
-   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 2.1 s after click “Hold down”">
+17. 👁 watched, 3.1 s after click “Hold down”<br>
+   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 3.1 s after click “Hold down”">
 
 **The screen it ended on**, after: click “Hold down”
 

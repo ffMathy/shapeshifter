@@ -1,0 +1,34 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Copy text and point at the notification"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text",
+  "value": "hover-dismiss-7319"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool",
+  "watch": 3000,
+  "every": 250
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text",
+  "value": "hover-dismiss-8426"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool",
+  "watch": 2500,
+  "every": 100
+ }
+]

@@ -1,0 +1,40 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Start Shapeshifter again with a look, theme, display language or as a store copy"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Look: linux, windows or macos (empty: linux)",
+  "value": "windows"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Installed from an app store: yes or no (empty: no)",
+  "value": "yes"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tray icon"
+ },
+ {
+  "do": "scroll",
+  "role": "button",
+  "name": "Open log folder"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Page down"
+ }
+]

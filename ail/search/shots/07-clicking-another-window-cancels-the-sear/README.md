@@ -1,6 +1,6 @@
 # SearchHistory · clicking another window cancels the search
 
-✅ **Holds.** After typing "apricot" into the search box and clicking the other app's text box, the Shapeshifter picker closed. The target text box stayed empty: no "banana" or "apricot" was pasted. Tapping x then put "x" in that text box, so the clicked window kept the focus.
+✅ **Holds.** Just after clicking the text editor's text box, the picker (showing "apricot" in its search box) closes. The target's text box stays empty, so nothing was pasted, and its caret blinks there, so the clicked window kept the focus.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -14,23 +14,22 @@ Then the picker closes, nothing is pasted, and the clicked window keeps the focu
 
 **Test data**
 
-- typed “banana” into “Text”
+- typed “apricot jam” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “s” into “Keys to hold, such as ctrl+v”
 - typed “apricot” into “Text field of Shapeshifter”
 - chose “Click the text editor's text box” in “Tool to run”
-- typed “x” into “Keys to hold, such as ctrl+v”
-- copied "banana" with the desktop tool so the history had an item to search
+- copied "apricot jam" into the clipboard history before starting the search
 
-**Steps** (19)
+**Steps** (18)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “banana” into “Text”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “banana” into “Text”">
+2. after: type “apricot jam” into “Text”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “apricot jam” into “Text”">
 
 3. after: click “Run tool”<br>
    <img src="step-03.png" width="512" alt="step 3: after: click “Run tool”">
@@ -62,8 +61,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 12. after: click “Text field of Avalonia Application”<br>
    <img src="step-12.png" width="512" alt="step 12: after: click “Text field of Avalonia Application”">
 
-13. after: wait 1.5 s<br>
-   <img src="step-13.png" width="512" alt="step 13: after: wait 1.5 s">
+13. after: click<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click">
 
 14. after: choose “Click the text editor's text box” in “Tool to run”<br>
    <img src="step-14.png" width="512" alt="step 14: after: choose “Click the text editor's text box” in “Tool to run”">
@@ -71,18 +70,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 15. 👁 watched, 0.5 s after click “Run tool”<br>
    <img src="step-15.png" width="512" alt="step 15: 👁 watched, 0.5 s after click “Run tool”">
 
-16. 👁 watched, 1 s after click “Run tool”<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 1 s after click “Run tool”">
+16. 👁 watched, 1.1 s after click “Run tool”<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 1.1 s after click “Run tool”">
 
 17. 👁 watched, 1.6 s after click “Run tool”<br>
    <img src="step-17.png" width="512" alt="step 17: 👁 watched, 1.6 s after click “Run tool”">
 
-18. 👁 watched, type “x” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-18.png" width="512" alt="step 18: 👁 watched, type “x” into “Keys to hold, such as ctrl+v”">
+18. 👁 watched, 2 s after click “Run tool”<br>
+   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 2 s after click “Run tool”">
 
-19. after: click “Run tool”<br>
-   <img src="step-19.png" width="512" alt="step 19: after: click “Run tool”">
-
-**The screen it ended on**, after: click “Tap”
+**The screen it ended on**, after: click “Run tool”
 
 <img src="final.png" width="512" alt="clicking another window cancels the search: the final screen">

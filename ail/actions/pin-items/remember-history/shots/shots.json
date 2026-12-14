@@ -7,10 +7,8 @@
       "file": "01-with-the-setting-on-the-whole-history-co/final.png",
       "doc": "01-with-the-setting-on-the-whole-history-co/README.md",
       "ok": true,
-      "why": "After restarting with the setting on, holding Ctrl+V showed the picker listing \"cherry\", \"banana\", \"apple\" in that order. After tapping 3 and letting go of Ctrl, the E2E target's text box shows \"apple\".",
+      "why": "After the restart, holding Ctrl+V opened the picker. It listed \"cherry\", \"banana\", \"apple\", in that order (seen at step 20). Tapping 3 and then letting go of Ctrl+V pasted \"apple\": the reopened text editor's text box now reads \"apple\".",
       "data": [
-        "chose “Click Shapeshifter's tray icon” in “Tool to run”",
-        "chose “Copy text” in “Tool to run”",
         "typed “apple” into “Text”",
         "typed “banana” into “Text”",
         "typed “cherry” into “Text”",
@@ -18,37 +16,37 @@
         "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “3” into “Keys to hold, such as ctrl+v”",
-        "the setting \"Remember history after restart\" turned on",
-        "\"apple\", \"banana\" and \"cherry\" copied in that order",
-        "Shapeshifter quit from its tray menu, the text editor closed, and Shapeshifter started again with defaults"
+        "\"Remember history after restart\" turned on in the settings",
+        "copied \"apple\", then \"banana\", then \"cherry\" with the Copy text tool",
+        "quit Shapeshifter from its tray menu, closed the text editor, then started Shapeshifter again"
       ],
       "steps": [
         {
-          "action": "choose “Click Shapeshifter's tray icon” in “Tool to run”",
+          "action": "click “Tray icon”",
           "file": "01-with-the-setting-on-the-whole-history-co/step-01.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "click “Remember history after restart”",
           "file": "01-with-the-setting-on-the-whole-history-co/step-02.png"
         },
         {
-          "action": "click “Remember history after restart”",
+          "action": "type “apple” into “Text”",
           "file": "01-with-the-setting-on-the-whole-history-co/step-03.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click “Run tool”",
           "file": "01-with-the-setting-on-the-whole-history-co/step-04.png"
         },
         {
-          "action": "click “Remember history after restart”",
+          "action": "type “banana” into “Text”",
           "file": "01-with-the-setting-on-the-whole-history-co/step-05.png"
         },
         {
-          "action": "choose “Copy text” in “Tool to run”",
+          "action": "click “Run tool”",
           "file": "01-with-the-setting-on-the-whole-history-co/step-06.png"
         },
         {
-          "action": "type “apple” into “Text”",
+          "action": "type “cherry” into “Text”",
           "file": "01-with-the-setting-on-the-whole-history-co/step-07.png"
         },
         {
@@ -56,35 +54,35 @@
           "file": "01-with-the-setting-on-the-whole-history-co/step-08.png"
         },
         {
-          "action": "type “banana” into “Text”",
+          "action": "click “Right-click the next click”",
           "file": "01-with-the-setting-on-the-whole-history-co/step-09.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "click “Tray icon”",
           "file": "01-with-the-setting-on-the-whole-history-co/step-10.png"
         },
         {
-          "action": "type “cherry” into “Text”",
+          "action": "click “Tray icon”",
           "file": "01-with-the-setting-on-the-whole-history-co/step-11.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "click “Quit Shapeshifter”",
           "file": "01-with-the-setting-on-the-whole-history-co/step-12.png"
         },
         {
-          "action": "click “Right-click the next click”",
+          "action": "wait 1.5 s",
           "file": "01-with-the-setting-on-the-whole-history-co/step-13.png"
         },
         {
-          "action": "click “Tray icon”",
+          "action": "choose “Close the text editor” in “Tool to run”",
           "file": "01-with-the-setting-on-the-whole-history-co/step-14.png"
         },
         {
-          "action": "click “Quit Shapeshifter”",
+          "action": "click “Run tool”",
           "file": "01-with-the-setting-on-the-whole-history-co/step-15.png"
         },
         {
-          "action": "choose “Close the text editor” in “Tool to run”",
+          "action": "choose “Start Shapeshifter again with a look, t…” in “Tool to run”",
           "file": "01-with-the-setting-on-the-whole-history-co/step-16.png"
         },
         {
@@ -92,79 +90,91 @@
           "file": "01-with-the-setting-on-the-whole-history-co/step-17.png"
         },
         {
-          "action": "choose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+          "action": "wait 2 s",
           "file": "01-with-the-setting-on-the-whole-history-co/step-18.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "01-with-the-setting-on-the-whole-history-co/step-19.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Hold down”",
           "file": "01-with-the-setting-on-the-whole-history-co/step-20.png"
         },
         {
-          "action": "click “Hold down”",
-          "file": "01-with-the-setting-on-the-whole-history-co/step-21.png"
-        },
-        {
-          "action": "0.6 s after click “Hold down”",
-          "file": "01-with-the-setting-on-the-whole-history-co/step-22.png",
+          "action": "0.5 s after click “Hold down”",
+          "file": "01-with-the-setting-on-the-whole-history-co/step-21.png",
           "watched": true
         },
         {
           "action": "1.1 s after click “Hold down”",
+          "file": "01-with-the-setting-on-the-whole-history-co/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Hold down”",
           "file": "01-with-the-setting-on-the-whole-history-co/step-23.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click “Hold down”",
+          "action": "type “3” into “Keys to hold, such as ctrl+v”",
           "file": "01-with-the-setting-on-the-whole-history-co/step-24.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click “Hold down”",
-          "file": "01-with-the-setting-on-the-whole-history-co/step-25.png",
-          "watched": true
+          "action": "click “Tap”",
+          "file": "01-with-the-setting-on-the-whole-history-co/step-25.png"
         },
         {
-          "action": "type “3” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Let go”",
           "file": "01-with-the-setting-on-the-whole-history-co/step-26.png"
         },
         {
-          "action": "click “Tap”",
-          "file": "01-with-the-setting-on-the-whole-history-co/step-27.png"
-        },
-        {
-          "action": "click “Let go”",
-          "file": "01-with-the-setting-on-the-whole-history-co/step-28.png"
-        },
-        {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "01-with-the-setting-on-the-whole-history-co/step-29.png"
-        },
-        {
-          "action": "click “Let go”",
-          "file": "01-with-the-setting-on-the-whole-history-co/step-30.png"
-        },
-        {
-          "action": "0.6 s after click “Let go”",
-          "file": "01-with-the-setting-on-the-whole-history-co/step-31.png",
+          "action": "0.5 s after click “Let go”",
+          "file": "01-with-the-setting-on-the-whole-history-co/step-27.png",
           "watched": true
         },
         {
           "action": "1 s after click “Let go”",
-          "file": "01-with-the-setting-on-the-whole-history-co/step-32.png",
+          "file": "01-with-the-setting-on-the-whole-history-co/step-28.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Let go”",
-          "file": "01-with-the-setting-on-the-whole-history-co/step-33.png",
+          "action": "1.6 s after click “Let go”",
+          "file": "01-with-the-setting-on-the-whole-history-co/step-29.png",
           "watched": true
         },
         {
           "action": "2.1 s after click “Let go”",
+          "file": "01-with-the-setting-on-the-whole-history-co/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "01-with-the-setting-on-the-whole-history-co/step-31.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "01-with-the-setting-on-the-whole-history-co/step-32.png"
+        },
+        {
+          "action": "0.8 s after click “Let go”",
+          "file": "01-with-the-setting-on-the-whole-history-co/step-33.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Let go”",
           "file": "01-with-the-setting-on-the-whole-history-co/step-34.png",
+          "watched": true
+        },
+        {
+          "action": "2.3 s after click “Let go”",
+          "file": "01-with-the-setting-on-the-whole-history-co/step-35.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Let go”",
+          "file": "01-with-the-setting-on-the-whole-history-co/step-36.png",
           "watched": true
         }
       ]
@@ -175,14 +185,14 @@
       "file": "02-with-the-setting-off-only-pinned-items-c/final.png",
       "doc": "02-with-the-setting-off-only-pinned-items-c/README.md",
       "ok": true,
-      "why": "After restarting Shapeshifter, holding Ctrl+V showed a picker with only \"current\" (the clipboard's content) and no \"lost\". \"List Shapeshifter's data folder\" shows only ./config/, ./data/instance.json, ./data/instance.lock, ./logs/… and ./temp/: no History folder or order.json, so no saved history is on disk.",
+      "why": "After quitting from the tray menu and starting Shapeshifter again, holding Ctrl+V opened a picker listing only \"current\", not \"lost\". The data folder listing shows ./config/, ./data/ (only instance.json and instance.lock), ./logs/ and ./temp/, with no History folder or order.json, so no history was saved.",
       "data": [
         "typed “lost” into “Text”",
         "typed “current” into “Text”",
         "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "chose “List Shapeshifter's data folder” in “Tool to run”",
-        "\"lost\" and then \"current\" copied with the setting left off (never turned on)"
+        "copied \"lost\" and then \"current\" with the setting left off (fresh app)"
       ],
       "steps": [
         {
@@ -202,36 +212,44 @@
           "file": "02-with-the-setting-off-only-pinned-items-c/step-04.png"
         },
         {
-          "action": "choose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+          "action": "click “Right-click the next click”",
           "file": "02-with-the-setting-off-only-pinned-items-c/step-05.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "click “Tray icon”",
           "file": "02-with-the-setting-off-only-pinned-items-c/step-06.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "click “Quit Shapeshifter”",
           "file": "02-with-the-setting-off-only-pinned-items-c/step-07.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "choose “Start Shapeshifter again with a look, t…” in “Tool to run”",
           "file": "02-with-the-setting-off-only-pinned-items-c/step-08.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "click “Run tool”",
           "file": "02-with-the-setting-off-only-pinned-items-c/step-09.png"
         },
         {
-          "action": "click “Let go”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "02-with-the-setting-off-only-pinned-items-c/step-10.png"
         },
         {
-          "action": "choose “List Shapeshifter's data folder” in “Tool to run”",
+          "action": "click “Hold down”",
           "file": "02-with-the-setting-off-only-pinned-items-c/step-11.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "click “Let go”",
           "file": "02-with-the-setting-off-only-pinned-items-c/step-12.png"
+        },
+        {
+          "action": "choose “List Shapeshifter's data folder” in “Tool to run”",
+          "file": "02-with-the-setting-off-only-pinned-items-c/step-13.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-with-the-setting-off-only-pinned-items-c/step-14.png"
         }
       ]
     },
@@ -241,24 +259,25 @@
       "file": "03-turning-the-setting-off-deletes-the-save/final.png",
       "doc": "03-turning-the-setting-off-deletes-the-save/README.md",
       "ok": true,
-      "why": "With the setting on and \"saved\" copied, listing the data folder showed a History folder with order.json. After turning the setting off, the listing no longer had the History folder. After copying \"after\", quitting from the tray menu and starting Shapeshifter again, holding Ctrl+V opens the picker. Its History says \"1 item\" and lists only \"after\", not \"saved\".",
+      "why": "With the setting on and \"saved\" copied, the data folder listing showed History/order.json. After turning the setting off, the listing showed no History folder. After copying \"after\", quitting from the tray and starting Shapeshifter again, holding Ctrl+V opens a picker whose history lists only \"after\" (1 item), not \"saved\".",
       "data": [
+        "chose “Click Shapeshifter's tray icon” in “Tool to run”",
+        "chose “Copy text” in “Tool to run”",
         "typed “saved” into “Text”",
         "chose “List Shapeshifter's data folder” in “Tool to run”",
-        "chose “Copy text” in “Tool to run”",
         "typed “after” into “Text”",
         "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+        "chose “Click the text editor's text box” in “Tool to run”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "\"Remember history after restart\" turned on, then \"saved\" copied",
-        "the setting turned off, then \"after\" copied before quitting and restarting Shapeshifter"
+        "turned \"Remember history after restart\" on, copied \"saved\", turned it off, copied \"after\", then quit and restarted Shapeshifter"
       ],
       "steps": [
         {
-          "action": "click “Tray icon”",
+          "action": "choose “Click Shapeshifter's tray icon” in “Tool to run”",
           "file": "03-turning-the-setting-off-deletes-the-save/step-01.png"
         },
         {
-          "action": "click “Remember history after restart”",
+          "action": "click “Run tool”",
           "file": "03-turning-the-setting-off-deletes-the-save/step-02.png"
         },
         {
@@ -266,15 +285,15 @@
           "file": "03-turning-the-setting-off-deletes-the-save/step-03.png"
         },
         {
-          "action": "type “saved” into “Text”",
+          "action": "click “Remember history after restart”",
           "file": "03-turning-the-setting-off-deletes-the-save/step-04.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "choose “Copy text” in “Tool to run”",
           "file": "03-turning-the-setting-off-deletes-the-save/step-05.png"
         },
         {
-          "action": "choose “List Shapeshifter's data folder” in “Tool to run”",
+          "action": "type “saved” into “Text”",
           "file": "03-turning-the-setting-off-deletes-the-save/step-06.png"
         },
         {
@@ -282,7 +301,7 @@
           "file": "03-turning-the-setting-off-deletes-the-save/step-07.png"
         },
         {
-          "action": "click “Remember history after restart”",
+          "action": "choose “List Shapeshifter's data folder” in “Tool to run”",
           "file": "03-turning-the-setting-off-deletes-the-save/step-08.png"
         },
         {
@@ -290,63 +309,96 @@
           "file": "03-turning-the-setting-off-deletes-the-save/step-09.png"
         },
         {
-          "action": "choose “Copy text” in “Tool to run”",
+          "action": "click “Remember history after restart”",
           "file": "03-turning-the-setting-off-deletes-the-save/step-10.png"
         },
         {
-          "action": "type “after” into “Text”",
+          "action": "click “Run tool”",
           "file": "03-turning-the-setting-off-deletes-the-save/step-11.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "click “Remember history after restart”",
           "file": "03-turning-the-setting-off-deletes-the-save/step-12.png"
         },
         {
-          "action": "click “Tray icon”",
+          "action": "choose “Copy text” in “Tool to run”",
           "file": "03-turning-the-setting-off-deletes-the-save/step-13.png"
         },
         {
-          "action": "click “Right-click the next click”",
+          "action": "type “saved” into “Text”",
           "file": "03-turning-the-setting-off-deletes-the-save/step-14.png"
         },
         {
-          "action": "click “Tray icon”",
+          "action": "click “Run tool”",
           "file": "03-turning-the-setting-off-deletes-the-save/step-15.png"
         },
         {
-          "action": "click “Quit Shapeshifter”",
+          "action": "choose “List Shapeshifter's data folder” in “Tool to run”",
           "file": "03-turning-the-setting-off-deletes-the-save/step-16.png"
         },
         {
-          "action": "choose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+          "action": "click “Run tool”",
           "file": "03-turning-the-setting-off-deletes-the-save/step-17.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "click “Remember history after restart”",
           "file": "03-turning-the-setting-off-deletes-the-save/step-18.png"
         },
         {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Run tool”",
           "file": "03-turning-the-setting-off-deletes-the-save/step-19.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "choose “Copy text” in “Tool to run”",
           "file": "03-turning-the-setting-off-deletes-the-save/step-20.png"
         },
         {
-          "action": "0.6 s after click “Hold down”",
-          "file": "03-turning-the-setting-off-deletes-the-save/step-21.png",
-          "watched": true
+          "action": "type “after” into “Text”",
+          "file": "03-turning-the-setting-off-deletes-the-save/step-21.png"
         },
         {
-          "action": "1 s after click “Hold down”",
-          "file": "03-turning-the-setting-off-deletes-the-save/step-22.png",
-          "watched": true
+          "action": "click “Run tool”",
+          "file": "03-turning-the-setting-off-deletes-the-save/step-22.png"
         },
         {
-          "action": "1.6 s after click “Hold down”",
-          "file": "03-turning-the-setting-off-deletes-the-save/step-23.png",
-          "watched": true
+          "action": "click “Right-click the next click”",
+          "file": "03-turning-the-setting-off-deletes-the-save/step-23.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "03-turning-the-setting-off-deletes-the-save/step-24.png"
+        },
+        {
+          "action": "click “Quit Shapeshifter”",
+          "file": "03-turning-the-setting-off-deletes-the-save/step-25.png"
+        },
+        {
+          "action": "choose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+          "file": "03-turning-the-setting-off-deletes-the-save/step-26.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-turning-the-setting-off-deletes-the-save/step-27.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "03-turning-the-setting-off-deletes-the-save/step-28.png"
+        },
+        {
+          "action": "choose “Click the text editor's text box” in “Tool to run”",
+          "file": "03-turning-the-setting-off-deletes-the-save/step-29.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-turning-the-setting-off-deletes-the-save/step-30.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "03-turning-the-setting-off-deletes-the-save/step-31.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "03-turning-the-setting-off-deletes-the-save/step-32.png"
         }
       ]
     }

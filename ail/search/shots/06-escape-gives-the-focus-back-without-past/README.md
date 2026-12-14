@@ -1,6 +1,6 @@
 # SearchHistory · Escape gives the focus back without pasting
 
-✅ **Holds.** After the search for "first" and the Escape tap, the Shapeshifter picker is gone. The target app's text box was empty right after Escape, so neither "first" nor "second" was pasted. The "x" tapped next now shows in "Text field of Avalonia Application", so the focus went back to the other app.
+✅ **Holds.** After typing "first" in the search box and tapping Escape, the picker closed and the target app's text box stayed empty, so nothing was pasted. The next tapped key "x" appeared in the target's text box, which now shows only "x", so the focus went back to the other app.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,9 +22,9 @@ Then the picker closes, nothing is pasted, and what the user types next reaches 
 - typed “first” into “Text field of Shapeshifter”
 - typed “escape” into “Keys to hold, such as ctrl+v”
 - typed “x” into “Keys to hold, such as ctrl+v”
-- copied "first", then "second", with the desktop tools' Copy text
+- copied "first" then "second" with the Copy text tool
 
-**Steps** (17)
+**Steps** (16)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -58,26 +58,23 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 10. after: click “Tap”<br>
    <img src="step-10.png" width="512" alt="step 10: after: click “Tap”">
 
-11. after: click “Let go”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click “Let go”">
+11. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-12. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+12. after: click “Let go”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click “Let go”">
 
-13. after: click “Let go”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click “Let go”">
+13. after: type “first” into “Text field of Shapeshifter”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: type “first” into “Text field of Shapeshifter”">
 
-14. after: type “first” into “Text field of Shapeshifter”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: type “first” into “Text field of Shapeshifter”">
+14. after: type “escape” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: type “escape” into “Keys to hold, such as ctrl+v”">
 
-15. after: type “escape” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: type “escape” into “Keys to hold, such as ctrl+v”">
+15. after: click “Tap”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click “Tap”">
 
-16. after: click “Tap”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: click “Tap”">
-
-17. after: type “x” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: type “x” into “Keys to hold, such as ctrl+v”">
+16. after: type “x” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: type “x” into “Keys to hold, such as ctrl+v”">
 
 **The screen it ended on**, after: click “Tap”
 

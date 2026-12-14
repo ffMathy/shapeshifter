@@ -1,6 +1,6 @@
 # HistoryLimit · the history keeps the newest items, up to Items to remember
 
-✅ **Holds.** With Items to remember set to 3 and first..fourth copied, the picker listed only fourth/third/second. Tapping 4 while Ctrl+V was held chose nothing: the highlight stayed on "fourth" and "fourth" was pasted on release. Tapping 3 moved the highlight to "second", and on release the editor shows "second". So "first" was dropped.
+✅ **Holds.** With Items to remember set to 3 and first, second, third, fourth copied, holding Ctrl+V and tapping 4 pasted "fourth". Holding Ctrl+V and tapping 3 then pasted "second", so the target reads "fourthsecond". The history only listed fourth, third and second, so "first" was dropped.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -25,12 +25,11 @@ Then "second" is pasted: "first" was dropped
 - typed “fourth” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “4” into “Keys to hold, such as ctrl+v”
-- chose “Empty the text editor” in “Tool to run”
 - typed “3” into “Keys to hold, such as ctrl+v”
-- Items to remember set to 3 in Shapeshifter Settings
-- copied "first", "second", "third", "fourth" in order with the Copy text tool
+- Items to remember set to 3
+- copied "first", "second", "third", "fourth" in that order
 
-**Steps** (28)
+**Steps** (26)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -43,29 +42,29 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: type “3” into “Text field of Shapeshifter”<br>
    <img src="step-03.png" width="512" alt="step 3: after: type “3” into “Text field of Shapeshifter”">
 
-4. after: press Tab on “3”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: press Tab on “3”">
+4. after: press Tab on “Items to remember”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: press Tab on “Items to remember”">
 
-5. after: press Tab on “Items to remember”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: press Tab on “Items to remember”">
+5. after: type “first” into “Text”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “first” into “Text”">
 
-6. after: type “first” into “Text”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “first” into “Text”">
+6. after: click “Run tool”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
 
-7. after: click “Run tool”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
+7. after: type “second” into “Text”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “second” into “Text”">
 
-8. after: type “second” into “Text”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “second” into “Text”">
+8. after: click “Run tool”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
 
-9. after: click “Run tool”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click “Run tool”">
+9. after: type “third” into “Text”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “third” into “Text”">
 
-10. after: type “third” into “Text”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: type “third” into “Text”">
+10. after: click “Run tool”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click “Run tool”">
 
-11. after: click “Run tool”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click “Run tool”">
+11. after: wait 1 s<br>
+   <img src="step-11.png" width="512" alt="step 11: after: wait 1 s">
 
 12. after: type “fourth” into “Text”<br>
    <img src="step-12.png" width="512" alt="step 12: after: type “fourth” into “Text”">
@@ -97,26 +96,20 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 21. after: click “Let go”<br>
    <img src="step-21.png" width="512" alt="step 21: after: click “Let go”">
 
-22. after: choose “Empty the text editor” in “Tool to run”<br>
-   <img src="step-22.png" width="512" alt="step 22: after: choose “Empty the text editor” in “Tool to run”">
+22. after: click “Text field of Avalonia Application”<br>
+   <img src="step-22.png" width="512" alt="step 22: after: click “Text field of Avalonia Application”">
 
-23. after: click “Run tool”<br>
-   <img src="step-23.png" width="512" alt="step 23: after: click “Run tool”">
+23. after: click “Hold down”<br>
+   <img src="step-23.png" width="512" alt="step 23: after: click “Hold down”">
 
-24. after: click “Text field of Avalonia Application”<br>
-   <img src="step-24.png" width="512" alt="step 24: after: click “Text field of Avalonia Application”">
+24. after: type “3” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-24.png" width="512" alt="step 24: after: type “3” into “Keys to hold, such as ctrl+v”">
 
-25. after: click “Hold down”<br>
-   <img src="step-25.png" width="512" alt="step 25: after: click “Hold down”">
+25. after: click “Tap”<br>
+   <img src="step-25.png" width="512" alt="step 25: after: click “Tap”">
 
-26. after: type “3” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-26.png" width="512" alt="step 26: after: type “3” into “Keys to hold, such as ctrl+v”">
-
-27. after: click “Tap”<br>
-   <img src="step-27.png" width="512" alt="step 27: after: click “Tap”">
-
-28. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-28.png" width="512" alt="step 28: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+26. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-26.png" width="512" alt="step 26: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
 **The screen it ended on**, after: click “Let go”
 

@@ -1,6 +1,6 @@
 # SettingsWindow · a copy from an app store leaves out updating
 
-✅ **Holds.** In the Settings window of the copy restarted as a store copy (Windows look), the Behaviour card ends with "Start at login" and has no "Automatic updates" row. The buttons row shows only "Clear history" and "Open log folder", with no "Check for updates". The Start at login row is present with its title, description and switch, greyed as the platform allows; the other two buttons are shown normally.
+✅ **Holds.** After restarting Shapeshifter as a Microsoft Store copy (SHAPESHIFTER_STORE_COPY=1, Windows look) and opening settings from the tray icon, the Behaviour card ends with Copy notifications, Tips and Start at login. There is no "Automatic updates" row. The button row holds only "Clear history" and "Open log folder", with no "Check for updates". The "Start at login" row is shown as in any copy: its switch is greyed, as the spec's look describes when the platform has none.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,10 +19,9 @@ And start at login, clear history and open log folder are shown as in any copy
 - chose “Start Shapeshifter again with a look, t…” in “Tool to run”
 - typed “windows” into “Look: linux, windows or macos (empty: l…”
 - typed “yes” into “Installed from an app store: yes or no …”
-- chose “Click Shapeshifter's tray icon” in “Tool to run”
-- Shapeshifter restarted in the Windows look as a copy installed from an app store (store=yes)
+- Shapeshifter restarted as a Microsoft Store copy in the Windows look
 
-**Steps** (9)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -41,17 +40,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click “Run tool”<br>
    <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. after: wait 2 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 2 s">
-
-7. after: choose “Click Shapeshifter's tray icon” in “Tool to run”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: choose “Click Shapeshifter's tray icon” in “Tool to run”">
-
-8. after: click “Run tool”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
-
-9. after: scroll to “Open log folder”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: scroll to “Open log folder”">
+6. after: click “Tray icon”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click “Tray icon”">
 
 **The screen it ended on**, after: click “Page down”
 

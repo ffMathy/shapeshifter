@@ -1,0 +1,37 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text",
+  "value": "pear"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "click",
+  "role": "textbox",
+  "name": "Text field of Avalonia Application"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Play a timed key sequence"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Steps, such as: ctrl down, v down, wait 100, ctrl up, wait 50, v up",
+  "value": "ctrl down, v down, wait 30, s down, wait 30, s up, wait 300, v up, wait 50, ctrl up"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool",
+  "watch": 3000,
+  "every": 500
+ }
+]

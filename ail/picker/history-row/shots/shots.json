@@ -7,11 +7,11 @@
       "file": "01-a-text-copied-in-another-app/final.png",
       "doc": "01-a-text-copied-in-another-app/README.md",
       "ok": true,
-      "why": "With Ctrl+V held the picker opened. Its single history row has a page icon tile and \"focus 7svfio\". Below that is a small window icon and \"Shapeshifter E2E Target\", and \"Just now\" sits at the end side.",
+      "why": "Holding Ctrl+V opened the Shapeshifter picker. Its History row shows a page (document) icon tile, \"focus 7svfio\" with a small window icon and \"Shapeshifter E2E Target\" below it, and \"Just now\" at the end side.",
       "data": [
         "typed “focus 7svfio” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "the text \"focus 7svfio\" copied in the window \"Shapeshifter E2E Target\" with the desktop tool \"Copy text\""
+        "the text \"focus 7svfio\", copied with the desktop tool in the window \"Shapeshifter E2E Target\""
       ],
       "steps": [
         {
@@ -31,7 +31,7 @@
           "file": "01-a-text-copied-in-another-app/step-04.png"
         },
         {
-          "action": "0.6 s after click “Hold down”",
+          "action": "0.5 s after click “Hold down”",
           "file": "01-a-text-copied-in-another-app/step-05.png",
           "watched": true
         },
@@ -41,22 +41,22 @@
           "watched": true
         },
         {
-          "action": "1.6 s after click “Hold down”",
+          "action": "1.5 s after click “Hold down”",
           "file": "01-a-text-copied-in-another-app/step-07.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Hold down”",
+          "action": "2.1 s after click “Hold down”",
           "file": "01-a-text-copied-in-another-app/step-08.png",
           "watched": true
         },
         {
-          "action": "2.5 s after click “Hold down”",
+          "action": "2.6 s after click “Hold down”",
           "file": "01-a-text-copied-in-another-app/step-09.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click “Hold down”",
+          "action": "3 s after click “Hold down”",
           "file": "01-a-text-copied-in-another-app/step-10.png",
           "watched": true
         }
@@ -68,14 +68,14 @@
       "file": "02-a-text-from-an-unknown-window-describes/final.png",
       "doc": "02-a-text-from-an-unknown-window-describes/README.md",
       "ok": true,
-      "why": "In the picker, the row \"dotnet run --project src/App\" shows a globe icon and \"28 characters\" on its second line. The row for the four-line text \"one two three four\", copied with a closing line break and no window active, shows a globe and \"5 lines\".",
+      "why": "The picker's history shows the row \"dotnet run --project src/App\" with a globe and \"28 characters\" on its second line. The row \"one two three four\", copied as four lines ending with a line break and with no window active, shows a globe and \"5 lines\".",
       "data": [
         "chose “Copy text with no window active” in “Tool to run”",
         "typed “dotnet run --project src/App” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “one\ntwo\nthree\nfour\n” into “Text”",
-        "the text \"dotnet run --project src/App\" copied with no window active",
-        "the text \"one\\ntwo\\nthree\\nfour\\n\" (four lines ending with a line break) copied with no window active"
+        "\"dotnet run --project src/App\" copied with no window active",
+        "\"one\\ntwo\\nthree\\nfour\\n\" (four lines ending with a line break) copied with no window active"
       ],
       "steps": [
         {
@@ -99,45 +99,59 @@
           "file": "02-a-text-from-an-unknown-window-describes/step-05.png"
         },
         {
-          "action": "1 s after click “Hold down”",
+          "action": "0.5 s after click “Hold down”",
           "file": "02-a-text-from-an-unknown-window-describes/step-06.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click “Hold down”",
+          "action": "1.1 s after click “Hold down”",
           "file": "02-a-text-from-an-unknown-window-describes/step-07.png",
           "watched": true
         },
         {
-          "action": "click “Let go”",
+          "action": "1.6 s after click “Hold down”",
           "file": "02-a-text-from-an-unknown-window-describes/step-08.png",
           "watched": true
         },
         {
-          "action": "type “one\ntwo\nthree\nfour\n” into “Text”",
-          "file": "02-a-text-from-an-unknown-window-describes/step-09.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "02-a-text-from-an-unknown-window-describes/step-10.png"
-        },
-        {
-          "action": "click “Hold down”",
-          "file": "02-a-text-from-an-unknown-window-describes/step-11.png"
-        },
-        {
-          "action": "1.1 s after click “Hold down”",
-          "file": "02-a-text-from-an-unknown-window-describes/step-12.png",
+          "action": "2 s after click “Hold down”",
+          "file": "02-a-text-from-an-unknown-window-describes/step-09.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click “Hold down”",
-          "file": "02-a-text-from-an-unknown-window-describes/step-13.png",
+          "action": "click “Let go”",
+          "file": "02-a-text-from-an-unknown-window-describes/step-10.png"
+        },
+        {
+          "action": "type “one\ntwo\nthree\nfour\n” into “Text”",
+          "file": "02-a-text-from-an-unknown-window-describes/step-11.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-a-text-from-an-unknown-window-describes/step-12.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "02-a-text-from-an-unknown-window-describes/step-13.png"
+        },
+        {
+          "action": "0.8 s after click “Hold down”",
+          "file": "02-a-text-from-an-unknown-window-describes/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "02-a-text-from-an-unknown-window-describes/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "2.3 s after click “Hold down”",
+          "file": "02-a-text-from-an-unknown-window-describes/step-16.png",
           "watched": true
         },
         {
           "action": "3.1 s after click “Hold down”",
-          "file": "02-a-text-from-an-unknown-window-describes/step-14.png",
+          "file": "02-a-text-from-an-unknown-window-describes/step-17.png",
           "watched": true
         }
       ]
@@ -148,13 +162,13 @@
       "file": "03-an-image/final.png",
       "doc": "03-an-image/README.md",
       "ok": true,
-      "why": "The picker's only history row has the copied red-to-blue picture itself as its tile and reads \"Image · 320 × 200\", with \"Just now\" at the end. The scenario's \"no second line\" applies only when no window was named. Here the copy came from \"Shapeshifter E2E Target\", so the row correctly names that window on its second line.",
+      "why": "The picker's only history row has a tile showing the copied picture itself (the red-to-blue gradient, the same as the preview). Its text reads \"Image · 320 × 200\". This copy was made in the window \"Shapeshifter E2E Target\", so its second line names that window, as the spec's second-line rule says. The \"no second line when no window was named\" case doesn't apply to this copy, and this run did not check it.",
       "data": [
         "chose “Copy a picture” in “Tool to run”",
         "typed “320” into “Width in pixels (empty: 4)”",
         "typed “200” into “Height in pixels (empty: 3)”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "a 320 × 200 red-to-blue picture copied with the \"Copy a picture\" desktop tool, while \"Shapeshifter E2E Target\" was the active window"
+        "a 320 × 200 picture (red to blue gradient) copied with the \"Copy a picture\" desktop tool while \"Shapeshifter E2E Target\" was active"
       ],
       "steps": [
         {
@@ -187,12 +201,12 @@
           "watched": true
         },
         {
-          "action": "1.1 s after click “Hold down”",
+          "action": "1 s after click “Hold down”",
           "file": "03-an-image/step-08.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click “Hold down”",
+          "action": "1.5 s after click “Hold down”",
           "file": "03-an-image/step-09.png",
           "watched": true
         },
@@ -209,7 +223,7 @@
       "file": "04-files/final.png",
       "doc": "04-files/README.md",
       "ok": true,
-      "why": "In the picker, the row for notes.txt copied alone has a file icon tile and says \"notes.txt\", with a folder icon and \"files\" below. The row for the two files copied together shows two file icons side by side in its tile and says \"2 items · notes.txt, report.pdf\".",
+      "why": "Part 1 passed earlier (step 26): after copying /tmp/files/notes.txt alone with no window active, its row showed the file's icon, \"notes.txt\", and below it a folder icon with \"files\". Part 2: after copying notes.txt and report.pdf together, the top row's tile shows two small file icons side by side, and the row says \"2 items · notes.txt, report.pdf\" with \"files\" below and \"Just now\" at the end.",
       "data": [
         "chose “Copy files” in “Tool to run”",
         "typed “notes.txt” into “File names of the files folder, or full…”",
@@ -221,12 +235,13 @@
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "chose “Copy files with no window active” in “Tool to run”",
         "chose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+        "typed “linux” into “Look: linux, windows or macos (empty: l…”",
         "typed “report.pdf” into “File name”",
-        "typed “report” into “Contents”",
+        "typed “a report” into “Contents”",
         "typed “/tmp/files/notes.txt /tmp/files/report.…” into “File names of the files folder, or full…”",
-        "/tmp/files/notes.txt saved with the contents \"some notes\"",
-        "/tmp/files/report.pdf saved with the contents \"report\"",
-        "notes.txt copied alone with no window active, after restarting Shapeshifter",
+        "/tmp/files/notes.txt saved with contents \"some notes\"",
+        "/tmp/files/report.pdf saved with contents \"a report\"",
+        "notes.txt copied alone with no window active, after restarting Shapeshifter in the Linux look",
         "notes.txt and report.pdf copied together with no window active"
       ],
       "steps": [
@@ -288,7 +303,7 @@
           "watched": true
         },
         {
-          "action": "1.1 s after click “Hold down”",
+          "action": "1 s after click “Hold down”",
           "file": "04-files/step-15.png",
           "watched": true
         },
@@ -298,184 +313,152 @@
           "watched": true
         },
         {
-          "action": "2.1 s after click “Hold down”",
+          "action": "2 s after click “Hold down”",
           "file": "04-files/step-17.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click “Hold down”",
-          "file": "04-files/step-18.png",
-          "watched": true
-        },
-        {
           "action": "click “Let go”",
-          "file": "04-files/step-19.png",
-          "watched": true
+          "file": "04-files/step-18.png"
         },
         {
           "action": "choose “Copy files with no window active” in “Tool to run”",
+          "file": "04-files/step-19.png"
+        },
+        {
+          "action": "type “/tmp/files/notes.txt” into “File names of the files folder, or full…”",
           "file": "04-files/step-20.png"
         },
         {
-          "action": "type “/tmp/files/notes.txt” into “File names of the files folder, or full…”",
+          "action": "click “Run tool”",
           "file": "04-files/step-21.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "click “Hold down”",
           "file": "04-files/step-22.png"
         },
         {
-          "action": "click “Hold down”",
-          "file": "04-files/step-23.png"
-        },
-        {
-          "action": "0.6 s after click “Hold down”",
-          "file": "04-files/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Hold down”",
-          "file": "04-files/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Hold down”",
-          "file": "04-files/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Hold down”",
-          "file": "04-files/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "2.6 s after click “Hold down”",
-          "file": "04-files/step-28.png",
-          "watched": true
-        },
-        {
-          "action": "click “Let go”",
-          "file": "04-files/step-29.png",
-          "watched": true
-        },
-        {
-          "action": "choose “Start Shapeshifter again with a look, t…” in “Tool to run”",
-          "file": "04-files/step-30.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "04-files/step-31.png"
-        },
-        {
-          "action": "choose “Copy files with no window active” in “Tool to run”",
-          "file": "04-files/step-32.png"
-        },
-        {
-          "action": "type “/tmp/files/notes.txt” into “File names of the files folder, or full…”",
-          "file": "04-files/step-33.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "04-files/step-34.png"
-        },
-        {
-          "action": "click “Hold down”",
-          "file": "04-files/step-35.png"
-        },
-        {
-          "action": "0.6 s after click “Hold down”",
-          "file": "04-files/step-36.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Hold down”",
-          "file": "04-files/step-37.png",
+          "action": "0.8 s after click “Hold down”",
+          "file": "04-files/step-23.png",
           "watched": true
         },
         {
           "action": "1.5 s after click “Hold down”",
-          "file": "04-files/step-38.png",
+          "file": "04-files/step-24.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click “Hold down”",
-          "file": "04-files/step-39.png",
-          "watched": true
-        },
-        {
-          "action": "2.6 s after click “Hold down”",
-          "file": "04-files/step-40.png",
+          "action": "2.3 s after click “Hold down”",
+          "file": "04-files/step-25.png",
           "watched": true
         },
         {
           "action": "click “Let go”",
-          "file": "04-files/step-41.png",
+          "file": "04-files/step-26.png",
           "watched": true
         },
         {
-          "action": "choose “Save a file in a folder” in “Tool to run”",
-          "file": "04-files/step-42.png"
+          "action": "choose “Start Shapeshifter again with a look, t…” in “Tool to run”",
+          "file": "04-files/step-27.png"
         },
         {
-          "action": "type “/tmp/files” into “Folder, such as /tmp/files”",
-          "file": "04-files/step-43.png"
-        },
-        {
-          "action": "type “report.pdf” into “File name”",
-          "file": "04-files/step-44.png"
-        },
-        {
-          "action": "type “report” into “Contents”",
-          "file": "04-files/step-45.png"
+          "action": "type “linux” into “Look: linux, windows or macos (empty: l…”",
+          "file": "04-files/step-28.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "04-files/step-46.png"
+          "file": "04-files/step-29.png"
         },
         {
           "action": "choose “Copy files with no window active” in “Tool to run”",
-          "file": "04-files/step-47.png"
+          "file": "04-files/step-30.png"
         },
         {
-          "action": "type “/tmp/files/notes.txt /tmp/files/report.…” into “File names of the files folder, or full…”",
-          "file": "04-files/step-48.png"
+          "action": "type “/tmp/files/notes.txt” into “File names of the files folder, or full…”",
+          "file": "04-files/step-31.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "04-files/step-49.png"
+          "file": "04-files/step-32.png"
         },
         {
           "action": "click “Hold down”",
-          "file": "04-files/step-50.png"
+          "file": "04-files/step-33.png"
         },
         {
           "action": "0.6 s after click “Hold down”",
-          "file": "04-files/step-51.png",
+          "file": "04-files/step-34.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click “Hold down”",
-          "file": "04-files/step-52.png",
+          "action": "1 s after click “Hold down”",
+          "file": "04-files/step-35.png",
           "watched": true
         },
         {
           "action": "1.6 s after click “Hold down”",
-          "file": "04-files/step-53.png",
+          "file": "04-files/step-36.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click “Hold down”",
-          "file": "04-files/step-54.png",
+          "action": "click “Let go”",
+          "file": "04-files/step-37.png",
           "watched": true
         },
         {
-          "action": "2.5 s after click “Hold down”",
-          "file": "04-files/step-55.png",
+          "action": "choose “Save a file in a folder” in “Tool to run”",
+          "file": "04-files/step-38.png"
+        },
+        {
+          "action": "type “/tmp/files” into “Folder, such as /tmp/files”",
+          "file": "04-files/step-39.png"
+        },
+        {
+          "action": "type “report.pdf” into “File name”",
+          "file": "04-files/step-40.png"
+        },
+        {
+          "action": "type “a report” into “Contents”",
+          "file": "04-files/step-41.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-files/step-42.png"
+        },
+        {
+          "action": "choose “Copy files with no window active” in “Tool to run”",
+          "file": "04-files/step-43.png"
+        },
+        {
+          "action": "type “/tmp/files/notes.txt /tmp/files/report.…” into “File names of the files folder, or full…”",
+          "file": "04-files/step-44.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-files/step-45.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "04-files/step-46.png"
+        },
+        {
+          "action": "0.9 s after click “Hold down”",
+          "file": "04-files/step-47.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "04-files/step-48.png",
+          "watched": true
+        },
+        {
+          "action": "2.3 s after click “Hold down”",
+          "file": "04-files/step-49.png",
           "watched": true
         },
         {
           "action": "3.1 s after click “Hold down”",
-          "file": "04-files/step-56.png",
+          "file": "04-files/step-50.png",
           "watched": true
         }
       ]
@@ -486,11 +469,11 @@
       "file": "05-a-colour-code/final.png",
       "doc": "05-a-colour-code/README.md",
       "ok": true,
-      "why": "The picker shows one history row whose tile is filled with a medium blue (#2c5497) and whose title reads \"#2c5497\", with \"Shapeshifter E2E Target\" below it and \"Just now\" at the end.",
+      "why": "Holding Ctrl+V opened the picker. Its only history row has a tile filled with a solid blue (#2c5497, the same colour the actions show as rgb(44, 84, 151)), and the row's text reads \"#2c5497\".",
       "data": [
         "typed “#2c5497” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "the text \"#2c5497\" copied in the window \"Shapeshifter E2E Target\""
+        "the text \"#2c5497\" copied in the window \"Shapeshifter E2E Target\" with the Copy text tool"
       ],
       "steps": [
         {
@@ -510,23 +493,18 @@
           "file": "05-a-colour-code/step-04.png"
         },
         {
-          "action": "0.6 s after click “Hold down”",
+          "action": "1 s after click “Hold down”",
           "file": "05-a-colour-code/step-05.png",
           "watched": true
         },
         {
-          "action": "1 s after click “Hold down”",
+          "action": "2.1 s after click “Hold down”",
           "file": "05-a-colour-code/step-06.png",
           "watched": true
         },
         {
-          "action": "1.6 s after click “Hold down”",
+          "action": "3 s after click “Hold down”",
           "file": "05-a-colour-code/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Hold down”",
-          "file": "05-a-colour-code/step-08.png",
           "watched": true
         }
       ]
@@ -537,11 +515,11 @@
       "file": "06-a-pinned-item/final.png",
       "doc": "06-a-pinned-item/README.md",
       "ok": true,
-      "why": "The picker's top row is \"public void Main() {\" (from \"Shapeshifter E2E Target\"). At its end is a pin in the accent blue, then \"7 min ago\". The item was re-copied and pinned about 7 minutes earlier, not 5, because each turn between my 15 s waits added time. So the time words are right for how long ago it was pinned, in the same \"N min ago\" form the scenario expects. As a pinned item it heads the history.",
+      "why": "After reopening the picker about five minutes after pinning, the 'public void Main() {' row sits at the top of the history. At its end a pin in the accent blue comes right before \"5 min ago\".",
       "data": [
         "typed “public void Main() {” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "the text \"public void Main() {\" copied from the window \"Shapeshifter E2E Target\" and pinned through the picker's \"Pin to clipboard\" action, about 7 minutes before the picker was reopened"
+        "the text \"public void Main() {\" copied in the window \"Shapeshifter E2E Target\" and pinned from the picker about five minutes before reopening (an earlier pin of the same text was unpinned and redone because the wait overran)"
       ],
       "steps": [
         {
@@ -561,321 +539,135 @@
           "file": "06-a-pinned-item/step-04.png"
         },
         {
-          "action": "0.6 s after click “Hold down”",
-          "file": "06-a-pinned-item/step-05.png",
+          "action": "click “Pin to clipboard”",
+          "file": "06-a-pinned-item/step-05.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "06-a-pinned-item/step-06.png"
+        },
+        {
+          "action": "wait 15 s",
+          "file": "06-a-pinned-item/step-07.png"
+        },
+        {
+          "action": "wait 15 s",
+          "file": "06-a-pinned-item/step-08.png"
+        },
+        {
+          "action": "wait 15 s",
+          "file": "06-a-pinned-item/step-09.png"
+        },
+        {
+          "action": "wait 15 s",
+          "file": "06-a-pinned-item/step-10.png"
+        },
+        {
+          "action": "wait 15 s",
+          "file": "06-a-pinned-item/step-11.png"
+        },
+        {
+          "action": "wait 15 s",
+          "file": "06-a-pinned-item/step-12.png"
+        },
+        {
+          "action": "wait 15 s",
+          "file": "06-a-pinned-item/step-13.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "06-a-pinned-item/step-14.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "06-a-pinned-item/step-15.png",
           "watched": true
         },
         {
           "action": "1.1 s after click “Hold down”",
-          "file": "06-a-pinned-item/step-06.png",
+          "file": "06-a-pinned-item/step-16.png",
           "watched": true
         },
         {
           "action": "1.6 s after click “Hold down”",
-          "file": "06-a-pinned-item/step-07.png",
+          "file": "06-a-pinned-item/step-17.png",
           "watched": true
         },
         {
           "action": "2.1 s after click “Hold down”",
-          "file": "06-a-pinned-item/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "click “Pin to clipboard”",
-          "file": "06-a-pinned-item/step-09.png"
-        },
-        {
-          "action": "click “Let go”",
-          "file": "06-a-pinned-item/step-10.png"
-        },
-        {
-          "action": "0.6 s after click “Let go”",
-          "file": "06-a-pinned-item/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Let go”",
-          "file": "06-a-pinned-item/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Let go”",
-          "file": "06-a-pinned-item/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Let go”",
-          "file": "06-a-pinned-item/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "wait 15 s, not the 300 s asked for: a wait is at most 15 s, so a longer one takes several",
-          "file": "06-a-pinned-item/step-15.png"
-        },
-        {
-          "action": "wait 15 s",
-          "file": "06-a-pinned-item/step-16.png"
-        },
-        {
-          "action": "wait 15 s",
-          "file": "06-a-pinned-item/step-17.png"
-        },
-        {
-          "action": "wait 15 s",
-          "file": "06-a-pinned-item/step-18.png"
-        },
-        {
-          "action": "wait 15 s",
-          "file": "06-a-pinned-item/step-19.png"
-        },
-        {
-          "action": "wait 15 s",
-          "file": "06-a-pinned-item/step-20.png"
-        },
-        {
-          "action": "wait 15 s",
-          "file": "06-a-pinned-item/step-21.png"
-        },
-        {
-          "action": "wait 15 s",
-          "file": "06-a-pinned-item/step-22.png"
-        },
-        {
-          "action": "wait 15 s",
-          "file": "06-a-pinned-item/step-23.png"
-        },
-        {
-          "action": "wait 15 s",
-          "file": "06-a-pinned-item/step-24.png"
-        },
-        {
-          "action": "click “Hold down”",
-          "file": "06-a-pinned-item/step-25.png"
-        },
-        {
-          "action": "0.8 s after click “Hold down”",
-          "file": "06-a-pinned-item/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Hold down”",
-          "file": "06-a-pinned-item/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "2.3 s after click “Hold down”",
-          "file": "06-a-pinned-item/step-28.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click “Hold down”",
-          "file": "06-a-pinned-item/step-29.png",
-          "watched": true
-        },
-        {
-          "action": "click “Let go”",
-          "file": "06-a-pinned-item/step-30.png"
-        },
-        {
-          "action": "0.6 s after click “Let go”",
-          "file": "06-a-pinned-item/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Let go”",
-          "file": "06-a-pinned-item/step-32.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Let go”",
-          "file": "06-a-pinned-item/step-33.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Let go”",
-          "file": "06-a-pinned-item/step-34.png",
-          "watched": true
-        },
-        {
-          "action": "click “Hold down”",
-          "file": "06-a-pinned-item/step-35.png"
-        },
-        {
-          "action": "0.6 s after click “Hold down”",
-          "file": "06-a-pinned-item/step-36.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Hold down”",
-          "file": "06-a-pinned-item/step-37.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Hold down”",
-          "file": "06-a-pinned-item/step-38.png",
+          "file": "06-a-pinned-item/step-18.png",
           "watched": true
         },
         {
           "action": "click “Unpin from clipboard”",
-          "file": "06-a-pinned-item/step-39.png",
-          "watched": true
+          "file": "06-a-pinned-item/step-19.png"
         },
         {
           "action": "click “Let go”",
-          "file": "06-a-pinned-item/step-40.png"
-        },
-        {
-          "action": "0.6 s after click “Let go”",
-          "file": "06-a-pinned-item/step-41.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Let go”",
-          "file": "06-a-pinned-item/step-42.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Let go”",
-          "file": "06-a-pinned-item/step-43.png",
-          "watched": true
+          "file": "06-a-pinned-item/step-20.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "06-a-pinned-item/step-44.png",
-          "watched": true
+          "file": "06-a-pinned-item/step-21.png"
         },
         {
           "action": "click “Hold down”",
-          "file": "06-a-pinned-item/step-45.png"
-        },
-        {
-          "action": "0.6 s after click “Hold down”",
-          "file": "06-a-pinned-item/step-46.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Hold down”",
-          "file": "06-a-pinned-item/step-47.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Hold down”",
-          "file": "06-a-pinned-item/step-48.png",
-          "watched": true
+          "file": "06-a-pinned-item/step-22.png"
         },
         {
           "action": "click “Pin to clipboard”",
-          "file": "06-a-pinned-item/step-49.png",
-          "watched": true
+          "file": "06-a-pinned-item/step-23.png"
+        },
+        {
+          "action": "click “Pin to clipboard”",
+          "file": "06-a-pinned-item/step-24.png"
         },
         {
           "action": "click “Let go”",
-          "file": "06-a-pinned-item/step-50.png"
-        },
-        {
-          "action": "0.6 s after click “Let go”",
-          "file": "06-a-pinned-item/step-51.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Let go”",
-          "file": "06-a-pinned-item/step-52.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Let go”",
-          "file": "06-a-pinned-item/step-53.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Let go”",
-          "file": "06-a-pinned-item/step-54.png",
-          "watched": true
+          "file": "06-a-pinned-item/step-25.png"
         },
         {
           "action": "wait 15 s",
-          "file": "06-a-pinned-item/step-55.png"
+          "file": "06-a-pinned-item/step-26.png"
         },
         {
           "action": "wait 15 s",
-          "file": "06-a-pinned-item/step-56.png"
+          "file": "06-a-pinned-item/step-27.png"
         },
         {
           "action": "wait 15 s",
-          "file": "06-a-pinned-item/step-57.png"
+          "file": "06-a-pinned-item/step-28.png"
         },
         {
           "action": "wait 15 s",
-          "file": "06-a-pinned-item/step-58.png"
+          "file": "06-a-pinned-item/step-29.png"
         },
         {
           "action": "wait 15 s",
-          "file": "06-a-pinned-item/step-59.png"
-        },
-        {
-          "action": "wait 15 s",
-          "file": "06-a-pinned-item/step-60.png"
-        },
-        {
-          "action": "wait 15 s",
-          "file": "06-a-pinned-item/step-61.png"
-        },
-        {
-          "action": "wait 15 s",
-          "file": "06-a-pinned-item/step-62.png"
-        },
-        {
-          "action": "wait 15 s",
-          "file": "06-a-pinned-item/step-63.png"
-        },
-        {
-          "action": "wait 15 s",
-          "file": "06-a-pinned-item/step-64.png"
-        },
-        {
-          "action": "wait 15 s",
-          "file": "06-a-pinned-item/step-65.png"
-        },
-        {
-          "action": "wait 15 s",
-          "file": "06-a-pinned-item/step-66.png"
-        },
-        {
-          "action": "wait 15 s",
-          "file": "06-a-pinned-item/step-67.png"
+          "file": "06-a-pinned-item/step-30.png"
         },
         {
           "action": "click “Hold down”",
-          "file": "06-a-pinned-item/step-68.png"
+          "file": "06-a-pinned-item/step-31.png"
         },
         {
-          "action": "0.5 s after click “Hold down”",
-          "file": "06-a-pinned-item/step-69.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Hold down”",
-          "file": "06-a-pinned-item/step-70.png",
+          "action": "0.8 s after click “Hold down”",
+          "file": "06-a-pinned-item/step-32.png",
           "watched": true
         },
         {
           "action": "1.6 s after click “Hold down”",
-          "file": "06-a-pinned-item/step-71.png",
+          "file": "06-a-pinned-item/step-33.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click “Hold down”",
-          "file": "06-a-pinned-item/step-72.png",
+          "action": "2.3 s after click “Hold down”",
+          "file": "06-a-pinned-item/step-34.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click “Hold down”",
-          "file": "06-a-pinned-item/step-73.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click “Hold down”",
-          "file": "06-a-pinned-item/step-74.png",
+          "action": "3 s after click “Hold down”",
+          "file": "06-a-pinned-item/step-35.png",
           "watched": true
         }
       ]
@@ -886,12 +678,12 @@
       "file": "07-the-chosen-row/final.png",
       "doc": "07-the-chosen-row/README.md",
       "ok": true,
-      "why": "With the picker up and the second row (\"alpha first\") chosen, that row is tinted light blue and ringed in the blue accent (the history has the keyboard). Its tile is white with a blue page icon, unlike the first row's grey tile with a dark icon.",
+      "why": "With the picker up and the second row (\"alpha first\") chosen, that row is tinted light accent blue and ringed in the accent blue while the history has the keyboard. Its tile is white and its page icon is in the accent blue, unlike the first row's grey tile and dark icon.",
       "data": [
         "typed “alpha first” into “Text”",
         "typed “beta second” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "copied \"alpha first\" then \"beta second\" from the window \"Shapeshifter E2E Target\""
+        "two texts copied in \"Shapeshifter E2E Target\": \"alpha first\", then \"beta second\""
       ],
       "steps": [
         {
@@ -919,28 +711,8 @@
           "file": "07-the-chosen-row/step-06.png"
         },
         {
-          "action": "0.6 s after click “Hold down”",
-          "file": "07-the-chosen-row/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Hold down”",
-          "file": "07-the-chosen-row/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Hold down”",
-          "file": "07-the-chosen-row/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Hold down”",
-          "file": "07-the-chosen-row/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "press ArrowDown",
-          "file": "07-the-chosen-row/step-11.png"
+          "action": "press ArrowDown on “The desktop”",
+          "file": "07-the-chosen-row/step-07.png"
         }
       ]
     }

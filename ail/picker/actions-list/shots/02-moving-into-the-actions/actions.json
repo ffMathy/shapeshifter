@@ -1,0 +1,191 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Copy a picture"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Hold down"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "v"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "wait",
+  "ms": 1500
+ },
+ {
+  "do": "wait",
+  "ms": 2000
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Let go"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Let go"
+ },
+ {
+  "do": "click",
+  "role": "textbox",
+  "name": "Text field of Avalonia Application"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Hold down"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "v"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap",
+  "watch": 2000,
+  "every": 500
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Let go"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Let go"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Read the clipboard"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Play a timed key sequence"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Steps, such as: ctrl down, v down, wait 100, ctrl up, wait 50, v up",
+  "value": "ctrl down, v down, wait 100, v up, wait 2000, right down, wait 100, right up, wait 5000, ctrl up"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool",
+  "watch": 7000,
+  "every": 700
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Steps, such as: ctrl down, v down, wait 100, ctrl up, wait 50, v up",
+  "value": "ctrl down, v down, wait 150, v up, wait 3000, Right down, wait 100, Right up, wait 5000, ctrl up"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool",
+  "watch": 9000,
+  "every": 700
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Click Shapeshifter's tray icon"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool",
+  "watch": 3000,
+  "every": 750
+ },
+ {
+  "do": "click",
+  "role": "textbox",
+  "name": "Text field of Avalonia Application"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Play a timed key sequence"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Steps, such as: ctrl down, v down, wait 100, ctrl up, wait 50, v up",
+  "value": "ctrl down, v down, wait 900, v up, wait 800, right down, wait 50, right up, wait 4000, ctrl up"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool",
+  "watch": 7000,
+  "every": 600
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Steps, such as: ctrl down, v down, wait 100, ctrl up, wait 50, v up",
+  "value": "ctrl down, v down, wait 900, v up, wait 800, Right down, wait 50, Right up, wait 4000, ctrl up"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool",
+  "watch": 7000,
+  "every": 600
+ }
+]

@@ -1,6 +1,6 @@
 # PickerFooter · the Mac look
 
-✅ **Holds.** With the Mac look and the paste shortcut on Cmd, holding Ctrl+V opens the picker. Its footer's first key cap is "⌘" ("⌘" "Release to paste", then "Space" "Keep open" and the rest), and its header reads "Release ⌘ to paste". Earlier (step 13), after tapping Space to keep it open, the header read "Press Enter to paste".
+✅ **Holds.** The app was restarted with the macOS look and the paste shortcut on cmd. While Ctrl+V was held, the footer's first key cap was "⌘" and the header said "Release ⌘ to paste". After tapping Space to keep it open, the header says "Press Enter to paste" and the footer begins with "Enter" "Paste".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,14 +18,13 @@ Then the first key cap is "⌘", and the header says "Release ⌘ to paste", or 
 - typed “macos” into “Look: linux, windows or macos (empty: l…”
 - typed “cmd” into “Paste shortcut shown as: ctrl or cmd (e…”
 - chose “Copy text” in “Tool to run”
-- typed “hello mac look” into “Text”
+- typed “Hello from the clipboard” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “space” into “Keys to hold, such as ctrl+v”
-- typed “esc” into “Keys to hold, such as ctrl+v”
-- copied the text "hello mac look" with the Copy text tool
-- restarted Shapeshifter with the macos look and the paste shortcut shown as cmd
+- Shapeshifter restarted with look "macos" and paste shortcut "cmd"
+- copied the text "Hello from the clipboard" from the test window
 
-**Steps** (33)
+**Steps** (20)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -44,90 +43,51 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click “Run tool”<br>
    <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. after: wait 2 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 2 s">
+6. after: choose “Copy text” in “Tool to run”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: choose “Copy text” in “Tool to run”">
 
-7. after: choose “Copy text” in “Tool to run”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: choose “Copy text” in “Tool to run”">
+7. after: click “Run tool”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. after: click “Run tool”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
+8. after: type “Hello from the clipboard” into “Text”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: type “Hello from the clipboard” into “Text”">
 
-9. after: type “hello mac look” into “Text”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “hello mac look” into “Text”">
+9. after: click “Run tool”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click “Run tool”">
 
-10. after: click “Run tool”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click “Run tool”">
+10. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-11. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+11. 👁 watched, 0.5 s after click “Hold down”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 0.5 s after click “Hold down”">
 
-12. 👁 watched, 0.6 s after click “Hold down”<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 0.6 s after click “Hold down”">
+12. 👁 watched, 1 s after click “Hold down”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1 s after click “Hold down”">
 
-13. 👁 watched, 1.1 s after click “Hold down”<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.1 s after click “Hold down”">
+13. 👁 watched, 1.6 s after click “Hold down”<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.6 s after click “Hold down”">
 
-14. 👁 watched, 1.6 s after click “Hold down”<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.6 s after click “Hold down”">
+14. 👁 watched, 2 s after click “Hold down”<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 2 s after click “Hold down”">
 
-15. 👁 watched, 2.1 s after click “Hold down”<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 2.1 s after click “Hold down”">
+15. after: click “Hold down”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click “Hold down”">
 
-16. 👁 watched, 2.6 s after click “Hold down”<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 2.6 s after click “Hold down”">
+16. after: type “space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: type “space” into “Keys to hold, such as ctrl+v”">
 
-17. 👁 watched, type “space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, type “space” into “Keys to hold, such as ctrl+v”">
+17. 👁 watched, 0.6 s after click “Tap”<br>
+   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 0.6 s after click “Tap”">
 
-18. after: click “Hold down”<br>
-   <img src="step-18.png" width="512" alt="step 18: after: click “Hold down”">
+18. 👁 watched, 1.1 s after click “Tap”<br>
+   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 1.1 s after click “Tap”">
 
-19. after: click “Tap”<br>
-   <img src="step-19.png" width="512" alt="step 19: after: click “Tap”">
+19. 👁 watched, 1.5 s after click “Tap”<br>
+   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 1.5 s after click “Tap”">
 
-20. after: click “Let go”<br>
-   <img src="step-20.png" width="512" alt="step 20: after: click “Let go”">
+20. 👁 watched, 2 s after click “Tap”<br>
+   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 2 s after click “Tap”">
 
-21. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-21.png" width="512" alt="step 21: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
-
-22. after: click “Let go”<br>
-   <img src="step-22.png" width="512" alt="step 22: after: click “Let go”">
-
-23. after: type “esc” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-23.png" width="512" alt="step 23: after: type “esc” into “Keys to hold, such as ctrl+v”">
-
-24. after: click “Tap”<br>
-   <img src="step-24.png" width="512" alt="step 24: after: click “Tap”">
-
-25. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-25.png" width="512" alt="step 25: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
-
-26. 👁 watched, 0.6 s after click “Hold down”<br>
-   <img src="step-26.png" width="512" alt="step 26: 👁 watched, 0.6 s after click “Hold down”">
-
-27. 👁 watched, 1.1 s after click “Hold down”<br>
-   <img src="step-27.png" width="512" alt="step 27: 👁 watched, 1.1 s after click “Hold down”">
-
-28. 👁 watched, 1.6 s after click “Hold down”<br>
-   <img src="step-28.png" width="512" alt="step 28: 👁 watched, 1.6 s after click “Hold down”">
-
-29. 👁 watched, 2.1 s after click “Hold down”<br>
-   <img src="step-29.png" width="512" alt="step 29: 👁 watched, 2.1 s after click “Hold down”">
-
-30. 👁 watched, 2.6 s after click “Hold down”<br>
-   <img src="step-30.png" width="512" alt="step 30: 👁 watched, 2.6 s after click “Hold down”">
-
-31. 👁 watched, 3.1 s after click “Hold down”<br>
-   <img src="step-31.png" width="512" alt="step 31: 👁 watched, 3.1 s after click “Hold down”">
-
-32. 👁 watched, 3.6 s after click “Hold down”<br>
-   <img src="step-32.png" width="512" alt="step 32: 👁 watched, 3.6 s after click “Hold down”">
-
-33. 👁 watched, 4.1 s after click “Hold down”<br>
-   <img src="step-33.png" width="512" alt="step 33: 👁 watched, 4.1 s after click “Hold down”">
-
-**The screen it ended on**, after: click “Hold down”
+**The screen it ended on**, after: click “Tap”
 
 <img src="final.png" width="512" alt="the Mac look: the final screen">

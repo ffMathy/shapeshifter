@@ -7,7 +7,7 @@
       "file": "01-the-history-keeps-the-newest-items-up-to/final.png",
       "doc": "01-the-history-keeps-the-newest-items-up-to/README.md",
       "ok": true,
-      "why": "With Items to remember set to 3 and first..fourth copied, the picker listed only fourth/third/second. Tapping 4 while Ctrl+V was held chose nothing: the highlight stayed on \"fourth\" and \"fourth\" was pasted on release. Tapping 3 moved the highlight to \"second\", and on release the editor shows \"second\". So \"first\" was dropped.",
+      "why": "With Items to remember set to 3 and first, second, third, fourth copied, holding Ctrl+V and tapping 4 pasted \"fourth\". Holding Ctrl+V and tapping 3 then pasted \"second\", so the target reads \"fourthsecond\". The history only listed fourth, third and second, so \"first\" was dropped.",
       "data": [
         "typed “3” into “Text field of Shapeshifter”",
         "typed “first” into “Text”",
@@ -16,10 +16,9 @@
         "typed “fourth” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “4” into “Keys to hold, such as ctrl+v”",
-        "chose “Empty the text editor” in “Tool to run”",
         "typed “3” into “Keys to hold, such as ctrl+v”",
-        "Items to remember set to 3 in Shapeshifter Settings",
-        "copied \"first\", \"second\", \"third\", \"fourth\" in order with the Copy text tool"
+        "Items to remember set to 3",
+        "copied \"first\", \"second\", \"third\", \"fourth\" in that order"
       ],
       "steps": [
         {
@@ -31,35 +30,35 @@
           "file": "01-the-history-keeps-the-newest-items-up-to/step-02.png"
         },
         {
-          "action": "press Tab on “3”",
+          "action": "press Tab on “Items to remember”",
           "file": "01-the-history-keeps-the-newest-items-up-to/step-03.png"
         },
         {
-          "action": "press Tab on “Items to remember”",
+          "action": "type “first” into “Text”",
           "file": "01-the-history-keeps-the-newest-items-up-to/step-04.png"
         },
         {
-          "action": "type “first” into “Text”",
+          "action": "click “Run tool”",
           "file": "01-the-history-keeps-the-newest-items-up-to/step-05.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “second” into “Text”",
           "file": "01-the-history-keeps-the-newest-items-up-to/step-06.png"
         },
         {
-          "action": "type “second” into “Text”",
+          "action": "click “Run tool”",
           "file": "01-the-history-keeps-the-newest-items-up-to/step-07.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “third” into “Text”",
           "file": "01-the-history-keeps-the-newest-items-up-to/step-08.png"
         },
         {
-          "action": "type “third” into “Text”",
+          "action": "click “Run tool”",
           "file": "01-the-history-keeps-the-newest-items-up-to/step-09.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "wait 1 s",
           "file": "01-the-history-keeps-the-newest-items-up-to/step-10.png"
         },
         {
@@ -103,36 +102,28 @@
           "file": "01-the-history-keeps-the-newest-items-up-to/step-20.png"
         },
         {
-          "action": "choose “Empty the text editor” in “Tool to run”",
+          "action": "click “Text field of Avalonia Application”",
           "file": "01-the-history-keeps-the-newest-items-up-to/step-21.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "click “Hold down”",
           "file": "01-the-history-keeps-the-newest-items-up-to/step-22.png"
         },
         {
-          "action": "click “Text field of Avalonia Application”",
+          "action": "type “3” into “Keys to hold, such as ctrl+v”",
           "file": "01-the-history-keeps-the-newest-items-up-to/step-23.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "click “Tap”",
           "file": "01-the-history-keeps-the-newest-items-up-to/step-24.png"
         },
         {
-          "action": "type “3” into “Keys to hold, such as ctrl+v”",
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
           "file": "01-the-history-keeps-the-newest-items-up-to/step-25.png"
         },
         {
-          "action": "click “Tap”",
-          "file": "01-the-history-keeps-the-newest-items-up-to/step-26.png"
-        },
-        {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "01-the-history-keeps-the-newest-items-up-to/step-27.png"
-        },
-        {
           "action": "click “Let go”",
-          "file": "01-the-history-keeps-the-newest-items-up-to/step-28.png"
+          "file": "01-the-history-keeps-the-newest-items-up-to/step-26.png"
         }
       ]
     },
@@ -142,20 +133,21 @@
       "file": "02-a-pinned-item-stays-on-top-and-keeps-its/final.png",
       "doc": "02-a-pinned-item-stays-on-top-and-keeps-its/README.md",
       "ok": true,
-      "why": "Earlier steps showed every Then held. Holding Ctrl+V opened the picker on \"newest\" with \"pinned\" (pin mark) above it, Up selected \"pinned\", and a quick Ctrl+V tap pasted \"newest\" into the target. After \"pinned\" was copied again, the picker now lists \"pinned\" on top with its pin mark, then \"newest\", \"newer\", \"filler\".",
+      "why": "Holding Ctrl+V opened the picker on \"newest\", with the pinned item \"pinned\" (pin mark) above it. Tapping Up chose \"pinned\". A quick Ctrl+V tap pasted \"newest\" into the editor. After \"pinned\" was copied again (toast: \"Already in your history\"), the picker still shows \"pinned\" on top with its pin mark, and the list below it is \"newest\", \"newer\", \"filler\".",
       "data": [
         "typed “filler” into “Text”",
         "typed “pinned” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
         "typed “right” into “Keys to hold, such as ctrl+v”",
         "typed “down” into “Keys to hold, such as ctrl+v”",
-        "typed “enter” into “Keys to hold, such as ctrl+v”",
         "typed “newer” into “Text”",
         "typed “newest” into “Text”",
         "typed “up” into “Keys to hold, such as ctrl+v”",
         "typed “escape” into “Keys to hold, such as ctrl+v”",
-        "copied \"filler\", then \"pinned\", pinned \"pinned\" through the picker's \"Pin to clipboard\" action",
-        "then copied \"newer\" and \"newest\", and later copied \"pinned\" again"
+        "copied \"filler\", then \"pinned\", in the test editor",
+        "pinned \"pinned\" through the picker's \"Pin to clipboard\" action",
+        "copied \"newer\", then \"newest\"",
+        "copied \"pinned\" again at the end"
       ],
       "steps": [
         {
@@ -191,12 +183,12 @@
           "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-08.png"
         },
         {
-          "action": "0.6 s after click “Hold down”",
+          "action": "0.5 s after click “Hold down”",
           "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-09.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click “Hold down”",
+          "action": "1 s after click “Hold down”",
           "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-10.png",
           "watched": true
         },
@@ -234,43 +226,49 @@
           "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-18.png"
         },
         {
-          "action": "type “right” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Let go”",
           "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-19.png"
         },
         {
-          "action": "click “Tap”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-20.png"
+          "action": "0.5 s after click “Let go”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-20.png",
+          "watched": true
         },
         {
-          "action": "type “enter” into “Keys to hold, such as ctrl+v”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-21.png"
+          "action": "1.1 s after click “Let go”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-21.png",
+          "watched": true
         },
         {
-          "action": "click “Tap”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-22.png"
-        },
-        {
-          "action": "click “Let go”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-23.png"
+          "action": "1.6 s after click “Let go”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-22.png",
+          "watched": true
         },
         {
           "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-24.png"
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-23.png"
         },
         {
           "action": "click “Let go”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-25.png"
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-24.png"
+        },
+        {
+          "action": "0.6 s after click “Let go”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Let go”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Let go”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-27.png",
+          "watched": true
         },
         {
           "action": "type “newer” into “Text”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-26.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-27.png"
-        },
-        {
-          "action": "type “newest” into “Text”",
           "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-28.png"
         },
         {
@@ -278,104 +276,133 @@
           "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-29.png"
         },
         {
-          "action": "click “Text field of Avalonia Application”",
+          "action": "type “newest” into “Text”",
           "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-30.png"
         },
         {
-          "action": "click “Hold down”",
+          "action": "click “Run tool”",
           "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-31.png"
         },
         {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-32.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-33.png"
+        },
+        {
           "action": "0.6 s after click “Hold down”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-32.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Hold down”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-33.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Hold down”",
           "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-34.png",
           "watched": true
         },
         {
-          "action": "type “up” into “Keys to hold, such as ctrl+v”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-35.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-36.png"
-        },
-        {
-          "action": "type “escape” into “Keys to hold, such as ctrl+v”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-37.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-38.png"
-        },
-        {
-          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-39.png"
-        },
-        {
-          "action": "click “Let go”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-40.png"
-        },
-        {
-          "action": "click “Text field of Avalonia Application”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-41.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-42.png"
-        },
-        {
-          "action": "0.6 s after click “Tap”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-43.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Tap”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-44.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Tap”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-45.png",
-          "watched": true
-        },
-        {
-          "action": "type “pinned” into “Text”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-46.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-47.png"
-        },
-        {
-          "action": "click “Text field of Avalonia Application”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-48.png"
-        },
-        {
-          "action": "click “Hold down”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-49.png"
-        },
-        {
-          "action": "0.6 s after click “Hold down”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-50.png",
-          "watched": true
-        },
-        {
           "action": "1.1 s after click “Hold down”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-51.png",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-35.png",
           "watched": true
         },
         {
           "action": "1.6 s after click “Hold down”",
-          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-52.png",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-36.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Hold down”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-37.png",
+          "watched": true
+        },
+        {
+          "action": "type “up” into “Keys to hold, such as ctrl+v”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-38.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-39.png"
+        },
+        {
+          "action": "type “escape” into “Keys to hold, such as ctrl+v”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-40.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-41.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-42.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-43.png"
+        },
+        {
+          "action": "0.6 s after click “Let go”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-44.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Let go”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-45.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Let go”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-46.png",
+          "watched": true
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-47.png"
+        },
+        {
+          "action": "0.6 s after click “Tap”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-48.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Tap”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-49.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Tap”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-50.png",
+          "watched": true
+        },
+        {
+          "action": "type “pinned” into “Text”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-51.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-52.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-53.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-54.png"
+        },
+        {
+          "action": "0.6 s after click “Hold down”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-55.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Hold down”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-56.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-57.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Hold down”",
+          "file": "02-a-pinned-item-stays-on-top-and-keeps-its/step-58.png",
           "watched": true
         }
       ]

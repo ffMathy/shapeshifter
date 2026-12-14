@@ -1,0 +1,29 @@
+[
+ {
+  "do": "click",
+  "role": "checkbox",
+  "name": "Right-click the next click"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Click Shapeshifter's tray icon"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Button: left (empty) or right",
+  "value": "right"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "click",
+  "role": "menuitem",
+  "name": "Open log folder"
+ }
+]

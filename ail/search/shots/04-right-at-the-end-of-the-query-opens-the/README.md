@@ -1,6 +1,6 @@
 # SearchHistory · Right at the end of the query opens the actions
 
-✅ **Holds.** After searching "memo", Right opened the actions (Paste chosen), Down chose "Paste as file", and Enter closed the picker. Reading the clipboard shows formats TARGETS MULTIPLE text/uri-list with the file "Text 2026-12-13 19.30.42.txt" (7 bytes), contents: memo.
+✅ **Holds.** After searching "memo" and tapping Right, Down and Enter, the picker closed. Reading the clipboard shows the format text/uri-list and the file "Text 2026-12-14 10.48.45.txt" (7 bytes), with contents "memo". So the second action, Paste as file, ran.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -23,9 +23,9 @@ Then the second action, "Paste as file", runs: the clipboard holds a .txt file c
 - typed “down” into “Keys to hold, such as ctrl+v”
 - typed “enter” into “Keys to hold, such as ctrl+v”
 - chose “Read the clipboard” in “Tool to run”
-- "memo" copied to the clipboard with the Copy text tool
+- copied the text "memo" with the desktop tool before starting the search
 
-**Steps** (18)
+**Steps** (19)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -53,35 +53,38 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: click “Tap”<br>
    <img src="step-08.png" width="512" alt="step 8: after: click “Tap”">
 
-9. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+9. after: click “Let go”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click “Let go”">
 
-10. after: click “Let go”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click “Let go”">
+10. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-11. after: type “memo” into “Text field of Shapeshifter”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: type “memo” into “Text field of Shapeshifter”">
+11. after: click “Let go”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click “Let go”">
 
-12. after: type “right” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: type “right” into “Keys to hold, such as ctrl+v”">
+12. after: type “memo” into “Text field of Shapeshifter”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: type “memo” into “Text field of Shapeshifter”">
 
-13. after: click “Tap”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click “Tap”">
+13. after: type “right” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: type “right” into “Keys to hold, such as ctrl+v”">
 
-14. after: type “down” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: type “down” into “Keys to hold, such as ctrl+v”">
+14. after: click “Tap”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click “Tap”">
 
-15. after: click “Tap”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: click “Tap”">
+15. after: type “down” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: type “down” into “Keys to hold, such as ctrl+v”">
 
-16. after: type “enter” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: type “enter” into “Keys to hold, such as ctrl+v”">
+16. after: click “Tap”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click “Tap”">
 
-17. after: click “Tap”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: click “Tap”">
+17. after: type “enter” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-17.png" width="512" alt="step 17: after: type “enter” into “Keys to hold, such as ctrl+v”">
 
-18. after: choose “Read the clipboard” in “Tool to run”<br>
-   <img src="step-18.png" width="512" alt="step 18: after: choose “Read the clipboard” in “Tool to run”">
+18. after: click “Tap”<br>
+   <img src="step-18.png" width="512" alt="step 18: after: click “Tap”">
+
+19. after: choose “Read the clipboard” in “Tool to run”<br>
+   <img src="step-19.png" width="512" alt="step 19: after: choose “Read the clipboard” in “Tool to run”">
 
 **The screen it ended on**, after: click “Run tool”
 

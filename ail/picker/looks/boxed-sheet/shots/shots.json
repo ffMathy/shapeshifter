@@ -7,21 +7,22 @@
       "file": "01-the-linux-picker/final.png",
       "doc": "01-the-linux-picker/README.md",
       "ok": true,
-      "why": "With Ctrl+V held, the picker shows a header with the clipboard icon and \"Shapeshifter\" centred, and nothing else in it. \"History\" is written above a white card, with \"7 items\" at the card's right end. The chosen row \"dotnet run --project src/App\" is tinted pale blue and ringed in blue, and its tile is white with a blue document icon. \"Actions\" and \"→ to choose\" head the actions card. \"Paste\" is in blue with a blue check mark at the row's right end.",
+      "why": "While Ctrl+V is held, the picker shows a header with the clipboard icon and \"Shapeshifter\" bold in the centre. \"History\" sits above the history card with \"7 items\" at its right end. The chosen row \"dotnet run --project src/App\" is tinted pale blue and ringed in blue, and its tile is white with a blue document icon. \"Actions\" and \"→ to choose\" head the actions card, and \"Paste\" is blue with a blue check mark at its right end.",
       "data": [
-        "typed “First copied note” into “Text”",
-        "typed “Second copied note” into “Text”",
-        "typed “Third copied note” into “Text”",
-        "typed “Fourth copied note” into “Text”",
-        "typed “Fifth copied note” into “Text”",
-        "typed “Sixth copied note” into “Text”",
+        "typed “first copied item” into “Text”",
+        "typed “second copied item” into “Text”",
+        "typed “third copied item” into “Text”",
+        "typed “fourth copied item” into “Text”",
+        "typed “fifth copied item” into “Text”",
+        "typed “sixth copied item” into “Text”",
         "typed “dotnet run --project src/App” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "seven texts copied with the Copy text tool, in this order: \"First copied note\" through \"Sixth copied note\", then \"dotnet run --project src/App\" last"
+        "six texts copied in order: \"first copied item\" through \"sixth copied item\"",
+        "then \"dotnet run --project src/App\" copied last, as the seventh item"
       ],
       "steps": [
         {
-          "action": "type “First copied note” into “Text”",
+          "action": "type “first copied item” into “Text”",
           "file": "01-the-linux-picker/step-01.png"
         },
         {
@@ -29,7 +30,7 @@
           "file": "01-the-linux-picker/step-02.png"
         },
         {
-          "action": "type “Second copied note” into “Text”",
+          "action": "type “second copied item” into “Text”",
           "file": "01-the-linux-picker/step-03.png"
         },
         {
@@ -37,7 +38,7 @@
           "file": "01-the-linux-picker/step-04.png"
         },
         {
-          "action": "type “Third copied note” into “Text”",
+          "action": "type “third copied item” into “Text”",
           "file": "01-the-linux-picker/step-05.png"
         },
         {
@@ -45,7 +46,7 @@
           "file": "01-the-linux-picker/step-06.png"
         },
         {
-          "action": "type “Fourth copied note” into “Text”",
+          "action": "type “fourth copied item” into “Text”",
           "file": "01-the-linux-picker/step-07.png"
         },
         {
@@ -53,7 +54,7 @@
           "file": "01-the-linux-picker/step-08.png"
         },
         {
-          "action": "type “Fifth copied note” into “Text”",
+          "action": "type “fifth copied item” into “Text”",
           "file": "01-the-linux-picker/step-09.png"
         },
         {
@@ -61,7 +62,7 @@
           "file": "01-the-linux-picker/step-10.png"
         },
         {
-          "action": "type “Sixth copied note” into “Text”",
+          "action": "type “sixth copied item” into “Text”",
           "file": "01-the-linux-picker/step-11.png"
         },
         {
@@ -85,12 +86,12 @@
           "file": "01-the-linux-picker/step-16.png"
         },
         {
-          "action": "0.6 s after click “Hold down”",
+          "action": "0.5 s after click “Hold down”",
           "file": "01-the-linux-picker/step-17.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click “Hold down”",
+          "action": "1 s after click “Hold down”",
           "file": "01-the-linux-picker/step-18.png",
           "watched": true
         },
@@ -122,11 +123,11 @@
       "file": "02-without-a-compositor/final.png",
       "doc": "02-without-a-compositor/README.md",
       "ok": true,
-      "why": "Under the bare X server the Shapeshifter picker's sheet fills its window. Its corners are square, not rounded, and a thin light-grey border (consistent with #C0BFBC) runs around it. There is no shadow around the window against the black desktop.",
+      "why": "With the picker open on this bare X server, the Shapeshifter sheet fills its window edge to edge. Its corners are square, not rounded, and a thin light-grey hairline (consistent with #C0BFBC) outlines it. No shadow falls on the black desktop or the target window behind it.",
       "data": [
         "typed “dotnet run --project src/App” into “Text”",
         "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
-        "copied the text \"dotnet run --project src/App\" with the desktop tool, then held Ctrl+V to open the picker"
+        "copied the text \"dotnet run --project src/App\" from the E2E target window"
       ],
       "steps": [
         {
@@ -146,33 +147,18 @@
           "file": "02-without-a-compositor/step-04.png"
         },
         {
-          "action": "0.5 s after click “Hold down”",
+          "action": "1.1 s after click “Hold down”",
           "file": "02-without-a-compositor/step-05.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click “Hold down”",
+          "action": "2.1 s after click “Hold down”",
           "file": "02-without-a-compositor/step-06.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Hold down”",
-          "file": "02-without-a-compositor/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Hold down”",
-          "file": "02-without-a-compositor/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "2.6 s after click “Hold down”",
-          "file": "02-without-a-compositor/step-09.png",
-          "watched": true
-        },
-        {
           "action": "3.1 s after click “Hold down”",
-          "file": "02-without-a-compositor/step-10.png",
+          "file": "02-without-a-compositor/step-07.png",
           "watched": true
         }
       ]

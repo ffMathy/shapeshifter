@@ -1,6 +1,6 @@
 # Refraction · kept open
 
-✅ **Holds.** With Ctrl+V held and the picker open, tapping Space keeps the picker open. Its header now reads "Clipboard", "5 items" and the hint "Press Enter to paste", as the scenario says. Caveat: watched screen 1 shows that hint while the tool still said "Holding ctrl+v", so it may have been there before the tap.
+✅ **Holds.** With the Mac look (Refraction) and the picker open from holding the paste keys, tapping Space leaves the picker open. The header now reads "Clipboard", "2 items" and, at its end, "Press Enter to paste", as the scenario says.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,18 +18,15 @@ Then the header's hint says "Press Enter to paste"
 - typed “macos” into “Look: linux, windows or macos (empty: l…”
 - typed “cmd” into “Paste shortcut shown as: ctrl or cmd (e…”
 - chose “Copy text” in “Tool to run”
-- typed “First item” into “Text”
-- typed “Second item” into “Text”
-- typed “Third item” into “Text”
-- typed “Fourth item” into “Text”
-- typed “Fifth item” into “Text”
-- typed “cmd+v” into “Keys to hold, such as ctrl+v”
+- typed “first item” into “Text”
+- typed “second item” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
 - typed “space” into “Keys to hold, such as ctrl+v”
-- five copied texts: "First item" through "Fifth item", from the Shapeshifter E2E Target window
 - Shapeshifter restarted with the macos look and the paste shortcut shown as cmd
+- two texts copied: "first item" and "second item"
+- ctrl+v held until the picker appeared, then Space tapped
 
-**Steps** (34)
+**Steps** (20)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -48,92 +45,50 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click “Run tool”<br>
    <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. after: wait 3 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 3 s">
+6. after: choose “Copy text” in “Tool to run”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: choose “Copy text” in “Tool to run”">
 
-7. after: choose “Copy text” in “Tool to run”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: choose “Copy text” in “Tool to run”">
+7. after: type “first item” into “Text”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “first item” into “Text”">
 
-8. after: type “First item” into “Text”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “First item” into “Text”">
+8. after: click “Run tool”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
 
-9. after: click “Run tool”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click “Run tool”">
+9. after: type “second item” into “Text”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “second item” into “Text”">
 
-10. after: type “Second item” into “Text”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: type “Second item” into “Text”">
+10. after: click “Run tool”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click “Run tool”">
 
-11. after: click “Run tool”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click “Run tool”">
+11. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-12. after: type “Third item” into “Text”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: type “Third item” into “Text”">
+12. 👁 watched, 0.6 s after click “Hold down”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 0.6 s after click “Hold down”">
 
-13. after: click “Run tool”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click “Run tool”">
+13. 👁 watched, 1 s after click “Hold down”<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1 s after click “Hold down”">
 
-14. after: type “Fourth item” into “Text”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: type “Fourth item” into “Text”">
+14. 👁 watched, 1.5 s after click “Hold down”<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.5 s after click “Hold down”">
 
-15. after: click “Run tool”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: click “Run tool”">
+15. 👁 watched, 2 s after click “Hold down”<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 2 s after click “Hold down”">
 
-16. after: type “Fifth item” into “Text”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: type “Fifth item” into “Text”">
+16. after: click “Hold down”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click “Hold down”">
 
-17. after: click “Run tool”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: click “Run tool”">
+17. after: type “space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-17.png" width="512" alt="step 17: after: type “space” into “Keys to hold, such as ctrl+v”">
 
-18. after: type “cmd+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-18.png" width="512" alt="step 18: after: type “cmd+v” into “Keys to hold, such as ctrl+v”">
+18. 👁 watched, 0.6 s after click “Tap”<br>
+   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 0.6 s after click “Tap”">
 
-19. 👁 watched, 0.6 s after click “Hold down”<br>
-   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 0.6 s after click “Hold down”">
+19. 👁 watched, 1.1 s after click “Tap”<br>
+   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 1.1 s after click “Tap”">
 
-20. 👁 watched, 1 s after click “Hold down”<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 1 s after click “Hold down”">
-
-21. 👁 watched, 1.6 s after click “Hold down”<br>
-   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 1.6 s after click “Hold down”">
-
-22. 👁 watched, 2.1 s after click “Hold down”<br>
-   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 2.1 s after click “Hold down”">
-
-23. after: click “Hold down”<br>
-   <img src="step-23.png" width="512" alt="step 23: after: click “Hold down”">
-
-24. after: click “Let go”<br>
-   <img src="step-24.png" width="512" alt="step 24: after: click “Let go”">
-
-25. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-25.png" width="512" alt="step 25: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
-
-26. 👁 watched, 0.8 s after click “Hold down”<br>
-   <img src="step-26.png" width="512" alt="step 26: 👁 watched, 0.8 s after click “Hold down”">
-
-27. 👁 watched, 1.5 s after click “Hold down”<br>
-   <img src="step-27.png" width="512" alt="step 27: 👁 watched, 1.5 s after click “Hold down”">
-
-28. 👁 watched, 2.3 s after click “Hold down”<br>
-   <img src="step-28.png" width="512" alt="step 28: 👁 watched, 2.3 s after click “Hold down”">
-
-29. 👁 watched, type “space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-29.png" width="512" alt="step 29: 👁 watched, type “space” into “Keys to hold, such as ctrl+v”">
-
-30. after: click “Hold down”<br>
-   <img src="step-30.png" width="512" alt="step 30: after: click “Hold down”">
-
-31. 👁 watched, 0.6 s after click “Tap”<br>
-   <img src="step-31.png" width="512" alt="step 31: 👁 watched, 0.6 s after click “Tap”">
-
-32. 👁 watched, 1.1 s after click “Tap”<br>
-   <img src="step-32.png" width="512" alt="step 32: 👁 watched, 1.1 s after click “Tap”">
-
-33. 👁 watched, 1.6 s after click “Tap”<br>
-   <img src="step-33.png" width="512" alt="step 33: 👁 watched, 1.6 s after click “Tap”">
-
-34. 👁 watched, 2.1 s after click “Tap”<br>
-   <img src="step-34.png" width="512" alt="step 34: 👁 watched, 2.1 s after click “Tap”">
+20. 👁 watched, 1.5 s after click “Tap”<br>
+   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 1.5 s after click “Tap”">
 
 **The screen it ended on**, after: click “Tap”
 

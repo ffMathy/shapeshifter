@@ -1,6 +1,6 @@
 # Refraction · without the system's material
 
-✅ **Holds.** With the Mac look on the xfce desktop (no compositor), holding the paste keys opened the picker. Its sheet is square-cornered, with no rounded frosted glass and no shadow. It is opaque light grey (about #F5F5F8) and fills its window edge to edge, with no transparent margin.
+✅ **Holds.** On this desktop with no compositor, the Mac-look picker is a square-cornered rectangle with no drawn shadow and no room around it. Its fill is an opaque light grey (about #F5F5F8) that looks the same over the white text editor and over the black desktop.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,10 +20,10 @@ Then the sheet is square and opaque, #F5F5F8, filling its window
 - chose “Copy text” in “Tool to run”
 - typed “First item” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- Shapeshifter restarted with the macos look and the paste shortcut shown as cmd
-- one text item copied: "First item"
+- Shapeshifter restarted with the macos look and the cmd paste shortcut
+- one item copied: "First item"
 
-**Steps** (13)
+**Steps** (14)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -42,29 +42,32 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click “Run tool”<br>
    <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. after: choose “Copy text” in “Tool to run”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: choose “Copy text” in “Tool to run”">
+6. after: wait 2 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 2 s">
 
-7. after: type “First item” into “Text”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: type “First item” into “Text”">
+7. after: choose “Copy text” in “Tool to run”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: choose “Copy text” in “Tool to run”">
 
-8. after: click “Run tool”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
+8. after: type “First item” into “Text”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: type “First item” into “Text”">
 
-9. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
+9. after: click “Run tool”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click “Run tool”">
 
-10. 👁 watched, 0.5 s after click “Hold down”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 0.5 s after click “Hold down”">
+10. after: type “ctrl+v” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “ctrl+v” into “Keys to hold, such as ctrl+v”">
 
-11. 👁 watched, 1 s after click “Hold down”<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1 s after click “Hold down”">
+11. 👁 watched, 0.5 s after click “Hold down”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 0.5 s after click “Hold down”">
 
-12. 👁 watched, 1.6 s after click “Hold down”<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.6 s after click “Hold down”">
+12. 👁 watched, 1 s after click “Hold down”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1 s after click “Hold down”">
 
-13. 👁 watched, 2.1 s after click “Hold down”<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2.1 s after click “Hold down”">
+13. 👁 watched, 1.6 s after click “Hold down”<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.6 s after click “Hold down”">
+
+14. 👁 watched, 2.1 s after click “Hold down”<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 2.1 s after click “Hold down”">
 
 **The screen it ended on**, after: click “Hold down”
 

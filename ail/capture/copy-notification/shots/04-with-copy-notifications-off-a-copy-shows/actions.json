@@ -1,0 +1,51 @@
+[
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tray icon"
+ },
+ {
+  "do": "click",
+  "text": "Copy notifications"
+ },
+ {
+  "do": "wait",
+  "ms": 1000
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Copy notifications"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text",
+  "value": "quiet copy 1"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool",
+  "watch": 3000,
+  "every": 500
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Copy notifications"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text",
+  "value": "loud copy 2"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool",
+  "watch": 2500,
+  "every": 400
+ }
+]
