@@ -1,6 +1,6 @@
 # TextActions · text with spaces or blank lines around it also offers Paste trimmed
 
-✅ **Holds.** With Ctrl+V held, Shapeshifter shows the latest item ("padded", copied with spaces around it) and its actions list: "Paste", "Paste as file", "Paste trimmed", "Upload and paste link", "Search the web", "Pin to clipboard". That is exactly the scenario's list, in order. The preview says 9 characters, so the trailing \n may not have been kept; the leading and trailing spaces were.
+✅ **Holds.** With the history open on the copied "  padded " item, its Actions list shows "Paste", "Paste as file", "Paste trimmed", "Upload and paste link", "Search the web", "Pin to clipboard", exactly as the scenario states. The detail panel counts 9 characters, so the trailing newline may not have survived the copy, but the leading spaces still make Paste trimmed apply.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,9 +18,9 @@ Then they are "Paste", "Paste as file", "Paste trimmed", "Upload and paste link"
 - typed “  padded \n” into “Text”
 - chose “Read the clipboard” in “Tool to run”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- a copied text "  padded \n" (made with the Copy text desktop tool)
+- copied the text "  padded \n" with the desktop Copy text tool, then held Ctrl+V in the E2E Target window to open the history
 
-**Steps** (10)
+**Steps** (11)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -53,6 +53,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 10. 👁 watched, 1.1 s after click “Hold down”<br>
    <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.1 s after click “Hold down”">
+
+11. 👁 watched, 1.6 s after click “Hold down”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.6 s after click “Hold down”">
 
 **The screen it ended on**, after: click “Hold down”
 

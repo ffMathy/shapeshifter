@@ -1,6 +1,6 @@
 # TextActions · a colour also offers it in the other notations
 
-✅ **Holds.** With "#3584e4" copied and Ctrl+V held, the history shows it as the top item. Its Actions list reads "Paste", "Paste as file", "Upload and paste link", "Paste as RGB colour" (rgb(53, 132, 228)), "Paste as HSL colour" (hsl(213, 76%, 55%)), "Search the web", "Pin to clipboard", exactly as the scenario states.
+✅ **Holds.** With the copied "#3584e4" selected in the history, its Actions panel lists exactly "Paste", "Paste as file", "Upload and paste link", "Paste as RGB colour" (rgb(53, 132, 228)), "Paste as HSL colour" (hsl(213, 76%, 55%)), "Search the web", "Pin to clipboard", in that order, as the scenario states.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

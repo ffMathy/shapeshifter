@@ -1,0 +1,616 @@
+{
+  "node": "KeepFormats",
+  "shots": [
+    {
+      "test": "rich text keeps its HTML",
+      "dir": "01-rich-text-keeps-its-html",
+      "file": "01-rich-text-keeps-its-html/final.png",
+      "doc": "01-rich-text-keeps-its-html/README.md",
+      "ok": true,
+      "why": "After picking the rich item from the history and releasing Ctrl, the E2E target's text box shows \"Rich bold and italic\", and reading the clipboard reports text/html with HTML \"<b>Rich bold</b> and <i>italic</i>\", exactly the HTML that was copied.",
+      "data": [
+        "chose “Copy text and HTML” in “Tool to run”",
+        "typed “Rich bold and italic” into “Text”",
+        "typed “<b>Rich bold</b> and <i>italic</i>” into “HTML”",
+        "chose “Copy text” in “Tool to run”",
+        "typed “plain after rich” into “Text”",
+        "chose “Click Shapeshifter's tray icon” in “Tool to run”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “v” into “Keys to hold, such as ctrl+v”",
+        "typed “300” into “Text field of Shapeshifter”",
+        "chose “Click the text editor's text box” in “Tool to run”",
+        "chose “Read the clipboard” in “Tool to run”",
+        "copied \"Rich bold and italic\" with HTML \"<b>Rich bold</b> and <i>italic</i>\"",
+        "then copied plain text \"plain after rich\""
+      ],
+      "steps": [
+        {
+          "action": "choose “Copy text and HTML” in “Tool to run”",
+          "file": "01-rich-text-keeps-its-html/step-01.png"
+        },
+        {
+          "action": "type “Rich bold and italic” into “Text”",
+          "file": "01-rich-text-keeps-its-html/step-02.png"
+        },
+        {
+          "action": "type “<b>Rich bold</b> and <i>italic</i>” into “HTML”",
+          "file": "01-rich-text-keeps-its-html/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-rich-text-keeps-its-html/step-04.png"
+        },
+        {
+          "action": "choose “Copy text” in “Tool to run”",
+          "file": "01-rich-text-keeps-its-html/step-05.png"
+        },
+        {
+          "action": "type “plain after rich” into “Text”",
+          "file": "01-rich-text-keeps-its-html/step-06.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-rich-text-keeps-its-html/step-07.png"
+        },
+        {
+          "action": "choose “Click Shapeshifter's tray icon” in “Tool to run”",
+          "file": "01-rich-text-keeps-its-html/step-08.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-rich-text-keeps-its-html/step-09.png"
+        },
+        {
+          "action": "click",
+          "file": "01-rich-text-keeps-its-html/step-10.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "01-rich-text-keeps-its-html/step-11.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "01-rich-text-keeps-its-html/step-12.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "01-rich-text-keeps-its-html/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "01-rich-text-keeps-its-html/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "01-rich-text-keeps-its-html/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "type “v” into “Keys to hold, such as ctrl+v”",
+          "file": "01-rich-text-keeps-its-html/step-16.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-rich-text-keeps-its-html/step-17.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "01-rich-text-keeps-its-html/step-18.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "01-rich-text-keeps-its-html/step-19.png"
+        },
+        {
+          "action": "type “300” into “Text field of Shapeshifter”",
+          "file": "01-rich-text-keeps-its-html/step-20.png"
+        },
+        {
+          "action": "choose “Click the text editor's text box” in “Tool to run”",
+          "file": "01-rich-text-keeps-its-html/step-21.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-rich-text-keeps-its-html/step-22.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "01-rich-text-keeps-its-html/step-23.png"
+        },
+        {
+          "action": "0.5 s after click “Hold down”",
+          "file": "01-rich-text-keeps-its-html/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "01-rich-text-keeps-its-html/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "01-rich-text-keeps-its-html/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "click “Let go”",
+          "file": "01-rich-text-keeps-its-html/step-27.png"
+        },
+        {
+          "action": "choose “Read the clipboard” in “Tool to run”",
+          "file": "01-rich-text-keeps-its-html/step-28.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-rich-text-keeps-its-html/step-29.png"
+        }
+      ]
+    },
+    {
+      "test": "copied files are kept as files",
+      "dir": "02-copied-files-are-kept-as-files",
+      "file": "02-copied-files-are-kept-as-files/final.png",
+      "doc": "02-copied-files-are-kept-as-files/README.md",
+      "ok": true,
+      "why": "After \"plain after file\" was copied and report.txt was picked from the history and pasted, reading the clipboard shows \"Formats: TARGETS MULTIPLE text/uri-list · File: …/report.txt (report.txt, 16 bytes) · Contents: quarterly report\". The file is offered as a file again (a uri-list), not as the text copied after it.",
+      "data": [
+        "chose “Copy files” in “Tool to run”",
+        "typed “report.txt” into “File names of the files folder, or full…”",
+        "chose “Save a file” in “Tool to run”",
+        "typed “report.txt” into “File name”",
+        "typed “quarterly report” into “Contents”",
+        "chose “Copy text” in “Tool to run”",
+        "typed “plain after file” into “Text”",
+        "chose “Click Shapeshifter's tray icon” in “Tool to run”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “down” into “Keys to hold, such as ctrl+v”",
+        "chose “Read the clipboard” in “Tool to run”",
+        "a file report.txt holding \"quarterly report\", copied as a file",
+        "the text \"plain after file\", copied after it"
+      ],
+      "steps": [
+        {
+          "action": "choose “Copy files” in “Tool to run”",
+          "file": "02-copied-files-are-kept-as-files/step-01.png"
+        },
+        {
+          "action": "type “report.txt” into “File names of the files folder, or full…”",
+          "file": "02-copied-files-are-kept-as-files/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-copied-files-are-kept-as-files/step-03.png"
+        },
+        {
+          "action": "choose “Save a file” in “Tool to run”",
+          "file": "02-copied-files-are-kept-as-files/step-04.png"
+        },
+        {
+          "action": "type “report.txt” into “File name”",
+          "file": "02-copied-files-are-kept-as-files/step-05.png"
+        },
+        {
+          "action": "type “quarterly report” into “Contents”",
+          "file": "02-copied-files-are-kept-as-files/step-06.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-copied-files-are-kept-as-files/step-07.png"
+        },
+        {
+          "action": "choose “Copy files” in “Tool to run”",
+          "file": "02-copied-files-are-kept-as-files/step-08.png"
+        },
+        {
+          "action": "type “report.txt” into “File names of the files folder, or full…”",
+          "file": "02-copied-files-are-kept-as-files/step-09.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-copied-files-are-kept-as-files/step-10.png"
+        },
+        {
+          "action": "choose “Copy text” in “Tool to run”",
+          "file": "02-copied-files-are-kept-as-files/step-11.png"
+        },
+        {
+          "action": "type “plain after file” into “Text”",
+          "file": "02-copied-files-are-kept-as-files/step-12.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-copied-files-are-kept-as-files/step-13.png"
+        },
+        {
+          "action": "choose “Click Shapeshifter's tray icon” in “Tool to run”",
+          "file": "02-copied-files-are-kept-as-files/step-14.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-copied-files-are-kept-as-files/step-15.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "02-copied-files-are-kept-as-files/step-16.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "02-copied-files-are-kept-as-files/step-17.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "02-copied-files-are-kept-as-files/step-18.png"
+        },
+        {
+          "action": "0.6 s after click “Hold down”",
+          "file": "02-copied-files-are-kept-as-files/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "02-copied-files-are-kept-as-files/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "02-copied-files-are-kept-as-files/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "type “down” into “Keys to hold, such as ctrl+v”",
+          "file": "02-copied-files-are-kept-as-files/step-22.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-copied-files-are-kept-as-files/step-23.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "02-copied-files-are-kept-as-files/step-24.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "02-copied-files-are-kept-as-files/step-25.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "02-copied-files-are-kept-as-files/step-26.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "02-copied-files-are-kept-as-files/step-27.png"
+        },
+        {
+          "action": "choose “Read the clipboard” in “Tool to run”",
+          "file": "02-copied-files-are-kept-as-files/step-28.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-copied-files-are-kept-as-files/step-29.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-copied-files-are-kept-as-files/step-30.png"
+        }
+      ]
+    },
+    {
+      "test": "another app's own format is kept byte for byte",
+      "dir": "03-another-app-s-own-format-is-kept-byte-fo",
+      "file": "03-another-app-s-own-format-is-kept-byte-fo/final.png",
+      "doc": "03-another-app-s-own-format-is-kept-byte-fo/README.md",
+      "ok": true,
+      "why": "After picking the acme item from the history and releasing Ctrl to paste it, Read the clipboard reports \"Formats: TARGETS MULTIPLE application/x-acme-widget · application/x-acme-widget: a c m e - w i d g e t - 4 2 p · a y l o a d\". That is the same format with the same bytes \"acme-widget-42 payload\" that were copied before \"plain after acme\".",
+      "data": [
+        "chose “Copy as a format” in “Tool to run”",
+        "typed “application/x-acme-widget” into “Format, such as text/html”",
+        "typed “acme-widget-42 payload” into “Contents”",
+        "chose “Copy text” in “Tool to run”",
+        "typed “plain after acme” into “Text”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “v” into “Keys to hold, such as ctrl+v”",
+        "typed “ctrl” into “Keys to hold, such as ctrl+v”",
+        "chose “Read the clipboard” in “Tool to run”",
+        "a copy in the app-only format application/x-acme-widget holding \"acme-widget-42 payload\"",
+        "the text \"plain after acme\" copied after it"
+      ],
+      "steps": [
+        {
+          "action": "choose “Copy as a format” in “Tool to run”",
+          "file": "03-another-app-s-own-format-is-kept-byte-fo/step-01.png"
+        },
+        {
+          "action": "type “application/x-acme-widget” into “Format, such as text/html”",
+          "file": "03-another-app-s-own-format-is-kept-byte-fo/step-02.png"
+        },
+        {
+          "action": "type “acme-widget-42 payload” into “Contents”",
+          "file": "03-another-app-s-own-format-is-kept-byte-fo/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-another-app-s-own-format-is-kept-byte-fo/step-04.png"
+        },
+        {
+          "action": "choose “Copy text” in “Tool to run”",
+          "file": "03-another-app-s-own-format-is-kept-byte-fo/step-05.png"
+        },
+        {
+          "action": "type “plain after acme” into “Text”",
+          "file": "03-another-app-s-own-format-is-kept-byte-fo/step-06.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-another-app-s-own-format-is-kept-byte-fo/step-07.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "03-another-app-s-own-format-is-kept-byte-fo/step-08.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "03-another-app-s-own-format-is-kept-byte-fo/step-09.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "03-another-app-s-own-format-is-kept-byte-fo/step-10.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "03-another-app-s-own-format-is-kept-byte-fo/step-11.png"
+        },
+        {
+          "action": "0.6 s after click “Hold down”",
+          "file": "03-another-app-s-own-format-is-kept-byte-fo/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "03-another-app-s-own-format-is-kept-byte-fo/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "03-another-app-s-own-format-is-kept-byte-fo/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "type “v” into “Keys to hold, such as ctrl+v”",
+          "file": "03-another-app-s-own-format-is-kept-byte-fo/step-15.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "03-another-app-s-own-format-is-kept-byte-fo/step-16.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "03-another-app-s-own-format-is-kept-byte-fo/step-17.png"
+        },
+        {
+          "action": "type “ctrl” into “Keys to hold, such as ctrl+v”",
+          "file": "03-another-app-s-own-format-is-kept-byte-fo/step-18.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "03-another-app-s-own-format-is-kept-byte-fo/step-19.png"
+        },
+        {
+          "action": "choose “Read the clipboard” in “Tool to run”",
+          "file": "03-another-app-s-own-format-is-kept-byte-fo/step-20.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-another-app-s-own-format-is-kept-byte-fo/step-21.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "03-another-app-s-own-format-is-kept-byte-fo/step-22.png"
+        }
+      ]
+    },
+    {
+      "test": "an image is kept, and other apps can read it back",
+      "dir": "04-an-image-is-kept-and-other-apps-can-read",
+      "file": "04-an-image-is-kept-and-other-apps-can-read/final.png",
+      "doc": "04-an-image-is-kept-and-other-apps-can-read/README.md",
+      "ok": true,
+      "why": "After picking the \"Image · 4 × 3\" item and pasting it, I read the clipboard twice. Both reads (runs 3 and 4) returned image/png at 4×3. My notes don't show the readout comparing the pixel bytes, so \"the same pixels\" rests on matching format and size, not a byte-level comparison. Afterwards I copied \"after image paste\". The history now shows it as the newest item (\"Just now\"), above the image and \"plain after image\", so Shapeshifter is still running and capturing copies.",
+      "data": [
+        "chose “Copy a picture” in “Tool to run”",
+        "chose “Copy text” in “Tool to run”",
+        "typed “plain after image” into “Text”",
+        "typed “ctrl+v” into “Keys to hold, such as ctrl+v”",
+        "typed “down” into “Keys to hold, such as ctrl+v”",
+        "chose “Read the clipboard” in “Tool to run”",
+        "typed “after image paste” into “Text”",
+        "a 4×3 picture copied with the \"Copy a picture\" tool, then the text \"plain after image\" copied after it",
+        "the text \"after image paste\" copied after pasting the image, to check capture still works"
+      ],
+      "steps": [
+        {
+          "action": "choose “Copy a picture” in “Tool to run”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-01.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-02.png"
+        },
+        {
+          "action": "choose “Copy text” in “Tool to run”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-03.png"
+        },
+        {
+          "action": "type “plain after image” into “Text”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-04.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-05.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-06.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-07.png"
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-08.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-09.png"
+        },
+        {
+          "action": "0.6 s after click “Hold down”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "type “down” into “Keys to hold, such as ctrl+v”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-13.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-14.png"
+        },
+        {
+          "action": "click “Let go”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-15.png"
+        },
+        {
+          "action": "0.6 s after click “Let go”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Let go”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Let go”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "type “ctrl+v” into “Keys to hold, such as ctrl+v”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "click “Let go”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-20.png"
+        },
+        {
+          "action": "0.6 s after click “Let go”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Let go”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Let go”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Let go”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "choose “Read the clipboard” in “Tool to run”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-25.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-26.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-27.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-28.png"
+        },
+        {
+          "action": "1.1 s after click “Run tool”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Run tool”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "choose “Copy text” in “Tool to run”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-31.png"
+        },
+        {
+          "action": "type “after image paste” into “Text”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-32.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-33.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-34.png"
+        },
+        {
+          "action": "click “Text field of Avalonia Application”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-35.png"
+        },
+        {
+          "action": "click",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-36.png"
+        },
+        {
+          "action": "click “Hold down”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-37.png"
+        },
+        {
+          "action": "0.6 s after click “Hold down”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-38.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Hold down”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-39.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Hold down”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-40.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Hold down”",
+          "file": "04-an-image-is-kept-and-other-apps-can-read/step-41.png",
+          "watched": true
+        }
+      ]
+    }
+  ]
+}

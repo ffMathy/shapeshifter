@@ -458,7 +458,7 @@
       "key": "7734985ce7d363d87a30a7e3b32f2b2c48e0a1ff30b0d156c3457415bb924167"
     },
     "ChangeSettings": {
-      "key": "ac1e657b2c7ceef56f6819b77ae2ee887b9bce1c7046252aab60cb2cbd1e889e",
+      "key": "5ce15c91c9d18a87730d6b45c5ab13f8ac260dd49f12094747fe706ff8dab309",
       "tests": [
         "a longer delay keeps the history hidden for longer",
         "turning off copy notifications hides the Copied notification",
@@ -484,7 +484,7 @@
       "key": "9b6ffc2df54ca347bde72528cab4d1d26be449812fa6646e7f5634e954be4d12"
     },
     "CoachingTips": {
-      "key": "957a91bd11397ca944a25df2a507b75109756f3d711829cb75294aa34173a9c3",
+      "key": "ad7f6e58c861b62cda643700c9b8974acece7a286f0e2ca1b98a71b4050c3d08",
       "tests": [
         "copying the same thing twice in a row shows no tip",
         "with Tips off, copying something again shows nothing",
@@ -587,6 +587,24 @@
     "ImageFormat": {
       "key": "6daa0cb7358f472c188acb0c00ede7f706cfdbfe45391c0d0478a67ce9b283d8"
     },
+    "KeepFormats": {
+      "key": "24fdda9bf6d3e92c4d55ec90de347a65595ef65d33e26f3509d06d2553c74265",
+      "tests": [
+        "rich text keeps its HTML",
+        "copied files are kept as files",
+        "another app's own format is kept byte for byte",
+        "an image is kept, and other apps can read it back"
+      ],
+      "elsewhere": [
+        {
+          "test": "files copied in a Remote Desktop session are kept as files",
+          "needs": "Windows, with a Remote Desktop session to copy \"report.txt\" from"
+        }
+      ],
+      "on": [
+        "linux"
+      ]
+    },
     "KeepHistoryOpen": {
       "key": "49c003f90a9786546c084a721f4fa8f5ecea3430f166145133e4156b8cf711f0",
       "tests": [
@@ -628,7 +646,7 @@
       "key": "d1be06ed7441a8d50382bf953c20944a2174756f678fea3860a7c92249266dd6"
     },
     "NotificationCard": {
-      "key": "ed38eb106de9dd508dac47fde9c9277d8ad8517b95bdcb7a121b47067c3d5718",
+      "key": "c36e7e8c21e4ab0a5144c4f8db1ce8c396144f6ab58a3bba686bcb4be7093930",
       "tests": [
         "a copy on Linux",
         "a tip on Linux"
@@ -851,7 +869,7 @@
       "key": "360f7aa5cbf2bfd8107d249d982072f9f2b9be7d6a6f4208694af42bb5c6ece8"
     },
     "TextActions": {
-      "key": "5554abb710e5fa9db32f60e6365b4eb888760e77997225e746732b41077b34fe",
+      "key": "65ddc2ccf296bb1ac3aa2a6bf3642de32b843a75a6e933e4125234360c8a0608",
       "tests": [
         "formatted text also offers Paste as plain text and Paste as Markdown",
         "text with spaces or blank lines around it also offers Paste trimmed",

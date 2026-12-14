@@ -1,6 +1,6 @@
 # TextActions · an e-mail address also offers Write email
 
-✅ **Holds.** The actions of the copied "anna@example.com" are "Paste", "Paste as file", "Upload and paste link", "Write email", "Search the web", "Pin to clipboard". That is exactly the list and order the scenario states.
+✅ **Holds.** After copying "anna@example.com" and holding Ctrl+V, the history shows that item selected. Its Actions list reads "Paste", "Paste as file", "Upload and paste link", "Write email", "Search the web", "Pin to clipboard": exactly the scenario's list, in that order.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,10 +17,9 @@ Then they are "Paste", "Paste as file", "Upload and paste link", "Write email", 
 
 - typed “anna@example.com” into “Text”
 - typed “ctrl+v” into “Keys to hold, such as ctrl+v”
-- typed “right” into “Keys to hold, such as ctrl+v”
-- copied the text "anna@example.com" with the Copy text desktop tool
+- a clipboard history item holding the copied text "anna@example.com" (from the Shapeshifter E2E Target window)
 
-**Steps** (11)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -51,12 +50,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. 👁 watched, 1.6 s after click “Hold down”<br>
    <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.6 s after click “Hold down”">
 
-10. after: click “Hold down”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click “Hold down”">
-
-11. after: type “right” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: type “right” into “Keys to hold, such as ctrl+v”">
-
-**The screen it ended on**, after: click “Tap”
+**The screen it ended on**, after: click “Hold down”
 
 <img src="final.png" width="512" alt="an e-mail address also offers Write email: the final screen">
